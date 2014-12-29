@@ -1,0 +1,12 @@
+-- Workflow 
+   -- Branches         |Operating System          | Main Developer |
+      -- master     <-- Windows                 <-- Shane
+      -- mysql_lde  <-- Mac                     <-- Lucas
+      -- osx        <-- Osx
+      -- mysql_zz   <-- Windows (Not Current)
+      -- hpc        <-- Windows (Not Current)
+      -- linux      <-- Centos  (Not Current)
+      -- vr         <-- 
+      -- sdl        <-- 
+      -- jetson     <-- Linux Distro (Ubuntu? / Fedora?)
+
