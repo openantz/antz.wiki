@@ -21,6 +21,9 @@ ie: #include "curl.h" VS \<stdio.h\>
 - Variables start with lower case and use upper case for new words 'myVariable'.
 - Constants prefix is 'kNP..' then start with lower-case, ie: 'kNPgraphPause'.
 - Check malloc errors for out of memory.
+- Released code should include a compiled release application binary.
+- Project should be stripped of all miscellaneous files that are not required to build.
+- Project should build both Release and Debug versions without warnings.
 - All files should have at least two empty line returns at the end of the file.
 
 Data File & DB Conventions:
