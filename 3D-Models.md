@@ -14,7 +14,7 @@ Model formats (such as 3DS, OBJ, STL, PLY...) are imported using the ASSIMP libr
  
 http://assimp.sourceforge.net/main_features_formats.html
 
-At this time we only support one model and one texture map per 3D model file.
+As of 2016-04-12 we only support one texture map per 3D model file.
 
 -----------------
 --- RESOURCES ---
