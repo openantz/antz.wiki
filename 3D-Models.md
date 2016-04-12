@@ -4,7 +4,7 @@ http://assimp.sourceforge.net/main_features_formats.html
 
 Use the File Dialog ('L' key) to manually load files. The model will be assigned to the currently active node.
 
-3D models placed in '**usr/global/models**' folder at startup are added to the geometry list ('O' key).
+Models placed in the '**usr/global/models**' folder are added to the geometry list ('O' key) at startup.
 
 - Model attributes are stored in the '**np_models**' and '**np_texture**' tables.
 - Model **geometry_id** starts at 1000, the lower thousand id's are reserved for primitives.
