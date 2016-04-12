@@ -1,10 +1,10 @@
-3D models placed in the 'usr/global/models' folder are added to the geometry list ('O' key) at startup.
+3D models placed in 'usr/global/models' folder are added to the geometry list ('O' key) at startup. The 'np_models' and 'np_texture' tables keep track of the model attributes.
 
-- Model geometry_id's start at 1000, (the lower thousand id's are reserved for primitives).
-- Models are normalized by pre-scaling to fit (into a 2 unit cube).
-- Models are centered.
+- Model geometry_id's start at 1000, the lower thousand id's are reserved for primitives.
+- Models are pre-scaled to fit into a 2 unit cube.
+- Models local origin is auto-centered.
 
-The 'np_models' table stores (and can override) these properties, it also links to the 'np_texture' table.
+*Note that the 'np_models' table can override the scale and local origin.
 
 Textures are loaded from the path specified in the 3D model file. If not found, it searches the same folder as the model file, followed by the default 'usr/global/images/' folder.
 
