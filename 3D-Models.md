@@ -12,7 +12,7 @@ Use the File Dialog ('L' key) to manually load files. The model will be assigned
 - Models local origin is auto-centered.
 - One texture map per 3D model file.
 
-*Note that the '**np_models**' table can override the scale and local origin.
+Note that the '**np_models**' table can override the scale and local origin.
 
 Textures are loaded from the path specified in the 3D model file. If not found, it searches the same folder as the model file, followed by the default '**usr/global/images/**' folder.
 
