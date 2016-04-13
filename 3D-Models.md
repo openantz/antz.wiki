@@ -6,13 +6,13 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 
 - Model attributes are stored in the '**np_models**' and '**np_texture**' tables.
 - Model **geometry_id** starts at 1000, (id's below 1000 are reserved for primitives).
-- Models are auto-scaled to fit into a 2 unit cube.
+- Models are auto-pre-scaled to fit into a 2 unit cube.
 - Models are auto-centered.
 - Only one texture map per 3D model file.
 
-Textures are loaded from the path specified in the 3D model file. If not found, it searches the same folder as the model file, followed by the default '**usr/global/images/**' folder.
+Textures are loaded from the path specified in the 3D model file. If not found, it searches the same folder as the model file, followed by '**usr/global/images/**' folder.
 
-Note that the '**np_models**' table will override the auto-generated **scale** and (local origin) **center**.
+Note that the '**np_models**' table will override the auto-generated **scale** and (geometric) **center**.
 
 *Future feature to export entire scene to a COLLADA file.
 
