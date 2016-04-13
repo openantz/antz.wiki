@@ -12,7 +12,7 @@ Manually load models with the File Dialog ('L' key) or place in the '**usr/globa
 
 Textures are loaded from the path specified in the 3D model file. If not found, it searches the same folder as the model file, followed by the default '**usr/global/images/**' folder.
 
-Note that the '**np_models**' table can override the scale and local origin.
+Note that the '**np_models**' table will override the auto-generated **scale** and (local origin) **center**.
 
 *Future feature to export entire scene to a COLLADA file.
 
