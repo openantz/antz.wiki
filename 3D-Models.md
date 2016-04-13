@@ -2,13 +2,13 @@
  
 http://assimp.sourceforge.net/main_features_formats.html
 
-Manually load models with the File Dialog ('L' key) or place in the '**usr/global/models**' folder to load at startup. The imported model will appear in the geometry list ('O' key).
+Models placed in the '**usr/global/models**' folder are loaded at startup. The imported models are appended to the geometry list ('O' key). Also, you can use the File Dialog to load a model (and auto-assign it to the current node).
 
 - Model attributes are stored in the '**np_models**' and '**np_texture**' tables.
 - Model **geometry_id** starts at 1000, (id's below 1000 are reserved for primitives).
 - Models are auto-scaled to fit into a 2 unit cube.
 - Models are auto-centered.
-- One texture map per 3D model file.
+- Only one texture map per 3D model file supported.
 
 Textures are loaded from the path specified in the 3D model file. If not found, it searches the same folder as the model file, followed by the default '**usr/global/images/**' folder.
 
