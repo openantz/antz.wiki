@@ -10,7 +10,10 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 - Models are auto-centered.
 - Only one texture map per 3D model file.
 
-Textures are loaded from the path specified in the 3D model file. If not found, it searches the same folder as the model file, followed by '**usr/global/images/**' folder.
+Texture Loading Search Order:
+- First it tries the path specified in the 3D model file.
+- Then it checks if the texture is in the same folder as the model file.
+- Lastly, it searches the default '**usr/global/images**' texture folder.
 
 Note that the '**np_models**' table will override the auto-generated **scale** and (geometric) **center**.
 
