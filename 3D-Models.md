@@ -6,8 +6,9 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 
 - Model attributes are stored in the '**np_models**' and '**np_texture**' CSV tables.
 - Model **geometry_id** starts at 1001, (id's below 1001 are reserved for primitives).
-- Models are pre-scaled (normalized) to fit into a 2 unit cube.
-- Models are auto-centered.
+- Models Scale is normalized to fit into a 2 unit cube.
+- Models are auto-centered
+- Rotate XYZ orientation can be manually set in the **np_models** table.
 - Only one texture map per 3D model file.
 
 Texture Loading Search Order:
@@ -15,7 +16,7 @@ Texture Loading Search Order:
 - Then it checks if the texture is in the same folder as the model file.
 - Lastly, it searches the default '**usr/global/images**' texture folder.
 
-Note that the '**np_models**' table will override the auto-generated **scale** and (geometric) **center**.
+Note that the '**np_models**' table will override the auto-generated **scale** and (geometric) **center**. Also, that models assigned to grids are scaled up at draw time to fit a 360 length cube.
 
 *Future feature to export entire scene to a COLLADA file.
 
