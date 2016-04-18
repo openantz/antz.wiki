@@ -5,7 +5,7 @@ http://assimp.sourceforge.net/main_features_formats.html
 Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load a model and auto-assign it to the current node(s).
 
 - Model attributes are stored in the '**np_models**' and '**np_texture**' CSV tables.
-- Model **geometry_id** starts at 1000, (id's below 1000 are reserved for primitives).
+- Model **geometry_id** starts at 1001, (id's below 1001 are reserved for primitives).
 - Models are pre-scaled (normalized) to fit into a 2 unit cube.
 - Models are auto-centered.
 - Only one texture map per 3D model file.
