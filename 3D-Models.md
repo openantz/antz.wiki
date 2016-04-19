@@ -10,7 +10,7 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 - **center** is set using a bounding box
 - **rotate** XYZ (KML orientation) can be manually set in the **np_models** table.
 
-Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in the **np_models** table). If the scale is not zero, then it will use the values specified in the table. Note that the grid scales its objects up to fit the grid, (and it assumes the geometry normalized).
+Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in the **np_models** table). If scale isn't zero then it uses the table values for both scale and center. Note that the grid scales its objects up to fit the grid, (and it assumes the geometry is normalized).
 
 Texture Loading:
 - **np_texture** table keeps track of the image files.
