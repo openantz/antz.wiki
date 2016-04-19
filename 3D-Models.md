@@ -5,8 +5,9 @@ http://assimp.sourceforge.net/main_features_formats.html
 Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load models and auto-assign to the current node(s).
 
 - **np_models** table stores geometry attributes.
-- Models **geometry_id** starts at **1001**, (lower id's are reserved for primitives).
-- **texture_type** default = 0, planer = 1, sphere = 2, cylinder = 3, cube = 4.
+- **geometry_id** starts at **1001**, (lower id's are reserved for primitives).
+- **texture_id** links to the texture table.
+- **texmap_type** default = 0, planer = 1, sphere = 2, cylinder = 3, cube = 4.
 - **scale** is normalized to fit into a 2 unit cube.
 - **center** is set using a bounding box
 - **rotate** XYZ (KML orientation) can be manually set in the **np_models** table.
@@ -22,7 +23,7 @@ Texture Table:
 - **translate** XYZ will position the texture.
 - **rotate** XYZ (KML coords) will orient the texture.
 - **scale** XYZ will set the size.
-- **tile** default = 1 repeats XY, 2 for X only, 3 for Y only and 0 for none.
+- **tiling** default = 1 repeats XY, 2 for X only, 3 for Y only and 0 for none.
 - Only one texture map per 3D models file (at this time).
 
 Texture Loading File Search Order:
