@@ -16,7 +16,7 @@ Models Table:
 Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in the **np_models** table). If scale isn't zero then it uses the table values for both scale and center. Note that the grid scales its objects up to fit the grid, (and it assumes the geometry is normalized).
 
 Texture Loading File Search Order:
-- First it tries the path specified in the 3D model file.
+- First it tries the path specified in the 3D models file.
 - Then it checks if the texture is in the same folder as the models file.
 - Lastly, it searches the default '**usr/global/images**' texture folder.
 
