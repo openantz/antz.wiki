@@ -2,7 +2,7 @@
  
 http://assimp.sourceforge.net/main_features_formats.html
 
-Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load a model and auto-assign it to the current node(s).
+Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load models and auto-assign to the current node(s).
 
 - **np_models** table stores geometry attributes.
 - Models **geometry_id** starts at **1001**, (lower id's are reserved for primitives).
