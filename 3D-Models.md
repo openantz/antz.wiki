@@ -5,8 +5,6 @@ http://assimp.sourceforge.net/main_features_formats.html
 Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load a model and auto-assign it to the current node(s).
 
 - **np_models** table stores geometry attributes.
-- **np_texture** table keeps track of the image files.
-- Only one texture map per 3D models file (at this time).
 - Models **geometry_id** starts at **1001**, (lower id's are reserved for primitives).
 - **scale** is normalized to fit into a 2 unit cube.
 - **center** is set using a bounding box
@@ -14,7 +12,17 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 
 Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in the **np_models** table). If the scale is not zero, then it will use the values specified in the table. Note that the grid scales its objects up to fit the grid, (and it assumes the geometry normalized).
 
-Texture Loading Search Order:
+Texture Loading:
+- **np_texture** table keeps track of the image files.
+- **opacity** default = 1.0 for fully opaque, 0.5 is 50% transparency.
+- **tile** default = 1 tiles XY, 2 for X only, 3 for Y only and 0 for none.
+- **crop_min** and **crop_max** XY will trim the texture edges.
+- **translate** XYZ will position the texture.
+- **rotate** XYZ (KML coords) will orient the texture.
+- **scale** XYZ will set the size.
+- Only one texture map per 3D models file (at this time).
+
+Texture Loading File Search Order:
 - First it tries the path specified in the 3D model file.
 - Then it checks if the texture is in the same folder as the models file.
 - Lastly, it searches the default '**usr/global/images**' texture folder.
