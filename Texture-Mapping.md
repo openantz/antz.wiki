@@ -12,6 +12,6 @@ Texture Table:
 - Only one texture map per 3D models file (at this time).
 
 3D Models Texture File Search Order:
-- First it tries the path specified in the 3D model file.
+- First it tries the path specified in the 3D models file.
 - Then it checks if the texture is in the same folder as the models file.
 - Lastly, it searches the default '**usr/global/images**' texture folder.
