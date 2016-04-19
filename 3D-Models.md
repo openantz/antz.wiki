@@ -20,6 +20,8 @@ Texture Loading File Search Order:
 - Then it checks if the texture is in the same folder as the models file.
 - Lastly, it searches the default '**usr/global/images**' texture folder.
 
+See [**np_texture** table](Texture-Mapping) for image processing: crop, scale, rotate....
+
 *Future feature to export entire scene to a COLLADA file.
 
 -----------------
