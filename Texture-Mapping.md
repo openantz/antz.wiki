@@ -11,7 +11,7 @@ Texture Table:
 - **tiling** default = 1 repeats XY, 2 for X only, 3 for Y only and 0 for none.
 - Only one texture map per 3D models file (at this time).
 
-Texture Loading File Search Order:
+3D Models Texture File Search Order:
 - First it tries the path specified in the 3D model file.
 - Then it checks if the texture is in the same folder as the models file.
 - Lastly, it searches the default '**usr/global/images**' texture folder.
