@@ -8,9 +8,9 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 - **geometry_id** per object, starts at **1001** (lower id's are reserved for primitives).
 - **topo_id** default = 0 uses the vertex normals array for texture coords, otherwise generated.
 - **texture_id** links texture map files using the [**np_texture** table](Texture-Mapping).
+- **center** is auto-calculated using a bounding box.
+- **rotate** XYZ (KML orientation) is manually set in the **np_models** table.
 - **scale** is auto-normalized to fit into a 2 unit cube.
-- **center** is calculated using a bounding box.
-- **rotate** XYZ (KML orientation) can be manually set in the **np_models** table.
 
 Note that the grid scales its objects to fit the grid, (and it assumes the geometry is normalized).
 
