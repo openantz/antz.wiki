@@ -6,7 +6,7 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 
 **np_models** table overview:
 - **geometry_id** per object, starts at **1001** (lower id's are reserved for primitives).
-- **topo_id** defines topology and how to generate texture coords (if the models normals are missing).
+- **topo_id** defines topology and how to generate texture coords (if missing vertex normals).
 - **texture_id** links texture map files using the [**np_texture** table](Texture-Mapping).
 - **center** is auto-calculated using a bounding box.
 - **rotate** XYZ (KML orientation) is manually set in the **np_models** table.
