@@ -1,18 +1,20 @@
-3D Models geometry (3DS, OBJ, STL, PLY, COLLADA...) is imported using the ASSIMP library:
+3D Models (3DS, OBJ, STL, PLY, COLLADA...) are imported using the ASSIMP library:
  
 http://assimp.sourceforge.net/main_features_formats.html
 
-Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load models and auto-assign to the current node(s).
+Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load models and auto-assign to the current node(s). At this time we support basic geometry mesh hierarchies and a single texture map per models file.
 
 **np_models** table overview:
 - **geometry_id** per object, starts at **1001** (lower id's are reserved for primitives).
-- **texture_id** links texture map files using the [**np_texture** table](Texture-Mapping).
 - **topo_id** default = 0 uses the vertex normals array for texture coords, otherwise generated.
+- **texture_id** links texture map files using the [**np_texture** table](Texture-Mapping).
 - **scale** is auto-normalized to fit into a 2 unit cube.
 - **center** is calculated using a bounding box.
 - **rotate** XYZ (KML orientation) can be manually set in the **np_models** table.
 
-Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in the **np_models** table). If scale isn't zero then it uses the table values for both scale and center. Note that the grid scales its objects up to fit the grid, (and it assumes the geometry is normalized).
+Note that the grid scales its objects to fit the grid, (and it assumes the geometry is normalized).
+
+Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in the **np_models** table). If scale isn't zero then it uses the table values for both scale and center.
 
 Texture Loading File Search Order:
 - First it tries the path specified in the 3D models file.
