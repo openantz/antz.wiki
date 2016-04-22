@@ -23,7 +23,7 @@ Texture Loading File Search Order:
 
 See [**np_texture** table](Texture-Mapping) for image processing: crop, scale, rotate....
 
-*Future feature to export entire scene to a COLLADA file.
+*Future feature to export entire scene to a COLLADA file. Initial version will transcode each node to a simple mesh object. The file could be edited with 3D modeling programs or viewed in the web browser using WebGL.
 
 -----------------
 --- RESOURCES ---
