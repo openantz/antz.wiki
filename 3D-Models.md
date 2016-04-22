@@ -4,11 +4,10 @@ http://assimp.sourceforge.net/main_features_formats.html
 
 Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load models and auto-assign to the current node(s).
 
-Models Table:
-- **np_models** table stores geometry attributes.
+**np_models** table overview:
 - **geometry_id** per object, starts at **1001** (lower id's are reserved for primitives).
 - **texture_id** links texture map files using the [**np_texture** table](Texture-Mapping).
-- **texture_coord** default = 0, planer = 1, sphere = 2, cylinder = 3, cube = 4.
+- **topo_id** default = 0 uses the vertex normals array for texture coords, otherwise generated.
 - **scale** is normalized to fit into a 2 unit cube.
 - **center** is set using a bounding box
 - **rotate** XYZ (KML orientation) can be manually set in the **np_models** table.
