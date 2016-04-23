@@ -20,7 +20,7 @@ Tip: You can re-generate the (bounding box) **scale** and (geometric) **center**
 
 Note that the grid scales its objects to fit the grid, (and it assumes the geometry is normalized).
 
-Future planned import **flags** are "GMTMLCAT" for: Geometry, Morphing, Textures, Materials, Lights, Cameras, Animation and Tags. At this time, we only import geometry and its texture map, so "GXTXXXXX" is the current default for flags. 
+Future planned import **flags** are "GMTSLCAT" for: Geometry, Morphing, Textures, Shading, Lights, Cameras, Animation and Tags. At this time, we only import geometry and its texture map, so "GXTXXXXX" is the current default for flags. 
 
 Texture Loading File Search Order:
 - First it tries the path specified in the 3D models file.
