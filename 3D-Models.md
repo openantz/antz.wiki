@@ -4,7 +4,7 @@ http://assimp.sourceforge.net/main_features_formats.html
 
 Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load models and auto-assign to the current node(s). At this time we support basic geometry mesh hierarchies and a single texture map per models file.
 
-**np_models** table:
+**np_models** table fields:
 - **parent_id** specifies the **models_id** object hierarchy, 0 for root objects.
 - **geometry_id** per object, starts at **1001** (lower id's are reserved for primitives).
 - **topo_id** defines topology and (if missing vertex normals) type of texture coords.
