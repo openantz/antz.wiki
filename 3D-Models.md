@@ -16,11 +16,11 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 - **file** name.
 - **path** location.
 
-Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (iny **np_models** table). If scale isn't zero then it uses the table values for both scale and center.
+Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in **np_models** table).
 
 Note that the grid scales its objects to fit the grid, (and it assumes the geometry is normalized).
 
-At this time we only import geometry and its texture map, so "GXTXXXXX" is the default import flags. Future flags planned are "GLCPMTTT" for: Geometry, Particles, Textures, Materials, Lights, Cameras, Tags and Tracks.
+At this time, we only import geometry and its texture map, so "GXTXXXXX" is the default flags. Future planned flags are "GPTMLCTT" for: Geometry, Particles, Textures, Materials, Lights, Cameras, Tracks and Tags.
 
 Texture Loading File Search Order:
 - First it tries the path specified in the 3D models file.
