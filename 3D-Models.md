@@ -1,4 +1,4 @@
-3D Models (3DS, OBJ, STL, PLY, COLLADA...) are imported using the ASSIMP library:
+3D Models (3DS, OBJ, STL, PLY, COLLADA...) are IMPORTED using the ASSIMP library:
 
 http://assimp.sourceforge.net/main_features_formats.html
 
@@ -29,7 +29,11 @@ Texture Loading File Search Order:
 
 See [**np_texture** table](Texture-Mapping) for image processing: crop, scale, rotate....
 
-*Future feature* to **export** scene to a [COLLADA](https://www.khronos.org/collada) file. Initial version will transcode each node to a simple mesh object. Eventually, we plan to add animation, kinematics, geolocation, tags, etc.... COLLADA files could be edited with 3D modeling programs, loaded into GIS systems (such as [GeoFusion](http://www.geofusion.com)) or viewed in a standard web browser using [WebGL](https://www.khronos.org/webgl).
+*Future feature* to **EXPORT** scene to a [COLLADA](https://www.khronos.org/collada) file. Initial version will transcode each node to a simple mesh object (by converting mesh verti from model space to world space to create a flattened world coord scene.) Later, we plan to map our **topo** hierarchies to COLLADA **kinematics** tree structures with closed (**link**) loops.
+
+and animation capabilities. 
+
+, geolocation, tags, etc.... COLLADA files could be edited with 3D modeling programs, loaded into GIS systems (such as [GeoFusion](http://www.geofusion.com)) or viewed in a standard web browser using [WebGL](https://www.khronos.org/webgl).
 
 -----------------
 --- RESOURCES ---
