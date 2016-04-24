@@ -16,11 +16,7 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 - **file** name.
 - **path** location.
 
-Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in **np_models** table).
-
-Note that the grid scales its objects to fit the grid, (and it assumes the geometry is normalized).
-
-Future planned import **flags** are "GTKSNMPGLCAT" for: Geometry, Textures, Kinematics, Shading, Nurbs, Morphing, Particles, Geolocation, Lights, Cameras, (track) Animation and Tags. At this time, we only import geometry and its texture map, so "GTXXXXXXXXXX" are the current default flags. 
+Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in **np_models** table). Note that at draw time, grid objects are scaled to fit the grid extents (and it is assumed the geometry is normalized).
 
 Texture Loading File Search Order:
 - First it tries the path specified in the 3D models file.
@@ -29,15 +25,16 @@ Texture Loading File Search Order:
 
 See [**np_texture** table](Texture-Mapping) for image processing: crop, scale, rotate....
 
+Future planned import **flags** are "GTKSNMPGLCAT" for: Geometry, Textures, Kinematics, Shading, Nurbs, Morphing, Particles, Geolocation, Lights, Cameras, (track) Animation and Tags. At this time, we only import geometry and its texture map, so "GTXXXXXXXXXX" are the current default flags. 
+
 *Future feature* to **EXPORT** entire scene to a [COLLADA](https://www.khronos.org/collada) file. Initial version will transcode each node to a simple mesh object (by converting mesh verti from model space to world space to create a flattened world coord scene.) Later, we plan to map our **topo** hierarchies to COLLADA **kinematics** tree structures with closed (**link**) loops. Eventually, add track animation, morphing, nurbs, particles, shaders, geolocation, tags, etc.... COLLADA files can be edited with 3D modeling programs or loaded into realtime GIS systems (such as [GeoFusion](http://www.geofusion.com)) or viewed in a standard web browser using [WebGL](https://www.khronos.org/webgl).
 
 -----------------
 --- RESOURCES ---
 
-If your 3D data is in another format or has difficulty loading, then try a converter such as: 
+- https://www.khronos.org/collada
+- https://www.khronos.org/webgl
+- https://developers.google.com/kml/documentation/kmlreference
+- http://3doc.i3dconverter.com  (paid 3D converter)
 
-http://3doc.i3dconverter.com (shareware)
-
-Free (and paid) models links:
-
-*Future features may include support for models files with multiple objects.
+You can search the web for free 3D models, there are lots of paid and free models available.
