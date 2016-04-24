@@ -12,7 +12,7 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 - **center** is auto-calculated using a bounding box.
 - **rotate** XYZ ([Google KML model orientation](https://developers.google.com/kml/documentation/models)) is manually set in the **np_models** table.
 - **scale** is auto-normalized to fit into a 2 unit cube.
-- **flags** to filter import, ie: "GTXXXXXXXXXX" will load (only) geometry and textures.
+- **flags** set the import filter, ie: "GTXXXXXXXXXX" will load (only) geometry and textures.
 - **file** name.
 - **path** location.
 
