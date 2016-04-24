@@ -10,7 +10,7 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 - **topo_id** defines topology and (if missing vertex normals) type of texture coords.
 - **texture_id** links texture map files using the [**np_texture** table](Texture-Mapping).
 - **center** is auto-calculated using a bounding box.
-- **rotate** XYZ (KML orientation) is manually set in the **np_models** table.
+- **rotate** XYZ ([Google KML model orientation](https://developers.google.com/kml/documentation/models)) is manually set in the **np_models** table.
 - **scale** is auto-normalized to fit into a 2 unit cube.
 - **flags** to filter import, ie: "GXTXXXXX" will load (only) geometry and textures.
 - **file** name.
