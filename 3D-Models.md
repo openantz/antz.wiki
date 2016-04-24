@@ -29,7 +29,7 @@ Texture Loading File Search Order:
 
 See [**np_texture** table](Texture-Mapping) for image processing: crop, scale, rotate....
 
-*Future feature* to **EXPORT** scene to a [COLLADA](https://www.khronos.org/collada) file. Initial version will transcode each node to a simple mesh object (by converting mesh verti from model space to world space to create a flattened world coord scene.) Later, we plan to map our **topo** hierarchies to COLLADA **kinematics** tree structures with closed (**link**) loops. Eventually, add track animation, morphing, nurbs, particles, shaders, geolocation, tags, etc.... COLLADA files can be edited with 3D modeling programs or loaded into realtime GIS systems (such as [GeoFusion](http://www.geofusion.com)) or viewed in a standard web browser using [WebGL](https://www.khronos.org/webgl).
+*Future feature* to **EXPORT** entire scene to a [COLLADA](https://www.khronos.org/collada) file. Initial version will transcode each node to a simple mesh object (by converting mesh verti from model space to world space to create a flattened world coord scene.) Later, we plan to map our **topo** hierarchies to COLLADA **kinematics** tree structures with closed (**link**) loops. Eventually, add track animation, morphing, nurbs, particles, shaders, geolocation, tags, etc.... COLLADA files can be edited with 3D modeling programs or loaded into realtime GIS systems (such as [GeoFusion](http://www.geofusion.com)) or viewed in a standard web browser using [WebGL](https://www.khronos.org/webgl).
 
 -----------------
 --- RESOURCES ---
