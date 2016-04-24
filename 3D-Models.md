@@ -12,7 +12,7 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 - **center** is auto-calculated using a bounding box.
 - **rotate** XYZ ([Google KML model orientation](https://developers.google.com/kml/documentation/models)) is manually set in the **np_models** table.
 - **scale** is auto-normalized to fit into a 2 unit cube.
-- **flags** to filter import, ie: "GXTXXXXX" will load (only) geometry and textures.
+- **flags** to filter import, ie: "GTXXXXXXXXXX" will load (only) geometry and textures.
 - **file** name.
 - **path** location.
 
@@ -20,7 +20,7 @@ Tip: You can re-generate the (bounding box) **scale** and (geometric) **center**
 
 Note that the grid scales its objects to fit the grid, (and it assumes the geometry is normalized).
 
-Future planned import **flags** are "GMTSLCAT" for: Geometry, Morphing, Textures, Shading, Lights, Cameras, Animation and Tags. At this time, we only import geometry and its texture map, so "GXTXXXXX" is the current default for flags. 
+Future planned import **flags** are "GTKSNMPGLCAT" for: Geometry, Textures, Kinematics, Shading, Nurbs, Morphing, Particles, Geolocation, Lights, Cameras, (track) Animation and Tags. At this time, we only import geometry and its texture map, so "GTXXXXXXXXXX" are the current default flags. 
 
 Texture Loading File Search Order:
 - First it tries the path specified in the 3D models file.
