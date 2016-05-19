@@ -13,6 +13,7 @@ Models placed in the '**usr/global/models**' folder are added to the **geometry_
 - **rotate** XYZ is manually set in the **np_models** table using [KML Model Orientation](https://developers.google.com/kml/documentation/models).
 - **scale** is auto-normalized to fit into a 2 unit cube.
 - **flags** set the import filter, ie: "GTXXXXXXXXXX" will load (only) geometry and textures.
+- **object** name in the models scene file.
 - **file** name.
 - **path** location.
 
