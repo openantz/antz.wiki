@@ -1,6 +1,6 @@
-ANTz team uses a ['Forking Workflow'](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) with each developer having their own pair of repositories organized using ['Gitflow Workflow'](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) conventions.
+ANTz team uses a ['Forking Workflow'](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) with each developer having their own pair of repositories individually organized using ['Gitflow Workflow'](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) conventions.
 
-To contribute you fork the project to your own repo, make code enhancements and then submit a merge request to the central repo: https://github.com/openantz/antz
+To contribute, fork the project to your own repo, make code enhancements and then submit a merge request to the central repo: https://github.com/openantz/antz
 
 The central repo has branches for core platforms: MSW, OSX, Linux.... Additionally, there are separate forks with projects for building libraries or other custom systems.
 
