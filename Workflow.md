@@ -4,7 +4,7 @@ To contribute, fork the project to your own repo, make code enhancements and the
 
 The central repo has branches for core platforms: MSW, OSX, Linux.... Additionally, there are separate forks with projects for building libraries or other custom systems. If you don't know git then try Atlassian [SourceTree](https://www.atlassian.com/software/sourcetree).
 
-Below are excerpts and images from Atlassian [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows/) tutorial.
+Below are excerpts and images from Atlassian tutorial [Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows/).
 
 ### [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 ![Gitflow Workflow](http://openantz.com/docs/git/images/gitflow.png)
