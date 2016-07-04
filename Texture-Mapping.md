@@ -1,4 +1,4 @@
-Texture map table 'np_texture' keeps track of the files and attributes. It is linked (foreign keys) from both the models and node tables.
+Texture map table 'np_texture' keeps track of the files and attributes. It is linked (foreign keys) from both the [models](3D-Models) and node tables.
 
 3D Models Texture File Search Order:
 - First it tries the path specified in the 3D models file.
