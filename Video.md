@@ -1,6 +1,6 @@
 Live video input supported using either [AJA Kona](https://www.aja.com/family/kona) or [Blackmagic Design Decklink](https://www.blackmagicdesign.com/) hardware.
 
-Low-latency Development System:
+Low-latency Dev System:
 - AJA Kona LHi (GPUdirect)
 - nVidia Quadro 4000 (GPUdirect)
 - nVidia SDI Output Option II (sync)
