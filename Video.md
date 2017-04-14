@@ -1,4 +1,4 @@
-Live video input supported using either [AJA Kona](https://www.aja.com/family/kona) or [Blackmagic Design Decklink](https://www.blackmagicdesign.com/) hardware.
+Live video capture supported using either [AJA Kona](https://www.aja.com/family/kona) or [Blackmagic Design Decklink](https://www.blackmagicdesign.com/) hardware.
 
 Low-latency Dev System:
 - AJA Kona LHi (GPUdirect)
