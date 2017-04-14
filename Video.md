@@ -3,7 +3,7 @@ Live video capture supported using either [AJA Kona](https://www.aja.com/family/
 Low-latency Dev System:
 - AJA Kona LHi (GPUdirect)
 - nVidia Quadro 4000 (GPUdirect)
-- nVidia SDI Output Option II (sync)
+- nVidia SDI Output Option II (SYNC)
 - i7 CPU w/ 12GB
 
 AJA Kona family is supported using the 'ntv2sdk' which includes Kona 4, 3G, LHi, LHe Plus, IP and Corvid series.
