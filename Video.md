@@ -15,7 +15,7 @@ nVidia Quadro (4000 series and above) is required to use GPUdirect and/or house 
 - nVidia SYNC (Quadro 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000, M4000, M5000, M6000)
 - nVidia SYNC II (Quadro P4000, P5000, P6000, GP100)
 
-You can connect the reference input to either house sync or a pass through from the video capture hardware.
+You can connect the reference input to either house sync or a pass through input from the video capture hardware.
 
 *IMPORTANT READ BELOW!!!
 
