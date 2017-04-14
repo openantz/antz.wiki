@@ -19,5 +19,5 @@ You can connect the reference input to either house sync or a pass through from 
 
 *IMPORTANT READ BELOW!!!
 
-Avoid frame tearing when using (non 60Hz) broadcast 59.94Hz standards (1080i, 720p, etc.) Check that nVidia Control Panel 'View system topology' shows 59.94Hz for all display outputs accept the one labelled 'NVIDIA-SDI' will show 60.00Hz (weird, but do not believe it, it's actually 59.94Hz if the rest of the GPU outputs are 59.94). The 'SDI Output' should also show 59.94Hz for the 'Sync signal (External sync). You may need to connect your display ports to a broadcast monitor, TV or HDMI -> SDI converter in order to expose the 59Hz option under 'Change Resolution'.
+Avoid frame tearing when using (non 60Hz) broadcast 59.94Hz standards (1080i, 720p, etc.) Check that nVidia Control Panel 'View system topology' shows 59.94Hz for all display outputs accept the one labelled 'NVIDIA-SDI' will show 60.00Hz (weird, but do not believe it, it's actually 59.94Hz if the rest of the GPU outputs are 59.94). The 'SDI Output' should also show 59.94Hz for the 'Sync signal (External sync)'. You may need to connect your display ports to a broadcast monitor, TV or HDMI -> SDI converter in order to expose the 59Hz option under 'Change Resolution'.
 
