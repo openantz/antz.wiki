@@ -1,9 +1,9 @@
 Live video input supported using either [AJA Kona](https://www.aja.com/family/kona) or [Blackmagic Design Decklink](https://www.blackmagicdesign.com/) hardware.
 
 Low-latency Development System:
+- AJA Kona LHi (GPUdirect)
 - nVidia Quadro 4000 (GPUdirect)
 - nVidia SDI Output Option II (sync)
-- AJA Kona LHi (GPUdirect)
 - i7 CPU w/ 12GB
 
 AJA Kona family is supported using the 'ntv2sdk' which includes Kona 4, 3G, LHi, LHe Plus, IP and Corvid series.
