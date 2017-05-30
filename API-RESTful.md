@@ -1,0 +1,1 @@
+Access antz-server using a RESTful API with JSON exchange.
