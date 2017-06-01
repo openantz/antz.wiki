@@ -1,4 +1,5 @@
-You can install Doxygen with Graphviz 'DOT' to generate up-to-date docs. Run our 'Doxyfile' located in the apps 'docs/doxy' folder to generate docs with graphs.
+You can install Doxygen with Graphviz 'DOT' to generate up-to-date docs.
+Run our 'Doxyfile' located in the apps 'docs/doxy' folder to generate docs with graphs.
 - http://www.stack.nl/~dimitri/doxygen/download.html
 - http://www.graphviz.org/Download.php
 
