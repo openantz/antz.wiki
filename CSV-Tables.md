@@ -14,8 +14,9 @@ but you will find minor differences from that of the docs.
 2017-06-01
 
 np_node ver 0.3.33
-- Changed 'id' field to 'np_node_id' for easier table identification.
-- Changed 'format_id' to 'tag_id' to allow multiple unique tags per record.
+- Changed field name 'id' to 'np_node_id' for better table identification.
+- Replaced 'format_id' with 'np_tag_id' to allow multiple unique tags per record.
 - Implemented 'shader' column for two-sided rendering option with backwards compatibility.
-- shader = 0 for single-sided rendering (default)
-- shader = 1 for two-sided rendering (default for sub-grids only)
+- shader = 0 for single-sided rendering (default).
+- shader = 1 for two-sided rendering (default for sub-grids only).
+*Note that new datasets will NOW need set shader=1 for sub-grids current default behavior.
