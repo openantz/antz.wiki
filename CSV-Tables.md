@@ -9,3 +9,11 @@ And (legacy) sourceforge wiki:
 
 *Note that the structure of tables has stayed mostly the same,
 but you will find minor differences from that of the docs.
+
+------
+2017-06-01
+
+np_node ver 0.3.33
+- Changed 'id' field to 'np_node_id' for easier table identification.
+- Changed 'format_id' to 'tag_id' to allow multiple unique tags per record.
+- Implemented 'shader' column for two-sided rendering option with backwards compatibility.
