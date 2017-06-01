@@ -2,7 +2,7 @@ You can install Doxygen with Graphviz 'DOT' to generate up-to-date docs. Run our
 - http://www.stack.nl/~dimitri/doxygen/download.html
 - http://www.graphviz.org/Download.php
 
-Or you can view online (previously generated) set of doxy docs:
+Or view a (previously generated) set of docs online:
 - [http://openantz.com/docs/doxy/html/](http://openantz.com/docs/doxy/html/main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627)
 
 Related issue:
