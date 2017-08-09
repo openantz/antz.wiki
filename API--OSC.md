@@ -87,3 +87,20 @@ Audio / Video<br><br>
 OSC provides no standard for video/images or sound. We can package video using image sequences based on individual <br> frame files and send them as a binary Blob. The corresponding audio segment can be contained within the same <br>OSC bundle as a separate message. Will also need to pay attention to flow control and may be necessary to break <br> up frames across multiple bundles to increase performance and stability. Its up to the application to know how <br>to interpret them and it may be better to use other protocols that have various flow control strategies.<br>
 
 Bandwidth and latency can be addressed with other mechanisms in conjunction with OSC such as AVB based networks.<br> Though support is limited, often the solution is custom dedicated networks with direct configuration <br>of the network hardware. This can be achieved through manual setup or remotely automated using SNMP to <br>configure hardware, see [SNMP_API](). <br>
+
+[Home] - [Developer_Guide] - [Network_API] - [AVB_API] - hosted at [openANTz.com](http://openantz.com/)
+
+also see: [OSC_Schema] - [OSC_Spec] - [OSC_API] - [MySQL_API] - [Database]
+
+updated 2013-02-01
+
+---
+AVB API - IEEE 802.1 Audio Video Bridging (AVB)
+
+- Our AVB API provides network configuration access to AVB devices. 
+- IEEE 802.1 Audio Video Bridging (AVB) standard is related to IEEE 1722 and IEEE 1733 standards
+
+[AVB Intro](http://www.meyersound.com/products/d-mitri/avb.htm) - by Meyer Sound
+[AVB for Professional A/V (PDF)](http://www.meyersound.com/pdf/products/d-mitri/AVnu_Pro_White_Paper_highres.pdf) - by Rick Kreifeldt and contributors
+
+Audio Video Bridging (AVB) provides guaranteed quality-of-service (QoS) for bandwidth and low-latency (0.25-2ms) over a (Gigabit) Ethernet topology. All devices in the network path need to be AVB compatible.
