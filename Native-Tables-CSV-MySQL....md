@@ -7,8 +7,7 @@ And (legacy) sourceforge wiki:
 - https://sourceforge.net/p/openantz/wiki/File_Types/
 - https://sourceforge.net/p/openantz/wiki/ANTz000x.csv/
 
-*Note that the structure of tables has stayed mostly the same,
-but you will find minor differences from that of the docs.
+*Note that table field names may have changed in recent versions.
 
 ------
 2017-06-01
@@ -19,3 +18,390 @@ np_node ver 0.3.33
 - Implemented 'shader' column for two-sided rendering option, with legacy behavior.
 - shader = 0 for single-sided rendering (default).
 - shader = 1 for two-sided rendering (default behavior for sub-grids).
+
+------
+
+np_node ver 0.1
+
+[Home] - [User_Manual] - hosted at [openANTz.com](http://openantz.com/)
+
+ANTz supports a variety of file types. The internal data structure that generates the scene can be saved and loaded using a combination of data files (ANTZ...csv) and auxiliary content such as texture map images.
+
+----------------
+ANTz Data Files:
+
+[ANTz000x.csv] - the Node State File, stores all node attributes.
+
+[ANTzTag000x.csv] - text tags with 'title' and 'description' associated using record_id
+
+[ANTzCh000x.csv] - channel track data, n tracks with n samples.
+[ANTzChMap000x.csv] - maps tracks to node parameters (node channel stored in the ANTz000x.csv)
+[ANTzChMeta000x.csv] - track metadata, sample rate, time-stamp, source type, etc...
+
+*ANTzChMeta... is not yet implemented
+
+Planned ANTz Data Files:
+
+[ANTzTableMap000x.csv] - nodes and channels have table_id to map the source file or DB.
+[ANTzFormat000x.csv] - combines record_id with table_id to translate an external DB record (non ANTz format)
+[antzglobals.csv] - stores global parameters such as background color, transparency mode, etc....
+[ANTzLog000x.csv]
+
+CSV formatting:
+
+- DOS-style line-ends (CRLF) 
+- First record(row) is a header (this helps with import/export to DB).
+- Each record must contain the same number of comma-separated fields.
+- A (double) quote character in a field must be represented by two double quote characters.
+- Fields containing a line-break, double-quote, and/or commas must be quoted. 
+- Delimiter is comma (,) and double quotes for text strings ("My Text").
+
+*Reading is tolerant to different line endings CRLF(MSW), CR(OSX) and LF(Linux). Writes using CRLF.
+
+For general CSV discussion see the section "Towards standardization" on wikipedia CSV page:
+http://en.wikipedia.org/wiki/Comma-separated_values
+
+----------------
+Texture Mapping:
+
+We use the SOIL library which supports a variety of image formats. Currently the file loading routine is relatively crude. It only scans for images named map00001.jpg to map00256.jpg in the folder 'antzmaps\'.
+
+Strangely enough, you can load different image file types including PNG files with alpha transparency (RGBA) but you will need to rename them to map0000x.jpg (this works because SOIL detects the file type regardless of the extension.)
+
+
+
+-----------
+<b>!!! Below is copied from the user guide and needs to be merged/updated with information above !!!</b>
+
+---------------------------------
+Section 7:  File Types
+
+This section is designed to be an overview of the file types supported by the application. Please see the appendix on information on how CSV files are formatted. The 'Commands' section explains how to Load and Save the CSV files. Texture Maps are loaded at application launch.
+
+The primary file type is the State File, it is used to store and retrieve the entire state of the current scene. 
+
+The secondary data file type is the Channels file which allows for data that changes over time, such as audio, EEG, position, etc.... It is used to animate object parameters.
+
+Additionally, various image formats are supported for texture mapping.
+
+File Name Conventions:
+
+State			antz000x.CSV
+Channels		TNG00001.CSV
+*Event Log		log0000x.CSV
+Texture Maps	map0000x.JPG
+*3DS			geo0000x.3DS
+
+
+*An Event Log file is planned.
+
+*Support for 3DS files to load custom 3D models is planned.
+
+-------
+7.1    State - .CSV
+
+**image of dataset loaded in from a CSV file.
+
+The antz000x.CSV is a snapshot of the entire scene.  It contains all information needed to represent the spatial characteristics of the scene at the specific moment the file is generated.  However, some global parameters are not stored in the file, such as window position, Alpha Mode (transparency type), and grid spacing....
+
+The State File also stores velocity rates that result in animation. However, the data that changes over time (per cycle) is stored in the Channels file.
+
+It is possible to merge scenes from multiple files.  This can be done by the user at runtime or at launch by passing in multiple file names.
+
+See the 'Commands – State File' section on how to Load and Save files. Also 'Commands – Command Line' on how to load files upon application launch.
+
+See the Appendix for file formatting and parameter descriptions.
+
+-------
+7.2    Channels - .CSV
+
+The 'antzch000x.CSV' contains time based channel information.  The channels can be used to modulate (animate) objects position, scale and color.  Each object has up to 3 channels assigned to it.  To change the assigned channel use the '<' and '>' keys, applies the currently active axes, ('X' key.)
+
+Channels effect different parameters based on the object type.  For root pins the X and Y channels effect the X and Y position and Z effects the color.  For children, X is rotation around the parent, Y is scale, and Z is color.
+
+See the 'Command' section on how to Load the Channels file or the appendix on how to format the file.
+
+*Future support to include mapping channels to more parameters.
+
+-------
+7.3    *Event Log
+
+*Event log records all user commands and other specified triggers.
+
+-------
+7.4    Texture Map - .JPG, .TGA...
+
+Up to 256 textures can be loaded for use in the scene.  The textures are located in a sub-folder of the main application named "maps\".  The texture maps need to be sequentially numbered to be properly organized, starting with 'map00001.jpg' on up to 'map00256.jpg'.
+
+By default the grid uses 'map00001.jpg', this can be changed. See the 'Commands - Keyboard - Texture Maps' section for information on how to assign the textures to objects.
+
+Be aware that non-sequential texture names can be used, but there numbers will not correspond to the textureID stored in the CSV State file.  (Also they must be named with the ".JPG" extension, but do NOT need to be a JPEG format...  A variety of image types can be read in, but they must have the names specified.  Yes it's strange to rename a PNG image to 'map00008.jpg', but it will work.)
+
+The textures are automatically loaded at launch and may cause a significant delay if they are numerous and large.  Note that the application will appear to not be responding until all textures are loaded (can be minutes.)
+
+The GPU memory determines the total size of the textures loaded.  Maximum texture size depends on GPU hardware, however the user does not need to be concerned as the loading routine will down-convert large textures (if required by the hardware.)  A typical GPU today will support maximum size of either 1024x1024 or 2048x2048, some support 4096x4096.  Power of 2 sizes are also no longer required in most hardware, the texture loader will handle any necessary scaling.  
+
+All textures are converted to 8-bits per channel.  Both RGB and RGBA with alpha channel is supported.
+
+Readable Image Formats:
+
+	BMP - non-1bpp, non-RLE (from stb_image documentation)
+	PNG - non-interlaced (from stb_image documentation)
+	JPG - JPEG baseline (from stb_image documentation)
+	TGA - greyscale or RGB or RGBA or indexed, uncompressed or RLE
+	DDS - DXT1/2/3/4/5, uncompressed, cubemaps (can't read 3D DDS)
+	PSD - (from stb_image documentation)
+	HDR - converted to LDR, unless loaded with *HDR* functions (RGBE or
+		RGBdivA or RGBdivA2)
+
+
+*Future Feature - Allow for selecting a specific texture map with any name and file path. The path will be stored in the CSV Table Map file and/or DB.
+
+*Future Feature – Use an image sequence for video playback.
+
+-------
+7.5    *3DS Models
+
+*Future support for 3DS models will allow for adding custom geometry to the scene for use as root pin, child node objects, or grid geometry.
+
+[Home] - [User_Manual] - [File_Types] - hosted at [openANTz.com](http://openantz.com/)
+
+Also see:
+[Table_B.2] for node Field Descriptions.
+
+---------------------------------
+Appendix B	Node State File - .CSV
+
+---
+B.1  Node State File Overview
+
+The scene 'State' file is written in CSV format (Comma Separated Values). The first line contains the field names for the columns. Individual node records start on the second line and continue with one node per line until the last node is reached. The file is terminated with an extra line return at the end, (the last line is blank.) All values are either 32bit signed integers or 32bit signed floats.
+
+---
+B.1.1 Tree Hierarchy
+
+CSV files are written such that the nodes are grouped by root tree, child nodes are sorted using a recursive algorithm.  It is not usually necessary to understand (or retain) the node ordering in the CSV file.  However, for those who want to know....  The file write process iterates through all root nodes sequentially. First writes the root-node, then recursively calls itself for all child nodes. The parent node is always written before its child nodes. After the last child branch is traversed, the process starts over on the next root-node.
+
+The CSV Read process is agnostic to node ordering within the file, the only parameter that defines the hierarchy is the 'parent_id'. Orphan nodes that are out of order in the file are sorted and attached to there parents after reading the entire file.
+
+---
+id (node ID)
+
+The 'id' field is used to build the topo tree hierarchy and link to additional node type specific data. The node ID is only unique within the file. Whenever a file is opened (or imported,) a new set of IDs are generated. This allows for merging multiple files that contain overlapping node IDs without any contention. 
+
+An exception is the primary Root-Camera and Root-Grid which are always overwritten. This is also true for the first 4 child cams at branch level 1. All others nodes are created as 'New' and are assigned session unique IDs.
+
+Note that if you save a file, then read it back in, delete and/or add some nodes, then re-save, you will get a different set of IDs. Use the 'record_id' to keep track of nodes over time (throughout multiple sessions.)
+
+---
+parent_id
+
+The parent ID determines the tree hierarchy.  Root-Nodes are set to zero, all child nodes must specify the 'parent_id', which is the only parameter used to build the hierarchy. 
+
+---
+branch_level
+
+Root-Nodes have 'branch_level' = 0. The first child, such as a primary torus is set to 1, each additional sub-child adds one. So a child of a primary torus is 'branch_level' = 2, and so on.... The 'branch_level' is automatically set during the node creation process and the CSV value ignored. It is included in the CSV file for convenience of 3rd party analysis.
+
+---
+record_id
+
+Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the record that the node represents. It is retained by the node and is not modified by the application. This may be used to reference the original DB record that the node was based on.
+
+---
+child_count - the number of child nodes directly attached to the node at the current 'branch_level'. Does not count the sub-children of the attached child nodes. The 'child_count' is automatically set during node creation and is provided for convenience of 3rd party analysis.
+
+---
+child_index - Specifies which child node that is actively selected, used mostly for keyboard navigation of the tree topology. Basically this allows the application to remember which child branch was last active.
+
+---
+B.1.2  Position & Coordinates
+
+Position is based on translation, rotation and scale (of the parent.) Root nodes are relative to the global origin. Child node coordinates are relative to (or inherent) there parents position and topo type.
+
+'topo' types include default, cube, sphere, torus, surface, pin and grid. Each defines a coordinate system with a unique set of operations that transform the position, orientation and scale of any attached child nodes.
+
+Some topo types, (such as a 'cube') have multiple local coordinate systems. The child node 'facet' value tracks which system, (or cube side to use.)
+See 'Cube - Key Table' appendix and 'Coordinates & Topologies' section.
+
+Radial offset is 'translate_z' for a torus.
+
+Translational velocity is set by 'translate_rate_x/y/z' and is the delta distance applied per cycle, (typically 60 cycles per second.) Nodes may be restricted (or wrapped) by both local node limits imposed and/or the parent topo type limits.
+
+Typically you do not assign a 'translate_rate' to a root-node as it will continue to move until it disappears by leaving the scene boundaries, (at the clipping planes.) However, child nodes will typically limit or wrap there coordinates when boundaries are hit, (depends on parent topo type.)
+
+The following table describes the coordinate system for a KML based Sphere in comparison to a Torus. The range for the two are the same, except for translate_y where the Torus has a range of -180 to 180 latitude vs KML -90 to +90 deg. Cube and Grid topo coordinates are the same as a Torus. Latitude values greater then +/- 90 degrees are wrapped onto the Sphere, (causes upside down object.) For detail see 'Topologies & Coordinates' section.
+
+<table width="720" border="1" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><div align="center"><span class="style1">order</span></div></td>
+    <td><div align="center"><span class="style1">field_name</span></div></td>
+    <td><div align="center"><span class="style1">kml_name</span></div></td>
+    <td><div align="center"><span class="style1">kml_lo</span></div></td>
+    <td><div align="center"><span class="style1">kml_hi</span></div></td>
+    <td><div align="center"><span class="style1">torus_lo</span></div></td>
+    <td><div align="center"><span class="style1">torus_hi</span></div></td>
+  </tr>
+  <tr>
+    <td><div align="center"><span class="style1">1</span></div></td>
+    <td><div align="center"><span class="style1">translate_x</span></div></td>
+    <td><div align="center"><span class="style1">longitude</span></div></td>
+    <td><div align="center"><span class="style1">-180</span></div></td>
+    <td><div align="center"><span class="style1">180</span></div></td>
+    <td><div align="center"><span class="style1">-180</span></div></td>
+    <td><div align="center"><span class="style1">180</span></div></td>
+  </tr>
+  <tr>
+    <td><div align="center"><span class="style1">2</span></div></td>
+    <td><div align="center"><span class="style1">translate_y</span></div></td>
+    <td><div align="center"><span class="style1">latitude</span></div></td>
+    <td><div align="center"><span class="style1">-90</span></div></td>
+    <td><div align="center"><span class="style1">90</span></div></td>
+    <td><div align="center"><span class="style1">-180</span></div></td>
+    <td><div align="center"><span class="style1">180</span></div></td>
+  </tr>
+  <tr>
+    <td><div align="center"><span class="style1">3</span></div></td>
+    <td><div align="center"><span class="style1">translate_z</span></div></td>
+    <td><div align="center"><span class="style1">altitude</span></div></td>
+    <td><div align="center"><span class="style1">0</span></div></td>
+    <td><div align="center"><span class="style1">none</span></div></td>
+    <td><div align="center"><span class="style1">none</span></div></td>
+    <td><div align="center"><span class="style1">none</span></div></td>
+  </tr>
+  <tr>
+    <td><div align="center"><span class="style1">4</span></div></td>
+    <td><div align="center"><span class="style1">rotate_y</span></div></td>
+    <td><div align="center"><span class="style1">heading</span></div></td>
+    <td><div align="center"><span class="style1">0</span></div></td>
+    <td><div align="center"><span class="style1">360</span></div></td>
+    <td><div align="center"><span class="style1">0</span></div></td>
+    <td><div align="center"><span class="style1">360</span></div></td>
+  </tr>
+  <tr>
+    <td><div align="center"><span class="style1">5</span></div></td>
+    <td><div align="center"><span class="style1">rotate_x</span></div></td>
+    <td><div align="center"><span class="style1">tilt</span></div></td>
+    <td><div align="center"><span class="style1">0</span></div></td>
+    <td><div align="center"><span class="style1">180</span></div></td>
+    <td><div align="center"><span class="style1">0</span></div></td>
+    <td><div align="center"><span class="style1">180</span></div></td>
+  </tr>
+  <tr>
+    <td><div align="center"><span class="style1">6</span></div></td>
+    <td><div align="center"><span class="style1">rotate_z</span></div></td>
+    <td><div align="center"><span class="style1">roll</span></div></td>
+    <td><div align="center"><span class="style1">-180</span></div></td>
+    <td><div align="center"><span class="style1">180</span></div></td>
+    <td><div align="center"><span class="style1">-180</span></div></td>
+    <td><div align="center"><span class="style1">180</span></div></td>
+  </tr>
+</table>
+
+---
+Rotation
+
+The 'rotate_x/y/z' sets the node orientation with units in degrees. Order of operation is:
+
+1st rotate about z-axis by the Heading, rotate_y
+2nd rotate about x-axis by the Tilt, rotate_x
+3rd rotate about z-axis(again) Roll, rotate_z
+
+Camera 'Tilt' differs from all other objects in that the 'rotate_x' axis is inverted. A value of 0 results in a view looking straight down the -z axis, basically looking straight down on a map.  At x = 90 deg the cam will rotate CCW about the x-axis and look at the horizon towards North (with Heading rotate_y = 0.) Effectively this is a 'Right-Handed' coordinate system for rotation, (with an inverted up vector.) Translation is still a 'Left-Handed' coordinate system. Compatible with the google KML '<Camera>' standard.
+
+Objects (other then the camera) use a 'Left-Handed' coordinate system for rotation (and translation.) An object with zero Tilt will be upright. At rotate_x = 45 deg the object will lean towards North, (with Heading = 0).
+
+rotate_y Heading range is 0 to 360 deg, North = 0, E=90, S=180, W=270.
+rotate_z Roll range is -180 to +180 deg.
+
+'x' axis of a child node can be used to set the spacing of toroids around there parent. 'y' axis will spin the torus, not very noticeable unless it has a texture map or is assigned a different primitive.
+
+Rotational velocity is set by 'rotate_rate_x/y/z' and is applied (added) to the 'rotate' orientation every cycle.
+
+Orientation and position of nodes, (other then the camera,) are compatible with the google KML '<Model>' specification. The altitude units are not the same. Instead of feet (or meters) altitude is specified relative to the circumference, altitude units are 1 to 1 with translate_x at the equator.
+
+Cameras use the '<Camera>' KML coordinate system which differs in that the 'Tilt' x-axis is inverted, (and camera up vector.) See 'Camera Position” in this appendix for further detail.
+
+---
+Camera Position
+
+Position is set using 'translate_x/y/z' and 'rotate_x/y/z' for orientation.
+
+Tilt is 'rotate_x', straight down is 0.0 deg, horizon is 90 deg, up is 180.
+Heading is 'rotate_y', North is 0.0 deg, E 90, S 180, W 270.
+Roll is 'rotate_z', CW is 0 to 180 deg and CCW is 0 to -180.0 deg.  
+
+Note that the x-axis 'tilt' is essentially a flipped axis, and is therefore a right-handed coordinate system. This is an exception, the rest of the coordinates are all left-handed systems.
+
+Note that the 'rotateVec_x/y/z/s' parameter should be ignored, it is a unit vector calculated from 'rotate' and is automatically updated.
+
+There are multiple cameras available to the user. There is a single root camera that all other cameras are attached to as child nodes. New child camera's may be created or existing child cams may be deleted. The Root-Camera is locked and cannot be deleted. By default there are four child cams attached to the Root-Camera.
+
+The coordinate system is designed to be compatible with the Google KML standard for a '<Camera>', not to be confused with '<LookAt>'. For detail see 'Topology & Coordinates' section in this document.
+
+Also see the '<Camera>' specification in the Google KML docs:
+
+http://code.google.com/apis/kml/documentation/kmlreference.html
+
+*At this time, all cameras coordinates are relative to the World Origin, which is flat cartesian space, (non-spherical coordinates.) Future updates will allow for attaching a camera to any node. Attaching a camera to a parent with a Sphere topo type would result in polar coordinates.
+
+---
+Scaling
+
+Object size is set by 'scale_x/y/z'. A scale value of 0.5 is equivalent to a 50% reduction, default is 1.0 which results in no change in size. Valid scale values can be very small or large. A negative value results in an inversion of the geometry, including all child nodes of the current node. For uniform scaling the x, y and z values must be identical. Individual axes may have different scale values. This results in non-uniform scaling which causes an object to appear stretched or squished.
+
+In general 'scale_rate_x/y/z' is used internally by the application but is not practical if set to a value other then zero.  Otherwise continuos scaling will occur and an object will typically become far too large.
+
+---
+Ratio (torus inner radius)
+
+The 'ratio' sets the inner radius of a torus relative to its size. Range is between 0.01 and 1.0, where 1.0 is a donut with no hole and 0.01 is a very thin donut. The default ratio is 0.1 which is equivalent to 10% of the outer radius. Nodes attached to a parent of Torus topo type are positioned relative to the surface, so scale and ratio (inner radius) effect the position.
+
+*Ratio may effect other characteristics depending on geometry and topo type.
+
+---
+B.1.3 Texture Maps & Color
+
+'texture_id' specifies which texture map to apply. When texture_id = 0 the texture map is disabled, zero is the default for most objects. The root-grid has a default textureID = 1 that is loaded from 'map00001.jpg'. For detail see 'File - Texture Maps' section.
+
+'color_r/g/b/a' sets the RGBA of a node and is usually based on the 'color_index' that maps to a palette of colors, default palette has 20 colors, larger index numbers are mapped into the palette range. T
+
+'color_a' sets the alpha transparency and is not set by the 'color_index'. Texture maps can be RGBA with per pixel alpha values.
+
+Note that you may set the color to any custom RGBA you choose, but if the user changes the color, the custom color will be lost. In general, match the RGB values to the 'color_index - key table' in the appendix.
+
+[Home] - [User_Manual] - [File_Types] - hosted at [openANTz.com](http://openantz.com/)
+
+ANTzChMeta000x.csv will be updated soon....
+
+-----
+
+Under consideration is using a simplified form of the [DPX](http://en.wikipedia.org/wiki/Digital_Picture_Exchange) format. With a notes field where you can stuff whatever extra info you want/need.
+
+Fields:
+
+duration
+start_time
+end_time
+resolution
+color_space
+frame_size
+audio_tracks
+text_tracks
+cam_position_tracks
+....
+
+-----
+*Log File
+
+*The 'ANTzLog000x.csv' file is designed to capture all user actions, status events and errors generated by the app. Essentially the same information that is currently displayed in the system console. Includes a time_stamp with each entry.
+
+-----
+ANTzTag000x.csv
+
+Fields:
+id - numbered sequentially in the file.
+channel_id - the channel number used referenced (and stored) by the node.
+track_id - corresponds to the track column in ANTzCh000x.csv file.
+table_id - maps which track table/file the track_id refers to.
+record_id - stores original 'id' field for when multiple Tag files merged.
