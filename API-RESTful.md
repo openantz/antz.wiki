@@ -25,5 +25,5 @@ A JSON RESTful interface for exchanging data.
 <li>RESTful services return <em>representations</em> of resources. A representation has a content type, make sure you set this header so that clients can understand your response.</li>
 </ul>
 
-<p>Finally, if you go the 'pure Servlets' route, you may still find reading/creating JSON a lot easier using a parser library like <a href="http://jackson.codehaus.org/" rel="noreferrer">Jackson</a>.</p>
+<p>Finally, if you go the 'pure Servlets' route, you may still find reading/creating JSON a lot easier using a parser library like <a href="http://baeldung.com/jackson" rel="noreferrer">Jackson</a>.</p>
    
