@@ -1,1 +1,0 @@
-A JSON RESTful interface for exchanging data.
