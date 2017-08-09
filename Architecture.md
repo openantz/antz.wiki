@@ -31,3 +31,23 @@ ANTz - <em>data visualization for the mind.</em>
 --- [Physics]
 
 [Libraries] - 3rd Party
+
+[Home] - [Architecture] - [Technical_Architecture] - [Ctrl] - hosted at [openANTz.com](http://openantz.com/)
+
+ANTz - <em>data visualization for the mind.</em>
+
+-----
+*Architecture Docs Under Construction!!!
+
+[Ctrl] - Control
+- [Command]
+- [State_Machine]
+- [Physics]
+
+-----
+Overview:
+
+MVC architecture variant where View becomes a subset of the IO group:
+- Model named [Data]
+- View named [IO] - includes keyboard, mice, haptic devices, audio, video...
+- Control named [Ctrl] - a pseudo state-machine based on physics, excludes IO
