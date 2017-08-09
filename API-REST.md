@@ -1,1 +1,1 @@
-Access antz-server using a RESTful API with JSON exchange.
+Interact with live (or offline) data using REST based JSON exchange.
