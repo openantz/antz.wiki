@@ -260,33 +260,33 @@ Object manipulation occurs when then the mouse button is held while dragging.
 ---------
 Section 6 - Commands
 
-<b>6.1 - Mouse</b>
-6.1.1 - Navigation
-6.1.2 - Selection
-6.1.3 - Object Manipulation
-<b>6.2 - Keyboard</b>
-6.2.1 - Fullscreen
-6.2.2 - Active Axes
-6.2.3 - Creating & Deleting Objects
-6.2.4 - Selection
-6.2.5 - Position & Orientation
-6.2.6 - Scale
-6.2.7 - Animation
-6.2.8 - Topology & Facets
-6.2.9 - Geometry
-6.2.10 - Ratio - Torus Inner Radius
-6.2.11 - Grid Segments
-6.2.12 - Color & Transparency
-6.2.13 - Texture Maps
-6.2.14 - Hide
-6.2.15 - Freeze
-6.2.16 - Set Points
-6.2.17 - Scene Presets
-6.2.18 - State File
-6.2.19 - Channel File
-6.2.20 - Channel Assignment
-6.2.21 - URL recordID Retrieval
-<b>6.3 - Command Line</b>
+- <b>6.1 - Mouse</b>
+- 6.1.1 - Navigation
+- 6.1.2 - Selection
+- 6.1.3 - Object Manipulation
+- <b>6.2 - Keyboard</b>
+- 6.2.1 - Fullscreen
+- 6.2.2 - Active Axes
+- 6.2.3 - Creating & Deleting Objects
+- 6.2.4 - Selection
+- 6.2.5 - Position & Orientation
+- 6.2.6 - Scale
+- 6.2.7 - Animation
+- 6.2.8 - Topology & Facets
+- 6.2.9 - Geometry
+- 6.2.10 - Ratio - Torus Inner Radius
+- 6.2.11 - Grid Segments
+- 6.2.12 - Color & Transparency
+- 6.2.13 - Texture Maps
+- 6.2.14 - Hide
+- 6.2.15 - Freeze
+- 6.2.16 - Set Points
+- 6.2.17 - Scene Presets
+- 6.2.18 - State File
+- 6.2.19 - Channel File
+- 6.2.20 - Channel Assignment
+- 6.2.21 - URL recordID Retrieval
+- <b>6.3 - Command Line</b>
 
 --------------------
 Commands Overview
@@ -728,7 +728,7 @@ To set the URL you may pass it in as a command line parameter, see the 'Command 
 -------
 6.3    System Command Console
 
-Open a system command console and at the app folder:
+Open a system command console and from the app folder:
 - enter 'antz ?' for up-to-date command line usage.
 
 You may pass multiple files as well as (global) parameters such as a URL:
