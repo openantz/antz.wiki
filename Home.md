@@ -1,11 +1,17 @@
-Introduction:
-The wiki contains both end-user and developer documentation.
+# Developer Docs
 
-Overview:
-ANTz is a cross-platform app that runs on MSW, OSX and Linux. Ports are planned for Android and iOS.
+ANTz is a cross-platform app that runs on MSW, OSX and Linux. 
 
-Contents:
-- <b>API Languages</b>
+**Developer docs types**
+- wiki
+- inline code comments
+- doxygen docs with graphviz
+- video tutorials
+- sample datasets
+- coderviz
+
+---
+<b>API Languages</b>
 - C
 - Java
 - Python
