@@ -51,3 +51,15 @@ MVC architecture variant where View becomes a subset of the IO group:
 - Model named [Data]
 - View named [IO] - includes keyboard, mice, haptic devices, audio, video...
 - Control named [Ctrl] - a pseudo state-machine based on physics, excludes IO
+
+------
+[Home] - [Architecture] - hosted at openANTz.com
+
+ANTz - data visualization for the mind.
+
+*Architecture Docs Under Construction!!!
+
+[Conceptual_Architecture]
+- [NPE]
+- [Ultimate_Goal]
+
