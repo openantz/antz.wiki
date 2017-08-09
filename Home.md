@@ -9,4 +9,4 @@ Contents:
 - C
 - Java
 - Python
-- REST
+- RESTful
