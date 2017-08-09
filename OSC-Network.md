@@ -1,6 +1,6 @@
-OSC docs and code are in development, this is a DRAFT!!!<br>
+Open Sound Control (OSC)<br>
 
-OSC API - OSC over UDP<br>
+OSC Network using UDP<br>
 
 READ THIS FIRST: Everything-About-OSC.mov - DOWNLOAD<br>
 
