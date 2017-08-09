@@ -5,14 +5,11 @@ also see [Code_Style_Conventions]
 ----
 Platforms:
 
-MSW - XP, W2K3, Vista, W7 (32 & 64bit)
-OSX - 10.5, 10.6 and 10.7
-Linux - CentOS, Red Hat, Fedora, Ubuntu, SUSE, Debian
+- MSW - Windows XP, 7, 8, 10 and Server
+- OSX - 10.8.5 or newer
+- Linux - CentOS, Red Hat, Fedora, Ubuntu, SUSE, Debian
 
-*BSD under consideration
-
-
-ANTz is a cross-platform application written in C99 and can be wrapped in C++ or Cocoa (OSX).
+ANTz is a cross-platform application written in C99 with wrappers for 3rd party libraries using C++, Python and JAVA.
 
 This guide is intended to allow programmers to generate code on one platform that is easy to port to others. It is good to keep in mind that we plan to make ANTz into an API library that can be used by other apps.
 
