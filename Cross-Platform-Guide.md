@@ -8,17 +8,18 @@ Platforms:
 - MSW - Windows XP, 7, 8, 10 and Server
 - OSX - 10.8.5 or newer
 - Linux - CentOS, Red Hat, Fedora, Ubuntu, SUSE, Debian
+- *Android and iOS are planned, WebGL under consideration
 
-ANTz is a cross-platform application written in C99 with wrappers for 3rd party libraries using C++, Python and JAVA.
+ANTz is a cross-platform application written in C99 with support for 3rd party addons using C++, Python and JAVA.
 
-This guide is intended to allow programmers to generate code on one platform that is easy to port to others. It is good to keep in mind that we plan to make ANTz into an API library that can be used by other apps.
+Coders are encouraged to generate code that is easy to port to other platforms and be integrated as an API library.
 
-ANTz Conventions:
-- All platform specific code and libraries are isolated in the '\os\' folder. The files 'os/npos.h' and 'os/npos.c' serve as a re-direct for all OS specific methods.  The actual OS specific code resides in a sub-folder for that OS, such as 'os/msw/npmsw.h' which is also where the actual OS specific libraries are included, for example 'windows.h'.
-<br />
-- Be aware that when adding any platform specific functionality it needs to be implemented across all platforms. So either write the other OS methods at the same time or get someone else to do it. Otherwise the code will not be included.
-<br />
-- Sometimes there is no cross-platform method possible for a desired functionality. In this case the additional functionality should likely be made into a plugin using a .DLL(MSW) or .RO (OSX and Linux). An exception is video codecs, on OSX we will likely use QuickTime, on MSW and Linux we plan to use VLC, (which does not work for OSX.) In some cases a special code branch is made, (different version of ANTz,) However there has to be a very good reason, such as support for the infinite z, (they intend to make their library cross-platform in the future.) Either way the IZ system will likely be made into a plugin at a future date.
+---
+Conventions:
+
+- Isolate OS specific code. All platform specific code and libraries are isolated in the 'sdk/src/os/' folder. The file '.../os/npos.h' serve as a re-direct for all OS specific methods.  The actual OS specific code resides in a sub-folder for that OS, such as 'sdk/os/msw/npos.c' which where OS specific libraries are included, ie: 'windows.h'.
+
+- Create plugin(s) for platform specific functionality, such as a .dll (MSW), .dylib (OSX) and/or .so (Linux). Ideally, everything would be cross-platform, but all to often hardware or certain libraries are OS specific.
 
 Issues:
 
