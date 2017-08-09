@@ -1,1 +1,0 @@
-Interact with live (or offline) data using REST based JSON exchange.
