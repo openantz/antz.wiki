@@ -1,6 +1,6 @@
 antz_cheatsheet_2017-01-01.txt                           http://openantz.com
 
-                   see the 'docs' folder for more info
+              see the apps 'docs' folder for up-to-date info
 ----------------------------------------------------------------------------
 Appendix A - Command Cheat Sheet
 
@@ -86,25 +86,21 @@ spacebar - select or unselect currently active object
 
 --- Move Camera or Objects ---
 
-A - decrease X
-D - increase X
-
-W - increase Y
-S - decrease Y
-
-E - increase Z
-Q - decrease Z
+- A - decrease X
+- D - increase X
+- W - increase Y
+- S - decrease Y
+- E - increase Z
+- Q - decrease Z
 
 --- Rotate (same keys as Move with 'Alt' key held) ---
 
-Alt+A - Left
-Alt+D - Right
-
-Alt+W - Up
-Alt+S - Down
-
-Alt+E - CW
-Alt+Q - CCW
+- Alt+A - Left
+- Alt+D - Right
+- Alt+W - Up
+- Alt+S - Down
+- Alt+E - CW
+- Alt+Q - CCW
 
 --- Scale ---
 Z - Scale objects up (SHIFT+Z for down) based on active aXes 'X'
@@ -730,16 +726,15 @@ The default URL is hard-coded and appears as:
 To set the URL you may pass it in as a command line parameter, see the 'Command Line' section for more info.
 
 -------
-6.3    Command Line
+6.3    System Command Console
 
-The application excepts 2 types of command line parameters, files to load at startup and the URL used for recordID retrieval through the system browser.
+Open a system command console and at the app folder:
+- enter 'antz ?' for up-to-date command line usage.
 
-You may pass multiple files:
+You may pass multiple files as well as (global) parameters such as a URL:
 
-C:\apps>antz.exe antz0001.CSV antz0002.CSV
+C:\apps>antz.exe antz0001.CSV antz0002.CSV http://openantz.com/docs/record_id.html
 
-This can also be combined with the URL, which must start with 'http'.
+This will load the CSV files and set the URL for record_id lookup.
 
-C:\apps>antz.exe antz0001.CSV antz0002.CSV http://myDomain.com/recordID.html
-
-This will open both CSV files and set the recordID URL.
+Tip: You can create a script or .bat file for the user to launch the app with a defined scene. You can also launch the app from other programs and tell it to open a specific dataset.
