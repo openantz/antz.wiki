@@ -1,4 +1,10 @@
-Transparency - the short explanation
+Transparency behavior is complicated!!!
+
+- Default transparency 'alpha_mode' is set in the [globals table](globals) (or press '8' key).
+- Transparent images are supported, see [Texture Mapping](Texture-Mapping) for details.
+
+------
+A Short Explanation
 
 First, one must understand that Transparency does NOT work the way you would intuitively expect and that there is no such thing as 'standard transparency.'
 
