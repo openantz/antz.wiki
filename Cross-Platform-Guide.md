@@ -1,7 +1,5 @@
 ANTz is a cross-platform application written in C99 with support for 3rd party addons using C++, Java and Python.
 
-Coders are encouraged to generate code that is easy to port to other platforms and be integrated as an API library.
-
 Platforms:
 
 - MSW - Windows XP, 7, 8, 10 and Server
@@ -9,7 +7,9 @@ Platforms:
 - Linux - CentOS, Red Hat, Fedora, Ubuntu, SUSE, Debian
 - *Android and iOS are planned, WebGL under consideration
 
----
+Coders are encouraged to generate code that is easy to port to other platforms and be integrated as an API library.
+
+----
 Conventions:
 
 - OS specific core code is isolated in the 'sdk/src/os/' folder.
