@@ -1,3 +1,7 @@
+- [FreeImage library](http://freeimage.sourceforge.net/features.html) used for texture loading (click for formats)
+- [Transparency](Transparency) supported (with user controlled global 'alpha_mode').
+
+------
 Texture map table 'np_texture' keeps track of the files and attributes. It is linked (foreign keys) from both the [models](3D-Models) and node tables.
 
 3D Models Texture File Search Order:
