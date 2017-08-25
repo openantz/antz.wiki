@@ -8,6 +8,10 @@ A Short Explanation
 
 First, one must understand that Transparency does NOT work the way you would intuitively expect and that there is no such thing as 'standard transparency.'
 
+**Toroidal Paradox, who's in front?
+
+![Toroidal Paradox](http://openantz.com/docs/git/images/antz_paradox_med.jpg)
+
 Transparency is one of the most complex topics of any 3D engine, it is accomplished through a serious of approximations and tricks to create the illusion of reality.
 
 In 3D, there is always a balance between speed and accuracy. For example, one of the most efficient, fairly good rendering engines is the default renderer in 3D Studio Max. But note that it is neither the fastest nor the most accurate. Lets consider a hypothetical 3DS scene that could be rendered in 1/30th of a second using OpenGL. It would take approximately 2 minutes to render the same scene in 3DS. However, the 3DS default engine is not good enough for a typical feature film, (3DS is known for its plastic look.) Instead you would typically use a plugin ray-trace renderer which may take 20 minutes or much much more... large scenes often take hours per frame. The main benefit of a ray-trace engine is better reflections and refractions which create more 'realistic looking' transparency, think of a wine glass.
@@ -35,10 +39,6 @@ The who's-in-front problem also arises when objects become imbedded or intersect
 Another technique is to calculate the z position relative to the camera of each facet. However this would handle the Toroidal Paradox and dealing with imbedded objects, but not when facets intersect. For that, you need to calculate where facets intersect and create new facets along the line of intersect, then calculate the z-depth of the new polygons structure. Once again this needs to be done for every frame. At the moment a default torus has about a 1000 facets. So with face based techniques the CPU performance, (GL does not do this, so it is CPU process,) of 50 tori is akin to 50,000 tori. So in general speed vs accuracy needs to be balanced.
 
 Remember this is the short explanation, literally hundreds if not thousands of transparency techniques have been implemented or tried. We expect to enhance transparency capabilities over the years. Just really looking forward to that neural-network holographic quantum computer based on a diamond substrate, (not joking.)
-
-**Toroidal Paradox, who's in front?
-
-![Toroidal Paradox](http://openantz.com/docs/git/images/antz_paradox_med.jpg)
 
 **Embedded objects using Additive Transparency (left) and inverted normals (right)
 ![Toroidal Paradox](http://openantz.com/docs/git/images/antz_embed_med.jpg)
