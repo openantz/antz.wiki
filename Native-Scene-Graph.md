@@ -1,5 +1,3 @@
-Native Scene Graph
-
 We use a <a href="https://en.wikipedia.org/wiki/Force-directed_graph_drawing">force-based layout</a> network visualization based on topologies governed by a <a href="http://neuralphysics.org">Neural Physics Engine (NPE)</a>.
 
 *Insert image of topo tree with links (both directed and not).
