@@ -1,4 +1,4 @@
-- [FreeImage library](http://freeimage.sourceforge.net/features.html) used for texture loading (click for formats)
+- [FreeImage library](http://freeimage.sourceforge.net/features.html) used for texture loading (click for formats).
 - [Transparency](Transparency) supported (with user controlled global 'alpha_mode').
 
 ------
