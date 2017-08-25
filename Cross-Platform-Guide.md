@@ -1,4 +1,4 @@
-ANTz is a cross-platform application written in C99 with support for 3rd party addons using C++, Python and JAVA.
+ANTz is a cross-platform application written in C99 with support for 3rd party addons using C++, Java and Python.
 
 Coders are encouraged to generate code that is easy to port to other platforms and be integrated as an API library.
 
