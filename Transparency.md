@@ -1,9 +1,12 @@
-Transparency behavior is complicated!!!
+A user controlled global 'alpha_mode' and transparent images are supported.
 
-- Default transparency 'alpha_mode' is set in the [globals table](globals) (or press '8' key).
-- Transparent images are supported, see [Texture Mapping](Texture-Mapping) for details.
+- Press '8' key to change the alpha_mode, see cheatsheet.txt for usage.
+- [globals](globals) table stores the transparency alpha_mode.
+- See [Texture Mapping](Texture-Mapping) for transparent image formats.
 
 ------
+Transparency behavior is complicated!!!
+
 A Short Explanation
 
 First, one must understand that Transparency does NOT work the way you would intuitively expect and that there is no such thing as 'standard transparency.'
