@@ -26,12 +26,14 @@ ie: #include "curl.h" VS \<stdio.h\>
 - Project should build both Release and Debug versions without warnings.
 - All files should have at least two empty line returns at the end of the file.
 
-Data File & DB Conventions:
-- All data files should have the prefix 'ANTz...csv/xml/etc'
+File & DB Conventions:
+- File names use 'antz' prefix followed by table type then the file extension, ie: antztags.csv
+- Database tables use 'np' prefix, ie: np_node_id
 - CSV files should be directly compatible with DB tables.
-- Field names in the first row identify the table and fields, ie: "np_node_id,type,etc..."
+- First row identifies the table type and field names, ie: 'np_node_id,type,etc...'
 - Data records each row after that. See wikipedia for CSV standards...
 - Field names should be of form 'rotate_rate_x' (in C this is 'rotateRate.x')
+- In addition to the globals, each user dataset has its own directory structure.
 
 --- below are additional details under construction ---
 
