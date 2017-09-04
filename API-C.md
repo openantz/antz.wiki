@@ -5,7 +5,7 @@ All core code is located in the main 'sdk/src' folder, libraries are in the 'sdk
 If you wish to contribute to the core code, then please skim:
 
 - [Code Style Guidelines](Code-Style-Guidelines)
-- [Workflow](Workflow)
+- [Code Workflow](Code-Workflow)
 
 ----
 Inline code documentation using:
