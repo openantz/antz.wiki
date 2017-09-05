@@ -19,11 +19,11 @@ ANTz is a cross-platform app written in C to run on MSW, OSX and Linux. There ar
 
 ---
 ### Current API's
-- [C](API-C) 
+- [C](API-C)
+- [OSC](API-OSC)
 - [Python](API-Python)
 
 ### Planned API's
 - [Java](API-Java)
 - [RESTful](API-RESTful)
 - [Socket](API-Socket)
-- [OSC](API-OSC)
