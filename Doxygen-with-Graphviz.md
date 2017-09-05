@@ -1,3 +1,5 @@
+We use Doxygen with Graphviz to generate API docs with graphs.
+
 View (previously) generated Doxygen docs here:
 - [http://openantz.com/docs/doxy/html/](http://openantz.com/docs/doxy/html/main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627)
 
