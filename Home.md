@@ -1,19 +1,29 @@
-# Developer Docs
+# Developer Guide
 
-ANTz is a cross-platform app that runs on MSW, OSX and Linux. 
+ANTz project homepage http://openantz.com
 
-**Developer docs types**
-- wiki
-- inline code comments
-- doxygen docs with graphviz
-- video tutorials
-- sample datasets
-- coderviz
+### Online Docs
+- Wiki contains project roadmap and guides
+- GitHub [issues track bugs](../issues) and [enhancements](../issues?q=label%3Aenhancement)
+- Inline code comments using [Doxygen with Graphviz](Doxygen-with-Graphviz)
+- Useful links: [sample datasets, video tutorials, etc.](http://openantz.com/links.hmtl)
+- See below for API list
+
+### App Docs
+- Release notes and command 'cheatsheet' located in [app 'doc' folder](../tree/master/doc)
+- [CoderViz - press '4' key (in the app)](CoderViz)
+- [FileViz - press '5'](FileViz)
+- [GitViz - press '6'](GitViz)
+
+ANTz is a cross-platform app written in C to run on MSW, OSX and Linux. There are plans to port to iOS and Android.
 
 ---
-### API's
-- [C](API-C)
-- [Java](API-Java)
+### Current API's
+- [C](API-C) 
 - [Python](API-Python)
+
+### Planned API's
+- [Java](API-Java)
 - [RESTful](API-RESTful)
 - [Socket](API-Socket)
+- [OSC](API-OSC)
