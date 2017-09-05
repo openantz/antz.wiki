@@ -15,7 +15,7 @@ ANTz project homepage http://openantz.com
 - [FileViz - press '5'](FileViz)
 - [GitViz - press '6'](GitViz)
 
-ANTz is a cross-platform app written in C to run on MSW, OSX and Linux. There are plans to port to iOS and Android.
+ANTz is a [cross-platform](Cross-Platform-Guide) app written in C to run on MSW, OSX and Linux. There are plans to port to iOS and Android.
 
 ---
 ### Current API's
