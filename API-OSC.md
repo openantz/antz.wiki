@@ -100,7 +100,10 @@ AVB API - IEEE 802.1 Audio Video Bridging (AVB)
 - Our AVB API provides network configuration access to AVB devices. 
 - IEEE 802.1 Audio Video Bridging (AVB) standard is related to IEEE 1722 and IEEE 1733 standards
 
+*update AVB links that meyersound.com has taken offline.
 [AVB Intro](http://www.meyersound.com/products/d-mitri/avb.htm) - by Meyer Sound
 [AVB for Professional A/V (PDF)](http://www.meyersound.com/pdf/products/d-mitri/AVnu_Pro_White_Paper_highres.pdf) - by Rick Kreifeldt and contributors
 
 Audio Video Bridging (AVB) provides guaranteed quality-of-service (QoS) for bandwidth and low-latency (0.25-2ms) over a (Gigabit) Ethernet topology. All devices in the network path need to be AVB compatible.
+
+[Here's a list of AVB switches](https://support.biamp.com/Tesira/AVB/List_of_AVB-capable_Ethernet_switches)
