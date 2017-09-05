@@ -4,10 +4,11 @@ Platforms:
 
 - MSW - Windows XP, 7, 8, 10 and Server
 - OSX - 10.8.5 or newer
-- Linux - CentOS, Red Hat, Fedora, Ubuntu, SUSE, Debian
-- *Android and iOS are planned, WebGL under consideration
+- Linux - CentOS, Red Hat and Ubuntu
 
-Coders are encouraged to generate code that is easy to port to other platforms and be integrated as an API library.
+*Android and iOS are planned and WebGL based viewer is under consideration.
+
+Coders are encouraged to generate code that is easy to port and integrate by 3rd parties as an API library.
 
 ----
 Conventions:
