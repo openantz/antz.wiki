@@ -1,5 +1,5 @@
 Open Sound Control (OSC) UDP networking provides realtime access to multimedia software and hardware devices. 
-Our OSC API allows bi-directional event commands and streaming object attritube tracks. Can directly use our native schema (such as ANTz<->ANTz) or map a 3rd party schema to ANTz using a table or learning-mode. There are literally hundreds of OSC devices, ranging from EEG brainwave headsets to concert LED lighting.
+Our OSC API allows bi-directional event commands and streaming object attritube tracks. Can directly use our native schema (such as ANTz<->ANTz) or map a 3rd party schema to ANTz using a table or learning-mode. There are literally hundreds of OSC devices, ranging from EEG headsets to LED concert lighting.
 
 - Setup OSC network
 - Map 3rd Party OSC Schema
