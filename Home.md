@@ -50,4 +50,4 @@ ANTz runs on most laptops and desktops, and supports optional hardware:
 - <a href="http://violin-memory.com">Violin Systems<a> - AV compliant SSA (Flash Storage)
 - <a href="http://zspace.com">zSpace<a> desktop VR
 
-Disclaimer: Hardware libraries often need to be obtained from from the vendor. And sometimes 'non-public' ANTz source code by <a href="http://openantz.com/contact.html">contacting us</a>.
+Disclaimer: Hardware libraries often need to be obtained directly from the vendor. Also, you may need to get 'NON-public' ANTz source code by <a href="http://openantz.com/contact.html">contacting us</a>.
