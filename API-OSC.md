@@ -14,7 +14,7 @@ https://hexler.net/docs/touchosc-getting-started
 
 You can test with your smartphone using the ($5) TouchOSC app or other (free) OSC apps. You can also use pD-extended on a PC or Mac, (based on MAX programming language).
 
-To guarantee Quality of Servic (QoS) for live events, you need to use specific hardware, preferably an 
+To guarantee Quality of Service (QoS) for live events, you need to use specific hardware, preferably an 
 [AVB Ethernet Switch](https://support.biamp.com/Tesira/AVB/List_of_AVB-capable_Ethernet_switches) and certain brands of WiFi access points.
 
 ### Mapping 3rd Party OSC Schema to ANTz
