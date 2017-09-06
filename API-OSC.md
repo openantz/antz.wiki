@@ -6,11 +6,15 @@ Our OSC API allows bi-directional event commands and streaming object attritube 
 - Understanding OSC
 
 ### Setup OSC UDP Networking
+OSC is typically streamed on an isolated LAN using UDP. You can connect through your existing IP router or setup an adhoc network. You will need to manually configure the OSC ports and IP addresses.
+
 We reccomend using the Hexler <a href="https://hexler.net/docs/touchosc-getting-started">TouchOSC tutorial</a> for learning how to setup an OSC over UDP Network:
 
 https://hexler.net/docs/touchosc-getting-started
 
 You can test with your smartphone using the ($5) TouchOSC app or other (free) OSC apps. You can also use pD-extended on a PC or Mac, (based on MAX programming language).
+
+To guarantee Quality of Servic (QoS) for live events, you need to use spefic hardware, preferably an AVB Ethernet Switch and specific brands of wireless access points.
 
 ### Mapping 3rd Party OSC Schema to ANTz
 You can directly map a 3rd party schema to antz using the np_osc table. Or you can teach ANTz by sending OSC signals from a 3rd party and having ANTz learn what command to respond with.
