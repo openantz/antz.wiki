@@ -2,7 +2,8 @@
 
 http://openantz.com - homepage
 
-ANTz is a [Cross-Platform](Cross-Platform-Guide) visualization engine written in C to run on MSW, OSX and Linux. Its primary dependence is OpenGL based GPU for drawing, (though this could be made optional). The immersive environment is represented by our [Native Scene Graph](Native-Scene-Graph) which is stored using CSV files or (alternately) database tables. Its [Architecture](Architecture) is based on the [Neural Physics Engine](http://neuralphysics.org), a psuedo-state-machine.
+ANTz is an immersive visualization engine written in C to be [Cross-Platform](Cross-Platform-Guide) friendly and future-proof. Its primary dependence is OpenGL supported GPU for drawing. Its [Architecture](Architecture) is based on the [Neural Physics Engine](http://neuralphysics.org), a psuedo-state-machine. Our [Native Scene Graph](Native-Scene-Graph) is stored using CSV files or database tables.
+
 
 ### Online Resources
 - This Wiki provides a conceptual overview and API guides
