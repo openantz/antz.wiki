@@ -1,9 +1,17 @@
-[Home] - hosted at [openANTz.com](http://openantz.com/)
+ANTz is a pseudo-state-machine implementation of a Neural Physics Engine(NPE). The runtime is synchronized to the video frame rate, though some functions are allowed to run over multiple frames, (hence it is pseudo). We organize the code using a custom MVC methodology.
+
+MVC architecture variant where View becomes a subset of the IO group:
+- Model named [Data]
+- View named [IO] - includes keyboard, mice, haptic devices, audio, video...
+- Control named [Ctrl] - a pseudo state-machine based on physics, excludes IO
+
+ANTz - data visualization for the mind.
+
+[Conceptual_Architecture]
+- [NPE]
+- [Ultimate_Goal]
 
 ANTz - <em>data visualization for the mind.</em>
-
------
-*Architecture Docs Under Construction!!!
 
 [Development_Strategy]
 - [Future_Features]
@@ -19,12 +27,14 @@ ANTz - <em>data visualization for the mind.</em>
 --- [Data_Map]
 --- [Globals]
 --- [Nodes]
+
 - [IO] - View
 --- [OpenGL]
 --- [IO_Devices]
 --- [File_Types]
 --- [Database]
 --- [Keyboard_Mouse]
+
 - [Ctrl] - Control
 --- [Command]
 --- [State_Machine]
@@ -36,30 +46,8 @@ ANTz - <em>data visualization for the mind.</em>
 
 ANTz - <em>data visualization for the mind.</em>
 
------
-*Architecture Docs Under Construction!!!
-
 [Ctrl] - Control
 - [Command]
 - [State_Machine]
 - [Physics]
-
------
-Overview:
-
-MVC architecture variant where View becomes a subset of the IO group:
-- Model named [Data]
-- View named [IO] - includes keyboard, mice, haptic devices, audio, video...
-- Control named [Ctrl] - a pseudo state-machine based on physics, excludes IO
-
-------
-[Home] - [Architecture] - hosted at openANTz.com
-
-ANTz - data visualization for the mind.
-
-*Architecture Docs Under Construction!!!
-
-[Conceptual_Architecture]
-- [NPE]
-- [Ultimate_Goal]
 
