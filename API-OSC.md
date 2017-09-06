@@ -20,6 +20,16 @@ To guarantee Quality of Service (QoS) for live events, you need to use specific 
 ### Mapping 3rd Party OSC Schema to ANTz
 You can directly map a 3rd party schema to antz using the np_osc table. Or you can teach ANTz by sending OSC signals from a 3rd party and having ANTz learn what command to respond with.
 
+Generally, 3rd party OSC Address Schema's are relatively simple and tend to normalize all values as a 32bit signed float from 0.0 to 1.0, for example:
+
+- Page (layout) 1 sliderX float position '1/sliderX f 0.33'
+- Page 3 button 4 is ON '3/button/4 f 1.0'
+
+There are exceptions of course, OSC can send a variety of data, such as raw acccelerometer values or multi-pad buttons:
+
+- Mobile Accelerometer '1/accelXYZ fff 0.0122123 -0.9987233 -0.0112332'
+- Multi-touch pad '1/pad fffffffffffffffff 0.0 0.0 1.0 0.0 1.0 0....'
+
 ### Understanding OSC
 - Address Schema
 - AVB Ethernet Swithces
