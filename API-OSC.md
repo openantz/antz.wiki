@@ -14,7 +14,8 @@ https://hexler.net/docs/touchosc-getting-started
 
 You can test with your smartphone using the ($5) TouchOSC app or other (free) OSC apps. You can also use pD-extended on a PC or Mac, (based on MAX programming language).
 
-To guarantee Quality of Servic (QoS) for live events, you need to use spefic hardware, preferably an AVB Ethernet Switch and specific brands of wireless access points.
+To guarantee Quality of Servic (QoS) for live events, you need to use specific hardware, preferably an 
+[AVB Ethernet Switch](https://support.biamp.com/Tesira/AVB/List_of_AVB-capable_Ethernet_switches) and certain brands of WiFi access points.
 
 ### Mapping 3rd Party OSC Schema to ANTz
 You can directly map a 3rd party schema to antz using the np_osc table. Or you can teach ANTz by sending OSC signals from a 3rd party and having ANTz learn what command to respond with.
