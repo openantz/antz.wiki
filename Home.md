@@ -8,7 +8,7 @@ ANTz is an immersive visualization engine written in C to be [Cross-Platform](Cr
 - This Wiki provides a conceptual overview and API guides
 - GitHub [issues track bugs](../issues) and [enhancements](../issues?q=label%3Aenhancement)
 - Inline code comments using [Doxygen with Graphviz](Doxygen-with-Graphviz)
-- Useful links: [sample datasets, video tutorials, etc.](http://openantz.com/links.hmtl)
+- Useful links: [sample datasets, video tutorials, etc.](http://openantz.com/links.html)
 - See below for API's...
 - [Contact Us](http://openantz.com/contact.html)
 
