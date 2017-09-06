@@ -2,7 +2,7 @@
 
 http://openantz.com - homepage
 
-ANTz is a [Cross-Platform](Cross-Platform-Guide) visualization engine written in C to run on MSW, OSX and Linux. Its primary dependence is OpenGL for drawing, (though this could be made optional). The immersive environment is represented by our [Native Scene Graph](Native-Scene-Graph) which is stored using CSV files or (alternately) database tables. Its [Architecture](Architecture) is based on the [Neural Physics Engine](http://neuralphysics.org), a psuedo-state-machine.
+ANTz is a [Cross-Platform](Cross-Platform-Guide) visualization engine written in C to run on MSW, OSX and Linux. Its primary dependence is OpenGL GPU for drawing, (though this could be made optional). The immersive environment is represented by our [Native Scene Graph](Native-Scene-Graph) which is stored using CSV files or (alternately) database tables. Its [Architecture](Architecture) is based on the [Neural Physics Engine](http://neuralphysics.org), a psuedo-state-machine.
 
 ### Online Resources
 - This Wiki provides a conceptual overview and API guides
@@ -42,7 +42,6 @@ ANTz is a [Cross-Platform](Cross-Platform-Guide) visualization engine written in
 - <a href="https://python.org">python</a> - scripting language
 
 ### Optional Hardware
-ANTz runs on most laptops and desktops, it also has (optional) hardware support:
 - <a href="http://aja.com">AJA</a> - reliable video IO with <a href="https://developer.nvidia.com/gpudirect">GPUdirect</a>
 - <a href="http://blackmagicdesign.com">Blackmagicdesign<a> - affordable video IO
 - <a href="http://intopix.com">intoPIX<a> - ultra low latency JPEG2000 FPGA core
