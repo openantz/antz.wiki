@@ -1,23 +1,28 @@
 Open Sound Control (OSC) UDP networking provides realtime access to multimedia software and hardware devices. 
 Our OSC API allows bi-directional event commands and streaming object attritube tracks. Can directly use our native schema (such as ANTz<->ANTz) or map a 3rd party schema to ANTz using a table or learning-mode. There are literally hundreds of OSC devices, ranging from EEG headsets to LED concert lighting.
 
-- Setup OSC network
-- Map 3rd Party OSC Schema
+- Setup OSC UDP Networking
+- Map 3rd Party OSC Schema to ANTz
 - Understanding OSC
 
-### Setup OSC network
-We reccomend using TouchOSC tutorial for learning how to setup a (OSC) UDP Networking:
+### Setup OSC UDP Networking
+We reccomend using the Hexler <a href="https://hexler.net/docs/touchosc-getting-started">TouchOSC tutorial</a> for learning how to setup an OSC over UDP Network:
 
-You can test with your smartphone using the $5 TouchOSC app or get another OSC app for free. You can also use pD-extended on a PC, (based on MAX programming language).
+https://hexler.net/docs/touchosc-getting-started
 
-### Map 3rd Party OSC Schema
+You can test with your smartphone using the ($5) TouchOSC app or other (free) OSC apps. You can also use pD-extended on a PC or Mac, (based on MAX programming language).
+
+### Mapping 3rd Party OSC Schema to ANTz
 You can directly map a 3rd party schema to antz using the np_osc table. Or you can teach ANTz by sending OSC signals from a 3rd party and having ANTz learn what command to respond with.
 
 ### Understanding OSC
+- Address Schema
+- AVB Ethernet Swithces
+- OSC to MIDI Bridge
 
-Open Sound Control (OSC) is generally implemented with UDP networking.
+READ THIS FIRST: Everything-About-OSC.mov - DOWNLOAD
 
-READ THIS FIRST: Everything-About-OSC.mov - DOWNLOAD<br>
+Open Sound Control (OSC) is typically implemented over UDP networking.
 
 Open Sound Control (OSC) is our primary network protocol to communicate peer-to-peer and with 3rd parties. It <br>provides direct access to NeatTools and other OSC systems such as osculator, TouchOSC, Mrmr or LEMUR.<br><br>
 
