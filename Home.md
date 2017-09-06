@@ -9,7 +9,7 @@ ANTz is a [cross-platform](Cross-Platform-Guide) visualization engine written in
 - GitHub [issues track bugs](../issues) and [enhancements](../issues?q=label%3Aenhancement)
 - Inline code comments using [Doxygen with Graphviz](Doxygen-with-Graphviz)
 - Useful links: [sample datasets, video tutorials, etc.](http://openantz.com/links.hmtl)
-- See below for API list...
+- See below for API's...
 
 ### In-App Docs
 - Run the app and press '1' key to get docs
