@@ -42,7 +42,7 @@ ANTz is a [cross-platform](Cross-Platform-Guide) visualization engine written in
 - <a href="https://python.org">python</a> - scripting language
 
 ### Optional Hardware
-ANTz runs on standard laptops and desktops, the following optional hardware is also supported:
+ANTz runs on most laptops and desktops, and supports optional hardware:
 - <a href="http://aja.com">AJA</a> - reliable video IO with <a href="https://developer.nvidia.com/gpudirect">GPUdirect</a>
 - <a href="http://blackmagicdesign.com">Blackmagicdesign<a> - affordable video IO
 - <a href="http://intopix.com">intoPIX<a> - ultra low latency JPEG2000 FPGA core
