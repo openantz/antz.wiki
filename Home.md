@@ -2,7 +2,7 @@
 
 http://openantz.com - homepage
 
-ANTz is a [cross-platform](Cross-Platform-Guide) visualization engine written in C to run on MSW, OSX and Linux. Its primary dependency is OpenGL.
+ANTz is a [cross-platform](Cross-Platform-Guide) visualization engine written in C to run on MSW, OSX and Linux. It relies on OpenGL for drawing.
 
 ### Online Resources
 - This Wiki contains project roadmap and API guides
