@@ -12,7 +12,7 @@ ANTz is a [cross-platform](Cross-Platform-Guide) visualization engine written in
 - See below for API's...
 
 ### In-App Docs
-- Run the app and press '1' key to get docs
+- Run the app and press '1' key to viz docs
 - [CoderViz](CoderViz) - press '4' key
 - [FileViz](FileViz) - press '5'
 - [GitViz](GitViz) - press '6'
