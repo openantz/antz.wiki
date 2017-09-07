@@ -8,4 +8,6 @@ Related Issues:
 - [#255 JGIR library to bind our Java API using GObjects](../issues/255)
 - [#244 CoderViz using FileViz, GitViz, Graphviz .DOT and Java Sockets](../issues/244)
 - [#239 Socket API with Java applet example for coderviz support](../issues/)
+- [#182 Graphviz .dot support](../issues/182)
 - [#179 Python scripting support for plugins and runtime functions](../issues/179)
+- [#169 ANTz GitViz](../issues/169)
