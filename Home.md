@@ -1,5 +1,7 @@
 # Developer Guide
 
+- [Contact Us](http://openantz.com/contact.html)
+
 ANTz is an immersive visualization engine written in C to be [Cross-Platform](Cross-Platform-Guide) friendly and future-proof. Its primary dependence is an OpenGL supported GPU for rendering. The [Architecture](Architecture) is based on a [Neural Physics Engine](http://neuralphysics.org) implementation running a psuedo-state-machine. Its [Native Scene Graph](Native-Scene-Graph) can be stored in database tables or CSV files. Optimized for a realtime IO experience with sub-frame latency.
 
 ### Useful Resources
@@ -7,7 +9,7 @@ ANTz is an immersive visualization engine written in C to be [Cross-Platform](Cr
 - GitHub [issues track bugs](../issues) and [enhancements](../issues?q=label%3Aenhancement)
 - Useful links: [sample datasets, video tutorials, etc.](http://openantz.com/links.html)
 - Inline code comments using [Doxygen with Graphviz](Doxygen-with-Graphviz)
-- [Contact Us](http://openantz.com/contact.html)
+- U-key will open local and remote binaries with specified dataset
 
 ### In-App Docs
 - Run the app and press '1' key to viz docs
