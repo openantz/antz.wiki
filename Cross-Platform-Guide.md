@@ -43,3 +43,7 @@ BIG ENDIAN vs little endian
 Global Variables
 - Rather then use globals, it is preferred to store global-like variables in the main data structure, (data->...myVariable).
 - Temporary use of globals to aid short-term development is okay, just do not initialize them when declared, as this has caused problems. Instead use a startup Init...() function to set global variables.
+
+Standard Types
+- Use the types that are defined in 'stdint.h', such as 'int64_t' or the shorthand type defines in 'nptypes.h' such as int64. This will prevent issues between MSW and Linux. Avoid using terms like 'long int', which can resut in either a 64bit or 32bit int, depending on platform.
+
