@@ -135,6 +135,10 @@ Y - Grid Segments, adds (or SHIFT-Y to subtract) 2D and 3D layers
 
 '-' (minus) - previous color
 
+Alt '+' - next color palette
+
+Alt '-' - previous color palette
+
 9 - less opaque (more translucent)
 
 0 (zero) - more opaque (less translucent)
