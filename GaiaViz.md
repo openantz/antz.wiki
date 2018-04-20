@@ -18,7 +18,7 @@ Data Sources:
  - Political Landscape/Taxonomy
  - World Emotional State (wefeelfine.org/)
  - Communications Infrastructure and IOT
- - Global Trade
+ - Economics / Global Trade
  - Agriculture
  - Treaties
 
