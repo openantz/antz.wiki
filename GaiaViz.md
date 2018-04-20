@@ -19,6 +19,8 @@ Data Sources:
  - World Emotional State (wefeelfine.org/)
  - Communications Infrastructure and IOT
  - Global Trade
+ - Agriculture
+ - Treaties
 
 Requires:
  - Creation of antzYYMMDDHHMMSScountries.csv
