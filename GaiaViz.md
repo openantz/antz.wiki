@@ -1,0 +1,20 @@
+Is a visualization of the Earth, its Life, and its resources.
+It also has a game component...objectives being:
+ - Increasing the biodiversity of the planet
+ - Decreasing environmental destruction (Environmental Resilience)
+ - Minimizing conflict between countries
+ - Decision making and support with comprehension of complex systems
+ - Efficient Resource Usage
+
+Data Sources:
+ - Geonames.org (Countries and Sub-divisions)
+ - Fishbase (Ocean Data)
+ - Encyclopedia of Life (EOL.org)
+ - FRED (Fossil Record & Geologic Record) (https://fred.org.nz/)
+ - Flight Tracker
+ - GBIF (Global Biodiversity Information Facility)
+ - NCEAS (National Center For Ecological Analysis and Synthesis)
+ - HealthMap.org (Global Health, Local Knowledge)
+ - Political Landscape/Taxonomy
+ - World Emotional State (wefeelfine.org/)
+ - Communications Infrastructure and IOT
