@@ -8,6 +8,7 @@ It also has a game component...objectives being:
 
 Data Sources:
  - Geonames.org (Countries and Sub-divisions)
+ - World Factbook (https://github.com/factbook/factbook.json)
  - Fishbase (Ocean Data)
  - Encyclopedia of Life (EOL.org)
  - FRED (Fossil Record & Geologic Record) (https://fred.org.nz/)
