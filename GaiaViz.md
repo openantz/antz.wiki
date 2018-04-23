@@ -2,7 +2,7 @@ Is a visualization of the Earth, its Life, and its resources.
 It also has a game component...objectives being:
  - Increasing the biodiversity of the planet
  - Decreasing Environmental Destruction and increasing Environmental Resilience
- - Minimizing conflict between countries
+ - Minimizing conflict between countries / Establishing healthy boundary conditions
  - Decision making and support with comprehension of complex systems
  - Efficient Resource Usage
 
