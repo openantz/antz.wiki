@@ -45,7 +45,7 @@ struct NPgvGeo {
   int geonameId;
   char fcode[kNPgvGeoMaxFcode];
   char continentName[kNPgvGeoMaxContinentName];
-  double population
+  double population;
 };
 typedef struct NPgvGeo NPgvGeo;
 typedef NPgvGeo* pNPgvGeo;
