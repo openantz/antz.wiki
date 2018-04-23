@@ -25,3 +25,22 @@ Data Sources:
 Requires:
  - Creation of antzYYMMDDHHMMSScountries.csv
  - ...
+
+```c
+struct NPgv {
+  int run;
+  NPgvGeo geo[kNPgvMaxGeos]
+  int numGeos;
+};
+typedef struct NPgv NPgv;
+typedef NPgv* pNPgv;
+
+struct NPgvCountry {
+  pNPgvGeo this;
+  char languages[kNPgvCountryMaxLanguages];
+  char isoAlpha3[kNPgvCountryMaxIsoAlpha3];
+  char isoNumeric[kNPgvCountryMaxIsoNumeric];
+  double areaInSqKm;
+  char currencyCode[kNPgvCountryMaxCurrencyCode];
+};
+```
