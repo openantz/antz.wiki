@@ -26,7 +26,7 @@ Requires:
  - Creation of antzYYMMDDHHMMSScountries.csv
  - ...
 
-[[GaiaViz Base Unit|GaiaViz Base Unit]]
+[[GaiaViz Base Unit|GaiaViz Base Unit]] is the NPgvGeo
 ```c
 struct NPgv {
   int run;
