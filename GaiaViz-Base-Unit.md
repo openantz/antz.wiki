@@ -35,7 +35,7 @@ This is a stripped down GEO from the REST call : http://api.geonames.org/getJSON
     "adminName1": ""
 }
 ```
-GaiaViz will support a subset of this example
+[[GaiaViz|GaiaViz]] will support a subset of this example
 ```c
 struct NPgvGeo {
   char asciiName[kNPgvGeoMaxAsciiName]
