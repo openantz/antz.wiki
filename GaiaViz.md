@@ -48,3 +48,18 @@ struct NPgvCountry {
   char currencyCode[kNPgvCountryMaxCurrencyCode];
 };
 ```
+
+```c
+struct NPgvGeo {
+  char asciiName[kNPgvGeoMaxAsciiName]
+  int countryId;
+  char countryCode[kNPgvGeoMaxCountryCode]
+  float lat, lon;
+  int geonameId;
+  char fcode[kNPgvGeoMaxFcode];
+  char continentName[kNPgvGeoMaxContinentName];
+  double population;
+};
+typedef struct NPgvGeo NPgvGeo;
+typedef NPgvGeo* pNPgvGeo;
+```
