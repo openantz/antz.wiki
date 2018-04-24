@@ -79,4 +79,8 @@ pNPgvGeo npgvGetByFipsCode(pNPgv gv, char* fipsCode, void* dataRef);
 #define kNPgvTypeSiblings 4
 pNPgvGeo npgvGetHierarchyByGeo(pNPgv gv, int type, pNPgvGeo geo, int* retNum, void* dataRef);
 pNPgvGeo npgvGetHierarchyByGeonameId(pNPgv gv, int type, int geonameId, int* retNum, void* dataRef);
+pNPgvGeo npgvSetCO2emissions(pNPgv gv, pNPgvGeo geo, void* (*getCO2emissions)(void* obj, void* dataRef), void* dataRef);
+pNPgvGeo npgvSetGDP(pNPgv, pNPgvGeo geo, void* (*getGDP)(void* obj, void* dataRef), void* dataRef);
+pNPgvGeo npgvSetLiteracyRates(pNPgv, pNPgvGeo geo, void* (*getLiteracy)(void* obj, void* dataRef), void* dataRef);
+pNPgvGeo npgvSetElectricitySources(pNPgv, pNPgvGeo geo, void* (*getElectricitySources)(void* obj, void* dataRef), void* dataRef);
 ```
