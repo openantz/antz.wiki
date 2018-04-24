@@ -35,6 +35,8 @@ struct NPgv {
   int run;
   NPgvGeo geo[kNPgvMaxGeos]
   int numGeos;
+  pNPnode nodes[kNPgvMaxGeos];
+  int numNodes;
 };
 typedef struct NPgv NPgv;
 typedef NPgv* pNPgv;
@@ -51,6 +53,7 @@ struct NPgvCountry {
 
 ```c
 struct NPgvGeo {
+  pNPnode node;
   char asciiName[kNPgvGeoMaxAsciiName]
   int countryId;
   char countryCode[kNPgvGeoMaxCountryCode]
