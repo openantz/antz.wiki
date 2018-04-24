@@ -70,6 +70,10 @@ pNPgvGeo npgvGetByGeonameId(pNPgv gv, int geonameId, void* dataRef);
 pNPgvGeo npgvGetByCountryCode(pNPgv gv, char* countryCode, void* dataRef);
 pNPgvGeo npgvGetByFipsCode(pNPgv gv, char* fipsCode, void* dataRef);
 
-pNPgvGeo npgvGetHierarchyByGeo(pNPgv gv, pNPgvGeo geo, int* retNum, void* dataRef);
-pNPgvGeo npgvGetHierarchyByGeonameId(pNPgv gv, int geonameId, int* retNum, void* dataRef);
+#define kNPgvTypeChildren 1
+#define kNPgvTypeHierarchy 2
+#define kNPgvTypeNeighbors 3
+#define kNPgvTypeSiblings 4
+pNPgvGeo npgvGetHierarchyByGeo(pNPgv gv, int type, pNPgvGeo geo, int* retNum, void* dataRef);
+pNPgvGeo npgvGetHierarchyByGeonameId(pNPgv gv, int type, int geonameId, int* retNum, void* dataRef);
 ```
