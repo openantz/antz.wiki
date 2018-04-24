@@ -62,4 +62,11 @@ struct NPgvGeo {
 };
 typedef struct NPgvGeo NPgvGeo;
 typedef NPgvGeo* pNPgvGeo;
+
+pNPgvGeo npgvGetByGeonameId(pNPgv gv, int geonameId, void* dataRef);
+pNPgvGeo npgvGetByCountryCode(pNPgv gv, char* countryCode, void* dataRef);
+pNPgvGeo npgvGetByFipsCode(pNPgv gv, char* fipsCode, void* dataRef);
+
+pNPgvGeo npgvGetHierarchyByGeo(pNPgv gv, pNPgvGeo geo, int* retNum, void* dataRef);
+pNPgvGeo npgvGetHierarchyByGeonameId(pNPgv gv, int geonameId, int* retNum, void* dataRef);
 ```
