@@ -59,6 +59,9 @@ struct NPgvGeo {
   char fcode[kNPgvGeoMaxFcode];
   char continentName[kNPgvGeoMaxContinentName];
   double population;
+  pNPgvGeo parent;
+  pNPgvGeo child;
+  int numChildren;
 };
 typedef struct NPgvGeo NPgvGeo;
 typedef NPgvGeo* pNPgvGeo;
