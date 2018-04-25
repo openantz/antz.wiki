@@ -75,8 +75,13 @@ struct NPgvGeo {
 typedef struct NPgvGeo NPgvGeo;
 typedef NPgvGeo* pNPgvGeo;
 
+void npgvGetByGeonameId_test(pNPgv gv, void* dataRef);
 pNPgvGeo npgvGetByGeonameId(pNPgv gv, int geonameId, void* dataRef);
+
+void npgvGetByCountryCode_test(pNPgv gv, void* dataRef);
 pNPgvGeo npgvGetByCountryCode(pNPgv gv, char* countryCode, void* dataRef);
+
+void npgvGetByFipsCode_test(pNPgv gv, void* dataRef);
 pNPgvGeo npgvGetByFipsCode(pNPgv gv, char* fipsCode, void* dataRef);
 
 #define kNPgvTypeChildren 1
