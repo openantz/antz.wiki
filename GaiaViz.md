@@ -52,6 +52,11 @@ struct NPgvCountry {
 ```
 
 ```c
+#define kNPgvGeoMaxAsciiName 128
+#define kNPgvGeoMaxCountryCode 128
+#define kNPgvGeoMaxFcode 128
+#define kNPgvGeoMaxContinentName 128
+
 struct NPgvGeo {
   pNPnode node;
   char asciiName[kNPgvGeoMaxAsciiName]
