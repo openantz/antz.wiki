@@ -59,9 +59,9 @@ struct NPgvCountry {
 
 struct NPgvGeo {
   pNPnode node;
-  char asciiName[kNPgvGeoMaxAsciiName]
+  char asciiName[kNPgvGeoMaxAsciiName];
   int countryId;
-  char countryCode[kNPgvGeoMaxCountryCode]
+  char countryCode[kNPgvGeoMaxCountryCode];
   float lat, lon;
   int geonameId;
   char fcode[kNPgvGeoMaxFcode];
