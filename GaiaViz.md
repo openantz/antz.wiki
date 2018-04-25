@@ -31,9 +31,10 @@ Requires:
 
 [[GaiaViz Base Unit|GaiaViz Base Unit]] is the NPgvGeo
 ```c
+#define kNPgvMaxGeos 128
 struct NPgv {
   int run;
-  NPgvGeo geo[kNPgvMaxGeos]
+  NPgvGeo geo[kNPgvMaxGeos];
   int numGeos;
   pNPnode nodes[kNPgvMaxGeos];
   int numNodes;
