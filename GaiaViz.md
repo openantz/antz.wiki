@@ -92,19 +92,28 @@ pNPgvGeo npgvGetByFipsCode(pNPgv gv, char* fipsCode, void* dataRef);
 
 int npgvInit(void* dataRef);
 int npgvInit(void* dataRef){
-  pData data = (pData) dataRef;
-  pNPgv gv = data->io.net.gl->gv;
-  int i = 0;
-  
-  gv->numGeos = 0;
-  for(i = 0; i < kNPgvMaxGeos; i++){
-    npgvGeoInit(&gv->geo[i], dataRef);
-    gv->nodes[i] = NULL;
-  }
+	pData data = (pData) dataRef;
+	pNPgv gv = NULL;
+	int i = 0;
 
-  
-
-  return 0;
+	data->io.gaiaViz = (pNPgv)malloc(sizeof(NPgv));
+	if(!data->io.gaiaViz){
+		printf("Could not allocate gaiaViz\n");
+		return 1;
+	}
+	gv = (pNPgv)data->io.gaiaViz;
+ 
+	gv->numGeos = 0;
+	for(i = 0; i < kNPgvMaxGeos; i++){
+		npgvGeoInit(&gv->geo[i], dataRef);
+	}
+	gv->nodes = malloc(sizeof(pNPnode) * kNPgvMaxGeos);
+	if(!gv->nodes){
+		printf("could not allocate pointers for gv->nodes\n");
+		return 1;
+	}
+	gv->numNodes = 0;
+	return 0;
 }
 
 int npgvCountryInit(void* dataRef);
