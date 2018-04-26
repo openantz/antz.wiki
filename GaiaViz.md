@@ -88,6 +88,7 @@ pNPgvGeo npgvGetByFipsCode(pNPgv gv, char* fipsCode, void* dataRef);
 #define kNPgvTypeHierarchy 2
 #define kNPgvTypeNeighbors 3
 #define kNPgvTypeSiblings 4
+#define #define kNPgvGeonamesBaseURL "api.geonames.org/"
 pNPgvGeo npgvGetHierarchyByGeo(pNPgv gv, int type, pNPgvGeo geo, int* retNum, void* dataRef);
 pNPgvGeo npgvGetHierarchyByGeonameId(pNPgv gv, int type, int geonameId, int* retNum, void* dataRef);
 pNPgvGeo npgvSetCO2emissions(pNPgv gv, pNPgvGeo geo, void* (*getCO2emissions)(void* obj, void* dataRef), void* dataRef);
