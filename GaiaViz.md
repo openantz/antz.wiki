@@ -119,7 +119,7 @@ int npgvInit(void* dataRef){
 int npgvCountryInit(void* dataRef);
 int npgvGeoInit(pNPgvGeo geo, void* dataRef);
 
-pNPgvGeo npgvGetHierarchyByGeo(pNPgv gv, int type, pNPgvGeo geo, int* retNum, void* dataRef);
+pNPgvGeo npgvGetGeoHierarchy(pNPgv gv, int type, pNPgvGeo geo, int* retNum, void* dataRef);
 pNPgvGeo npgvGetHierarchyByGeonameId(pNPgv gv, int type, int geonameId, int* retNum, void* dataRef);
 pNPgvGeo npgvSetCO2emissions(pNPgv gv, pNPgvGeo geo, void* (*getCO2emissions)(void* obj, void* dataRef), void* dataRef);
 pNPgvGeo npgvSetGDP(pNPgv, pNPgvGeo geo, void* (*getGDP)(void* obj, void* dataRef), void* dataRef);
