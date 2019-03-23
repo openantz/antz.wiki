@@ -73,11 +73,11 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - libcurl
 
 ## Plugin Libraries
-- CUDA
 - AJA
 - BlackMagic Design
+- CUDA
 - MySQL
-- zSpace (plan to deprecate with OpenXR)
+- zSpace (until OpenXR supported)
 
 ## Potential Libraries
 - OmniSci Core - GPU SQL Engine
