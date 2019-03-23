@@ -52,12 +52,13 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - (x)SQL
 
 ## 3rd party Import & Export
-- glTF
-- images
-- text
-- tables
-- file directories
-- websites
+- 3D models - glTF, OBJ, DXF, 3DS...
+- AV - MOV, AVI, DnX... 
+- Images - JPEG, J2K, PNG, GIF, TIFF, TGA...
+- Text
+- Tables
+- File directories
+- Websites
 
 ## Native Libraries
 - WebGL (browser version)
