@@ -73,8 +73,8 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - libcurl
 
 ## Plugin Libraries
+- AJA
+- BlackMagic Design
 - MySQL
 - OmniSci
 - zSpace
-- AJA
-- BlackMagic Design
