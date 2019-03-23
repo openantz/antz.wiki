@@ -57,7 +57,7 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - text
 - tables
 - file directories
-- web links
+- websites
 
 ## Native Libraries
 - WebGL (browser version)
