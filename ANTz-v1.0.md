@@ -32,9 +32,9 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - GitViz - branches, issues & wiki.
 
 ## Documentation
-- API - Doxygen (code & data exchange)
-- Github - Wiki (guides) & Issues (bugs & enhancements)
-- User - In app tutorials and videos
+- API - Doxygen (code & data exchange).
+- Github - Wiki (guides) & Issues (bugs & enhancements).
+- User - In app tutorials and videos.
 
 ------
 # Specification
