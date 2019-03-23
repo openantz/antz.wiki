@@ -49,7 +49,7 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 ## Native Scene Formats
 - CSV
 - JSON
-- MySQL
+- (x)SQL
 
 ## 3rd party Import & Export
 - glTF
@@ -70,11 +70,14 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - FreeType
 - FreeImage
 - JANNSON
+- PostgreSQL
 - libcurl
 
 ## Plugin Libraries
 - AJA
 - BlackMagic Design
 - MySQL
-- OmniSci
-- zSpace
+- zSpace (plan to deprecate with OpenXR)
+
+## Potential Libraries
+- OmniSci Core - GPU SQL Engine
