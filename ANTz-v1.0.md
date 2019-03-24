@@ -61,13 +61,16 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - AV - MOV, AVI, DnX... 
 - Images - JPEG, J2K, PNG, GIF, TIFF, TGA...
 - Text
-- Tables
+- DB Tables
 - File directories
 - Websites
 
-## Native Libraries
-- WebGL (browser version)
-- SDL (app versions)
+## Core Framework Libraries
+- WebGL (HTML5 browser all platforms)
+- SDL (app on MSW, OSX & Linux)
+- GLFW (alternate for SDL)
+
+## Core Base Libraries
 - OpenGL
 - OpenXR
 - OpenCL
