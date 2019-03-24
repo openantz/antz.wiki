@@ -87,3 +87,10 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 
 ## Potential Libraries
 - OmniSci Core - GPU SQL Engine
+- Data Structures akin to STL
+
+## Coding Principles - draft
+- Core entirely in cross-platform C.
+- OS specific methods completely separated.
+- Source Code Formatter.
+- Perhaps 'Correct by Construction' or similar. 
