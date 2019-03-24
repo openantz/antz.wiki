@@ -88,6 +88,7 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 ## Potential Libraries
 - OmniSci Core - GPU SQL Engine
 - Data Structures akin to STL
+- A list of C libs: https://notabug.org/koz.ross/awesome-c#csv
 
 ## Coding Principles - draft
 - Core entirely in cross-platform C.
