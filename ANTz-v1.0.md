@@ -68,7 +68,8 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 ## Core Framework Libraries
 - WebGL (HTML5 browser all platforms)
 - SDL (app on MSW, OSX & Linux)
-- GLFW (alternate for SDL)
+- GLFW (possible alternate to SDL)
+- feeglut (current framework, plan to deprecate)
 
 ## Core Base Libraries
 - OpenGL
@@ -88,10 +89,10 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - MySQL
 - zSpace (until OpenXR supported)
 
-## Potential Libraries
+## Possible Libraries
 - OmniSci Core - GPU SQL Engine
 - Data Structures akin to STL
-- A list of C libs: https://notabug.org/koz.ross/awesome-c
+- List of C libs: https://notabug.org/koz.ross/awesome-c
 
 ## Coding Principles - draft
 - Core entirely in cross-platform C.
