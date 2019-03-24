@@ -95,7 +95,9 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - List of C libs: https://notabug.org/koz.ross/awesome-c
 
 ## Coding Principles - draft
-- Core entirely in cross-platform C.
-- OS specific methods completely separated.
+- Portable cross-platform C core.
+- C wrappers for components in other languages.
+- Other supported languages C++, Java, Python.
+- OS specific methods are optional and separated.
 - Source Code Formatter.
 - Perhaps 'Correct by Construction' or similar. 
