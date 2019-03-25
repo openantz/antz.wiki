@@ -93,6 +93,7 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - OmniSci Core - GPU SQL Engine
 - Data Structures akin to STL
 - List of C libs: https://notabug.org/koz.ross/awesome-c
+- https://github.com/jtsiomb/kdtree
 
 ## Coding Principles - draft
 - Portable cross-platform C core.
