@@ -1,8 +1,10 @@
-[Home] - [User_Manual] - also see: [IO_Channels] - hosted at [openANTz.com](http://openantz.com/)
+hosted at [openANTz.com](http://openantz.com/)
 
-[DOWNLOAD the User Manual](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf) - Note that it was written prior to the code being implemented.  It does not cover all features, but is still a good overview.
+#### We highly recommend looking at the [User Commands](User-Commands).
 
-We highly recommend looking at the [User Commands](User-Commands).
+[DOWNLOAD the User Manual - HERE](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
+- Note that it was written prior to the code being implemented.  It does not cover all features, but is still a good overview.
+
 
 ### - BELOW IS AN EXCERPT FROM THE USER MANUAL - 
 
