@@ -2,19 +2,19 @@
 
 ### User Docs
 <details>
-  <summary>Manual & Misc</summary>
+  <summary>User Guides</summary>
 
-- User Commands
-- User Manual
-- Texture Mapping
-- Transparency
-- Video
-* []()
-* []()
+* [Cheatsheet](User-Commands)
+* [User Manual](User-Manual)
+* [Transparency](Transparency)
+* [Texture Mapping](Texture-Mapping)
+* [Mixed Reality Video IO](Video)
+* [AR & VR](zSpace)
+
 </details>
 
 <details>
-  <summary>Built-in Viz Tools</summary>
+  <summary>Built-in Viz Apps</summary>
 
 * [FileViz](FileViz)
 * [CoderViz](CoderViz)
@@ -25,6 +25,7 @@
 
 <details>
   <summary>Data Tables</summary>
+
 * [Native CSV, JSON & MySQL](Native-Data-Tables)
 * [Global Scene Graph](Native-Scene-Graph)
 * [Scene Data Tables](Scene-Data-Tables)
@@ -48,12 +49,9 @@
 
 ### Developer
 
-- [ANTz Future](ANTz-v1.0)
-
 <details>
   <summary>API's</summary>
 
-* [Inline Doxygen Docs](Doxygen-with-Graphviz)
 * [API C](API-C)
 * [API Java](API-Java)
 * [API OSC](API-OSC)
@@ -69,20 +67,10 @@
 * [Code Workflow](Code-Workflow)
 * [Cross Platform Guide](Cross-Platform-Guide)
 * [Code Style Guidelines](Code-Style-Guidelines)
-* []()
+* [Inline Doxygen Comments](Doxygen-with-Graphviz)
 
 </details>
 
-[3rd Party Libraries](Libraries)
+- [3rd Party Libraries](Libraries)
 
-
-
-GaiaViz Base Unit
-GaiaViz CSV
-Geonames
-
-HyperTrees
-
-Mixed Reality AR VR
-Node Tree Copy, Cut & Paste (Replication)
-VRPN
+- [ANTz Future](ANTz-v1.0)
