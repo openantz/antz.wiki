@@ -56,7 +56,7 @@
 * [Code Workflow](Code-Workflow)
 * [Cross Platform Guide](Cross-Platform-Guide)
 * [Code Style Guidelines](Code-Style-Guidelines)
-* [Inline Doxygen Comments](Doxygen-with-Graphviz)
+* [Doxygen + Graphviz](Doxygen-with-Graphviz)
 </details>
 
 <details>
