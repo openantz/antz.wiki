@@ -1,3 +1,3 @@
-ANTz project is [Public Domain CC0](http://creativecommons.org/publicdomain/zero/1.0/) - [openANTz.com](http://openantz.com)
-
 All trademarks are owned by their respective owners.
+
+ANTz project, including github pages are [Public Domain CC0](http://creativecommons.org/publicdomain/zero/1.0/) - [openANTz.com](http://openantz.com)
