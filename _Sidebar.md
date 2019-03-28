@@ -1,11 +1,4 @@
 ### [Home](Home)
-### Overview
-<details>
-  <summary>Intro</summary>
-
-* []()
-* []()
-</details>
 
 ### User Docs
 <details>
@@ -31,8 +24,8 @@
 </details>
 
 <details>
-  <summary>Native Tables: CSV, JSON & MySQL</summary>
-
+  <summary>Data Tables</summary>
+* [Native CSV, JSON & MySQL](Native-Data-Tables)
 * [Global Scene Graph](Native-Scene-Graph)
 * [Scene Data Tables](Scene-Data-Tables)
 * [np_globals](globals)
@@ -46,7 +39,17 @@
 * [np_gaiaviz](np_gaiaviz)
 </details>
 
+<details>
+  <summary>Import & Export</summary>
+
+* [3D Models](3D-Models)
+* [Texture Mapping](Texture-Mapping)
+</details>
+
 ### Developer
+
+- [ANTz Future](ANTz-v1.0)
+
 <details>
   <summary>API's</summary>
 
@@ -72,13 +75,7 @@
 
 [3rd Party Libraries](Libraries)
 
-### Import & Export
-* [3D Models](3D-Models)
-* [Texture Mapping](Texture-Mapping)
 
-
-3D Models
-ANTz v1.0
 
 GaiaViz Base Unit
 GaiaViz CSV
