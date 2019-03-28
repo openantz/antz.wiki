@@ -1,6 +1,6 @@
 antz_cheatsheet_2017-01-01.txt                           http://openantz.com
 
-              see the apps 'docs' folder for up-to-date info
+### See the apps 'docs' folder for the most up-to-date version!!!
 ----------------------------------------------------------------------------
 Appendix A - Command Cheat Sheet
 
