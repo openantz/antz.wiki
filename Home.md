@@ -1,4 +1,4 @@
-# Developer Guide
+# Introduction
 
 - [Contact Us](http://openantz.com/contact.html)
 
