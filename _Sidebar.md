@@ -16,11 +16,11 @@
 <details>
   <summary>Built-in Viz Apps</summary>
 
-* [FileViz](FileViz)
 * [CoderViz](CoderViz)
+* [FileViz](FileViz)
 * [GitViz](GitViz)
 * [WikiViz](WikiViz)
-* [GaiaViz](GaiaViz)
+- [GaiaViz](GaiaViz)
 </details>
 
 <details>
