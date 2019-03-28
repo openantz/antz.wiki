@@ -50,15 +50,6 @@
 ### Developer
 
 <details>
-  <summary>API's</summary>
-
-* [API C](API-C)
-* [API OSC](API-OSC)
-* [API Python](API-Python)
-- [3rd Party Libraries](Libraries)
-</details>
-
-<details>
   <summary>Guides</summary>
 
 * [Architecture](Architecture)
@@ -66,7 +57,15 @@
 * [Cross Platform Guide](Cross-Platform-Guide)
 * [Code Style Guidelines](Code-Style-Guidelines)
 * [Inline Doxygen Comments](Doxygen-with-Graphviz)
+</details>
 
+<details>
+  <summary>API's</summary>
+
+* [C](API-C)
+* [OSC](API-OSC)
+* [Python](API-Python)
+- [3rd Party Libraries](Libraries)
 </details>
 
 <details>
