@@ -1,6 +1,11 @@
 [Home] - [User_Manual] - also see: [IO_Channels] - hosted at [openANTz.com](http://openantz.com/)
 
--------
+[DOWNLOAD the User Manual](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf) - Note that it was written prior to the code being implemented.  It does not cover all features, but is still a good overview.
+
+We highly recommend looking at the [CheatSheet](User-Commands).
+
+### - BELOW IS AN EXCERPT FROM THE USER MANUAL - 
+
 4.6    Animation
 
 There are two methods to animate objects in the scene. One is to use [IO_Channels] with Tracks that operate as key frames on position, scale, rotation, color and other parameters. The other is by setting velocity rates which can be loaded from the [ANTz000x.csv] or by using the keyboard.
