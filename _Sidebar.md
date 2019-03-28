@@ -50,7 +50,7 @@
 ### Developer
 
 <details>
-  <summary>Guides</summary>
+  <summary>Dev Guides</summary>
 
 * [Architecture](Architecture)
 * [Code Workflow](Code-Workflow)
