@@ -53,11 +53,9 @@
   <summary>API's</summary>
 
 * [API C](API-C)
-* [API Java](API-Java)
 * [API OSC](API-OSC)
 * [API Python](API-Python)
-* [API RESTful](API-RESTful)
-* [API Socket](API-Socket)
+- [3rd Party Libraries](Libraries)
 </details>
 
 <details>
@@ -71,6 +69,13 @@
 
 </details>
 
-- [3rd Party Libraries](Libraries)
+<details>
+  <summary>Roadmap</summary>
 
-- [ANTz Future](ANTz-v1.0)
+* [API Java](API-Java)
+* [API RESTful](API-RESTful)
+* [API Socket](API-Socket)
+- [ANTz v1.0](ANTz-v1.0)
+</details>
+
+
