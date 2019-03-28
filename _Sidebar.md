@@ -4,7 +4,7 @@
 <details>
   <summary>User Guides</summary>
 
-* [Cheatsheet](User-Commands)
+* [User Commands](User-Commands)
 * [User Manual](User-Manual)
 * [Transparency](Transparency)
 * [Texture Mapping](Texture-Mapping)
