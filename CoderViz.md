@@ -1,3 +1,7 @@
+Press '4' key to start CoderViz.
+
+*Currently (as of 2019-03-28) it is not yet implemented.
+
 CoderViz lets you navigate, edit and watch your code run.
 
 - [JetBrains IntelliJ IDEA](https://www.jetbrains.com/idea/) - ANTz Socket API with Java
