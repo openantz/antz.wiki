@@ -10,7 +10,7 @@
 
 ## Near-term
 
-Define attributes (topo, rotate, translate, scale, radius...) to build the tree based on: level, size, leaf count, branch count, etc.  Use file properties to set leaf attributes (color, size, textures, word clouds...) example:
+Play with (define) branch angles, distribution, scaling & topo combos to build glyph trees based on: level, size, leaf count, branch count, etc.  Use file properties to set leaf attributes (color, size, textures, word clouds...) example:
 - set color=red where level 2:4 and child_count 20:42 
 
 
