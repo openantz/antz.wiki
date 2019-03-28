@@ -2,7 +2,7 @@
 
 [DOWNLOAD the User Manual](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf) - Note that it was written prior to the code being implemented.  It does not cover all features, but is still a good overview.
 
-We highly recommend looking at the [CheatSheet](User-Commands).
+We highly recommend looking at the [User Commands](User-Commands).
 
 ### - BELOW IS AN EXCERPT FROM THE USER MANUAL - 
 
