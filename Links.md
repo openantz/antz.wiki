@@ -1,9 +1,16 @@
 Main Websites:
 
-* [openantz.com](http://openantz.com)
+* [openANTz.com](http://openantz.com)
 * [SynGlyphX](https://synglyphx.com)
 * [Jeff Sale](http://edworlds.com/antz/toroids/index.php)
 * [Mindtel](http://uuu.mindtel.com)
+* [LucasViz](http://LucasViz.com)
+* [CoderViz](http://coderviz.com)
+* [NeuralPhysics](http://neuralphysics.org)
+* [7viz](http://7viz.com)
+* [FileViz](http://fileviz.com)
+* [](http://)
+
 
 Videos:
 
