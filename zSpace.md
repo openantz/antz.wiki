@@ -1,3 +1,7 @@
-We support the zSpace VR Desktop.
+We support the [zSpace VR Desktop](https://zspace.com).
 
 [Contact](http://openantz.com/contact.html) us for the code.
+
+If you would like to see ANTz on other AR or VR hardware, than please provide a dev system and we will be happy to do so.
+
+Future plan is to support [OpenXR](https://khronos.org/openxr/).
