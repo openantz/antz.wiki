@@ -1,4 +1,4 @@
-# ANTz Overview
+# ANTz Wiki
 
 - [Contact Us](http://openantz.com/contact.html)
 
