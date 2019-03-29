@@ -1,4 +1,4 @@
-Main Websites:
+Key Websites:
 
 * [openANTz.com](http://openantz.com)
 * [SynGlyphX](https://synglyphx.com)
