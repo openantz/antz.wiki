@@ -1,12 +1,26 @@
 Live video capture supported using either [AJA Kona](https://www.aja.com/family/kona) or [Blackmagic Design Decklink](https://www.blackmagicdesign.com/) hardware.
 
-Low-latency Dev System:
+Minimum video latency is ONLY obtained using nVidia GPUdirect with compatible hardware.
+
+*Currently we do NOT support ATI DirectGMA as we do not have a dev system to code on.
+
+We test using two different (cost effective) systems.
+
+Low-cost System:
 - AJA Kona LHi (GPUdirect)
-- nVidia Quadro 4000 (GPUdirect)
 - nVidia SDI Output Option II (SYNC)
+- nVidia Quadro 4000 (GPUdirect)
 - i7 CPU w/ 12GB
 
-AJA Kona family is supported using the 'ntv2sdk' which includes Kona 4, 3G, LHi, LHe Plus, IP and Corvid series.
+Mid-price System:
+- AJA Kona 3G (GPUdirect)
+- nVidia SYNC
+- nVidia Quadro K6000 12GB (GPUdirect)
+- i7 5930K 6-core CPU w/ 16GB DDR4-2400
+
+In theory, the latest HW is directly compatible, and we would be happy to test any system you provide!
+
+AJA Kona family is supported using the 'ntv2sdk' which includes Kona 5, 4, 3G, LHi, LHe Plus, IP and Corvid series.
 
 Blackmagic Design Decklink capture has been tested using the Intensity Shuttle USB and Thunderbolt versions.
 
