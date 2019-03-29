@@ -6,7 +6,7 @@ ANTz is an immersive visualization engine designed for art & data science.
 
 Its optimized to provide a liquid-real experience through ultra-low-latency. Use it to build mixed reality environments that are agile and lightning fast. The core is a psuedo-state-machine, written from scratch in plain C to minimize latency, maximize bandwidth and processing power.  It has been applied to live Visual FX, Machine Control and high-dimensional Data Analysis.
 
-The [Architecture](Architecture) is based on a [Neural Physics Engine](http://neuralphysics.org) implemented with  [Hyperglyphs](Hyperglyphs).  A minimalist [Cross-Platform](Cross-Platform-Guide) approach that is easy to customize and inherently future-proof. The only significant dependency is [OpenGL](http://khronos.org), but even that could be substituted. Its [Native Scene Graph](Native-Scene-Graph) is stored using standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
+The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7viz.com) implemented with  [Hyperglyphs](Hyperglyphs).  A minimalist [Cross-Platform](Cross-Platform-Guide) approach that is easy to customize and inherently future-proof. The only significant dependency is [OpenGL](https://khronos.org/opengl/), but even that could be substituted. Its [Native Scene Graph](Native-Scene-Graph) is stored using standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
 
 ### Useful Resources
 - [openANTz.com](http://openantz.com)
