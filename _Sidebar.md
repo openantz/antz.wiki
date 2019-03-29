@@ -4,17 +4,21 @@
 <details>
   <summary>User Guides</summary>
 
-* [User Commands](User-Commands)
+* [Tutorials](Tutorials)
 * [User Manual](User-Manual)
-* [Transparency](Transparency)
-* [Texture Mapping](Texture-Mapping)
-* [Mixed Reality Video IO](Video)
-* [AR & VR](zSpace)
+  * [User Commands](User-Commands)
+  * [Global Scene Graph](Native-Scene-Graph)
+  * [Transparency](Transparency)
+  * [Texture Mapping](Texture-Mapping)
+* Hardware
+  * [CPU+GPU](CPU+GPU)
+  * [Mixed Reality Video IO](Video)
+  * [AR & VR](zSpace)
 
 </details>
 
 <details>
-  <summary>Built-in Viz Apps</summary>
+  <summary>AutoViz</summary>
 
 * [CoderViz](CoderViz)
 * [FileViz](FileViz)
@@ -24,27 +28,22 @@
 </details>
 
 <details>
-  <summary>Data Tables</summary>
-
-* [Native CSV, JSON & MySQL](Native-Data-Tables)
-* [Global Scene Graph](Native-Scene-Graph)
-* [Scene Data Tables](Scene-Data-Tables)
-* [np_globals](globals)
-* [np_node](np_node)
-* [np_tag](np_tag)
-* [np_channel](np_channel)
-* [np_tracks](np_tracks)
-* [np_models](np_models)
-* [np_images](np_images)
-* [np_fileviz](np_fileviz)
-* [np_gaiaviz](np_gaiaviz)
-</details>
-
-<details>
   <summary>Import & Export</summary>
 
+* [Images](Texture-Mapping)
 * [3D Models](3D-Models)
-* [Texture Mapping](Texture-Mapping)
+* [Scene Graph Tables](Scene-Data-Tables)
+  * [CSV, JSON & MySQL](Native-Data-Tables)
+  * [np_globals](globals)
+  * [np_node](np_node)
+  * [np_tag](np_tag)
+  * [np_channel](np_channel)
+  * [np_tracks](np_tracks)
+  * [np_models](np_models)
+  * [np_images](np_images)
+  * [np_fileviz](np_fileviz)
+  * [np_gaiaviz](np_gaiaviz)
+
 </details>
 
 ### Developer
@@ -57,6 +56,7 @@
 * [Cross Platform Guide](Cross-Platform-Guide)
 * [Code Style Guidelines](Code-Style-Guidelines)
 * [Doxygen + Graphviz](Doxygen-with-Graphviz)
+* [IDE Setup](IDE-Setup)
 </details>
 
 <details>
@@ -71,10 +71,11 @@
 <details>
   <summary>Roadmap</summary>
 
-* [API Java](API-Java)
-* [API RESTful](API-RESTful)
-* [API Socket](API-Socket)
 - [ANTz v1.0](ANTz-v1.0)
+* Future API's
+  * [API Java](API-Java)
+  * [API RESTful](API-RESTful)
+  * [API Socket](API-Socket)
 </details>
 
 
