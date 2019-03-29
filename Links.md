@@ -1,4 +1,4 @@
-## Everything Known to ANTz (on the web)
+## A bunch of ANTz (on the web)
 
 Key Websites:
 
