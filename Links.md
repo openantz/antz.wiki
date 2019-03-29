@@ -2,17 +2,17 @@
 
 ## Key Websites:
 
-* [openANTz.com](http://openantz.com)
-* [SynGlyphX.com](https://synglyphx.com)
-* [Jeff Sale](http://edworlds.com/antz/toroids/index.php)
-* [Mindtel.com](http://uuu.mindtel.com)
+* [openANTz.com](http://openantz.com) - ANTz homepage
+* [SynGlyphX.com](https://synglyphx.com) - commercial ANTz (GlyphED)
+* [Jeff Sale](http://edworlds.com/antz/toroids/index.php) - ANTz Applied: examples, tutorials and more
+* [Mindtel.com](http://uuu.mindtel.com) - Synergist & Conceptual Architect
+* [LucasViz.com](http://LucasViz.com) - ANTz coder
 * [NeuralPhysics.org](http://neuralphysics.org)
 * [7viz.com](http://7viz.com)
 * [CoderViz.com](http://coderviz.com)
 * [FileViz.com](http://fileviz.com)
 * [GaiaViz.com](http://gaiaviz.com)
-* [LucasViz.com](http://LucasViz.com)
-* [](http://)
+* []()
 
 ## Videos:
 
@@ -20,11 +20,15 @@
 * [Jeff Sale - Aviation, Weather, Fukishima](https://www.youtube.com/watch?v=JKQoctnJipM)
 * [Antzers on youtube](https://www.youtube.com/user/Antzers)
 * [XCEDE ECSS Symposium Jan 2019](https://www.youtube.com/watch?v=gAtSCHqdZNk&feature=youtu.be&t=1763)
-* 
+* []()
+* []()
 
 ## Articles:
 
 * [XSEDE ECSS hyperglyphs 2019-01-25](https://www.xsede.org/news/science-stories/-/asset_publisher/9JovW1UTN10Q/content/xsede-ecss-symposium-exploring-new-levels-of-complexity-in-%E2%80%98hyper-glyphs%E2%80%99-reveal-new-insights-in-visualized-data)
+* [Gannon Retention]()
+* []()
+* []()
 
 ## Quotes:
 
@@ -49,5 +53,5 @@ Jeff's ANTz pages:
 * [toroids/images/mmvr2013_poster](https://www.edworlds.com/antz/toroids/images/mmvr2013_poster.jpg)
 * [latest_work/index](https://www.edworlds.com/antz/latest_work/index.html)
 * [toroids/more](https://www.edworlds.com/antz/toroids/more.html)
-* 
-* 
+* []()
+* []()
