@@ -9,6 +9,7 @@ Main Websites:
 * [NeuralPhysics](http://neuralphysics.org)
 * [7viz](http://7viz.com)
 * [FileViz](http://fileviz.com)
+* [GaiaViz](http://gaiaviz.com)
 * [](http://)
 
 
