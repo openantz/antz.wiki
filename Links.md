@@ -14,19 +14,17 @@
 * [LucasViz.com](http://LucasViz.com)
 * [](http://)
 
-
 ## Videos:
 
 * [ICCM 2012 Crisis Mappers: Dave Warner](https://www.youtube.com/watch?v=gtSk9HFyiG8)
 * [Jeff Sale - Aviation, Weather, Fukishima](https://www.youtube.com/watch?v=JKQoctnJipM)
-
-* https://www.youtube.com/user/Antzers
-* 
+* [Antzers on youtube](https://www.youtube.com/user/Antzers)
+* [XCEDE ECSS Symposium Jan 2019](https://www.youtube.com/watch?v=gAtSCHqdZNk&feature=youtu.be&t=1763)
 * 
 
 ## Articles:
 
-* [XSEDE](http://xsede.org)
+* [XSEDE ECSS hyperglyphs 2019-01-25](https://www.xsede.org/news/science-stories/-/asset_publisher/9JovW1UTN10Q/content/xsede-ecss-symposium-exploring-new-levels-of-complexity-in-%E2%80%98hyper-glyphs%E2%80%99-reveal-new-insights-in-visualized-data)
 
 ## Quotes:
 
@@ -43,3 +41,13 @@
 
 ## Misc:
 
+Jeff's ANTz pages:
+* [circle3d CSV generator](https://www.edworlds.com/antz/toroids/tutorials/circle3d_1.html)
+* [grid3d CSV generator](https://www.edworlds.com/antz/toroids/tutorials/grid3d_2.html)
+* [toroids/tutorials/examples](https://www.edworlds.com/antz/toroids/tutorials/examples.html)
+* [toroids/tutorials/intro_lessons/index](https://www.edworlds.com/antz/toroids/tutorials/intro_lessons/index.html)
+* [toroids/images/mmvr2013_poster](https://www.edworlds.com/antz/toroids/images/mmvr2013_poster.jpg)
+* [latest_work/index](https://www.edworlds.com/antz/latest_work/index.html)
+* [toroids/more](https://www.edworlds.com/antz/toroids/more.html)
+* 
+* 
