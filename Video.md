@@ -6,7 +6,7 @@ Minimum video latency is ONLY obtained using nVidia GPUdirect with compatible ha
 
 We test using two different (cost effective) systems.
 
-Low-cost System:
+Minimum System:
 - AJA Kona LHi (GPUdirect)
 - nVidia SDI Output Option II (SYNC)
 - nVidia Quadro 4000 (GPUdirect)
