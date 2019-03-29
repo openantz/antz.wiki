@@ -1,6 +1,6 @@
 Live video capture supported using either [AJA Kona](https://www.aja.com/family/kona) or [Blackmagic Design Decklink](https://www.blackmagicdesign.com/) hardware.
 
-Minimum video latency is ONLY obtained using nVidia GPUdirect with compatible hardware.
+Minimum video latency is ONLY* obtained using nVidia GPUdirect with compatible hardware.
 
 *Currently we do NOT support ATI DirectGMA as we do not have a dev system to code on.
 
