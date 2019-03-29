@@ -75,7 +75,7 @@
 * Future API's
   * [API Java Socket](API-Java)
   * [API RESTful](API-RESTful)
-- [Every Link Known to ANTz](All-Links)
+- [Every Link Known to ANTz](Links)
 </details>
 
 
