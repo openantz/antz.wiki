@@ -1,15 +1,15 @@
 Key Websites:
 
 * [openANTz.com](http://openantz.com)
-* [SynGlyphX](https://synglyphx.com)
+* [SynGlyphX.com](https://synglyphx.com)
 * [Jeff Sale](http://edworlds.com/antz/toroids/index.php)
-* [Mindtel](http://uuu.mindtel.com)
-* [LucasViz](http://LucasViz.com)
-* [CoderViz](http://coderviz.com)
-* [NeuralPhysics](http://neuralphysics.org)
-* [7viz](http://7viz.com)
-* [FileViz](http://fileviz.com)
-* [GaiaViz](http://gaiaviz.com)
+* [Mindtel.com](http://uuu.mindtel.com)
+* [NeuralPhysics.org](http://neuralphysics.org)
+* [7viz.com](http://7viz.com)
+* [CoderViz.com](http://coderviz.com)
+* [FileViz.com](http://fileviz.com)
+* [GaiaViz.com](http://gaiaviz.com)
+* [LucasViz.com](http://LucasViz.com)
 * [](http://)
 
 
