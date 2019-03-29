@@ -73,9 +73,9 @@
 
 - [ANTz v1.0](ANTz-v1.0)
 * Future API's
-  * [API Java](API-Java)
+  * [API Java Socket](API-Java)
   * [API RESTful](API-RESTful)
-  * [API Socket](API-Socket)
+- [Every Link Known to ANTz](All-Links)
 </details>
 
 
