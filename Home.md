@@ -1,12 +1,12 @@
 # ANTz - Overview
 
-ANTz immersive visualization engine bridges bio-cybernetics, digital arts & data science.
+ANTz immersive visualization engine to bridge bio-cybernetics, digital arts & data science.
 
 - Non-doc stuff at [openANTz.com](http://openantz.com) or [Contact Us](http://openantz.com/contact.html).
 - Use (right) sidebar to find user and dev docs.
 - Report [BUGS](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
 
-Cyberspace necessitates high performance and ultra-low-latency to create an intuitive liquid-real experience. The core is a psuedo-state-machine, written from scratch in plain C to minimize latency, maximize bandwidth and processing power.  It has been applied to live Visual FX, Machine Control and high-dimensional Data Analysis.
+Cyberspace necessitates high performance and ultra-low-latency to enable an intuitive liquid-real experience. Our core is a psuedo-state-machine, written from scratch in plain C to minimize latency, maximize bandwidth and processing power.  It is rock-solid, forged through decades of experience in live Visual FX, Machine Control and high-dimensional Data Analysis.
 
 The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7viz.com) implemented with  [Hyperglyphs](Hyperglyphs).  A minimalist [Cross-Platform](Cross-Platform-Guide) approach that is easy to customize and inherently future-proof. The only significant dependency is [OpenGL](https://khronos.org/opengl/), but even that could be substituted. Its [Native Scene Graph](Native-Scene-Graph) is stored using standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
 
