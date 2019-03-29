@@ -1,10 +1,10 @@
 # ANTz - Overview
 
+ANTz immersive visualization engine bridges bio-cybernetics, digital arts & data science.
+
 - Non-doc stuff at [openANTz.com](http://openantz.com) or [Contact Us](http://openantz.com/contact.html).
 - Use (right) sidebar to find user and dev docs.
 - Report [BUGS](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
-
-ANTz is an immersive visualization engine that bridges bio-cybernetics, digital arts & data science.
 
 Cyberspace necessitates high performance and ultra-low-latency to create an intuitive liquid-real experience. The core is a psuedo-state-machine, written from scratch in plain C to minimize latency, maximize bandwidth and processing power.  It has been applied to live Visual FX, Machine Control and high-dimensional Data Analysis.
 
