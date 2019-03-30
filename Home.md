@@ -20,12 +20,12 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7v
 
 ### User Guides
 
-* [Tutorials](Tutorials) - videos, step-by-step pages & data importing using C or Python.
-* [User Manual](User-Manual)
-  * [User Commands](User-Commands)
-  * [Global Scene Graph](Native-Scene-Graph)
-  * [Transparency](Transparency)
-  * [Texture Mapping](Texture-Mapping)
+* [Tutorials](Tutorials) - Videos, step-by-step pages and data wrangling in C or Python.
+* [User Manual](User-Manual) - Everything that nobody reads, a comprehensive reference.
+  * [User Commands](User-Commands) - Well, if you're going to read anything, this is it!
+  * [Global Scene Graph](Native-Scene-Graph) - How the virtual world is organized.
+  * [Transparency](Transparency) - It's not what you think, it's just an illusion!
+  * [Texture Mapping](Texture-Mapping) - Tips, tricks and memory constraints.
 
 * AutoViz
   - [Help Docs](Help) - press '1' key
@@ -36,9 +36,9 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7v
   * [GitViz](GitViz) - 6
   - [7viz](http://7viz.com) - 7
 * Hardware
-  * [CPU+GPU](CPU+GPU)
-  * [Mixed Reality Video IO](Video)
-  * [AR & VR](zSpace)
+  * [CPU+GPU](CPU+GPU) - Faster CPU clock = faster viz, big GPU's are good!
+  * [Mixed Reality Video IO](Video) - Oh, perhaps you want cyberspace ;)
+  * [AR & VR](zSpace) - Comprehend more, no really, ours works more better!
 
 ### Import & Export
 
