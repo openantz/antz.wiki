@@ -2,7 +2,7 @@
 **_ANTz immersive visualization engine to bridge bio-cybernetics, digital arts & data science._**
 
 - [Download ANTz](http://openantz.com/software.html) app at [openANTz.com](http://openantz.com) and feel free to [Contact Us](http://openantz.com/contact.html).
-- Use it to [Viz your Data](Data-Viz) and gain greater insight.
+- Use it to [Viz your Data](Data-Viz) and you will gain greater insight.
 - OR build [Mixed Reality](Mixed-Reality) environments that are agile and lightning fast!
 
 [Cyberspace](Cyberspace) needs [ultra-low-latency](Latency) to create an intuitive liquid-real experience. Our core engine is a [psuedo-state-machine](NPE), written from scratch in [plain C](http://openantz.com/docs/doxy/html/) to minimize latency, maximize bandwidth and processing power.  It is rock-solid, forged through [decades of experience](http://saxondigital.com/about_us.html) in live Visual FX, Machine Control and high-dimensional Data Analysis.
