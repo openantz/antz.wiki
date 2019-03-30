@@ -1,4 +1,7 @@
 ### Supported Hardware
+
+#### Currently, we test on Windows 7 & 10 as well as OSX on 10.11 and 10.13.6 (as of 2019-03-30).
+
 - <a href="http://aja.com">AJA</a> - reliable video IO with [GPUdirect](https://developer.nvidia.com/gpudirect)
   - Kona 3G (tested)
   - Kona LHi (tested)
@@ -10,8 +13,13 @@
   - [Ultrastudio Mini Recorder](https://www.blackmagicdesign.com/products/ultrastudio) (tested)
   - [Decklink](https://www.blackmagicdesign.com/products/decklink) should/could work.
 
-- <a href="http://intopix.com">intoPIX<a> - ultra low latency JPEG2000 FPGA core
 - <a href="http://nvidia.com">nVidia</a> - low latency [GPUdirect](https://developer.nvidia.com/gpudirect) with Quadro series or [AGX](https://www.nvidia.com/en-us/self-driving-cars/drive-platform/hardware/)
+  - Quadro SYNC
+    - Quadro K6000 12GB
+  - Quadro Output Option II (sync)
+    - Quadro 4000
+
+- <a href="http://intopix.com">intoPIX<a> - ultra low latency JPEG2000 FPGA core
 - <a href="http://violin-memory.com">Violin Systems<a> - AV compliant SSA (Enterprise Flash Storage)
 - <a href="http://zspace.com">zSpace<a> Desktop VR
 
