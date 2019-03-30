@@ -17,7 +17,8 @@ Here are some videos:
 - [ANTz Tutorial](https://www.youtube.com/watch?v=Zq_8AcZXbyg&t=15) - older, but useful core concepts.
 - [XSEDE Symposium](https://www.youtube.com/watch?v=gAtSCHqdZNk&feature=youtu.be&t=1984) - Hyperglyphs history and today!
 
-Watching a video does NOT demonstrate the effect of interactivity!!!!
+Watching a video does NOT demonstrate the effect of interactivity!!!! 
+Use of ANTz may trigger greater insights into your data, please consult with your better judgement before using ANTz.
 
 The core concept is based on how your brain interacts with the real-world. The only way to comprehend the power of this approach is to directly interact yourself:
 
