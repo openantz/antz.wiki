@@ -20,7 +20,7 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7v
 
 ### User Guides
 
-* [Tutorials](Tutorials)
+* [Tutorials](Tutorials) - videos, step-by-step write-ups & data examples with C or Python.
 * [User Manual](User-Manual)
   * [User Commands](User-Commands)
   * [Global Scene Graph](Native-Scene-Graph)
