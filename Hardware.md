@@ -1,16 +1,20 @@
 ### Supported Hardware  (as of 2019-03-30)
 
-#### Currently, we test Blackmagic devices and AJA Kona 3G on both PC's and Mac's (Highpoint PCIe cardcage).
+#### Currently, we test Blackmagic devices and AJA Kona 3G on both PC's and Mac's.
 #### Base Systems:
   - MBP 15" mid 2012 (Retina) GT-650M 16GB.
+    - BMD (only)
     - Windows 7
     - OSX 10.11.6
-  - MBP 15" mid 2014 GT-750M 16GB
+  - MBP 15" mid 2014 GT-750M 16GB 
+    - BMD & AJA (with HighPoint Thunderbolt 2 PCIe cardcage)
     - Windows 10
     - OSX 10.13.6
   - ASUS P9X79 Pro i7-3930K 16GB
+    - AJA & BMD (USB only)
     - Windows 7
   - ASUS X99-M i7-5930K 16GB
+    - AJA & BMD (USB only)
     - Windows 10
     - CentOS 7
 
