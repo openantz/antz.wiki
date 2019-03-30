@@ -1,14 +1,15 @@
 # ANTz at a Glance!
+
 - [**Download ANTz**](http://openantz.com/software.html) app at [openANTz.com](http://openantz.com) and feel free to [**Contact Us**](http://openantz.com/contact.html).
 
-**_ANTz immersive visualization engine to bridge bio-cybernetics, digital arts & data science._**
+**_ANTz visualization engine bridges bio-cybernetics, digital arts & data science._**
 
 - [**Viz your Data**](Data-Viz) to **gain greater insight!**
 - OR build agile and lightning fast [Mixed Reality](Mixed-Reality)....
 
 [Cyberspace](Cyberspace) breaths [ultra-low-latency](Latency) to create that liquid-real experience. Our core engine is a [psuedo-state-machine](NPE), written from scratch in [plain C](http://openantz.com/docs/doxy/html/) to minimize latency, flow bandwidth and maximize processing power.  It is rock-solid, forged through [decades of hard work](http://saxondigital.com/about_us.html) in live [Visual FX](https://www.youtube.com/watch?v=54UBE7xrPjI), [Machine Control](http://tweezerslab.unipr.it/cgi-bin/mt/home.pl) and high-dimensional [Data Analysis](https://www.youtube.com/watch?v=kMWjxqBo4D0).
 
-The [Architecture](Architecture) is based on a [Neural Physics Engine (NPE)](NPE) implemented with  [Hyperglyphs](Hyperglyphs).  A minimalist [cross-platform](Cross-Platform-Guide) approach that is easy to customize and inherently future-proof. [OpenGL](https://khronos.org/opengl/) is the most significant dependency, yet it could be substituted. Our [Native Scene Graph](Native-Scene-Graph) is easy to work with using standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
+The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](NPE) implementation of  [Hyperglyphs](Hyperglyphs).  With a minimalist [cross-platform](Cross-Platform-Guide) approach, it is adaptable and **inherently future-proof**. [OpenGL](https://khronos.org/opengl/) is the most significant dependency, yet it could be substituted. Our [Native Scene Graph](Native-Scene-Graph) is easy to work with using standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
 
 - Report [**BUGS here**](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
 
