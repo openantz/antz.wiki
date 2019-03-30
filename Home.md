@@ -13,10 +13,10 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7v
 # User Docs
 
 ### Quickstart
-- [Download](http://openantz/software.html) unzip and run 'antz' app (no install required on MSW!)
-- Press '1' key to viz help docs.
-- Click on a (3D) help doc object and press 'U' key to open it!
-- Command ['cheatsheet'](../tree/master/doc) is in the 'doc' folder.
+- [Download](http://openantz/software.html) unzip and simply run the 'antz' app.
+- Press '1' key to viz (in app) help docs.
+- Click on a (3D) doc object and press 'U' key to open it!
+- Command ['cheatsheet'](../tree/master/doc/cheatsheet.txt) is in the apps ['doc'](../tree/master/doc/) folder.
 
 *OSX likely requires [authorizing the app!](OSX-Install)
 
