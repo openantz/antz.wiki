@@ -1,5 +1,4 @@
-# ANTz - Introduction
-
+# ANTz at a Glance!
 **_ANTz immersive visualization engine to bridge bio-cybernetics, digital arts & data science._**
 
 - [Download ANTz](http://openantz.com/software.html) app at [openANTz.com](http://openantz.com) and feel free to [Contact Us](http://openantz.com/contact.html).
