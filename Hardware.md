@@ -1,6 +1,6 @@
 ### Supported Hardware  (as of 2019-03-30)
 
-#### Currently, we test Blackmagic devices and AJA Kona 3G on both PC's and Mac's.
+#### Currently, we test Blackmagic Designs and AJA cards on both PC's and Mac's.
 #### Base Systems:
   - MBP 15" mid 2012 (Retina) GT-650M 16GB
     - BMD (only)
