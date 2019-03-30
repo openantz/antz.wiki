@@ -60,12 +60,12 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7v
 
 ### Dev Guides
 
-  * [Architecture](Architecture)
-  * [Code Workflow](Code-Workflow)
-  * [Cross Platform Guide](Cross-Platform-Guide)
-  * [Code Style Guidelines](Code-Style-Guidelines)
-  * [Doxygen + Graphviz](Doxygen-with-Graphviz)
-  * [IDE Setup](IDE-Setup)
+  * [Architecture](Architecture) - ANTz core engine described with key concepts.
+  * [Code Workflow](Code-Workflow) - How to contribute, via git or email.
+  * [Cross Platform Guide](Cross-Platform-Guide) - Avoid platform dependency, it's a nasty habit!
+  * [Code Style Guidelines](Code-Style-Guidelines) - Keep your colleagues from going cross-eyed.
+  * [Doxygen + Graphviz](Doxygen-with-Graphviz) - Inline code comments that generate API docs.
+  * [IDE Setup](IDE-Setup) - Visual Studio, Xcode and Eclipse.
 
 ### API's
 
