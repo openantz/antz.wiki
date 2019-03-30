@@ -5,7 +5,7 @@
 **_ANTz visualization engine bridges bio-cybernetics, digital arts & data science._**
 
 - [**Viz your Data**](Data-Viz) to **gain greater insight!**
-- OR build agile and lightning fast [Mixed Reality](Mixed-Reality)....
+- OR build **agile** and lightning fast [Mixed Reality](Mixed-Reality)....
 
 [Cyberspace](Cyberspace) breaths [ultra-low-latency](Latency) to create that liquid-real experience. Our core engine is a [psuedo-state-machine](NPE), written from scratch in [plain C](http://openantz.com/docs/doxy/html/) to minimize **latency**, flow **bandwidth** and maximize **processing** power.  It's rock-solid, forged through [decades of hard work](http://saxondigital.com/about_us.html) in live [Visual FX](https://www.youtube.com/watch?v=54UBE7xrPjI), [Machine Control](http://tweezerslab.unipr.it/cgi-bin/mt/home.pl) and high-dimensional [Data Analysis](https://www.youtube.com/watch?v=kMWjxqBo4D0).
 
