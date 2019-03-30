@@ -24,10 +24,10 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7v
 
 * [Tutorials](Tutorials) - Videos, step-by-step pages and data wrangling in C or Python.
 * [User Manual](User-Manual) - Everything that nobody reads, a comprehensive reference.
-  * [User Commands](User-Commands) - Well, if you're going to read anything, this is it!
-  * [Global Scene Graph](Native-Scene-Graph) - How the virtual world is organized.
+  * [User Commands](User-Commands) - If you read anything, than read this!!!!
+  * [Global Scene Graph](Native-Scene-Graph) - How our virtual world is organized.
   * [Transparency](Transparency) - It's not what you think, it's just an illusion!
-  * [Texture Mapping](Texture-Mapping) - Tips, tricks and memory constraints.
+  * [Texture Mapping](Texture-Mapping) - Formats, alpha tricks and memory constraints.
 
 * AutoViz
   - [Help Docs](Help) - press '1' key
