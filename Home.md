@@ -1,39 +1,86 @@
 # ANTz - Introduction
 
-ANTz immersive visualization engine to bridge bio-cybernetics, digital arts & data science.
+**_ANTz immersive visualization engine to bridge bio-cybernetics, digital arts & data science._**
 
-- Report [BUGS](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
-- [Download ANTz app](http://openantz.com/software.html) at [openANTz.com](http://openantz.com) and feel free to [Contact Us](http://openantz.com/contact.html).
+- [Download ANTz](http://openantz.com/software.html) app at [openANTz.com](http://openantz.com) and feel free to [Contact Us](http://openantz.com/contact.html).
+- Report [BUGS here](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
 
 Cyberspace necessitates high performance and ultra-low-latency to enable an intuitive liquid-real experience. Our core is a [psuedo-state-machine](NPE), written from scratch in plain C to minimize latency, maximize bandwidth and processing power.  It is rock-solid, forged through decades of experience in live Visual FX, Machine Control and high-dimensional Data Analysis.
 
 The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7viz.com) implemented with  [Hyperglyphs](Hyperglyphs).  A minimalist [Cross-Platform](Cross-Platform-Guide) approach that is easy to customize and inherently future-proof. [OpenGL](https://khronos.org/opengl/) is the most significant dependency, yet it could be substituted. Its [Native Scene Graph](Native-Scene-Graph) is stored using standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
 
-Use ANTz to build mixed reality environments that are agile and lightning fast. 
+**Use ANTz to build mixed reality environments that are agile and lightning fast!** 
 
-### Useful Resources
-- [openANTz.com](http://openantz.com)
-- GitHub [issues track bugs](../issues) and [enhancements](../issues?q=label%3Aenhancement)
-- Useful links: [sample datasets, video tutorials, etc.](http://openantz.com/links.html)
-- Inline code comments using [Doxygen with Graphviz](Doxygen-with-Graphviz)
-- U-key will open local and remote binaries with specified dataset
+# User Docs
 
-### In-App Docs
-- Run the app and press '1' key to viz docs
-- [CoderViz](CoderViz) - press '4' key
-- [FileViz](FileViz) - press '5'
-- [GitViz](GitViz) - press '6'
-- Release notes and command 'cheatsheet' located in [app 'doc' folder](../tree/master/doc)
+### Quickstart
+- [Download](http://openantz/software.html) unzip and run 'antz' (no install required!)
+- Press '1' key to viz help docs.
+- Click on a (3D) help doc object and press 'U' key to open it!
+- Command ['cheatsheet'](../tree/master/doc) is in the 'doc' folder.
 
-### Current API's
-- [C](API-C)
-- [OSC](API-OSC)
-- [Python](API-Python)
+### User Guides
 
-### Planned API's
-- [Java](API-Java)
-- [RESTful](API-RESTful)
-- [Socket](API-Socket)
+* [Tutorials](Tutorials)
+* [User Manual](User-Manual)
+  * [User Commands](User-Commands)
+  * [Global Scene Graph](Native-Scene-Graph)
+  * [Transparency](Transparency)
+  * [Texture Mapping](Texture-Mapping)
+
+* AutoViz
+  - [Help Docs](Help) - press '1' key
+  * [GaiaViz](GaiaViz) - press '2'
+  * [WikiViz](WikiViz) - 3 key
+  * [CoderViz](CoderViz) - 4
+  * [FileViz](FileViz) - 5
+  * [GitViz](GitViz) - 6
+  - [7viz](http://7viz.com) - 7
+* Hardware
+  * [CPU+GPU](CPU+GPU)
+  * [Mixed Reality Video IO](Video)
+  * [AR & VR](zSpace)
+
+### Import & Export
+
+* [Images](Texture-Mapping)
+* [3D Models](3D-Models)
+* [Scene Graph Tables](Scene-Data-Tables)
+  * [CSV, JSON & MySQL](Native-Data-Tables)
+  * [np_globals](globals)
+  * [np_node](np_node)
+  * [np_tag](np_tag)
+  * [np_channel](np_channel)
+  * [np_tracks](np_tracks)
+  * [np_models](np_models)
+  * [np_images](np_images)
+  * [np_fileviz](np_fileviz)
+  * [np_gaiaviz](np_gaiaviz)
+
+# Developer
+
+### Dev Guides
+
+  * [Architecture](Architecture)
+  * [Code Workflow](Code-Workflow)
+  * [Cross Platform Guide](Cross-Platform-Guide)
+  * [Code Style Guidelines](Code-Style-Guidelines)
+  * [Doxygen + Graphviz](Doxygen-with-Graphviz)
+  * [IDE Setup](IDE-Setup)
+
+### API's
+
+* [C](API-C)
+* [OSC](API-OSC)
+* [Python](API-Python)
+- [3rd Party Libraries](Libraries)
+
+### Roadmap
+- [ANTz v1.0](ANTz-v1.0)
+- Future API's
+  * [API Java Socket](API-Java)
+  * [API RESTful](API-RESTful)
+- [Every Link Known to ANTz](Links)
 
 ### 3rd Party Libraries
 - <a href="http://khronos.org">Khronos Group</a> - OpenGL, OpenCL, COLLADA
