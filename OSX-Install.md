@@ -2,10 +2,12 @@ Most new versions of OSX require some type of authorization for running apps tha
 
 Generally this is done by going to:
 
-- 'System Preferences' -> 'Security & Privacy' -> 'General' (tab)
+- **'System Preferences' -> 'Security & Privacy' -> 'General'** (tab)
   - Unlock the lock at the bottom of the page (system password is required).
   - Under 'Allow apps downloaded from:' 
-    - select 'App Store and identified developers'.
+     - select '**Anywhere**'.
+     - **OR** (if not available) select '**App Store and identified developers**'.
+
 
 Depending on OSX version:
 - Run the app again and go back to the 'Security & Privacy' page and click 'Allow Anyway'.
