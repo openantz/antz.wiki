@@ -34,16 +34,21 @@
 * [Images](Texture-Mapping)
 * [3D Models](3D-Models)
 * [CSV, JSON & MySQL](Table-Storage)
-* [Native Tables](Native-Tables)
-  * [np_globals](globals)
-  * [np_node](np_node)
-  * [np_tag](np_tag)
-  * [np_channel](np_channel)
-  * [np_tracks](np_tracks)
-  * [np_models](np_models)
-  * [np_images](np_images)
-  * [np_fileviz](np_fileviz)
-  * [np_gaiaviz](np_gaiaviz)
+* [Native Table Sets](Native-Tables)
+  - Scene Graph
+    * [np_globals](globals)
+    * [np_node](np_node)
+    * [np_edge](np_edge)
+    * [np_tag](np_tag)
+  - Animation
+    * [np_channel](np_channel)
+    * [np_tracks](np_tracks)
+  - Assets
+    * [np_models](np_models)
+    * [np_images](np_images)
+  - Templates
+    * [np_fileviz](np_fileviz)
+    * [np_gaiaviz](np_gaiaviz)
 
 </details>
 
