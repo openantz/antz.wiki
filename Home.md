@@ -2,23 +2,23 @@
 **_ANTz immersive visualization engine to bridge bio-cybernetics, digital arts & data science._**
 
 - [Download ANTz](http://openantz.com/software.html) app at [openANTz.com](http://openantz.com) and feel free to [Contact Us](http://openantz.com/contact.html).
-- Use ANTz to [Viz your Data](Data-Viz) and gain greater insight.
-- Use ANTz to build [Mixed Reality](Mixed-Reality) environments that are agile and lightning fast!
-- Report [BUGS here](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
+- Use it to [Viz your Data](Data-Viz) and gain greater insight.
+- OR build [Mixed Reality](Mixed-Reality) environments that are agile and lightning fast!
 
 [Cyberspace](Cyberspace) needs [ultra-low-latency](Latency) to create an intuitive liquid-real experience. Our core engine is a [psuedo-state-machine](NPE), written from scratch in [plain C](http://openantz.com/docs/doxy/html/) to minimize latency, maximize bandwidth and processing power.  It is rock-solid, forged through [decades of experience](http://saxondigital.com/about_us.html) in live Visual FX, Machine Control and high-dimensional Data Analysis.
 
 The [Architecture](Architecture) is based on a [Neural Physics Engine (NPE)](NPE) implemented with  [Hyperglyphs](Hyperglyphs).  A minimalist [cross-platform](Cross-Platform-Guide) approach that is easy to customize and inherently future-proof. [OpenGL](https://khronos.org/opengl/) is the most significant dependency, yet it could be substituted. Its [Native Scene Graph](Native-Scene-Graph) is stored using standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
 
+- Report [BUGS here](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
+
 # User Docs
 
 ### Quickstart
 - [Download](http://openantz/software.html) unzip and simply run the 'antz' app.
+  - OSX tips on [authorizing the app!](OSX-Install)
 - Press '1' key to viz (in app) help docs.
 - Click on a (3D) doc object and press 'U' key to open it!
 - Command ['cheatsheet'](../tree/master/doc/cheatsheet.txt) is in the apps ['doc'](../tree/master/doc/) folder.
-
-*OSX likely requires [authorizing the app!](OSX-Install)
 
 ### User Guides
 
@@ -74,7 +74,6 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine (NPE)](NPE
 * [C](API-C)
 * [OSC](API-OSC)
 * [Python](API-Python)
-- [3rd Party Libraries](Libraries)
 
 ### Roadmap
 - [ANTz v1.0](ANTz-v1.0)
@@ -83,7 +82,7 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine (NPE)](NPE
   * [API RESTful](API-RESTful)
 - [Every Link Known to ANTz](Links)
 
-### 3rd Party Libraries
+### [3rd Party Libraries](Libraries)
 - <a href="http://khronos.org">Khronos Group</a> - OpenGL, OpenCL, COLLADA
 - <a href="http://freeglut.sourceforge.net">freeglut</a> - cross-platform application framework
 - <a href="http://glew.sourceforge.net">GLEW</a> - GL extension wrangler
@@ -96,7 +95,7 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine (NPE)](NPE
 - <a href="http://rossbencina.com/code/oscpack">oscpack</a> - OSC networking
 - <a href="https://python.org">python</a> - scripting language
 
-### Optional Hardware
+### [Supported Hardware](Hardware)
 - <a href="http://aja.com">AJA</a> - reliable video IO with <a href="https://developer.nvidia.com/gpudirect">GPUdirect</a>
 - <a href="http://blackmagicdesign.com">Blackmagicdesign<a> - affordable video IO
 - <a href="http://intopix.com">intoPIX<a> - ultra low latency JPEG2000 FPGA core
