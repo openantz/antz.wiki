@@ -6,7 +6,7 @@
 - Use ANTz to build [Mixed Reality](Mixed-Reality) environments that are agile and lightning fast!
 - Report [BUGS here](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
 
-Cyberspace necessitates high performance and ultra-low-latency to enable an intuitive liquid-real experience. Our core is a [psuedo-state-machine](NPE), written from scratch in plain C to minimize latency, maximize bandwidth and processing power.  It is rock-solid, forged through decades of experience in live Visual FX, Machine Control and high-dimensional Data Analysis.
+Cyberspace necessitates ultra-low-latency to enable an intuitive liquid-real experience. Our core is a [psuedo-state-machine](NPE), written from scratch in plain C to minimize latency, maximize bandwidth and processing power.  It is rock-solid, forged through decades of experience in live Visual FX, Machine Control and high-dimensional Data Analysis.
 
 The [Architecture](Architecture) is based on a [Neural Physics Engine](http://7viz.com) implemented with  [Hyperglyphs](Hyperglyphs).  A minimalist [Cross-Platform](Cross-Platform-Guide) approach that is easy to customize and inherently future-proof. [OpenGL](https://khronos.org/opengl/) is the most significant dependency, yet it could be substituted. Its [Native Scene Graph](Native-Scene-Graph) is stored using standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
 
