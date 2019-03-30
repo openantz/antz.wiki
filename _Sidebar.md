@@ -6,19 +6,20 @@
 
 * [Tutorials](Tutorials)
 * [User Manual](User-Manual)
-  * [User Commands](User-Commands)
-  * [Global Scene Graph](Native-Scene-Graph)
+  * [GUI Commands](User-Commands)
+  * [Scene Graph](Native-Scene-Graph)
+  * [Animation](Animation)
   * [Transparency](Transparency)
   * [Texture Mapping](Texture-Mapping)
 * Hardware
   * [CPU+GPU](CPU+GPU)
-  * [Mixed Reality Video IO](Video)
+  * [Video IO](Video)
   * [AR & VR](zSpace)
 
 </details>
 
 <details>
-  <summary>AutoViz</summary>
+  <summary>Built-in Data Viz</summary>
 
 * [CoderViz](CoderViz)
 * [FileViz](FileViz)
@@ -28,12 +29,12 @@
 </details>
 
 <details>
-  <summary>Import & Export</summary>
+  <summary>Import Data</summary>
 
 * [Images](Texture-Mapping)
 * [3D Models](3D-Models)
-* [Scene Graph Tables](Scene-Data-Tables)
-  * [CSV, JSON & MySQL](Native-Data-Tables)
+* [CSV, JSON & MySQL](Table-Storage)
+* [Native Tables](Native-Tables)
   * [np_globals](globals)
   * [np_node](np_node)
   * [np_tag](np_tag)
