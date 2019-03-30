@@ -48,6 +48,7 @@
     * [np_images](np_images)
   - Templates
     * [np_fileviz](np_fileviz)
+    * [np_gitviz](np_gitviz)
     * [np_gaiaviz](np_gaiaviz)
 
 </details>
