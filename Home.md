@@ -15,7 +15,7 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine (NPE)](NPE
 # User Docs
 
 ### Quickstart
-- [Download](http://openantz/software.html) unzip and simply run the 'antz' app.
+- [Download](http://openantz.com/software.html) unzip and simply run the 'antz' app.
   - OSX tips on [authorizing the app!](OSX-Install)
 - Press '1' key to viz (in app) help docs.
 - Click on a (3D) doc object and press 'U' key to open it!
