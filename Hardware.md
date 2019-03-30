@@ -2,7 +2,7 @@
 
 #### Currently, we test Blackmagic devices and AJA Kona 3G on both PC's and Mac's.
 #### Base Systems:
-  - MBP 15" mid 2012 (Retina) GT-650M 16GB.
+  - MBP 15" mid 2012 (Retina) GT-650M 16GB
     - BMD (only)
     - Windows 7
     - OSX 10.11.6
@@ -20,15 +20,15 @@
 
 #### Video IO:
   - <a href="http://aja.com">AJA</a> - reliable video IO with [GPUdirect](https://developer.nvidia.com/gpudirect)
-    - Kona 3G
-    - Kona LHi
+    - Kona 3G (tested)
+    - Kona LHi (tested)
     - Current [Kona, IO & Corevid series](https://www.aja.com/category/developer) should/could work (un-tested).
     - Feel free to [contact us](http://openantz.com/contact.html) for source code (AJA NDA required).
 
 - <a href="http://blackmagicdesign.com">Blackmagicdesign<a> - affordable video IO with [GPUdirect](https://developer.nvidia.com/gpudirect)
-  - [Intensity Shuttle](https://www.blackmagicdesign.com/products/intensity) (Thunderbolt & USB)
-  - [Ultrastudio Mini Recorder](https://www.blackmagicdesign.com/products/ultrastudio).
-  - [Decklink](https://www.blackmagicdesign.com/products/decklink) should/could work (un-tested).
+  - [Intensity Shuttle](https://www.blackmagicdesign.com/products/intensity) (Thunderbolt & USB tested)
+  - [Ultrastudio Mini Recorder](https://www.blackmagicdesign.com/products/ultrastudio) (tested)
+  - [Decklink](https://www.blackmagicdesign.com/products/decklink) should/could work (un-tested)
 
 - <a href="http://nvidia.com">nVidia</a> - low latency [GPUdirect](https://developer.nvidia.com/gpudirect) with Quadro series or [AGX](https://www.nvidia.com/en-us/self-driving-cars/drive-platform/hardware/)
   - Quadro SYNC
