@@ -46,8 +46,8 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine (NPE)](NPE
 
 * [Images](Texture-Mapping)
 * [3D Models](3D-Models)
-* [Scene Graph Tables](Scene-Data-Tables)
-  * [CSV, JSON & MySQL](Native-Data-Tables)
+* [CSV, JSON & MySQL](Table-Storage)
+* [Native Tables](Native-Tables)
   * [np_globals](globals)
   * [np_node](np_node)
   * [np_tag](np_tag)
