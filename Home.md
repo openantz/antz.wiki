@@ -1,5 +1,5 @@
 # ANTz at a Glance!
-- [Download ANTz](http://openantz.com/software.html) app at [openANTz.com](http://openantz.com) and feel free to [Contact Us](http://openantz.com/contact.html).
+- [**Download ANTz**](http://openantz.com/software.html) app at [openANTz.com](http://openantz.com) and feel free to [**Contact Us**](http://openantz.com/contact.html).
 
 **_ANTz immersive visualization engine to bridge bio-cybernetics, digital arts & data science._**
 
