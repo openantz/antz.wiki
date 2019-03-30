@@ -10,7 +10,7 @@
 
 The [Architecture](Architecture) is based on a [Neural Physics Engine (NPE)](NPE) implemented with  [Hyperglyphs](Hyperglyphs).  A minimalist [cross-platform](Cross-Platform-Guide) approach that is easy to customize and inherently future-proof. [OpenGL](https://khronos.org/opengl/) is the most significant dependency, yet it could be substituted. Our [Native Scene Graph](Native-Scene-Graph) is easy to work with using standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
 
-- Report [BUGS here](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
+- Report [**BUGS here**](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
 
 # User Docs
 
