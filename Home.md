@@ -22,7 +22,7 @@ The [Architecture](Architecture) is based on a [Neural Physics Engine (NPE)](NPE
 
 ### User Guides
 
-* [Tutorials](Tutorials) - Videos, step-by-step pages and data wrangling in C or Python.
+* [Tutorials](Tutorials) - Videos, step-by-step guides and data wrangling examples in C or Python.
 * [User Manual](User-Manual) - Everything that nobody reads, a comprehensive reference.
   * [User Commands](User-Commands) - If you read anything, than read this!!!!
   * [Global Scene Graph](Native-Scene-Graph) - How our virtual world is organized.
