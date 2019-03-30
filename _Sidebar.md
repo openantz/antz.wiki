@@ -21,11 +21,13 @@
 <details>
   <summary>Built-in Data Viz</summary>
 
-* [CoderViz](CoderViz)
-* [FileViz](FileViz)
-* [GitViz](GitViz)
-* [WikiViz](WikiViz)
-- [GaiaViz](GaiaViz)
+  * [Help Docs](Help)
+  * [GaiaViz](GaiaViz)
+  * [WikiViz](WikiViz)
+  * [CoderViz](CoderViz)
+  * [FileViz](FileViz)
+  * [GitViz](GitViz)
+  * [7viz](http://7viz.com)
 </details>
 
 <details>
