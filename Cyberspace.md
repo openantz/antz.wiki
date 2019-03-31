@@ -1,0 +1,4 @@
+# Cyberspace
+"A consensual hallucination experienced daily by billions of legitimate operators, in every nation, by children being taught mathematical concepts. … A graphic representation of data abstracted from banks of every computer in the human system. Unthinkable complexity. Lines of light ranged in the nonspace(sic) of the mind, clusters and constellations of data. Like city lights, receding."
+
+- Popularized by [Neuromancer](https://en.wikipedia.org/wiki/Neuromancer) (pg 69) in 1984, written by William Gibson, who originally published the quote in [Burning Chrome](https://en.wikipedia.org/wiki/Burning_Chrome), 1982.
