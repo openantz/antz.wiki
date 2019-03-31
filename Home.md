@@ -2,7 +2,7 @@
 
 - [**Download ANTz**](http://openantz.com/software.html) app at [openANTz.com](http://openantz.com) and feel free to [**Contact Us**](http://openantz.com/contact.html).
 
-**_ANTz visualization engine bridges bio-cybernetics, digital arts & data science._**
+**ANTz visualization engine bridges bio-cybernetics, digital arts & data science.**
 
 - [**Viz your Data**](Data-Viz) to **gain greater insight!**
 - OR build **agile** and lightning fast [Mixed Reality](Mixed-Reality)....
