@@ -4,11 +4,11 @@ Advanced data viz can be beautiful and provide useful insight.  However, there i
 
 Our team has visualized data for a range of disciplines:
 
-- **Corporate** (finance, manufacturing, transportation)
-- **Medical** ([Infoscope](http://www.edworlds.com/antz/toroids/health_care/images/mmvr2013_poster.jpg))
-- **Sports** (NFL, RedBull, NASCAR)
+- [**Corporate**](https://www.youtube.com/watch?v=kMWjxqBo4D0) (finance, manufacturing, transportation, cyber)
+- [**Medical**](http://www.edworlds.com/antz/toroids/health_care/images/mmvr2013_poster.jpg) (Infoscope)
+- [**Sports**](https://www.edworlds.com/antz/toroids/redbull/images.html) (NFL, RedBull, Baseball)
 - **Intelligence** (security clearance)
-- **Education** (admissions to super computers)
-- **Humanitarian** (disaster response & resilience)
+- [**Education**](http://edworlds.com/antz/toroids/index.php) (admissions to super computers)
+- [**Humanitarian**](http://vizcenter.sdsu.edu/vizcenter/about/) (disaster response & resilience)
 
 You may also want to take a look at the [tutorials](Tutorials) and examples at the [openANTz.com](http://openantz.com/gallery.html) homepage.
