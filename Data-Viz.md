@@ -7,8 +7,8 @@ Our team has visualized data for a range of disciplines:
 - **Corporate** (finance, manufacturing, transportation)
 - **Medical** ([Infoscope](http://www.edworlds.com/antz/toroids/health_care/images/mmvr2013_poster.jpg))
 - **Sports** (NFL, RedBull, NASCAR)
-- **Intelligence** (security clearance).
-- **Education** (admissions to super computers).
-- **Humanitarian** (disaster response & resilience).
+- **Intelligence** (security clearance)
+- **Education** (admissions to super computers)
+- **Humanitarian** (disaster response & resilience)
 
 You may also want to take a look at the [tutorials](Tutorials) and examples at the [openANTz.com](http://openantz.com/gallery.html) homepage.
