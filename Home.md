@@ -5,11 +5,11 @@
 **ANTz visualization engine bridges bio-cybernetics, digital arts & data science.**
 
 - [**Viz your Data**](Data-Viz) to **gain greater insight!**
-- OR use it build **agile** and lightning fast [Mixed Reality](Mixed-Reality)....
+- OR use it build **agile** and lightning fast [Mixed Reality](https://en.wikipedia.org/wiki/Mixed_reality)....
 
 [Cyberspace](Cyberspace) breaths [ultra-low-latency](Latency) to create that liquid-real experience. Our core engine is a [pseudo-state-machine](NPE), written from scratch in [plain C](http://openantz.com/docs/doxy/html/) to minimize **latency**, flow **bandwidth** and maximize **processing** power.  It's rock-solid, forged through [decades of hard work](http://saxondigital.com/about_us.html) in live [Visual FX](https://www.youtube.com/watch?v=54UBE7xrPjI), [Machine Control](http://tweezerslab.unipr.it/cgi-bin/mt/home.pl) and high-dimensional [Data Analysis](https://www.youtube.com/watch?v=kMWjxqBo4D0).
 
-The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](NPE) implementation of  [Hyperglyphs](Hyperglyphs).  With a **minimalist** [cross-platform](Cross-Platform-Guide) approach, it's inherently **adaptable** and **naturally future-proof**. [OpenGL](https://khronos.org/opengl/) is the greatest dependency, and even it could be substituted. The [Native Scene Graph](Native-Scene-Graph) is **basic** to work with and uses standard [DB tables](Native-Data-Tables) or common [CSV](Native-Data-Tables) files.
+The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](NPE) implementation of  [Hyperglyphs](Hyperglyphs).  With a **minimalist** [cross-platform](Cross-Platform-Guide) approach, it's inherently **adaptable** and **naturally future-proof**. [OpenGL](https://khronos.org/opengl/) is the greatest dependency, and even it could be substituted. The [Native Scene Graph](Scene-Graph) is **basic** to work with and uses standard [DB tables](Native-Tables) or common [CSV](Native-Tables) files.
 
 - Report [**BUGS here**](https://github.com/openantz/antz/labels/bug) and make ['enhancement'](https://github.com/openantz/antz/labels/enhancement) requests!
 
