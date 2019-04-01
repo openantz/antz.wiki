@@ -6,7 +6,7 @@ There is [**NO consensus**](https://gamedev.stackexchange.com/questions/74973/ma
 - In 1968 Robert Miller stated "[**100ms** is perceived as instantaneous](https://www.pubnub.com/blog/how-fast-is-realtime-human-perception-and-technology/)".
 - Gamers & Musicians tend to tell us that **<10ms** is reasonably good!
 
-Lower is better, but what is acceptable is specific to the situation.  Such as band playing together(**<20ms**), or when the dancer appears to moves in step to the music (**40-80ms**). Human perception varies with the individual, the specific senses (sight, sound, touch...) and the environment (mobile, cinema, VR, AR, [mixed reality](https://en.wikipedia.org/wiki/Mixed_reality)). Now consider:
+Lower is better, but what is acceptable is specific to the situation.  Such as a band playing together (**10-20ms**), or when the dancer appears to move in-step to the music (**40-80ms**). Human perception varies with the individual and the specific senses (sight, sound, touch...) and the environment (mobile, cinema, VR, AR, [mixed reality](https://en.wikipedia.org/wiki/Mixed_reality)). Now consider:
 
 - Sound travels at **343 m/s** (sea-level) = **5.7 meters** per video frame (**59.94Hz**).
 - VR studies (in Japan) found that with head movement we can discern **1ms**.
