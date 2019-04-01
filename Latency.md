@@ -26,4 +26,4 @@ We use a [psuedo-state-machine](NPE) approach to keep latency the lowest possibl
 ### Minimizing (Perceptual) Latency:
 - [Hardware with SYNC](Hardware) brings video latency to minimum possible.
 - VR can anticipate head movement (based on physics.)
-- Software can run within the limits of the OS (1-20ms typical.)
+- Software can run within the limits of the OS event handling jitter = 1-**20ms** typical.
