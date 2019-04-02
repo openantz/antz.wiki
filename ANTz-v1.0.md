@@ -94,6 +94,7 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - Data Structures akin to STL
 - List of C libs: https://notabug.org/koz.ross/awesome-c
 - https://github.com/jtsiomb/kdtree
+- http://xanadu.com/xUniverse-D6 Ted Nelson zigzag
 
 ## Coding Principles - draft
 - Portable cross-platform C core.
