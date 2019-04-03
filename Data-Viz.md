@@ -2,13 +2,12 @@ Advanced data viz can be beautiful and provide useful insight.  However, there i
 
 - We recommend you [**contact us**](http://openantz.com/contact.html) for assistance.
 
-Our team has visualized data for a range of disciplines:
+Our team has visualized data for a range of disciplines including:
 
-- [**Corporate**](https://www.youtube.com/watch?v=kMWjxqBo4D0) (finance, manufacturing, transportation, cyber)
-- [**Medical**](http://www.edworlds.com/antz/toroids/health_care/images/mmvr2013_poster.jpg) (Infoscope)
 - [**Sports**](https://www.edworlds.com/antz/toroids/redbull/images.html) (NFL, RedBull, Baseball)
-- **Intelligence** (security clearance)
+- [**Medical**](http://www.edworlds.com/antz/toroids/health_care/images/mmvr2013_poster.jpg) (Infoscope)
 - [**Education**](https://www.globenewswire.com/news-release/2018/04/24/1486581/0/en/Gannon-University-Increases-Student-Retention-by-5-Saving-2-Million-with-Help-of-GlyphEd-Data-Visualization-Software.html) (GlyphEd, STEM, SDSC)
-- [**Humanitarian**](http://vizcenter.sdsu.edu/vizcenter/about/) (disaster response & resilience)
+- **Government** (Intelligence with Humanitarian focus)
+- [**Humanitarian**](http://vizcenter.sdsu.edu/vizcenter/about/) (Disaster Response & Resilience)
 
 You may also want to take a look at the [tutorials](Tutorials) and examples at the [openANTz.com](http://openantz.com/gallery.html) homepage.
