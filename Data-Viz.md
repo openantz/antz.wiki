@@ -1,4 +1,4 @@
-Advanced data viz can provide useful insight within an aesthetically beautiful environment.  However, there is no 'EASY' button.  Nearly every data source is distinct, and it (always) takes a human to wrangle the data into a form that can be intuitively understood.  We can help with this process by providing complete workflow solutions that include custom templates and specialized training.
+Advanced data viz can provide useful insight within an aesthetically beautiful environment.  However, there is no 'EASY' button.  Nearly every data source is distinct, and it (always) takes a human to wrangle the data into a form that can be intuitively understood.  We help you with the process by providing complete workflow solutions, including custom templates and specialized training.
 
 - We recommend you [**contact us**](http://openantz.com/contact.html) for assistance.
 
@@ -10,7 +10,7 @@ Our team has visualized data for a range of disciplines including:
 - **Government** (Intelligence with Humanitarian focus)
 - [**Humanitarian**](http://vizcenter.sdsu.edu/vizcenter/about/) (Disaster Response & Resilience)
 
-We are often motivated to provide free sample visualizations of your data, especially for clear business use cases and open data projects.  You may also want to take a look at:
+We are often motivated to provide a **free** sample VIZ of your data! Especially where there is clear business value and for open data projects.  You may also want to take a look at:
 - [Tutorials](Tutorials) with C and Python code.
 - Examples at [openANTz.com Gallery](http://openantz.com/gallery.html)
 - And of course browse this wiki!
