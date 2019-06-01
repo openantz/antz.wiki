@@ -84,6 +84,7 @@
 * Future API's
   * [API Java Socket](API-Java)
   * [API RESTful](API-RESTful)
+- [ANTz WebGL](WebGL-Client)
 - [Every Link Known to ANTz](Links)
 </details>
 
