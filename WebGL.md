@@ -1,12 +1,14 @@
 ## ANTz WebGL version is UNDER DEVELOPMENT!!!!
 
-ANTz WebGL is a 'LITE' version of the ANTz app, key functionality:
-
+ANTz WebGL client is a 'LITE' version of the ANTz app, key features:
 - Works in a browser on mobile (Android, iOS) and desktop (Linux, OSX & Windows).
+- Load ANTz datasets from a MySQL server or using a (static scene) glTF file.
+- Texture map support.
+- Text Tags (toggle on/off)
+- Object picking to auto-center (navigation methods).
+- 'U' key functionality opens 3rd party webpages with record_id or custom URL.
+- Hide / Unhide by branch-level.
 - Runs using Javascript.
-- Load ANTz datasets from a MySQL server.
-- Navigate and pick (node) objects.
-- Open a 3rd party webpage associated with the selected node.
 
 *Requires an HTML5 compatible browser with WebGL support (most of them).
 
