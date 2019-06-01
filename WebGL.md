@@ -1,6 +1,6 @@
 ## ANTz WebGL version is UNDER DEVELOPMENT!!!!
 
-ANTz WebGL is a 'LITE' viewer version of the ANTz app for web browser based display and selection of ANTz datasets.
+ANTz WebGL is a 'LITE' version of the ANTz app, key functionality:
 
 - Works in a browser on mobile (Android, iOS) and desktop (Linux, OSX & Windows).
 - Runs using Javascript.
@@ -10,12 +10,13 @@ ANTz WebGL is a 'LITE' viewer version of the ANTz app for web browser based disp
 
 *Requires an HTML5 compatible browser with WebGL support (most of them).
 
-In general, the 3D drawing of WebGL is based on OpenGL ES 2.0 which has similar performance (to ANTz app) for drawing large static scenes, but reduced interactive functionality.  This is due to the faster nature of C vs Javascript.  This limits interactive functionality and realtime data flow. For example, kinematic (animation) capabilities are inherently limited to a couple hundred nodes versus hundreds of thousands and also effects real-time data processing (a few thousand parameters a second versus millions).  However, we feel the need for delivering data through a browser is essential (required) for many use cases and users can always switch over to the ANTz desktop app and load the same data!
+In general, the 3D drawing of WebGL is based on OpenGL ES 2.0 which has similar performance (to ANTz app) for drawing large static scenes, but reduced interactive functionality.  This is mostly due to the faster nature of C vs Javascript which inherently limits interactive functionality and realtime data flow. For example, kinematic (animation) capabilities are reduced to a couple hundred nodes versus hundreds of thousands and performance also effects real-time data processing (thousands of parameters per second versus millions).  Other inherent limitations are imposed by the browsers security model and lack of 3rd party library functionality that is inherent to C (such as OSC support).  However, we feel the need for delivering data through a browser is essential (and required) for many use cases and users can always switch over to the ANTz desktop app and load the same data!
 
 Key Differences between ANTz app and WebGL versions:
 - WebGL runs on both desktops and mobile devices (any browser supporting HTML5).
 - App runs only on desktop Windows, OSX (and occasionally linux).
 - WebGL runs using Javascript, where as the desktop 'app' is written in C.
 - C is 2-3 orders of magnitude faster (100X-1000X) faster than Javascript.
-- WebGL has (very) limited functionality.
+- WebGL has (very) limited functionality (no support for 3rd party C libraries.)
 - App is the fully featured version of ANTz!
+
