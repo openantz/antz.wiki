@@ -21,3 +21,8 @@ Key Differences between ANTz app and WebGL versions:
 - App is the fully featured version of ANTz!
 
 Worth noting, that with substantial efforts (people with funds to optimize and build-out) the gap between the app and web versions can be narrowed to a factor of 10-100X, depending on the function.
+
+Related issues:
+- #223 - 3D Model Export
+- #250 - WebGL browser using JavaScript with RESTful exchange
+- #251 - JavaScript API using RESTful JSON exchange
