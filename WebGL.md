@@ -16,7 +16,8 @@ Key Differences between ANTz app and WebGL versions:
 - WebGL runs on both desktops and mobile devices (any browser supporting HTML5).
 - App runs only on desktop Windows, OSX (and occasionally linux).
 - WebGL runs using Javascript, where as the desktop 'app' is written in C.
-- C is 2-3 orders of magnitude faster (100X-1000X) faster than Javascript.
+- C is 2-3 orders of magnitude faster (100-1000X) faster than Javascript.
 - WebGL has (very) limited functionality (no support for 3rd party C libraries.)
 - App is the fully featured version of ANTz!
 
+Worth noting, that with substantial efforts (people with funds to optimize and build-out) the gap between the app and web versions can be narrowed to a factor of 10-100X, depending on the function.
