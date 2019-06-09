@@ -1,5 +1,10 @@
 ## ANTz WebGL version is UNDER DEVELOPMENT!!!!
 
+Advances in web technologies have made a browser version of ANTz feasible using:
+- WebGL provides OpenGL functionality.
+- WebAssembly allows using C code.
+- JavaScript provides browser interaction.
+- Emscripten provides a development environment.
 ANTz WebGL client is a 'LITE' version of the ANTz app, key features:
 - Works in a browser on mobile (Android, iOS) and desktop (Linux, OSX & Windows).
 - Load ANTz datasets from a MySQL server or using a (static scene) glTF file.
@@ -16,19 +21,29 @@ ANTz WebGL client is a 'LITE' version of the ANTz app, key features:
 
 The need for delivering data through a browser is essential (and required) for many use cases and users can always switch over to the ANTz desktop app for greater funtionality and load the same data!
 
-In general, the 3D drawing of WebGL is based on OpenGL ES 2.0 which has similar performance (to ANTz app) for drawing large static scenes, but reduced interactive functionality.  This is mostly due to the faster nature of the C programing language vs JavaScript, which inherently limits interactivity and realtime data flow (thousands of parameters per second versus millions). Eventually, we would like to build out the Kinematic (topological animation) potential which could support hundreds of nodes (vs hundreds of thousands).  The browser security model also imposes limitations and a significant amount of key functionality relies upon 3rd party libraries only available with an app (such as OSC support). However, much of this could be overcome with an ANTz server-client architecture.
+
+3D drawing with WebGL 1.0 allows OpenGL ES 2.0 functionality and has similar performance (to ANTz app) for drawing large static scenes. In general, the C app will always have greater functionality and performance (more data, faster and lower latency).  We can use WebAssembly to directly port app code that is written in C. Some functions do require JavaScript, which is inherently slower, but provides necessary interaction with the browsers environment. We plan to start with a minimal (ANTz-LITE) implementation, and in time we can build-out the functionality, such as Kinematic (topological animation). The browser security model also imposes limitations and some key functionality relies upon 3rd party libraries only available with an app (such as OSC support). However, some of this can be overcome with an ANTz server-client architecture.
 
 Key Differences between ANTz app and WebGL versions:
 - WebGL runs on both desktops and mobile devices (any browser supporting HTML5).
 - App runs only on desktop Windows, OSX (and occasionally linux).
-- WebGL runs using Javascript, where as the desktop 'app' is written in C.
-- C is 2-3 orders of magnitude faster (100-1000X) faster than Javascript.
+- WebGL can be run using WebAssembly & Javascript, vs the native desktop 'app' is compiled C.
+- C is faster than WebAssembly which is much faster than Javascript.
 - WebGL has (very) limited functionality (no support for 3rd party C libraries.)
 - App is the fully featured version of ANTz!
 
-Worth noting, that with substantial efforts (people with funds to optimize and build-out) the gap between the app and web versions can be narrowed to a factor of 10-100X, depending on the function.
+Worth noting, that with substantial efforts (people with funds to optimize and build-out) the gap between the app and web versions can be narrowed.
 
 Related issues:
 - #223 - 3D Model Export
 - #250 - WebGL browser using JavaScript with RESTful exchange
 - #251 - JavaScript API using RESTful JSON exchange
+
+---
+### References
+WebAssembly + WebGL + Emscripten
+
+- [WebGL overview doc from Khronos](https://www.khronos.org/assets/uploads/developers/library/2018-gdc-webgl-and-gltf/WebGL-and-Why-You-Should-Target-It_Mar18.pdf)
+- [How to use WebGL shaders in WebAssembly](https://www.freecodecamp.org/news/how-to-use-webgl-shaders-in-webassembly-1e6c5effc813/)
+- [WebAssembly: How and why - conceptual overview](https://blog.logrocket.com/webassembly-how-and-why-559b7f96cd71/)
+- []()
