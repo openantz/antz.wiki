@@ -2,7 +2,7 @@
 
 Advances in web technologies have made a browser version of ANTz feasible using:
 - WebGL for OpenGL drawing.
-- WebAssembly lets us use C code in the browser.
+- WebAssembly to use C code in the browser.
 - JavaScript for browser interaction.
 - Emscripten development environment.
 
