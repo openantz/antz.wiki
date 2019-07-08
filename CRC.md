@@ -1,27 +1,11 @@
 # Community Resilience Center
 
 - Coordinate open citizen labs and centers to support actionable leadership.
+- Build relationships between civilians, private organizations and public government.
 - Fortify civilization for extreme events and heal chronic problems.
 - Anticipate most likely and extreme (worst case) stresses to society.
 - Detect emerging events and provide insight.
 - Respond by informing key individuals with critical knowledge.
-
-## Key Considerations:
-- Social Cohesion
-- Critical Infrastructure
-- Pillars (Jobs, Health, Food, Shelter, Justice, Communication, Education).
-
-### Chronic Pressures:
-- Housing
-- Employment
-- Immigration
-
-### Acute Events:
-- Earthquake
-- Fire
-- Flood
-- Terrorism
-- Accidents
 
 ### Core Tools:
 - Real-time data fusion and visualization tools for situational awareness.
@@ -46,4 +30,22 @@
 - Evacuation plans on paper.
 - Critical infrastructure map on hand with contacts.
 - Solutions for when comms are overwhelmed and/or fail (cell, radio, sat, mesh-net..).
-- 
+
+
+
+## Key Considerations:
+- Social Cohesion
+- Critical Infrastructure
+- Pillars (Jobs, Health, Food, Shelter, Justice, Communication, Education).
+
+### Chronic Pressures:
+- Housing
+- Employment
+- Immigration
+
+### Acute Events:
+- Earthquake
+- Fire
+- Flood
+- Terrorism
+- Accidents
