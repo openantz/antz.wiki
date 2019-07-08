@@ -3,10 +3,10 @@
 - Coordinate open citizen labs and centers to support actionable leadership.
 - Fortify civilization for extreme events and heal chronic problems.
 - Anticipate most likely and extreme (worst case) stresses to society.
-- Detect emerging events and .
-- Respond to emerging situations with .
+- Detect emerging events and provide insight.
+- Respond by informing key individuals with critical knowledge.
 
-### Key Considerations:
+## Key Considerations:
 - Social Cohesion
 - Critical Infrastructure
 - Pillars (Jobs, Health, Food, Shelter, Justice, Communication, Education).
