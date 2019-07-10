@@ -1,15 +1,15 @@
 # Community Resilience Center
 
 - Coordinate open citizen labs and centers to support actionable leadership.
-- Build relationships between civilians, private organizations and public government.
-- Fortify civilization for extreme events and heal chronic problems.
-- Anticipate most likely and extreme (worst case) stresses to society.
-- Detect emerging events and provide insight.
-- Respond by informing key individuals with critical knowledge.
+- Build relationships between private organizations, civilians and government.
+- Fortify our future society by designing infrastructure for extreme events.
+- Anticipate and develop plans for most likely and worst case scenarios.
+- Detect emerging events and provide real-time insight to make decisions.
+- Inform key individuals with the critical knowledge to take action.
 
 ### Core Tools:
 - Real-time data fusion and visualization tools for situational awareness.
-- Group interaction facilitated by technology and physical space.
+- Group interaction facilitated by communications and operational space.
 
 #### Science and Technology applied:
 - R&D to build custom tools that provide complete solutions for real people.
