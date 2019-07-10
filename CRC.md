@@ -14,7 +14,7 @@
 - Advanced communications systems to facilitate group interaction.
 - Complete end-to-end solutions that solve the real needs of the people.
 
-### Deploy the Best Solutions
+### Integrate the Best Solutions
 - Earthquake sensors (smartphone accelerometer) to auto open firehouse doors (1-2min).
 - Weather data from regional soft-edge mesh and online (when available).
 - Economic solutions for housing, green energy, agriculture, communication and medicine.
@@ -26,7 +26,8 @@
 - Data Redundancy & Security (SSL, SSH, Blockchaing...) with domain specific user rights.
 - Resilient Communications: adhoc P2P, mesh with Soft-Edge, radio, sat, fiber.
 
-#### Remember the Obvious & Conventional Wisdom!
+### Use what Works!
+- Conventional wisdom and experience is gold.
 - People gather in person and communicate remotely (telecom, internet, radio...).
 - Megaphones on vehicles (auto, drone, etc.) work!
 - Evacuation plans on paper.
