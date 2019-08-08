@@ -86,7 +86,7 @@
   * [API RESTful](API-RESTful)
 - [ANTz WebGL](WebGL-Client)
 - [Every Link Known to ANTz](Links)
-- [Community Resilient Center](CRC)
+- [Community Resilience Center](CRC)
 </details>
 
 
