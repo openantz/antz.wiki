@@ -39,7 +39,7 @@ WebGL + Three.JS + WebAssembly + Emscripten... and a new app framework
 - [WebAssembly: How and why - conceptual overview](https://blog.logrocket.com/webassembly-how-and-why-559b7f96cd71/)
 - [Emscripten](https://emscripten.org/)
 - [ThreeJS - 3JS](https://threejs.org/docs/#api/en/core/Object3D.traverse)
-- [MapBox GL JS - 3D model layer with 3JS
+- [MapBox GL JS - 3D model layer with 3JS](https://docs.mapbox.com/mapbox-gl-js/example/add-3d-model/)
 ---
 ### Cross-Domain Frameworks to Consider 
 These support OSX, MSW, Linux, Android, iOS and WebAssembly
