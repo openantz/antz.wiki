@@ -38,8 +38,8 @@ WebGL + Three.JS + WebAssembly + Emscripten... and a new app framework
 - [How to use WebGL shaders in WebAssembly](https://www.freecodecamp.org/news/how-to-use-webgl-shaders-in-webassembly-1e6c5effc813/)
 - [WebAssembly: How and why - conceptual overview](https://blog.logrocket.com/webassembly-how-and-why-559b7f96cd71/)
 - [Emscripten](https://emscripten.org/)
-- [3JS](https://threejs.org/docs/#api/en/core/Object3D.traverse)
-
+- [ThreeJS - 3JS](https://threejs.org/docs/#api/en/core/Object3D.traverse)
+- [MapBox GL JS - 3D model layer with 3JS
 ---
 ### Cross-Domain Frameworks to Consider 
 These support OSX, MSW, Linux, Android, iOS and WebAssembly
