@@ -32,8 +32,6 @@
 
 ## Quotes:
 
-"...the software I would have killed for when I was an Intelligence Analyst." - [Caitlin C. McGilley](https://www.hamilton.edu/news/story/caitlin-mcgilley-08-how-the-navy-prepared-me-for-the-corporate-world), VP Global Intelligence, JPMorgan Chase
-
 "Vast amounts of information can easily be understood at a glance." - [VT Group](https://www.vt-group.com)
     
 "It's a way of displaying many... many variables in an easily understood setup." - [Dr. Linton Wells II](http://star-tides.net/dr-linton-wells-ii) STAR-TIDES founder, former: Navy Commander, Assistant Secretary of Defense (ASD NII), DoD CIO, C3I, C4I
