@@ -15,6 +15,7 @@
   * [CPU+GPU](CPU+GPU)
   * [Video IO](Video)
   * [AR & VR](zSpace)
+  * [SpaceMouse](SpaceMouse)
 
 </details>
 
