@@ -1,0 +1,63 @@
+## NEW support for 3Dconnexion SpaceMouse
+#### ANTz-msw_2019-10-03 (v 0.213.1)
+
+Currently supporting the 3Dconnexion SpaceMouse (aka: SpaceBall, SpaceMouse Wireless/Pro/Enterprise/Explorer, etc.) using freeglut version 3.2, which (as of 2014) has 3Dconnexion support via glutSpaceBall() event callbacks.  Note that the system will see a 'Logitech SpaceNavigator' device driver, which MUST be separately downloaded and installed:
+
+Download OS driver from: https://www.3dconnexion.com/
+
+### IMPORTANT SETTINGS!!!!
+
+TO AVOID strange behavior (like scrollwheel from the SpaceMouse), you MIGHT NEED to config the 3Dconnexion settings.
+
+- 1st - MAKE SURE that 'antz' app is running and IS the MOST RECENT active window (will be displayed within the 3Dconnexion dialog) when changing the settings.  This is because 3Dconnexion settings are NOT global, but instead specific to each app.
+
+- 2nd - Deselect ALL 'Navigation' checkboxes in the 3Dconnexion 'Advanced Settings' preferences (to prevent unwanted scrollwheel behavior.)
+
+- 3rd - Set both L&R buttons to 'Disabled' (to prevent floating utility dialogs from popping up).
+
+*Default 3Dconnexion Button configurations vary with the model.
+
+-----
+### SpaceMouse (standard edition) - Uncheck ALL boxes in **'Advanced Settings'**
+<img width="1440" alt="ANTz-3Dconnexion-config" src="https://user-images.githubusercontent.com/8144433/67290416-e53f9f80-f494-11e9-86ff-8955976683e7.png">
+
+-----
+### SpaceMouse (standard edition) -  Disable both L&R **'Buttons'**
+<img width="920" alt="3Dconnexion_Disable-Buttons" src="https://user-images.githubusercontent.com/8144433/67289891-2e432400-f494-11e9-8c48-bb82bfd7b72b.png">
+
+-----
+### SpaceMouse (standard edition)
+### Example of Floating Dialog triggered by button config.
+![3dconnexion_Radial-Menu](https://user-images.githubusercontent.com/8144433/67290745-6ac34f80-f495-11e9-93dc-723d987a4568.png)
+
+-----
+### Developers
+
+You can activate the 3Dconnexion lib by:
+- Comment back-in: #define NP_ADDON_3DX' located in 'nptypes.h'
+- Configuring your (OS specific) build environment.
+
+MSW Visual Studio (2013) project settings:
+- vcproj...->C/C++->General->Additional Include Directories
+   '../../libs/3dx/Inc'
+- vcproj...->Linker->General->additional library directories
+   '../../libs/3dx/Lib/x86'
+- vcproj...->Linker->Input->Additional Dependecies
+   'siapp.lib'
+- vcproj...->Linker->General->Output File
+   'inherent...'
+
+Linux:
+- See the 3Dconnexion SDK docs to configure your makefile.
+
+OSX:
+- See the 3Dconnexion SDK docs on adding the framework to Xcode.
+
+*3Dconnexion SDK can be found at https://www.3dconnexion.com/
+
+----
+Known Bug:
+Continual drift occurs if the scope of the current object(s) change while manipulating them.  This is due to the velocity rates (move/rotate/scale) not being reset to zero when another object is selected.  This can also be used as a feature, such as setting a continual rotation rate.
+
+Related Issue:
+- [VR support for 6DoF interaction](../issues/165)
