@@ -13,9 +13,9 @@
   * [Texture Mapping](Texture-Mapping)
 * Hardware
   * [CPU+GPU](CPU+GPU)
-  * [Video IO](Video)
-  * [AR & VR](zSpace)
-  * [SpaceMouse](SpaceMouse)
+  * [Video IO & SYNC](Video)
+  * [zSpace VR](zSpace)
+  * [SpaceMouse 6DOF](SpaceMouse)
 
 </details>
 
