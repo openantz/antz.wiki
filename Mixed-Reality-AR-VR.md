@@ -1,7 +1,7 @@
 ### Supported Mixed Reality Hardware:
-- [zSpace Desktop VR](../zSpace), you can download a working version at: http://openantz.com/code/msw/zspace/
+- [zSpace Desktop VR](../zSpace), download zspace version at: http://openantz.com/download/
 - [3Dconnexion SpaceMouse](SpaceMouse) - based on Logitech driver
-- [Video IO](Video) - with nVidia SYNC, AJA & BlackMagic Designs [contact us to get app & code].
+- [Video IO](Video) - nVidia SYNC with GPUdirect, AJA & BlackMagic Designs [contact us to get app & code].
 
 ----
 - Future plans include Mixed Reality (aka AR) such as the HoloLens and custom environments using cameras and screens.
