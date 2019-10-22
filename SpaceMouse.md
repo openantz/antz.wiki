@@ -5,6 +5,10 @@ Currently supporting the 3Dconnexion SpaceMouse (aka: SpaceBall, SpaceMouse Wire
 
 Download OS driver from: https://www.3dconnexion.com/
 
+### Controls:
+- Left-button switches between Camera modes: orbit and fly
+- Right-button switches to 'mode: Edit', which currently supports 5 tools: Combo, Move, Rotate, Scale & Color.
+
 ### IMPORTANT SETTINGS!!!!
 
 TO AVOID strange behavior (like scrollwheel from the SpaceMouse), you MIGHT NEED to config the 3Dconnexion settings.
