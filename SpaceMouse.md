@@ -1,4 +1,4 @@
-## NEW support for 3Dconnexion SpaceMouse
+## 3Dconnexion SpaceMouse
 #### ANTz-msw_2019-10-03 (v 0.213.1)
 
 Currently supporting the 3Dconnexion SpaceMouse (aka: SpaceBall, SpaceMouse Wireless/Pro/Enterprise/Explorer, etc.) using freeglut version 3.2, which (as of 2014) has 3Dconnexion support via glutSpaceBall() event callbacks.  Note that the system will see a 'Logitech SpaceNavigator' device driver, which MUST be separately downloaded and installed:
@@ -60,4 +60,4 @@ Known Bug:
 Continual drift occurs if the scope of the current object(s) change while manipulating them.  This is due to the velocity rates (move/rotate/scale) not being reset to zero when another object is selected.  This can also be used as a feature, such as setting a continual rotation rate.
 
 Related Issue:
-- [VR support for 6DoF interaction](../issues/165)
+- [#165 - VR support for 6DoF interaction](../issues/165)
