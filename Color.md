@@ -1,4 +1,7 @@
-Color is defined in two ways, by palette_id combined color_id and by RGBA values (all of these are defined in the node table).
+Color is defined in two ways, by **palette_id** combined **color_id** and by RGBA values (all of these are defined in the node table).
+
+- Press '-' or '+' key to change **color_id**.
+- Press ALT+'-' or ALT+'+' to change **palette_id**.
 
 Note that users can set custom colors (in the GUI, or table), but when they do, the RGBA color will not correspond properly with the palette and color ID's. Also note that in the GUI if you change either palette or color_id, it will automatically set the RGBA color and the custom color will be lost.
 
