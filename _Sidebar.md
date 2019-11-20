@@ -9,6 +9,7 @@
   * [GUI Commands](User-Commands)
   * [Scene Graph](Native-Scene-Graph)
   * [Animation](Animation)
+  * [Color](Color)
   * [Transparency](Transparency)
   * [Texture Mapping](Texture-Mapping)
 * Hardware
