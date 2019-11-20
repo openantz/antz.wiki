@@ -24,7 +24,9 @@ Their are several hard-coded palettes:
 The palettes are generally a gradient (with 128 color_id's) between two colors, however some are more complex, such as the 'rainbow' palette.
 
 -----
-### npSetIndexColor() in 'npcolor.c' sets the nodes **RGBA** color based on **palette_id** and **color_id**.
+### Code that sets the RGBA color
+
+- npSetIndexColor() in 'npcolor.c' sets the nodes **RGBA** color based on **palette_id** and **color_id**.
 
 > switch( paletteID )
 > 	{
