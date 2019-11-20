@@ -1,4 +1,4 @@
-Color is defined in two ways, by **palette_id** combined **color_id** and by RGBA values (all of these are defined in the node table).
+Color is defined in two ways, by **palette_id** with **color_id** and by **RGBA values** (all of these are defined in the node table).
 
 - Press '-' or '+' key to change **color_id**.
 - Press ALT+'-' or ALT+'+' to change **palette_id**.
