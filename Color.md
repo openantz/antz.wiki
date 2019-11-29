@@ -1,32 +1,32 @@
-Color is defined in two ways, by **palette_id** with **color_id** and by **RGBA values** (all of these are defined in the node table).
+Color is defined in the **node** table with:
 
+- 8bit (0-255) RGBA components: **color_r, color_g, color_b & color_a**.
+- User can manually change the color based on: **palette_id** & **color_id**.
 - Press '-' or '+' key to change **color_id**.
 - Press ALT+'-' or ALT+'+' to change **palette_id**.
 
-*Note that alpha channel [Transparency](Transparency) is set separately from the color and the RGB(A) value is not changed when switching color and palette ID's.
+*Note that the (**color_a**) alpha [Transparency](Transparency) level is **NOT** effected when switching colors.
 
-Users can set custom colors (in the GUI, or table), but when they do, the RGBA color will not correspond properly with the palette and color ID's. Also note that in the GUI if you change either palette or color_id, it will automatically set the RGBA color and the custom color will be lost.
+Users can also set custom colors (not based on palette ID's), in which case the RGBA color will (usually) **NOT** correspond with the palette and color ID's. This also means that in the GUI if you change either **palette_id** or **color_id** of a node then the custom RGB color is not retained..
 
-Another exception is with 3D models, changing geometry to a custom 3D model will automatically change the RGBA values to 100% white (for texture mapping to appear in it's natural color), but the color & palette ID's will be left unchanged, when switching back to the set of hard-coded (geo) primitives, the color will revert back to its original ID values.
+Another exception is with 3D models, changing geometry to a custom 3D model will temporarily change the RGBA values to 100% white (for texture mapping to appear in it's natural color), but the color & palette ID's will be left unchanged. When switching the node back to the set of hard-coded (geo) primitives, the color will return to its original values.
 
 ------
-### 25 Color Palettes
+### 26 Color Palettes Defined
 
-Their are several hard-coded palettes:
+There are several hard-coded palettes:
 
-- palette_id = 0 is a distinct set of 20 colors.
-- palette_id 1-25 are gradients with 256 color_id's each.
-- **Odd** palette_id's are inverted colors (mirrors) of their **Even** numbered predecesor.
+- **palette_id** = 0 is a distinct set of 20 colors.
+- **palette_id**'s 1-25 are gradients with 256 color_id's each (0-255).
+- **Odd** palette_id's are **inverted** colors (mirrors) of their **Even** numbered predecessor.
 - Most palette's are linear gradients between two colors (ie: blue to green).
 - 'Rainbow Heatmap' is a composite of several gradients (ie: purple to blue-green).
 - We plan to add more hard-coded and custom palettes in the future (ie: NWS heatmaps).
 
-The palettes are generally a gradient (with 128 color_id's) between two colors, however some are more complex, such as the 'rainbow' palette.
-
 -----
-### Code that sets the RGBA color
+### Color Palette Code
 
-- npSetIndexColor() in 'npcolor.c' sets the nodes **RGBA** color based on **palette_id** and **color_id**.
+- **npSetIndexColor()** in '**npcolor.c**' sets the nodes **RGBA** color based on **palette_id** and **color_id**.
 
 > switch( paletteID )
 > 	{
