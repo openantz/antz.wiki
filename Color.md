@@ -9,7 +9,7 @@
 - Press ALT+'-' or ALT+'+' to change **palette_id**.
 - Press '9' or '0' key to change (alpha) **color_a**.
 
-#### Users can set the color by index, or custom RGBA:
+#### Users can choose a custom RGBA color:
 - Use the '**Color**' tool to set a custom **RGBA** value using a (3D) mouse, ball, 6DoF stylus, etc.
 - Custom colors are NOT based on palette ID's and will be lost if the user changes the color index.
 - Note that the (**color_a**) alpha [Transparency](Transparency) level is **NOT** effected when switching the color index.
