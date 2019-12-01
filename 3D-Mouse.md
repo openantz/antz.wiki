@@ -1,16 +1,27 @@
-## 3Dconnexion SpaceMouse
-#### ANTz-msw_2019-10-03 (v 0.213.1)
+### 3Dconnexion support added with ANTz-msw_2019-10-03 (v 0.213.1)
 
-Currently supporting the 3Dconnexion SpaceMouse (aka: SpaceBall, SpaceMouse Wireless/Pro/Enterprise/Explorer, etc.) using freeglut version 3.2, which (as of 2014) has 3Dconnexion support via glutSpaceBall() event callbacks.  Note that the system will see a 'Logitech SpaceNavigator' device driver, which MUST be separately downloaded and installed:
+Tested working with 3Dconnexion models:
+- **SpaceMouse Compact**
+- **SpaceMouse Pro**
 
-Download OS driver from: https://www.3dconnexion.com/
+Does NOT (yet) work with:
+- **SpaceMouse Enterprise** (using freeglut 3.2.0 Spaceball API).
+
+### Installation
+- Download device driver from: https://www.3dconnexion.com/
+- Note that the system will see a 'Logitech SpaceNavigator' device driver.
+- Run ANTz and configure 3Dconnexion settings (see below).
+
+### Untested 3D Mouse Devices
+- Unknown if works with other (old/new) models: https://en.wikipedia.org/wiki/3Dconnexion#Products
+- 3D mouse support is using freeglut version 3.2.0, which was updated (for current 2014) 3Dconnexion products using the traditional glutSpaceBall() event callbacks.
 
 ### Controls:
 - Left-button switches between Camera modes: **Orbit** and **Fly**.
 - Right-button switches to **'mode: Edit'**.
 - Supports **Edit tool: Combo, Move, Rotate, Scale & Color**.
 
-### IMPORTANT SETTINGS!!!!
+### IMPORTANT 3Dconnexion SETTINGS!!!!
 
 TO AVOID strange behavior (like scrollwheel from the SpaceMouse), you MIGHT NEED to config the 3Dconnexion settings.
 
