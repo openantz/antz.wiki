@@ -43,6 +43,7 @@ The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](N
   * [CPU+GPU](CPU+GPU) - Faster CPU clock = faster viz, big GPU's are good!
   * [Mixed Reality Video IO](Video) - Oh, perhaps you want cyberspace ;)
   * [AR & VR](zSpace) - Comprehend more, no really, ours works more better!
+  * [3D Mouse (6DOF)](3D-Mouse) - 3Dconnexion SpaceMouse, Navigator, Spaceball...
 
 ### Import & Export
 
