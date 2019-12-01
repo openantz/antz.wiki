@@ -16,13 +16,22 @@ Tested **3Dconnexion** models:
 *Note that the OS will see a 'Logitech SpaceNavigator' device driver.
 
 ### Untested 3D Mouse Devices
-- 3D Mouse support was updated in 2014 with freeglut version 3.2.0, it supports 3Dconnexion models up to the SpaceMouse Pro. API is based on the traditional glutSpaceBall() event callbacks.
-- May work, but **untested** on other models, listed here: https://en.wikipedia.org/wiki/3Dconnexion#Products
+- In 2014, **freeglut version 3.2.0** updated the support for **3Dconnexion** devices, which now works up to the **SpaceMouse Pro**. The API is based on the traditional **glutSpaceBall()** event callbacks.
+- Likely works, but **untested** on other models, listed here: https://en.wikipedia.org/wiki/3Dconnexion#Products
 
-### Controls:
+### Controls
+
+Navigation:
+- **mode: Camera**
+- **tool: Orbit, Fly & Look**
+
+Edit Tools:
+- **mode: Edit**
+- **tool: Combo, Move, Rotate, Scale & Color**
+
+**SpaceMouse Compact** buttons:
 - Left-button switches between Camera modes: **Orbit** and **Fly**.
 - Right-button switches to **'mode: Edit'**.
-- Supports **Edit tool: Combo, Move, Rotate, Scale & Color**.
 
 ### IMPORTANT 3Dconnexion SETTINGS!!!!
 
@@ -34,7 +43,7 @@ TO AVOID strange behavior (like scrollwheel from the SpaceMouse), you MIGHT NEED
 
 - 3rd - Set both L&R buttons to 'Disabled' (to prevent floating utility dialogs from popping up).
 
-*Default 3Dconnexion Button configurations vary with the model.
+*Default settings for 3Dconnexion button vary with the model.
 
 -----
 ### SpaceMouse (standard edition) - Uncheck ALL boxes in **'Advanced Settings'**
