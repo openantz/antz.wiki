@@ -1,20 +1,23 @@
-### 3Dconnexion support added with ANTz-msw_2019-10-03 (v 0.213.1)
+### 3D Mouse support for 3Dconnexion
 
-Tested working with 3Dconnexion models:
+ANTz supports (6DOF) 3D Mouse using **freeglut 3.2.0 Spaceball** API.
+
+Tested **3Dconnexion** models:
 - **SpaceMouse Compact**
 - **SpaceMouse Pro**
 
-Does NOT (yet) work with:
-- **SpaceMouse Enterprise** (using freeglut 3.2.0 Spaceball API).
+**freeglut 3.2.0** does **NOT** (yet) work with:
+- **SpaceMouse Enterprise**
 
 ### Installation
-- Download device driver from: https://www.3dconnexion.com/
-- Note that the system will see a 'Logitech SpaceNavigator' device driver.
+- Download and install device driver from: https://www.3dconnexion.com/
 - Run ANTz and configure 3Dconnexion settings (see below).
 
+*Note that the OS will see a 'Logitech SpaceNavigator' device driver.
+
 ### Untested 3D Mouse Devices
-- Unknown if works with other (old/new) models: https://en.wikipedia.org/wiki/3Dconnexion#Products
-- 3D mouse support is using freeglut version 3.2.0, which was updated (for current 2014) 3Dconnexion products using the traditional glutSpaceBall() event callbacks.
+- 3D Mouse support was updated in 2014 with freeglut version 3.2.0, it supports 3Dconnexion models up to the SpaceMouse Pro. API is based on the traditional glutSpaceBall() event callbacks.
+- May work, but **untested** on other models, listed here: https://en.wikipedia.org/wiki/3Dconnexion#Products
 
 ### Controls:
 - Left-button switches between Camera modes: **Orbit** and **Fly**.
@@ -78,9 +81,6 @@ Bugs:
 
 Related Issue:
 - [#165 - VR support for 6DoF interaction](../issues/165)
-
-----
-### Notes
 
 ToDo:
 - 6dof camera plane object movement.
