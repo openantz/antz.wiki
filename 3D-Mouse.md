@@ -1,13 +1,13 @@
 ### 3D Mouse support for 3Dconnexion
 
-ANTz supports (6DOF) 3D Mouse using **freeglut 3.2.0 Spaceball** API.
+ANTz supports (6DOF) 3Dconnexion 3D Mouse family using **freeglut 3.2.0 Spaceball** API.
 
-Tested **3Dconnexion** models:
+Tested working **3Dconnexion** models:
 - **SpaceMouse Compact**
 - **SpaceMouse Pro**
 
-**freeglut 3.2.0** does **NOT** (yet) work with:
-- **SpaceMouse Enterprise**
+Tested **NOT** working:
+- **SpaceMouse Enterprise** (issue related to freeglut 3.2.0)
 
 ### Installation
 - Download and install device driver from: https://www.3dconnexion.com/
