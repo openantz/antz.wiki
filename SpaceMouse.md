@@ -61,8 +61,22 @@ OSX:
 *3Dconnexion SDK can be found at https://www.3dconnexion.com/
 
 ----
-Known Bug:
-Continual drift occurs if the scope of the current object(s) change while manipulating them.  This is due to the velocity rates (move/rotate/scale) not being reset to zero when another object is selected.  This can also be used as a feature, such as setting a continual rotation rate.
+Bugs:
+- Continual drift occurs if the scope of the current object(s) change while manipulating them.  This is due to the velocity rates (move/rotate/scale) not being reset to zero when another object is selected.  This can also be used as a feature, such as setting a continual rotation rate.
+- 3Dconnexion Spacemouse Enterprise does not work. Related to the freeglut support for Spaceball done in 2014.
 
 Related Issue:
 - [#165 - VR support for 6DoF interaction](../issues/165)
+
+----
+### Notes
+
+ToDo:
+- 6dof camera plane object movement.
+- 6dof manipulate current selection set.
+- 6dof HLS color control, (custom user pallete?)
+- 6dof separate tool mode?
+- 6dof Single (up/down) axis for scale XYZ/XY/Z.
+- 6dof remove proprietary lib, (solve 3dconnexion scrollwheel issue).
+- 6dof bug: on start displays 'Orbit' mode w/ no objects and IS in fly mode. If you create an object, it diplays camera mode, but acts as if in edit mode, until 6dof click.
+- Selection highlight (wireframe) for cam mode (spacebar toggles ON/OFF).
