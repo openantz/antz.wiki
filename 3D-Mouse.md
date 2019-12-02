@@ -1,23 +1,23 @@
-### 3D Mouse support for 3Dconnexion
+### 6DOF support for 3Dconnexion (3DX) devices
 
-ANTz supports (6DOF) 3Dconnexion 3D Mouse family using **freeglut 3.2.0 Spaceball** API.
+ANTz supports 3Dconnexion 'Space' products using **freeglut 3.2.0 Spaceball** API.
 
 Tested working **3Dconnexion** models:
 - **SpaceMouse Compact**
 - **SpaceMouse Pro**
 
-Tested **NOT** working:
+Known **NOT** working:
 - **SpaceMouse Enterprise** (issue related to freeglut 3.2.0)
+
+### Untested Devices
+- In 2014, **freeglut ver 3.2.0** updated the support for **3Dconnexion** devices using the traditional **glutSpaceBall()** event callbacks. In theory all 3DX devices should work
+- 3Dconnexion devices listed here: https://en.wikipedia.org/wiki/3Dconnexion#Products
 
 ### Installation
 - Download and install device driver from: https://www.3dconnexion.com/
 - Run ANTz and configure 3Dconnexion settings (see below).
 
 *Note that the OS will see a 'Logitech SpaceNavigator' device driver.
-
-### Untested 3D Mouse Devices
-- In 2014, **freeglut version 3.2.0** updated the support for **3Dconnexion** devices, which now works up to the **SpaceMouse Pro**. The API is based on the traditional **glutSpaceBall()** event callbacks.
-- Likely works, but **untested** on other models, listed here: https://en.wikipedia.org/wiki/3Dconnexion#Products
 
 ### Controls
 
@@ -37,13 +37,13 @@ Edit Tools:
 
 TO AVOID strange behavior (like scrollwheel from the SpaceMouse), you MIGHT NEED to config the 3Dconnexion settings.
 
-- 1st - MAKE SURE that 'antz' app is running and IS the MOST RECENT active window (will be displayed within the 3Dconnexion dialog) when changing the settings.  This is because 3Dconnexion settings are NOT global, but instead specific to each app.
+- 1st - MAKE SURE that ANTz is running and IS the MOST RECENT active window when changing the settings, (the app name 'antz' will be displayed in the 3Dconnexion settings dialog, see picture below).  This is because **3Dconnexion settings are specific to each app**.
 
 - 2nd - Deselect ALL 'Navigation' checkboxes in the 3Dconnexion 'Advanced Settings' preferences (to prevent unwanted scrollwheel behavior.)
 
 - 3rd - Set both L&R buttons to 'Disabled' (to prevent floating utility dialogs from popping up).
 
-*Default settings for 3Dconnexion button vary with the model.
+*Default settings for 3Dconnexion buttons vary with the model.
 
 -----
 ### SpaceMouse (standard edition) - Uncheck ALL boxes in **'Advanced Settings'**
