@@ -102,5 +102,6 @@ Note that you need to manually create the custom video timings.  This is non-tri
 18. Verify custom settings by selecting the 'Current Resolution' tab and click the eye (lower left) and you should see:
 
 ![video_timing_1080p59_94](http://openantz.com/download/docs/images/video_timing_1080p59_94.png)
-*Note that it will show '59.939Hz' which is within nVidia's specification of +/-0.002Hz.
+
+*Note that it shows '59.939Hz' which is within nVidia's specification of +/-0.002Hz (the difference may do to valid timing increments, more homework is needed here!)
 
