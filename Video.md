@@ -98,8 +98,9 @@ Note that you need to manually create the custom video timings.  This is non-tri
 14. Reboot.
 15. Launch SwitchResX and select the monitor.
 16. Select 'Custom Resolutions' tab and click 'Activate Immediately'.
-17. Hopefully your monitor is now at 59.94Hz, you can verify custom settings by selecting the 'Current Resolution' tab and click the eye (lower left) and you should see:
+17. Your monitor should now be 59.94Hz
+18. Verify custom settings by selecting the 'Current Resolution' tab and click the eye (lower left) and you should see:
 
 ![video_timing_1080p59_94](http://openantz.com/download/docs/images/video_timing_1080p59_94.png)
-
+*Note that it will show '59.939Hz' which is within nVidia's specification of +/-0.002Hz.
 
