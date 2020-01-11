@@ -99,7 +99,10 @@ Note that you need to manually create the custom video timings.  This is non-tri
 15. Launch SwitchResX and select the monitor.
 16. Select 'Custom Resolutions' tab and click 'Activate Immediately'.
 17. Your monitor should now be 59.94Hz
-18. Verify custom settings by selecting the 'Current Resolution' tab and click the eye (lower left) and you should see:
+18. Verify custom settings by selecting the 'Current Resolution' tab and click the 'eye' (lower left icon) and you should see:
+19. Repeat steps 7-18 for all displays you wish to conform to 59.94Hz.
+
+*Similar for 720P.
 
 ![video_timing_1080p59_94](http://openantz.com/download/docs/images/video_timing_1080p59_94.png)
 
