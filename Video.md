@@ -63,7 +63,7 @@ verify firmware ver X.X+ (upgrade if older).
 
 NVIDIA X Server Settings
 
-- Edit your monitor(s) frequency to 59.94 (vim ~/.config/monitors.xml). Hint, you will need to have set at least one resolution in the GUI (Settings->Devices->Displays->Resolution).
+- Edit your monitor(s) frequency 'RATE' to 59.94 (vim ~/.config/monitors.xml). Hint, you will need to have set at least one resolution in the GUI (Settings->Devices->Displays->Resolution) to generate the 'monitors.xml' file with default resolution settings. After editing the monitors file, save and reboot, then go back to the 'Displays' dialog and set the 'Resolution' (1280 x 720 OR 1920 x 1080) and 'Refresh Rate' to 59.94Hz.
 - Enable Frame Lock:
 1. Open NVIDIA X Server Settings and click 'Frame Lock' (left menu).
 2. Click 'Add Devices' (hit 'OK' for default 'localhost.localdomain:0.0').
