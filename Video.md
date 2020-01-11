@@ -78,7 +78,28 @@ Hint: widen the utility window to see all settings: HOUSE(genlock) indicator, Se
 
 We use the app 'SwitchResX4' to set a custom monitor (EDID) resolution to 59.94Hz.  The app currently (Jan, 2020) has a free 10day trial and is $16/seat to purchase:
 
-- DOWNLOAD 'SwitchResX4' at: https://www.madrau.com/
+- DOWNLOAD 'SwitchResX' at: https://www.madrau.com/
 
 Note that you need to manually create the custom video timings.  This is non-trivial, however we found that these settings worked for 1920x1080 @ 59.94Hz (connected to a BMD MicroConverter):
+
+1. Install the app, allow it under 'System Preferences... -> Security & Privacy -> General.
+2. Shutdown, start and hold 'Command+R' to get into the recovery tools.
+3. Open a 'Terminal' under the 'Utilities' pulldown.
+4. Type 'csrutil disable' and hit Enter.
+5. Reboot.
+6. Launch 'SwitchResX' (directly or from System Preferences).
+7. Select the monitor (to set to 59.94Hz).
+8. Select 'Custom Resolutions' tab.
+9. Click '+' to add a new resolution.
+10. Double-Click the new item to edit.
+11. Change the Vertical 'Hz' to 59.94 (lower right setting, see image below.)
+12. Hit 'OK'.
+13. Click 'Save settings' from the 'File' pulldown.
+14. Reboot.
+15. Launch SwitchResX and select the monitor.
+16. Select 'Custom Resolutions' tab and click 'Activate Immediately'.
+17. Hopefully your monitor is now at 59.94Hz, you can verify custom settings by selecting the 'Current Resolution' tab and click the eye (lower left) and you should see:
+
+![video_timing_1080p59_94](http://openantz.com/download/docs/images/video_timing_1080p59_94.png)
+
 
