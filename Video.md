@@ -76,9 +76,9 @@ Hint: widen the utility window to see all settings: HOUSE(genlock) indicator, Se
 ---
 ### OSX - WTF do i do to get 59.94Hz!!!!
 
-- We use the app 'SwitchResX4' to set a custom monitor (EDID) resolution to get 59.94Hz.  The app currently (Jan, 2020) has a free 10day trial and is $16/seat to purchase:
+We use the app 'SwitchResX4' to set a custom monitor (EDID) resolution to 59.94Hz.  The app currently (Jan, 2020) has a free 10day trial and is $16/seat to purchase:
 
-DOWNLOAD 'SwitchResX4' at: https://www.madrau.com/
+- DOWNLOAD 'SwitchResX4' at: https://www.madrau.com/
 
 Note that you need to manually create the custom video timings.  This is non-trivial, however we found that these settings worked for 1920x1080 @ 59.94Hz (connected to a BMD MicroConverter):
 
