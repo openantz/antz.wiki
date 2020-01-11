@@ -80,7 +80,7 @@ We use the app 'SwitchResX4' to set a custom monitor (EDID) resolution to 59.94H
 
 - DOWNLOAD 'SwitchResX' at: https://www.madrau.com/
 
-Note that you need to manually create the custom video timings.  This is non-trivial, however we found that these settings worked for 1920x1080 @ 59.94Hz (connected to a BMD MicroConverter):
+You need to manually create the custom video timings.  This is non-trivial, however we found that these settings worked for 1920x1080 @ 59.94Hz (connected to a BMD MicroConverter):
 
 1. Install the app, allow it under 'System Preferences... -> Security & Privacy -> General.
 2. Shutdown, start and hold 'Command+R' to get into the recovery tools.
@@ -102,9 +102,13 @@ Note that you need to manually create the custom video timings.  This is non-tri
 18. Verify custom settings by selecting the 'Current Resolution' tab and click the 'eye' (lower left icon) and you should see:
 19. Repeat steps 7-18 for all displays you wish to conform to 59.94Hz.
 
-*Similar for 720P.
-
 ![video_timing_1080p59_94](http://openantz.com/download/docs/images/video_timing_1080p59_94.png)
 
 *Note that it shows '59.939Hz' which is within nVidia's specification of +/-0.002Hz (the difference may do to valid timing increments, more homework is needed here!)
+
+Steps are similar for 720P_59.94 with settings:
+
+![video_timing_1080p59_94](http://openantz.com/download/docs/images/video_timing_720p59_94.png)
+
+
 
