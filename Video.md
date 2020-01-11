@@ -1,15 +1,18 @@
+We recommend using 'progressive' video formats whenever possible (720P, 1080P, 2K).
+
+#### Contact us for PROFESSIONAL VIDEO support at: pro@gaiaviz.com
 
 #### QUALIFIED VIDEO FORMATS:
 - **720P @ 59.94Hz**
 - **1080P @ 59.94Hz**
 
-*In general, SMPTE formats (525i, 576i, 2K) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work.
+*In general, SMPTE formats (525i, 576i, 1080i, 2K) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work.
 
-#### Contact us for PROFESSIONAL VIDEO support at: pro@gaiaviz.com
+**Note, we do NOT support interlaced textures and you will get artifacts if VIDEO INPUT is interlaced!
 
 ---
 
-Live video capture supported using either [AJA Kona](https://www.aja.com/family/kona) or [Blackmagic Design Decklink](https://www.blackmagicdesign.com/) hardware.
+Live video input using [AJA Kona](https://www.aja.com/family/kona) (& Corevid series) or [Blackmagic Design](https://www.blackmagicdesign.com/) (DeckLink, Intensity Shuttle, UltraStudio Mini Recorder...) hardware.  Note that both AJA and BMD can theoretically be used at the same time (and some do), but this is NOT recommended by the manufactures.
 
 Minimum video latency is ONLY* obtained using nVidia GPUdirect with compatible hardware.
 
