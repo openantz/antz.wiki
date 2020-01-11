@@ -1,10 +1,10 @@
-We recommend using 'progressive' video formats whenever possible (720P, 1080P, 2K).
-
 #### Contact us for PROFESSIONAL VIDEO support at: pro@gaiaviz.com
 
 #### QUALIFIED VIDEO FORMATS:
 - **720P @ 59.94Hz**
 - **1080P @ 59.94Hz**
+
+We recommend using 'progressive' video formats whenever possible (720P, 1080P, 2K).
 
 *In general, SMPTE formats (525i, 576i, 1080i, 2K) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work.
 
