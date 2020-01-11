@@ -16,19 +16,19 @@ Live video input using [AJA Kona](https://www.aja.com/family/kona) (& Corevid se
 
 Minimum video latency is ONLY* obtained using nVidia GPUdirect with compatible hardware.
 
-*Currently we do NOT support ATI DirectGMA as we do not have a dev system to code on.
+*Currently we do NOT support ATI DirectGMA as we do not have a dev system.
 
 We test using two different (cost effective) systems.
 
-Minimum System:
-- AJA Kona LHi (GPUdirect)
-- nVidia SDI Output Option II (has Genlock!)
-- nVidia Quadro 4000 (GPUdirect)
-- i7 CPU w/ 12GB
+12bit SDI Output:
+- AJA Kona LHi for video Input (with GPUdirect)
+- nVidia Quadro SDI Output Option II (has Genlock, but adds latency!)
+- nVidia Quadro 4000 (up to K6000).
+- i7 3930K 6-core CPU w/ 16GB.
 
-Mid-price System:
+Low-latency System:
 - AJA Kona 3G (GPUdirect)
-- nVidia SYNC
+- nVidia Quadro SYNC
 - nVidia Quadro K6000 12GB (GPUdirect)
 - i7 5930K 6-core CPU w/ 16GB DDR4-2400
 
