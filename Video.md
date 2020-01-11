@@ -22,7 +22,7 @@ We test using two different (cost effective) systems.
 
 Minimum System:
 - AJA Kona LHi (GPUdirect)
-- nVidia SDI Output Option II (SYNC)
+- nVidia SDI Output Option II (has Genlock!)
 - nVidia Quadro 4000 (GPUdirect)
 - i7 CPU w/ 12GB
 
