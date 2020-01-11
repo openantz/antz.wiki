@@ -36,7 +36,7 @@ In theory, the latest HW is directly compatible, and we would be happy to test a
 
 AJA Kona family is supported using the 'ntv2sdk' which includes Kona 5, 4, 3G, LHi, LHe Plus, IP and Corvid series.
 
-Blackmagic Design Decklink capture has been tested using the Intensity Shuttle USB and Thunderbolt versions.
+Blackmagic Design Decklink capture has been tested using the Intensity Shuttle USB and Thunderbolt versions, as well as the UltraStudio Mini Recorder.
 
 nVidia Quadro (4000 series and above) is required to use GPUdirect and/or house sync. Reference SYNC (genlock) tested using nVidia SDI Output Option II. In theory, the nVidia SYNC or SYNC II could be used in place of the SDI Output card. 
 - Quadro SDI Output Option II - Quadro: 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000
