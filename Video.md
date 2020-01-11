@@ -1,3 +1,14 @@
+
+#### QUALIFIED VIDEO FORMATS:
+- **720P @ 59.94Hz**
+- **1080P @ 59.94Hz**
+
+*In general, SMPTE formats (525i, 576i, 2K) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work.
+
+#### Contact us for PROFESSIONAL VIDEO support at: pro@gaiaviz.com
+
+---
+
 Live video capture supported using either [AJA Kona](https://www.aja.com/family/kona) or [Blackmagic Design Decklink](https://www.blackmagicdesign.com/) hardware.
 
 Minimum video latency is ONLY* obtained using nVidia GPUdirect with compatible hardware.
@@ -25,14 +36,46 @@ AJA Kona family is supported using the 'ntv2sdk' which includes Kona 5, 4, 3G, L
 Blackmagic Design Decklink capture has been tested using the Intensity Shuttle USB and Thunderbolt versions.
 
 nVidia Quadro (4000 series and above) is required to use GPUdirect and/or house sync. Reference SYNC (genlock) tested using nVidia SDI Output Option II. In theory, the nVidia SYNC or SYNC II could be used in place of the SDI Output card. 
-- nVidia SDI Output Option II (Quadro 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000)
-- nVidia SYNC (Quadro 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000, M4000, M5000, M6000)
-- nVidia SYNC II (Quadro P4000, P5000, P6000, GP100)
+- Quadro SDI Output Option II - Quadro: 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000
+- Quadro SYNC - Quadro: 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000, M4000, M5000, M6000
+- Quadro SYNC II - Quadro: P4000, P5000, P6000, GP100, GV100, RTX 4000, RTX 5000, RTX 6000, RTX 8000
 
 You can connect the reference input to either house sync or a pass through input from the video capture hardware.
 
-*IMPORTANT READ BELOW!!!
+---
+### TRICKS n TIPS - 59.94Hz vs 60.0Hz 
 
-Avoid frame tearing when using (non 60Hz) broadcast 59.94Hz standards (1080i, 720p, etc.) Check that nVidia Control Panel 'View system topology' shows 59.94Hz for all display outputs accept the one labelled 'NVIDIA-SDI' will show 60.00Hz (weird, but do not believe it, it's actually 59.94Hz if the rest of the GPU outputs are 59.94Hz). The 'SDI Output' should also show 59.94Hz for the 'Sync signal (External sync)'. You may need to connect ALL of your GPU display ports to a broadcast monitor, TV or HDMI -> SDI converter in order to expose the 59Hz option under 'Change Resolution'.
+- **Quadro SDI Output Option II** - Avoid frame tearing when using broadcast 59.94Hz standards (1080i, 720p, 525i, etc.) Check that nVidia Control Panel 'View system topology' shows 59.94Hz for all display outputs accept the one labelled 'NVIDIA-SDI' will show 60.00Hz (weird, but do not believe it, it's actually 59.94Hz if the rest of the GPU outputs are 59.94Hz). The 'SDI Output' should also show 59.94Hz for the 'Sync signal (External sync)'. You may need to connect ALL of your GPU display ports to a broadcast monitor, TV or HDMI -> SDI converter in order to expose the 59Hz option under 'Change Resolution'.
 
-VSync should be Off, unless using DVI or Displayport Output. Can control V-Sync only if the V-Sync in the nVidia Conrol Panel is set to 'controlled by application'.
+- **Quadro SDI Output Option II** - VSYNC should be OFF (unless using DVI or DP output). Can control V-Sync only if the V-Sync in the nVidia Conrol Panel is set to 'controlled by application'.
+
+- **BMD MicroConverter HDMI to SDI - May NEED to configure for **1080p59.94b** using the BMD converter utility (factory default is  1080p59.94a).
+
+verify firmware ver X.X+ (upgrade if older). 
+- **BMD MicroConverter SDI to HDMI -
+
+---
+
+### CENTOS / RHEL
+
+NVIDIA X Server Settings
+
+- Edit your monitor(s) frequency to 59.94 (vim ~/.config/monitors.xml). Hint, you will need to have set at least one resolution in the GUI (Settings->Devices->Displays->Resolution).
+- Enable Frame Lock:
+1. Open NVIDIA X Server Settings and click 'Frame Lock' (left menu).
+2. Click 'Add Devices' (hit 'OK' for default 'localhost.localdomain:0.0').
+3. Check the 'Server' box next to your primary output monitor (frequency needs to be close to the House Sync.)
+4. Click 'Enable Frame Lock', if you get a green blinking SYNC LED on the board, then your good!  You should also see a green indicator next to 'Receiving' with 'Rate: 59.9400Hz' and green for 'House' and 'Timing' as well. If you do not and you have a solid lit green LED for SYNC (meaning you have a valid House Sync signal), then it is likely you need to configure the 'RATE' in your ~/.config/monitor.xml file to 59.94 for all monitors.
+4. Optionally, set **Color Space** & Range to **YCbCr444** (or default RGB) by selecting the monitor and selecting the 'Controls' tab.
+
+Hint: widen the utility window to see all settings: HOUSE(genlock) indicator, Server, Client, etc.
+
+---
+### OSX - WTF do i do to get 59.94Hz!!!!
+
+- We use the app 'SwitchResX4' to set a custom monitor (EDID) resolution to get 59.94Hz.  The app currently (Jan, 2020) has a free 10day trial and is $16/seat to purchase:
+
+DOWNLOAD 'SwitchResX4' at: https://www.madrau.com/
+
+Note that you need to manually create the custom video timings.  This is non-trivial, however we found that these settings worked for 1920x1080 @ 59.94Hz (connected to a BMD MicroConverter):
+
