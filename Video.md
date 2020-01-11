@@ -110,4 +110,4 @@ You need to manually create the custom video timings.  This is non-trivial, howe
 
 Steps are similar for 720P_59.9 settings:
 
-![video_timing_1080p59_94](http://openantz.com/download/docs/images/video_timing_720p59_94.png)
+![video_timing_720p59_94](http://openantz.com/download/docs/images/video_timing_720p59_94.png)
