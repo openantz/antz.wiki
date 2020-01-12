@@ -1,7 +1,7 @@
 ### Foreword
 **Low-latency video** is essential for high-quality interactive events.  In general, **total-latency <60ms** is great and **100ms is the upper-limit** for good real-time immersion. Total-latency is from (camera) photon to (screen) photon. This keeps the dancers in step with the beat and lip-sync looking natural.  In general, musicians often talk about 5-7ms to stay in sync with their group and VR studies have shown that humans can visually perceive a single millisecond!
 
-**House Sync or Sync from Camera** - For lowest latency you need to have all of your video inputs synchronized. Traditional (and still the most solid method) is to have a **house sync generator** that is used to genlock **ALL** video devices (camera's, VTR's, computers, etc.) Most HD equipment will accept both bi-level (NTSC/PAL) and tri-level (analog HD) sync.
+**Sync your Cameras!** For the lowest feasible latency you need to have all of your video inputs (genlock) synchronized. This avoids delays caused by time base correction. Traditional (and the most robust method) is to have a **house sync generator** that syncs **ALL** video devices: cameras, computers, switchers, DDR's, etc. Most HD equipment will accept both bi-level (NTSC/PAL) and tri-level (analog HD) sync. If your **camera's do not have genlock**, then sync your (GPU) FX system to your primary camera.
 
 #### Contact us for PROFESSIONAL VIDEO support at: pro@gaiaviz.com
 
