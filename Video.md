@@ -4,7 +4,7 @@
 - **720p59.94**
 - **1080p59.94**
 
-We highly recommend using **PROGRESSIVE** video formats whenever possible (720P, 1080P, 2K...)
+We ONLY recommend using **PROGRESSIVE** video formats (480P, 720P, 1080P, 2K, 4k...)
 
 *In general, other formats (525i, 576i, 1080i, 2K) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work.
 
