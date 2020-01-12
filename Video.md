@@ -128,3 +128,9 @@ You need to manually create the custom video timings.  This is non-trivial, howe
 Steps are similar for 720P_59.9 settings:
 
 ![video_timing_720p59_94](http://openantz.com/download/docs/images/video_timing_720p59_94.png)
+
+---
+
+### Speed of Sound Matters
+Venue size makes a difference, since sounds travels 343m/s, audio is delayed an entire frame every **5.7 meters** from the stage. **Someone at 17m from stage has 3 frames equivalent of audio delay**, quite convenient! A good video editor knows that you want the audio video sync within +/- 1 frame, and it's better to have the audio get behind the video, rather then vice versa.  Otherwise you get an unnatural feel, likely because in the real world we tend to see something before the sound arrives, like thunder & lighting.
+
