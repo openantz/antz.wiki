@@ -17,7 +17,7 @@ In general, other formats (525i, 576i, 1080i) and frequencies (23.98, 24PsF, 25,
 
 ---
 
-Professional video supported using [AJA Kona](https://www.aja.com/family/kona) (& Corevid series) or [Blackmagic Design](https://www.blackmagicdesign.com/) (DeckLink, Intensity Shuttle, UltraStudio Mini Recorder...) hardware.  Note that both AJA and BMD can theoretically be used at the same time (and some do), but this is NOT recommended by the manufactures.
+Live video capture hardware is supported for [AJA Kona](https://www.aja.com/family/kona) (& Corevid series) or [Blackmagic Design](https://www.blackmagicdesign.com/) (DeckLink, Intensity Shuttle, UltraStudio Mini Recorder...) hardware.  Note that both AJA and BMD can theoretically be used at the same time (and some do), but this is NOT recommended by the manufactures.
 
 Minimum video latency is ONLY obtained using nVidia GPUdirect or ATI DirectGMA* with compatible video IO hardware.
 
