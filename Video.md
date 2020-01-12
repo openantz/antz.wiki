@@ -6,7 +6,7 @@
 
 We ONLY recommend using **PROGRESSIVE** video formats (480P, 720P, 1080P, 2K, 4k...)
 
-*In general, other formats (525i, 576i, 1080i, 2K) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work.
+*In general, other formats (525i, 576i, 1080i) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work.
 
 **Note, **we do NOT support interlaced textures** and you will get artifacts if VIDEO INPUT is interlaced!
 
