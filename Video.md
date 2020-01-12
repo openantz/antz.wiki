@@ -56,11 +56,11 @@ You can connect the reference input to either house sync or a pass through input
 
 - **Quadro SDI Output Option II** - VSYNC should be OFF (unless using DVI or DP output). Can control V-Sync only if the V-Sync in the nVidia Conrol Panel is set to 'controlled by application'.
 
-- **BMD MicroConverter HDMI to SDI** - May NEED to configure for **1080p59.94b** using the BMD converter utility (factory default may be 1080p59.94a)... verify firmware ver X.X+ (upgrade if older).
+- **BMD MicroConverter HDMI to SDI** - May NEED to configure for **1080p59.94b** using the BMD converter utility (factory default was **1080p59.94a**)... verify firmware ver X.X+ (upgrade if older).
 
 - **BMD Intensity Shuttle** - Best with 720p59.94, note that it does NOT detect input format, which must be set manually.
 
-- **BMD UltraStudio Mini Recorder** - Best with 720p59.94, does NOT auto-switch on input. HDMI or SDI source must be set using the utility (it does remember when powered off).
+- **BMD UltraStudio Mini Recorder** - Best with 720p59.94, does NOT auto-switch on input. HDMI or SDI source must be set using the utility (it remembers its last setting when powered off).
 
 ---
 
