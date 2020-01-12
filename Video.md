@@ -61,7 +61,7 @@ You can connect the reference input to either house sync or a pass through input
 
 - **BMD Intensity Shuttle** - Best with 720p59.94, note that it does NOT detect input format, which must be set manually.
 
-- **BMD UltraStudio Mini Recorder** - Best with 720p59.94, does NOT auto-switch on input. HDMI or SDI source must be set using the utility (it remembers its last setting when powered off).
+- **BMD UltraStudio Mini Recorder** - Best with 720p59.94, does NOT auto-switch between inputs. HDMI or SDI source must be set using the utility (it remembers its last setting when powered off).
 
 ---
 
