@@ -8,7 +8,7 @@ We ONLY recommend using **PROGRESSIVE** video formats (480P, 720P, 1080P, 2K, 4K
 
 We **do NOT support interlaced textures** and you will get artifacts if VIDEO INPUT is interlaced!
 
-In general, other formats (525i, 576i, 1080i) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work, but with artifacts intrinsic to interlacing, scaling or conversion (3:2 pulldown). Interlaced signals also tend to **double the latency**!!!
+In general, other formats (525i, 576i, 1080i) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work, but with artifacts intrinsic to interlacing, scaling or conversion (up/down/cross, frame rate, 3:2 pulldown, etc..). Interlaced signals will **double the latency** due to the (GPU & Video IO) frame buffers moving both fields (odd & even) as a complete frame (typically 29.97Hz instead of the single field processing at 59.94Hz).
 
 
 ---
