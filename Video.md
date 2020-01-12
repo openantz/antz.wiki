@@ -1,6 +1,8 @@
 ### Foreword
 **Low-latency video** is essential for high-quality interactive events.  In general, **total-latency <60ms** is great and **100ms is the upper-limit** for good real-time immersion. Total-latency is from (camera) photon to (screen) photon. This keeps the dancers in step with the beat and lip-sync looking natural.  In general, musicians often talk about 5-7ms to stay in sync with their group and VR studies have shown that humans can visually perceive a single millisecond!
 
+**House Sync or Sync from Camera** - For lowest latency you need to have all of your video inputs synchronized. Traditional (and still the most solid method) is to have a **house sync generator** that is used to genlock **ALL** video devices (camera's, VTR's, computers, etc.) Most HD equipment will accept both bi-level (NTSC/PAL) and tri-level (analog HD) sync.
+
 #### Contact us for PROFESSIONAL VIDEO support at: pro@gaiaviz.com
 
 #### QUALIFIED VIDEO FORMATS:
@@ -68,12 +70,9 @@ You can connect the reference input to either house sync or a pass through input
 #### Converters:
 - **BMD MicroConverter HDMI to SDI** - May NEED to configure for **1080p59.94b** using the BMD converter utility (factory default was **1080p59.94a**)... verify firmware ver X.X+ (upgrade if older).
 
-
 - **WARNING - Generic SDI <-> HDMI converters** - Tend to produce troublesome video signals.  We have tried several of the generic SDI to HDMI and HDMI to SDI converters.  All have failed one way or another, some worked for a while before burning out, others seemed to work but caused timing problems (non-compliant video signals).  
 
 - Use **professional** cross converters (scaling, frame rate, signal format) from experienced video manufactures such as: [AJA](https://aja.com/), [BlackMagic Designs (BMD)](https://www.blackmagicdesign.com/), [DECIMATOR](http://decimator.com/), [Gefen](https://gefen.com), etc. You may want to see: [B&H - Signal Processing & Distribution](https://www.bhphotovideo.com/c/browse/Studio-Facility-Equipment/ci/13535/N/4028759669)
-
-- **House Sync or Sync from Camera** - For lowest latency you need to have all of your video inputs synchronized. Traditional (and still the most solid method) is to have a **house sync generator** that is used to genlock **ALL** video sources (camera's, VTR's, computers, etc.) Most modern gear will accept both bi-level (NTSC/PAL) and tri-level sync (analog HD) is accepted by most modern equipment (including the Quadro SYNC).
 
 - **Gefen GTV-HDMI-2-COMPSVIDSN** - HDMI to composite scaler could be useful for extracting sync from a camera.
 
