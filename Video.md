@@ -9,7 +9,7 @@
 - **720p59.94**
 - **1080p59.94**
 
-We ONLY recommend using **PROGRESSIVE** video formats (480P, 720P, 1080P, 2K, 4K...)
+We ONLY recommend using **PROGRESSIVE** video formats (480P, 720P, 1080P...)
 
 We **do NOT support interlaced textures** and you will get artifacts if VIDEO INPUT is interlaced!
 
@@ -17,11 +17,13 @@ In general, other formats (525i, 576i, 1080i) and frequencies (23.98, 24PsF, 25,
 
 ---
 
-Live video capture hardware is supported for [AJA Kona](https://www.aja.com/family/kona) (& Corevid series) or [Blackmagic Design](https://www.blackmagicdesign.com/) (DeckLink, Intensity Shuttle, UltraStudio Mini Recorder...) hardware.  Note that both AJA and BMD can theoretically be used at the same time (and some do), but this is NOT recommended by the manufactures.
+### FX System HW
 
-Minimum video latency is ONLY obtained using nVidia GPUdirect or ATI DirectGMA* with compatible video IO hardware.
+Minimum video latency with a GPU is ONLY obtained using nVidia **GPUdirect** or ATI DirectGMA* with compatible video IO hardware.
 
-*Currently we do NOT support ATI DirectGMA, though the API differences are minimal, we don't have a dev system.
+*Currently we do NOT support ATI DirectGMA, (though API differences are minimal).
+
+We support GPUdirect video capture using either [AJA](https://www.aja.com/family/kona) (IoXT, Kona & Corevid series) or [Blackmagic Design](https://www.blackmagicdesign.com/) (DeckLink, Intensity Shuttle, UltraStudio Mini Recorder...) hardware.  Note that both AJA and BMD can theoretically be used in the same system (and some do), but this is NOT recommended by the manufactures.
 
 We test using two different (cost effective) systems.
 
