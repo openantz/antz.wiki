@@ -49,30 +49,33 @@ nVidia Quadro (4000 series and above) is required to use GPUdirect and/or house 
 You can connect the reference input to either house sync or a pass through input from the video capture hardware.
 
 ---
-### TRICKS n TIPS - 59.94Hz vs 60.0Hz 
+### TIPS n TRICKS - 59.94Hz vs 60.0Hz 
 
-- **Cross-Industry Confusion** - There is much confusion (outside of broadcast) about 60.0Hz vs 59.94Hz video.  Many devices auto-select and misrepresent the actual format.  Monitors will round the number up.  Windows display settings will show 59 or 60 Hz while actual video timing can be +/-1 Hz which means that either can be 59.94Hz (usually **59 is** and **60 is NOT**, but you have to check!). GoPro (Hero3) will display 720P60 (but is actually true 720p59.94) and so & so on.... KEEP IN MIND that you have to check your actual frequencies, auto-selected modes often get confused and computers especially are very good at producing video signals that are not broadcast (SMPTE) compliant!  **There are 3rd party utilities** (discussed below) that can help you force video output to 59.94Hz from OSX and MSW machines. For pro-video, CentOS/RHEL is your friend.
+**Cross-Industry Confusion** - There is much confusion (outside of broadcast) about 60.0Hz vs 59.94Hz video.  Many devices auto-select and misrepresent the actual format.  Monitors will round the number up.  Windows display settings will show 59 or 60 Hz while actual video timing can be +/-1 Hz which means that either can be 59.94Hz (usually **59 is** and **60 is NOT**, but you have to check!). GoPro (Hero3) will display 720P60 (but is actually true 720p59.94) and so & so on.... KEEP IN MIND that you have to check your actual frequencies, auto-selected modes often get confused and computers especially are very good at producing video signals that are not broadcast (SMPTE) compliant!  **There are 3rd party utilities** (discussed below) that can help you force video output to 59.94Hz from OSX and MSW machines. For pro-video, CentOS/RHEL is your friend.
 
+#### Quadro Cards:
 - **Quadro Sync** - be patient, this card is mode dependent. Monitors (connected to the GPU) need to be capable of matching frequency with the genlock/sync source (59.94Hz). It is possible to use a standard NTSC composite video source for the sync signal, such as the analog output of the AJA Kona cards, (or you can also find cheap HDMI to CVBS converters online). It is quick to detect a sync signal, but takes a moment to lock an (output) monitor to sync. As noted in the [nVidia Quadro Sync Users Guide](https://www.nvidia.com/docs/IO/146566/quadro-sync-user-guide.pdf) Framelock can take a few minutes!!!!
 
 - **Quadro SDI Output Option II** - Avoid frame tearing when using broadcast 59.94Hz standards (1080i, 720p, 525i, etc.) Check that nVidia Control Panel 'View system topology' shows 59.94Hz for all display outputs accept the one labelled 'NVIDIA-SDI' will show 60.00Hz (weird, but do not believe it, it's actually 59.94Hz if the rest of the GPU outputs are 59.94Hz). The 'SDI Output' should also show 59.94Hz for the 'Sync signal (External sync)'. You may need to connect ALL of your GPU display ports to a broadcast monitor, TV or HDMI -> SDI converter in order to expose the 59Hz option under 'Change Resolution'.
 
 - **Quadro SDI Output Option II** - VSYNC should be OFF (unless using DVI or DP output). Can control V-Sync only if the V-Sync in the nVidia Conrol Panel is set to 'controlled by application'.
 
-- **BMD MicroConverter HDMI to SDI** - May NEED to configure for **1080p59.94b** using the BMD converter utility (factory default was **1080p59.94a**)... verify firmware ver X.X+ (upgrade if older).
-
+#### AJA & BMD video capture:
 - **BMD Intensity Shuttle** - Best with 720p59.94, note that it does NOT detect input format, which must be set manually.
 
 - **BMD UltraStudio Mini Recorder** - Best with 720p59.94, does NOT auto-switch between inputs. HDMI or SDI source must be set using the utility (it remembers its last setting when powered off).
+
+#### Converters:
+- **BMD MicroConverter HDMI to SDI** - May NEED to configure for **1080p59.94b** using the BMD converter utility (factory default was **1080p59.94a**)... verify firmware ver X.X+ (upgrade if older).
+
 
 - **WARNING - Generic SDI <-> HDMI converters** - Tend to produce troublesome video signals.  We have tried several of the generic SDI to HDMI and HDMI to SDI converters.  All have failed one way or another, some worked for a while before burning out, others seemed to work but caused timing problems (non-compliant video signals).  
 
 - Use **professional** cross converters (scaling, frame rate, signal format) from experienced video manufactures such as: [AJA](https://aja.com/), [BlackMagic Designs (BMD)](https://www.blackmagicdesign.com/), [DECIMATOR](http://decimator.com/), [Gefen](https://gefen.com), etc. You may want to see: [B&H - Signal Processing & Distribution](https://www.bhphotovideo.com/c/browse/Studio-Facility-Equipment/ci/13535/N/4028759669)
 
-
 - **House Sync or Sync from Camera** - For lowest latency you need to have all of your video inputs synchronized. Traditional (and still the most solid method) is to have a **house sync generator** that is used to genlock **ALL** video sources (camera's, VTR's, computers, etc.) Most modern gear will accept both bi-level (NTSC/PAL) and tri-level sync (analog HD) is accepted by most modern equipment (including the Quadro SYNC).
 
-- Gefen GTV-HDMI-2-COMPSVIDSN 
+- **Gefen GTV-HDMI-2-COMPSVIDSN** - HDMI to composite scaler could be useful for extracting sync from a camera.
 
 ---
 
