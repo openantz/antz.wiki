@@ -23,13 +23,13 @@ Minimum video latency is ONLY obtained using nVidia GPUdirect or ATI DirectGMA* 
 
 We test using two different (cost effective) systems.
 
-12bit SDI Output:
+Low-cost system:
 - AJA Kona LHi for video Input (with GPUdirect)
-- nVidia Quadro SDI Output Option II (has Genlock, but adds latency!)
+- nVidia Quadro SDI Output Option II (12bit HD-SDI)
 - nVidia Quadro 4000 (up to K6000).
 - i7 3930K 6-core CPU w/ 16GB.
 
-Low-latency System:
+Mid-cost System:
 - AJA Kona 3G (GPUdirect)
 - nVidia Quadro SYNC
 - nVidia Quadro K6000 12GB (GPUdirect)
@@ -37,7 +37,7 @@ Low-latency System:
 
 In theory, the latest HW is directly compatible, and we would be happy to test any system you provide!
 
-AJA Kona family is supported using the 'ntv2sdk' which includes Kona 5, 4, 3G, LHi, LHe Plus, IP and Corvid series.
+AJA video IO is implemented using the their 'ntv2sdk' which supports IoXT, Kona 5, 4, 3G, LHi, LHe Plus, IP and Corvid series.
 
 Blackmagic Design Decklink capture has been tested using the Intensity Shuttle USB and Thunderbolt versions, as well as the UltraStudio Mini Recorder.
 
