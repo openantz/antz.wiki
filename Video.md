@@ -63,6 +63,8 @@ You can connect the reference input to either house sync or a pass through input
 
 - **BMD UltraStudio Mini Recorder** - Best with 720p59.94, does NOT auto-switch between inputs. HDMI or SDI source must be set using the utility (it remembers its last setting when powered off).
 
+- **WARNING - Generic SDI <-> HDMI converters** - Tend to fail and produce invalid video signals.  We have tried several of the generic SDI to HDMI and HDMI to SDI converters.  All have failed, some worked for a while before burning out, others worked but we realized they were not producing compatible signals.  We suggest you buy converters from professional video manufactures (BMD, AJA, Geffen, Lynx, etc.)  
+
 ---
 
 ### CENTOS / RHEL
