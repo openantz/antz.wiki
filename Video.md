@@ -4,11 +4,11 @@
 - **720p59.94**
 - **1080p59.94**
 
-We recommend using 'progressive' video formats whenever possible (720P, 1080P, 2K...)
+We highly recommend using **PROGRESSIVE** video formats whenever possible (720P, 1080P, 2K...)
 
 *In general, other formats (525i, 576i, 1080i, 2K) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work.
 
-**Note, we do NOT support interlaced textures and you will get artifacts if VIDEO INPUT is interlaced!
+**Note, **we do NOT support interlaced textures** and you will get artifacts if VIDEO INPUT is interlaced!
 
 ---
 
@@ -47,6 +47,8 @@ You can connect the reference input to either house sync or a pass through input
 
 ---
 ### TRICKS n TIPS - 59.94Hz vs 60.0Hz 
+
+- **Quadro Sync** - be patient, this card is mode dependent. Monitors (connected to the GPU) need to be capable of matching frequency with the genlock/sync source (59.94Hz). It is possible to use a standard NTSC composite video source for the sync signal, such as the analog output of the AJA Kona cards, (or you can also find cheap HDMI to CVBS converters online). It is quick to detect a sync signal, but takes a moment to lock an (output) monitor to sync. As noted in the [nVidia Quadro Sync Users Guide](https://www.nvidia.com/docs/IO/146566/quadro-sync-user-guide.pdf) Framelock can take a few minutes!!!!
 
 - **Quadro SDI Output Option II** - Avoid frame tearing when using broadcast 59.94Hz standards (1080i, 720p, 525i, etc.) Check that nVidia Control Panel 'View system topology' shows 59.94Hz for all display outputs accept the one labelled 'NVIDIA-SDI' will show 60.00Hz (weird, but do not believe it, it's actually 59.94Hz if the rest of the GPU outputs are 59.94Hz). The 'SDI Output' should also show 59.94Hz for the 'Sync signal (External sync)'. You may need to connect ALL of your GPU display ports to a broadcast monitor, TV or HDMI -> SDI converter in order to expose the 59Hz option under 'Change Resolution'.
 
