@@ -1,5 +1,5 @@
 ### Foreword
-**Low-latency video** is essential for high-quality interactive events.  In general, **total-latency <60ms** is great and **100ms is the limit** for good real-time immersion. Total-latency is from (camera) photon to (screen) photon. This keeps the dancers in step with the beat and lip-sync looking natural.  In general, musicians often talk about 5-7ms to stay in sync with their group and VR studies have shown that humans can visually perceive a single millisecond! Venue size also plays a roll, as sounds travels 343m/s, 1 video frame at 60p is about 5.72 meters per frame. So an audience member at 17m from the stage has the sound delayed by 3 frames of video, quite convenient! A good video editor knows that you want you audio video sync to be no more than +/- 1 frame, but that having the audio be late is better than vice versa.  Otherwise you get an unnatural feel, likely because in the real world we often see something, then we hear it!
+**Low-latency video** is essential for high-quality interactive events.  In general, **total-latency <60ms** is great and **100ms is the upper-limit** for good real-time immersion. Total-latency is from (camera) photon to (screen) photon. This keeps the dancers in step with the beat and lip-sync looking natural.  In general, musicians often talk about 5-7ms to stay in sync with their group and VR studies have shown that humans can visually perceive a single millisecond!
 
 #### Contact us for PROFESSIONAL VIDEO support at: pro@gaiaviz.com
 
@@ -13,14 +13,13 @@ We **do NOT support interlaced textures** and you will get artifacts if VIDEO IN
 
 In general, other formats (525i, 576i, 1080i) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work, but with artifacts intrinsic to interlacing, scaling or conversion (up/down/cross, frame rate, 3:2 pulldown, etc..). Interlaced signals will **double the latency** due to the (GPU & Video IO) frame buffers moving both fields (odd & even) as a complete frame. Typically at 25/29.97Hz (PAL/NTSC) instead of the single field processing at 50/59.94Hz).
 
-
 ---
 
 Live video input using [AJA Kona](https://www.aja.com/family/kona) (& Corevid series) or [Blackmagic Design](https://www.blackmagicdesign.com/) (DeckLink, Intensity Shuttle, UltraStudio Mini Recorder...) hardware.  Note that both AJA and BMD can theoretically be used at the same time (and some do), but this is NOT recommended by the manufactures.
 
-Minimum video latency is ONLY* obtained using nVidia GPUdirect with compatible hardware.
+Minimum video latency is ONLY obtained using nVidia GPUdirect or ATI DirectGMA* with compatible video IO hardware.
 
-*Currently we do NOT support ATI DirectGMA as we do not have a dev system.
+*Currently we do NOT support ATI DirectGMA, though the API differences are minimal, we don't have a dev system.
 
 We test using two different (cost effective) systems.
 
