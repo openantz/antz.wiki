@@ -63,7 +63,14 @@ You can connect the reference input to either house sync or a pass through input
 
 - **BMD UltraStudio Mini Recorder** - Best with 720p59.94, does NOT auto-switch between inputs. HDMI or SDI source must be set using the utility (it remembers its last setting when powered off).
 
-- **WARNING - Generic SDI <-> HDMI converters** - Tend to produce troublesome video signals.  We have tried several of the generic SDI to HDMI and HDMI to SDI converters.  All have failed one way or another, some worked for a while before burning out, others seemed to work but caused timing problems (non-compliant video signals).  We suggest you buy converters from professional video manufactures (AJA, BMD, Geffen, Lynx, etc.)  
+- **WARNING - Generic SDI <-> HDMI converters** - Tend to produce troublesome video signals.  We have tried several of the generic SDI to HDMI and HDMI to SDI converters.  All have failed one way or another, some worked for a while before burning out, others seemed to work but caused timing problems (non-compliant video signals).  
+
+- Use **professional** cross converters (scaling, frame rate, signal format) from experienced video manufactures such as: [AJA](https://aja.com/), [BlackMagic Designs (BMD)](https://www.blackmagicdesign.com/), [DECIMATOR](http://decimator.com/), [Gefen](https://gefen.com), etc. You may want to see: [B&H - Signal Processing & Distribution](https://www.bhphotovideo.com/c/browse/Studio-Facility-Equipment/ci/13535/N/4028759669)
+
+
+- **House Sync or Sync from Camera** - For lowest latency you need to have all of your video inputs synchronized. Traditional (and still the most solid method) is to have a **house sync generator** that is used to genlock **ALL** video sources (camera's, VTR's, computers, etc.) Most modern gear will accept both bi-level (NTSC/PAL) and tri-level sync (analog HD) is accepted by most modern equipment (including the Quadro SYNC).
+
+- Gefen GTV-HDMI-2-COMPSVIDSN 
 
 ---
 
