@@ -1,31 +1,25 @@
-UNDER CONSTRUCTION!!!
+## Scene Graph Data Tables - updated 2020-04-02
 
-Please see the user manual:
-http://openantz.com/docs/antz_user_manual_2012_01_23.pdf
-
-And (legacy) sourceforge wiki:
-- https://sourceforge.net/p/openantz/wiki/File_Types/
-- https://sourceforge.net/p/openantz/wiki/ANTz000x.csv/
-
-*Note that table field names may have changed in recent versions.
+_Legacy_ CSV format (mostly the same) is documented here: [2012 ANTz User Manual](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
 
 ------
+### Changelog
+
 2017-06-01
 
-np_node ver 0.3.33
+np_node table:
 - Changed field name 'id' to 'np_node_id' for better table identification.
 - Replaced 'format_id' with 'np_tag_id' to allow multiple unique tags per record.
-- Implemented 'shader' column for two-sided rendering option, with legacy behavior.
-- shader = 0 for single-sided rendering (default).
-- shader = 1 for two-sided rendering (default behavior for sub-grids).
+- Implemented 'shader' column for two-sided rendering option:
+  - shader = 0 for single-sided rendering (default for nodes).
+  - shader = 1 for two-sided rendering (default for sub-grids).
 
 ------
+### Foreword
 
-np_node ver 0.1
+ANTz **scene graph** can be stored and loaded as a set of files (default location is the '**usr**' sub-folder at the location of the app). Auxiliary content such as **texture maps** and **3D models** are referenced by the tables using ID's (**texture_id, geometry_id**).  There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map (**np_ch**).
 
-[Home] - [User_Manual] - hosted at [openANTz.com](http://openantz.com/)
-
-ANTz supports a variety of file types. The internal data structure that generates the scene can be saved and loaded using a combination of data files (ANTZ...csv) and auxiliary content such as texture map images.
+*Note that DB tables uses the underscore naming convention (**np_node**), where as CSV files do NOT have underscores (**npnodeXXXX.csv**).
 
 ----------------
 ANTz Data Files:
