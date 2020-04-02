@@ -19,7 +19,7 @@ np_node table:
 
 ANTz **scene graph** can be stored and loaded as a set of files (default location is the '**usr**' sub-folder at the location of the app). Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_textures, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
 
-*Note that DB tables uses the underscore naming convention (**np_node**), where as CSV files do NOT have underscores (**npnodeXXXX.csv**).
+*Note that **DB tables** use the underscore naming convention (**np_node**), where as CSV files do NOT have underscores (**npnodeXXXX.csv**).
 
 ----------------
 ANTz Data Files:
