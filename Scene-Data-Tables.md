@@ -1,6 +1,13 @@
 ## Scene Graph Data Tables - updated 2020-04-02
 
-_Legacy_ CSV format (mostly the same) is documented here: [2012 ANTz User Manual](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
+------
+### Foreword
+
+ANTz **scene graph** can be stored and loaded as a set of files (default location is the '**usr**' sub-folder at the location of the app). Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_textures, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
+
+*Note that **DB tables** use the underscore naming convention (**np_node**), where as CSV files do NOT have underscores (**npnodeXXXX.csv**).
+
+*_Legacy_ CSV format (mostly the same) is documented here: [2012 ANTz User Manual](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
 
 ------
 ### Changelog
@@ -13,13 +20,6 @@ np_node table:
 - Implemented 'shader' column for two-sided rendering option:
   - shader = 0 for single-sided rendering (default for nodes).
   - shader = 1 for two-sided rendering (default for sub-grids).
-
-------
-### Foreword
-
-ANTz **scene graph** can be stored and loaded as a set of files (default location is the '**usr**' sub-folder at the location of the app). Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_textures, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
-
-*Note that **DB tables** use the underscore naming convention (**np_node**), where as CSV files do NOT have underscores (**npnodeXXXX.csv**).
 
 ----------------
 ANTz Data Files:
