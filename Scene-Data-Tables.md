@@ -12,7 +12,7 @@ One of the easiest way to get familiar with the table structure is to create a s
 ------
 ### Tables
 
-Currently, the entire scene graph is stored using tables with the CSV file format (using CRLF line endings compatible with OSX & MSW).  Most (but NOT all) tables may also be stored and retrieved using MySQL (with future plans to support all tables).
+The scene graph data and user environment is stored using a set of tables formatted as CSV files (with CRLF line endings).  Most (but NOT all) tables may also be stored and retrieved using MySQL (we do plan to support all tables).
 
 - **np_node** - Node parameters (hierarchy, color, topology, etc.), cameras and grids.
 - **np_tag** - Node text tags (referenced in the node table using '**tag_id**').
