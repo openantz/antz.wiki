@@ -3,7 +3,7 @@
 ------
 ### Foreword
 
-ANTz **scene graph** can be stored and loaded as a set of files (default location is the '**usr**' sub-folder at the location of the app). Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_textures, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
+Our **native scene graph** can be stored and loaded as a set of files (default location is the '**usr**' sub-folder at the location of the app). Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_textures, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
 
 One of the easiest way to get familiar with the table structure is to create a simple scene with one or two nodes, save it (press 'K' key) and then manually modify the '**npnodeXXXX.csv**' (where 'XXXX' designates the timestamp) using a spreadsheet program.  You can use the file open dialog ('L' key) to load your edited file.  The node table also contains the (default) cameras and grids in the first few rows.
 
@@ -24,7 +24,7 @@ Currently, the entire scene graph is stored using tables with the CSV file forma
 
 Note that **DB tables** use the underscore naming convention (**np_node**), where as the CSV files do NOT have underscores (**npnodeXXXX.csv**).
 
-**We are also considering adding support for storing data using JSON data.
+_*We may add support for storing native data using **JSON**._
 
 ------
 ### Changelog
@@ -38,34 +38,22 @@ np_node table:
   - shader = 0 for single-sided rendering (default for nodes).
   - shader = 1 for two-sided rendering (default for sub-grids).
 
-----------------
-ANTz Data Files:
+------
+### Our CSV Conventions
 
-[ANTz000x.csv] - the Node State File, stores all node attributes.
-
-[ANTzTag000x.csv] - text tags with 'title' and 'description' associated using record_id
-
-[ANTzCh000x.csv] - channel track data, n tracks with n samples.
-[ANTzChMap000x.csv] - maps tracks to node parameters (node channel stored in the ANTz000x.csv)
-[ANTzChMeta000x.csv] - track metadata, sample rate, time-stamp, source type, etc...
-
-*ANTzChMeta... is not yet implemented
-
-Planned ANTz Data Files:
-
-[ANTzTableMap000x.csv] - nodes and channels have table_id to map the source file or DB.
-[ANTzFormat000x.csv] - combines record_id with table_id to translate an external DB record (non ANTz format)
-[antzglobals.csv] - stores global parameters such as background color, transparency mode, etc....
-[ANTzLog000x.csv]
-
-CSV formatting:
-
-- DOS-style line-ends (CRLF) 
-- First record(row) is a header (this helps with import/export to DB).
-- Each record must contain the same number of comma-separated fields.
-- A (double) quote character in a field must be represented by two double quote characters.
-- Fields containing a line-break, double-quote, and/or commas must be quoted. 
-- Delimiter is comma (,) and double quotes for text strings ("My Text").
+- **CRLF** line endings (DOS style, which works with Linux, OSX & MSW).
+- First **row** is the field names (for readability and used by DB's).
+- First **cell** (upper-left) is the '**id**' column (and table name), ie: **np_node_id**.
+- Records start on the 2nd row.
+- Numbers do NOT need to be quoted (ie: 42,0.1,777,3.14).
+- Most numbers are natively stored with **32bit** precision (signed) **int** or **float**.
+- Some exceptions to **32bit** are color (**8bit uchar**) and **record_id** (**64bit double**).
+- Each record must terminate with a line ending (**CRLF**).
+- Comma (,) is used as the field deliminator.
+- Double quotes designate (**ASCII**) text strings (ie: 42,"My Text",...).
+- A quote within a text string must use **two double quotes**.
+  - example: "My ""quoted text""" -> My "quoted text"
+- Fields containing a line-break, double-quote and/or commas must be quoted. 
 
 *Reading is tolerant to different line endings CRLF(MSW), CR(OSX) and LF(Linux). Writes using CRLF.
 
