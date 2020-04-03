@@ -57,14 +57,14 @@ np_node table:
 
 *Reading is tolerant to different line endings CRLF(MSW), CR(OSX) and LF(Linux). Writes using CRLF.
 
-For general CSV discussion see the section "Towards standardization" on wikipedia CSV page:
+For a general discussion on CSV formats see "Towards standardization" on wikipedia CSV page:
 
 http://en.wikipedia.org/wiki/Comma-separated_values
 
 ----------------
-Texture Mapping:
+### Texture Mapping
 
-We use the [FreeImage](http://freeimage.sourceforge.net) library to load textures, which supports a large variety of formats. The file loading routine first scans the folder 'usr/images' for files named antzXXXX.jpg and then loads files (in the same folder) with any other name. It will also load textures when loading a 3D model (as specified in the model file) and any files specified in a '**np_texture**' table.
+We use the [FreeImage](http://freeimage.sourceforge.net) library to load textures, which [supports a large variety of image formats](http://freeimage.sourceforge.net/features.html). The file loading routine first scans the folder 'usr/images' for files named antzXXXX.jpg and then loads files (in the same folder) with any other name. It will also load textures when loading a 3D model (as specified in the model file) and any files specified in a '**np_texture**' table.
 
 -----------
 <b>!!! Below is copied from the legacy user guide !!!</b>
