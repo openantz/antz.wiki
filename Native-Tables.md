@@ -3,7 +3,7 @@
 ------
 ### Foreword
 
-Our **Native Scene Graph** can be stored and loaded as a set of files (default location is the '**usr**' sub-folder at the location of the app). Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_textures, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
+Our **Native [Scene Graph](../Scene-Graph)** can be stored and loaded as a set of files (default location is the '**usr**' sub-folder at the location of the app). Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_textures, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
 
 One of the easiest way to get familiar with the table structure is to create a simple scene with one or two nodes, save it (press 'K' key) and then manually modify the '**npnodeXXXX.csv**' (where 'XXXX' designates the timestamp) using a spreadsheet program.  You can use the file open dialog ('L' key) to load your edited file.  The node table also contains the (default) cameras and grids in the first few rows.
 
