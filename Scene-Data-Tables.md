@@ -5,9 +5,26 @@
 
 ANTz **scene graph** can be stored and loaded as a set of files (default location is the '**usr**' sub-folder at the location of the app). Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_textures, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
 
-*Note that **DB tables** use the underscore naming convention (**np_node**), where as CSV files do NOT have underscores (**npnodeXXXX.csv**).
+One of the easiest way to get familiar with the table structure is to create a simple scene with one or two nodes, save it (press 'K' key) and then manually modify the '**npnodeXXXX.csv**' (where 'XXXX' designates the timestamp) using a spreadsheet program.  You can use the file open dialog ('L' key) to load your edited file.  The node table also contains the (default) cameras and grids in the first few rows.
 
 *_Legacy_ CSV format (mostly the same) is documented here: [2012 ANTz User Manual](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
+
+------
+### Tables
+
+Currently, the entire scene graph is stored using tables with the CSV file format (using CRLF line endings compatible with OSX & MSW).  Most (but NOT all) tables may also be stored and retrieved using MySQL (with future plans to support all tables).
+
+- **np_node** - Node parameters (hierarchy, color, topology, etc.), cameras and grids.
+- **np_tag** - Node text tags (referenced in the node table using '**tag_id**').
+- **np_models** - File paths for loading 3D models ('**geometry_id**') with textures & metadata.
+- **np_textures** - File paths of texture map images ('**texture_id**')
+- **np_ch** - Node animation by mapping raw track data to node attributes ('**ch_in**').
+- **np_track** - Raw track data.
+- **np_globals** - User environment (fullscreen, menu mode, etc.) & network configs (MySQL, OSC).
+
+Note that **DB tables** use the underscore naming convention (**np_node**), where as the CSV files do NOT have underscores (**npnodeXXXX.csv**).
+
+**We are also considering adding support for storing data using JSON data.
 
 ------
 ### Changelog
