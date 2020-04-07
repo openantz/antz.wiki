@@ -1,4 +1,4 @@
-We support the [zSpace VR Desktop](https://zspace.com).
+We support the [zSpace AR Desktop & Laptop](https://zspace.com).
 - [Contact](http://openantz.com/contact.html) us for the latest code.
 
 OR download an older version here:
