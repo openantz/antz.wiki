@@ -6,12 +6,12 @@ The construction of an insightful hypergraph requires the builder/vizer to align
 For more info about [glyphs] - https://en.wikipedia.org/wiki/Glyph 
 
 How do you know that Hyperglyphs provide greater insight? 
-Evidence based approach. ANTz has been used by a wide range of government, educational and commercial groups. Ranging from sports medicine to the Angola conflict and just about everything inbetween. What it is good for is when conventional graphs (pie, bar and line plots) simply do not provide enough depth to gain insight.  So where the scatter plot fails (or piles of traditional graphs overwhelm), that is when hyperglyphs pick up the slack and allow one to gain greater insight.
+Evidence based approach. ANTz has been used by a wide range of government, educational and commercial groups. Everything from sports medicine to the conflict in Syria and a lot inbetween. What it is good for is when conventional graphs (pie, bar, line plots, etc...) simply do not provide enough depth to gain insight.  So where the scatter plot fails (or piles of traditional graphs overwhelm), that is when hyperglyphs pick up the slack and allow one to gain greater insight.
 
 ANTz Hyperglyphs are best described as spreadsheet meets cyberspace!
 
 
-Here are some videos:
+Here are some links about concepts and application:
 
 - [VT Group](https://www.youtube.com/watch?v=kMWjxqBo4D0) - short marketing video (use case).
 - [ANTz Tutorial](https://www.youtube.com/watch?v=Zq_8AcZXbyg&t=15) - older, but useful core concepts.
