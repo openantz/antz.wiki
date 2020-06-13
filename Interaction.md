@@ -43,7 +43,7 @@ Also, you can press the 'T' or click on the 'tool: ....' menu items.
   - **R-Click** to Hide ALL sub-branches of selected node
   - ** L-Click** to Show ALL sub-branches of selected node
 
-- '\~' Tilda key - Default behavior is to toggle on/off selection of all nodes.
+- **`** (left single quote) - Default behavior is to toggle on/off selection of all nodes.
     With 'Hide' tool active it will progressively hide by branch level.
     With 'Text Tag' tool active it will hide all tags.
      (For tags, you may first need to press 'Esc' then '~' tilda.)
@@ -56,7 +56,7 @@ Left - Click to Show tag title, additional clicks change display mode
 
 ## Keyboard - Game Mode
 
-Note: Numbers, -, +, etc apply to the main keyboard, not the number pad.
+Note: Numbers, -, =, etc apply to the main keyboard, not the number pad.
 
 A useful 'bug' is to change selection to another object (TAB, New, etc..)
 and do this while performing a rotation, it will continue to rotate, also
@@ -143,7 +143,7 @@ while simultaneously changing the color.
 
 - **V** - Video or Image texture map (Shift+V for previous)
 - Object Color Settings
-  - **+** (plus) - next (palette) index color.
+  - **=** (equal) - next (palette) index color.
     - **Alt+'+'** (plus) - next color palette.
   - **-** (minus) - previous index color.
     - **Alt+'+'** (plus) - previous color palette.
@@ -155,13 +155,12 @@ while simultaneously changing the color.
   - **B** - Background color, toggle between black and white
   - **8** - change transparency mode (3 alpha modes + none)
 
---- Set Points restrict the translate_x/y/z range of an object ---
-
-- **[** (L bracket) - Low set point, object default is z = 0.0 for ground level.
-- **]** (R bracket) - High set point, set points are specific to active (**X*** key) axes.
+### Translate Limits
+- Set Points restrict the translate_x/y/z range of an object.
+  - **[** (L bracket) - Low set point, object default is z = 0.0 for ground level.
+  - **]** (R bracket) - High set point, set points are specific to active (**X*** key) axes.
 
 ### Load & Save Files
-
 - **L** - Load CSV file using File Dialog
 - **K** - Keep(SAVE) writes a time-stamped ANTzYrMoDaHrMnSe.csv
 
@@ -183,8 +182,8 @@ while simultaneously changing the color.
 
 - **P** - Plays track animation (specifided in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
   - Press **P** again to pause/play.
-- **>** - Channel Up for selected nodes.
-- **<** - Channel Down for selected nodes.
+- **,** (comma) - Channel Up for selected nodes.
+- **.** (period) - Channel Down for selected nodes.
 
 ### Browser URL & record_id Retrieval
 
@@ -211,8 +210,8 @@ while simultaneously changing the color.
 ## (GUI) Command Console
 
 - **Enter** (Return) - enter Command Console for text entry.
-- **?** (or 'help') - display command usage examples.
 - **Esc** (Escape) - leave text Console and return keybaord to 'Game Mode.'
+- Type '**?**' (or 'help') and press **Enter** to display command usage examples.
 
 ## (OS) System Console
 
