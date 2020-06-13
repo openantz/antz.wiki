@@ -2,6 +2,15 @@
 
                    see the app 'docs' folder for more info
 ----------------------------------------------------------------------------
+## Overview
+
+- Create, Edit, Save and Load 3D scenes to file or DB.
+- Navigate and modify the scene with the mouse, keyboard or VR/AR devices.
+- Texture map images or live video onto any geometry (custom 3D models).
+- Use the (GUI) command console to select branches, leafs, etc.
+- Built-in tools to viz file trees, or viz live github issues (REST API).
+- Remote control the scene from a local network using OSC commands.
+- Animate with physics or from your own tables of channel track data.
 
 ## Mouse
 
@@ -9,30 +18,37 @@ Behaviour is based on the active 'Mouse Tool' mode.
 Use the Mouse Wheel to change tool type.
 Also, you can press the 'T' or click on the 'tool: ....' menu items.
 
-### Mouse 'Combo Tool'
+### Mouse Navigation
+  - **L - Hold** on scene background to **ORBIT** around current object.
+  - **L+R - Hold** on background to **CIRCLE** object and **ZOOM** in/out.
+  - **R - Hold** on background to **FLY** camera around scene.
+  - #### Hints:
+    - Switch directly between camera orbit modes XZ and XY by continuing to **L-Hold** while pressing (or releasing) **R-Hold**.
+    - After using **FLY** mode (**R-Hold**) you will then be able to use **LOOK** mode using **L-Hold**.
 
-L - Click on an object NOT selected will select it and unselect all others
-L - Hold on an object NOT selected will drag only the object, DRAGS in XY 
-L - Hold on an object CURRENTLY selected will drag all, DRAGS in XY
-L - Hold on background orbits object in both axes of EXAMINER mode XY
+### Mouse Selection
+- Select
+  - **L - Click** on an object will select it (can select multiple).
+  - **R - Click** on object de-selects it.
+  - **L - Hold** to drag a selection box (add to selection).
+  - **R - Hold** to drag a de-selection box (removes objects).
 
-R - Click on object toggles its selection on/off
-R - Hold on object DRAGS selected objects in XZ plane (L-R & Up-Down)
-R - Hold on background for camera Fly Mode
-
-L+R - Hold on background orbits and ZOOMS in and out Examiner mode XZ
-
-You can switch directly between Examiner mode XZ and XY by
-releasing the right button and continuing to hold the left button.
-
-Note that after using FLY mode (R-Hold on background) you will then be
-able to use 'Look Mode' with the L-Hold. To exit to Pin Mode use 'Tab'.
-
-### Mouse Hide and Info tools
-
-ALT+H - toggle 'Hide Tool'
+### Mouse Tools:
+  - Combo
+    - **L - Hold** drags selected objects in XY (L-R & Forward-Back).
+    - **R - Hold** scale objects up/down.
+  - Move
+    - **L - Hold** moves objects in XY (L-R & Forward-Back).
+    - **R - Hold** moves objects in XZ (L-R & Up-Down).
+  - Rotate
+    - **L - Hold** rotates objects on X & Y axes (Heading, Tilt).
+    - **R - Hold** rotates objects on Z axes (Roll)
+  - Hide, Freeze...
 R - Click to Hide ALL sub-branches of selected node
 L - Click to Show ALL sub-branches of selected node
+
+ALT+H - toggle 'Hide Tool'
+
 
 '\~' Tilda key - Default behavior is to toggle on/off selection of all nodes.
     With 'Hide' tool active it will progressively hide by branch level.
