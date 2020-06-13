@@ -88,7 +88,7 @@ keyboard and key combo...)  So for example, you can do a rotation and zoom
 while simultaneously changing the color.
 
 - **Shift** - Reverses some functions, speeds up rotation and translation.
-- **ESC** - Fullscreen Toggle and also exits console mode (return to Game Mode.)
+- **ESC** - Fullscreen Toggle and also exits console mode (return to **Game Mode**).
 - **T** - Tool type selection, Shift+N for previous tool.
 - **X** - change active aXes, for non-uniform scaling, channels, segments.
 - **M** - Menu display mode (1, 3, or 40 lines, changes font size and hides GUI).
@@ -223,14 +223,14 @@ while simultaneously changing the color.
 ----
 ## [MySQL Menu](MySQL)
 
-- **/** (forward slash) - Open MySQL Menu (exits Keyboard GameMode).
+- **/** (forward slash) - Open MySQL Menu (exits Keyboard **Game Mode**).
   - Type a DB **item #** and press **Enter** to load.
   - Use **SELECT** command to select nodes in the scene.
      - Use **SET** command to change the node parameters.
   - Type '**?**' (or 'help') and press **Enter** to display command usage examples.
      - Can DROP (delete), LOAD, UPDATE, etc...
 
-- **Esc** to return to **Keyboard GameMode**, and can use:
+- **Esc** to return to Keyboard **Game Mode**, and can use:
   - **Shift+?** (question mark) to Save a time-stamped DB.
   - **Shift+:** (colon) to Save an update to the active DB.
   - **;** (semi colon) - Load DB update.
@@ -239,7 +239,7 @@ while simultaneously changing the color.
 ## [(GUI) Command Console](GUI-Console)
 
 - **Enter** (Return) - enter Command Console for text entry.
-- **Esc** (Escape) - leave text Console and return keybaord to 'Game Mode.'
+- **Esc** (Escape) - leave text Console and return to keyboard **Game Mode**.
 - Type '**?**' (or 'help') and press **Enter** to display command usage examples.
 
 ----
