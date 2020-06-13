@@ -4,9 +4,9 @@
 - Navigate and modify the scene with the mouse, keyboard or VR/AR devices.
 - Texture map images or live video onto any geometry (custom 3D models).
 - Use the (GUI) command console to select branches, leafs, etc.
-- Built-in tools to viz file trees, or viz live github issues (REST API).
-- Remote control the scene from a local network using OSC commands.
-- Animate with physics or from your own tables of channel track data.
+- [FileViz](FileViz) local directory trees or online [GitViz](GitViz) (github issues via REST API).
+- Remote control the entire scene using live IO (OSC networking).
+- Animate using physics or your own tables of channel track data.
 
 ## Mouse
 
@@ -131,7 +131,7 @@ while simultaneously changing the color.
 
 - **O** - Object geometry, does not change the 'topo' type.
 - **R** - Ratio sets inner radius of a torus, **Shift+R** to reduce.
-- **Y** - (Grid) 'segments' added 2D (XY) and 3D (Z) layers.
+- **Y** - (Grid) 'segments' added in X/Y (2D plane) and Z (3D) layers.
   - **Shift+Y** to subtract 'segments'.
   - **ALT+Y** - (Grid) 'spacing' increase (or **Shift+Alt+Y** to decrease).
   - Applies ONLY to active axes (**X** key).
