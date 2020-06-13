@@ -6,8 +6,8 @@
 
 * [Tutorials](Tutorials)
 * [User Manual](User-Manual)
-  * [GUI Interaction](GUI-Interaction)
-  * [GUI DB Menu](DB-Menu)
+  * [Interaction](Interaction)
+  * [DB Menu](DB-Menu)
   * [GUI Console](GUI-Console)
   * [Startup Config](Startup)
   * [Native Tables](Native-Tables)
