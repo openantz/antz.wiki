@@ -2,16 +2,15 @@
 
                    see the app 'docs' folder for more info
 ----------------------------------------------------------------------------
-Appendix A - Command Cheat Sheet
 
----
-A.1 - Mouse
+## Mouse
 
 Behaviour is based on the active 'Mouse Tool' mode.
 Use the Mouse Wheel to change tool type.
 Also, you can press the 'T' or click on the 'tool: ....' menu items.
 
---- Mouse 'Combo Tool' behavior ---
+### Mouse 'Combo Tool'
+
 L - Click on an object NOT selected will select it and unselect all others
 L - Hold on an object NOT selected will drag only the object, DRAGS in XY 
 L - Hold on an object CURRENTLY selected will drag all, DRAGS in XY
@@ -29,7 +28,7 @@ releasing the right button and continuing to hold the left button.
 Note that after using FLY mode (R-Hold on background) you will then be
 able to use 'Look Mode' with the L-Hold. To exit to Pin Mode use 'Tab'.
 
---- Mouse Hide and Info tools ---
+### Mouse Hide and Info tools
 
 ALT+H - toggle 'Hide Tool'
 R - Click to Hide ALL sub-branches of selected node
@@ -45,8 +44,7 @@ ALT+I - toggle 'Info Tool'
 Right - Click to Hide Text Tag title
 Left - Click to Show tag title, additional clicks change display mode
 
----
-A.2 - Keyboard
+## Keyboard
 
 Note: Numbers, -, +, etc apply to the main keyboard, not the number pad.
 
@@ -58,31 +56,35 @@ It is possible to press multiple keys at once (3-5 typical depending on the
 keyboard and key combo...)  So for example, you can do a rotation and zoom
 while simultaneously changing the color.
 
-SHIFT - Reverses some functions, speeds up rotation and translation
+- **SHIFT** - Reverses some functions, speeds up rotation and translation.
 
-ESC - Fullscreen Toggle and also exits console mode (return to Game Mode.)
+- **ESC** - Fullscreen Toggle and also exits console mode (return to Game Mode.)
 
-T - Tool type selection, Shift+N for previous tool.
+- **T** - Tool type selection, Shift+N for previous tool.
 
-X - change active aXes, for non-uniform scaling, channels, segments
+- **X** - change active aXes, for non-uniform scaling, channels, segments.
 
---- Node Creation ---
+### Node Creation
 
-N - New node, creates nodes, (Shift+N to create a new primary torus)
-Del - Delete node, deletes active node and all its child branches
+- **N** - New node, creates nodes, (Shift+N to create a new primary torus)
+- **Del** - Delete node, deletes active node and all its child branches
 
---- Pick Active Object ---
-Tab - pick Next sibling node, (SHIFT+Tab for previous)
+### Set Object Mode (Cam, Grid, Glyph)
 
-Left arrow - select left sibling (SHIFT+arrow to skip towards first node)
-Right arrow - select right sibling (SHIFT skips towards last node)
-Up arrow - select child, up a branch level (SHIFT jumps to leaf)
-Down arrow - select parent, down a branch level (SHIFT jumps to root)
+- **C** - Camera mode, repeat to select next camera.
+- **G** - Grid mode, repeat to iterate through grids.
+- **Tab** - Glyph mode, repeat to for next sibling.
+- **Shift+key** - For previous object.
 
-C - pick Camera, repeat to select next camera
-G - pick Grid, repeat to iterate through grids
 
-spacebar - select or unselect currently active object
+### Traverse Forest & Trees
+
+- **Left arrow** - select left sibling (SHIFT+arrow to skip towards first node)
+- **Right arrow ** - select right sibling (SHIFT skips towards last node)
+- **Up arrow** - select child, up a branch level (SHIFT jumps to leaf)
+- **Down arrow** - select parent, down a branch level (SHIFT jumps to root)
+
+- **Spacebar** - select or unselect currently active object
 
 ### Move or Rotate Objects (Cam, Grid, Glyphs...)
 
