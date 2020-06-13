@@ -29,7 +29,7 @@ Also, you can press the 'T' or click on the 'tool: ....' menu items.
   - **L - Hold** to drag a selection box (add to selection).
   - **R - Hold** to drag a de-selection box (removes objects).
 
-### Mouse Tools:
+### Mouse Glyph Tools:
 - **Combo**
   - **L-Hold** drags selected objects in XY (L-R & Forward-Back).
   - **R-Hold** scale objects up/down.
