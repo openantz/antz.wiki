@@ -4,7 +4,7 @@
 - Navigate and modify the scene with the mouse, keyboard or VR/AR devices.
 - Open object URL records in your browser and/or local files.
 - Texture map images or live video onto any geometry (custom 3D models).
-- Use the (GUI) command console to select branches, leafs, etc. by attribute.
+- Use the (GUI) command console to select branches, leafs, etc... by attribute.
 - [FileViz](FileViz) local directory trees or online [GitViz](GitViz) (github issues via REST API).
 - Remote control the entire scene using live IO (OSC networking).
 - Animate using physics or your own tables of channel track data.
