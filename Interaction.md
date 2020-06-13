@@ -1,14 +1,15 @@
-## Features
+## Key Features
 
 - Create, Edit, Save and Load 3D scenes to file or DB.
-- Navigate and modify the scene with the mouse, keyboard or VR/AR devices.
-- Open object URL records in your browser and/or local files.
+- Navigate and modify the scene with the mouse, keyboard or AR/VR devices.
+- Open object URL records in your browser and/or launch local files and apps.
 - Texture map images or live video onto any geometry (custom 3D models).
 - Use the (GUI) command console to select branches, leafs, etc... by attribute.
 - [FileViz](FileViz) local directory trees or online [GitViz](GitViz) (github issues via REST API).
 - Remote control the entire scene using live IO (OSC networking).
 - Animate using physics or your own tables of channel track data.
 
+----
 ## Mouse
 
 Behaviour is based on the active 'Mouse Tool' mode.
@@ -54,6 +55,7 @@ ALT+H - toggle 'Hide Tool'
 Right - Click to Hide Text Tag title
 Left - Click to Show tag title, additional clicks change display mode
 
+----
 ## [3D Connexion - SpaceMouse (6DOF family)](SpaceMouse)
 
 - **Important**, you may need to (disable the 3D connexion GUI)[Space-Mouse].
@@ -67,10 +69,12 @@ Left - Click to Show tag title, additional clicks change display mode
 
 - Note that the GUI indicator is ONLY visible if a 3Dconnexion driver is installed.
 
+----
 ## [zSpace AR - Stylus (6DOF)](zSpace)
 
 - Camera and Glyph tools are similar to standard mouse tools described above.
 
+----
 ## Keyboard - Game Mode
 
 Note: Numbers, -, =, etc apply to the main keyboard, not the number pad.
@@ -219,21 +223,25 @@ while simultaneously changing the color.
 - **I** (i key) - Info toggle for display of Text Tags (Outline Title, Color Title, Desc)
 - **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
 
+----
 ## (MySQL) Database Menu
 
-- **/** (forward slash) - Menu Loader for databases, SHIFT+? to Save a time-stamped DB.
-- **;** (semi colon) - Load DB update, SHIFT+; to Save an update to the active DB.
+- **/** (forward slash) - Menu Loader for databases, **Shift+?** (question mark) to Save a time-stamped DB.
+- **;** (semi colon) - Load DB update, **Shift+:** (colon) to Save an update to the active DB.
 
-## (GUI) Command Console
+----
+## [(GUI) Command Console](GUI-Console)
 
 - **Enter** (Return) - enter Command Console for text entry.
 - **Esc** (Escape) - leave text Console and return keybaord to 'Game Mode.'
 - Type '**?**' (or 'help') and press **Enter** to display command usage examples.
 
-## (OS) System Console
+----
+## [System Console](System-Console)
 
-- At OS system console type 'antz ?' for help on startup command line arguements.
+- Within (OS command line) system console type 'antz ?' for help on startup command line arguements.
 
-## OSC Setup
+----
+## [OSC Setup](OSC)
 
 - OSC port and IP config is stored in the globals table ('usr/csv/antzglobals.csv')
