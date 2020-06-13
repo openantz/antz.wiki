@@ -54,6 +54,23 @@ ALT+H - toggle 'Hide Tool'
 Right - Click to Hide Text Tag title
 Left - Click to Show tag title, additional clicks change display mode
 
+## [3D Connexion - SpaceMouse (6DOF family)](SpaceMouse)
+
+- **Important**, you may need to (disable the 3D connexion GUI)[Space-Mouse].
+
+- **L button** - changes mode from **Camera** to **Glyph** (displayed in GUI toolbar menu).
+  - Can also **L-click** on GUI indicator to change **mode** (with standard (2D) mouse or zSpace Stylus).
+- **R button** - changes **tool** type (displayed in GUI toolbar menu).
+  - **R-click** the GUI indicator to change **tool** type.
+
+- Camera and Glyph tools are similar to standard mouse tools described above.
+
+- Note that the GUI indicator is ONLY visible if a 3Dconnexion driver is installed.
+
+## [zSpace AR - Stylus (6DOF)](zSpace)
+
+- Camera and Glyph tools are similar to standard mouse tools described above.
+
 ## Keyboard - Game Mode
 
 Note: Numbers, -, =, etc apply to the main keyboard, not the number pad.
