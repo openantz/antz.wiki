@@ -224,10 +224,19 @@ while simultaneously changing the color.
 - **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
 
 ----
-## (MySQL) Database Menu
+## MySQL Menu
 
-- **/** (forward slash) - Menu Loader for databases, **Shift+?** (question mark) to Save a time-stamped DB.
-- **;** (semi colon) - Load DB update, **Shift+:** (colon) to Save an update to the active DB.
+- **/** (forward slash) - Open MySQL Menu (exits Keyboard GameMode).
+  - Type a DB **item #** and press **Enter** to load.
+  - Use **SELECT** command to select nodes in the scene.
+     - Use **SET** command to change the node parameters.
+  - Type '**?**' (or 'help') and press **Enter** to display command usage examples.
+     - Can DROP (delete), LOAD, UPDATE, etc...
+
+- **Esc** to return to **Keyboard GameMode**, and can use:
+  - **Shift+?** (question mark) to Save a time-stamped DB.
+  - **Shift+:** (colon) to Save an update to the active DB.
+  - **;** (semi colon) - Load DB update.
 
 ----
 ## [(GUI) Command Console](GUI-Console)
