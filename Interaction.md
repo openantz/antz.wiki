@@ -10,7 +10,7 @@
 - Animate using physics or your own tables of channel track data.
 
 ----
-## Mouse
+## [Mouse](Mouse)
 
 Behaviour is based on the active 'Mouse Tool' mode.
 Use the Mouse Wheel to change tool type.
@@ -75,7 +75,7 @@ Left - Click to Show tag title, additional clicks change display mode
 - Camera and Glyph tools are similar to standard mouse tools described above.
 
 ----
-## Keyboard - Game Mode
+## [Keyboard - Game Mode](Game-Mode)
 
 Note: Numbers, -, =, etc apply to the main keyboard, not the number pad.
 
