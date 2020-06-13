@@ -6,8 +6,10 @@
 
 * [Tutorials](Tutorials)
 * [User Manual](User-Manual)
-  * [CheatSheet](CheatSheet)
-  * [GUI Commands](User-Commands)
+  * [GUI Interaction](GUI-Interaction)
+  * [GUI DB Menu](DB-Menu)
+  * [GUI Console](GUI-Console)
+  * [Startup Config](Startup)
   * [Native Tables](Native-Tables)
   * [Scene Graph](Scene-Graph)
   * [Animation](Animation)
