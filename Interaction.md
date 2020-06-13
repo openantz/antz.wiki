@@ -1,7 +1,8 @@
-## Overview
+## Features
 
 - Create, Edit, Save and Load 3D scenes to file or DB.
 - Navigate and modify the scene with the mouse, keyboard or VR/AR devices.
+- Open object URL records in your browser and/or local files.
 - Texture map images or live video onto any geometry (custom 3D models).
 - Use the (GUI) command console to select branches, leafs, etc.
 - [FileViz](FileViz) local directory trees or online [GitViz](GitViz) (github issues via REST API).
@@ -56,7 +57,7 @@ ALT+I - toggle 'Info Tool'
 Right - Click to Hide Text Tag title
 Left - Click to Show tag title, additional clicks change display mode
 
-## Keyboard
+## Keyboard - Game Mode
 
 Note: Numbers, -, +, etc apply to the main keyboard, not the number pad.
 
@@ -156,14 +157,14 @@ while simultaneously changing the color.
 
 --- Set Points restrict the translate_x/y/z range of an object ---
 
-[ - Low set point, object default is z = 0.0 for ground level.
-] - High set point (set points are applied to the active aXes)
+- **[** - Low set point, object default is z = 0.0 for ground level.
+- **]** - High set point (set points are applied to the active aXes)
 
 ### Load & Save Files
 
-- **K** - Keep(SAVE) writes a time-stamped ANTzYrMoDaHrMnSe.csv
 - **L** - Load CSV file using File Dialog
     ALSO... launches URL as tag title ie: http://example.com or app.exe
+- **K** - Keep(SAVE) writes a time-stamped ANTzYrMoDaHrMnSe.csv
 
 - #### Quickload/save Scene 1/2/3
   - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
@@ -175,49 +176,47 @@ while simultaneously changing the color.
 ### Built-In Visualizations
 
 - **4** - Reserved for future VizCode (formally Selcect ALL, now '~' tilda)
-- **5** - Load FileViz choose directory tree dialog (alt+5 uses 'usr/fileviz')
-- **6** - Load GitViz from github repo (specified in npglobals.csv)
+- **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz')
+- **6** - GitViz issues from a github repo (specified in npglobals.csv)
 - **7** - Test Scene (used for to test app for > 100K nodes)
 
-### IO Channels
+### Animation - Channels & Tracks
 
-- **P** - Loads and Plays channels data (ANTzCh0001.csv & ANTzChMap0001.csv)
-- **>** - Channel Up
-- **<** - Channel Down
-
-... Pause and Play animation
+- **P** - Plays track animation (specifided in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
+  - Press **P** again to pause/play.
+- **>** - Channel Up for selected nodes.
+- **<** - Channel Down for selected nodes.
 
 ### Browser URL & record_id Retrieval
 
-U - Opens Tag title URL in the system browser, supports HTML href="...".
+- **U** - Opens Tag title URL in the system browser, supports HTML href="...".
     If no URL in title, then uses default URL with record_id appended.
     Will also open applications and files based on OS default mime type.
 
 ### GUI Console
 
-M - Menu display mode (1, 3, or 40 lines, then off)
+- **M** - Menu display mode (1, 3, or 40 lines, then off).
 
 ### Info Text Tags
 
-I - Info toggle for display of Text Tags (Outline Title, Color Title, Desc)
+- **I** - Info toggle for display of Text Tags (Outline Title, Color Title, Desc)
+- **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
 
-\ (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
-
-### Database
+## (MySQL) Database Menu
 
 ? - Menu Loader for databases, SHIFT+? to Save a time-stamped DB.
 ; - Load DB update, SHIFT+; to Save an update to the active DB.
 
-### GUI Console
+## (GUI) Command Console
 
 - **Enter** (Return) - enter Command Console for text entry.
 - **?** (or 'help') - display command usage examples.
 - **Esc** (Escape) - leave text Console and return keybaord to 'Game Mode.'
 
-### OS System Console
+## (OS) System Console
 
-At OS system console type 'antz ?' for help on command line arguements.
+- At OS system console type 'antz ?' for help on startup command line arguements.
 
-### OSC Setup
+## OSC Setup
 
-OSC port and IP config is stored in the globals table ('usr/csv/antzglobals.csv')
+- OSC port and IP config is stored in the globals table ('usr/csv/antzglobals.csv')
