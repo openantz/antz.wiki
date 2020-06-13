@@ -224,7 +224,7 @@ while simultaneously changing the color.
 - **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
 
 ----
-## MySQL Menu
+## [MySQL Menu](MySQL)
 
 - **/** (forward slash) - Open MySQL Menu (exits Keyboard GameMode).
   - Type a DB **item #** and press **Enter** to load.
