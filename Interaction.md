@@ -88,7 +88,7 @@ keyboard and key combo...)  So for example, you can do a rotation and zoom
 while simultaneously changing the color.
 
 - **Shift** - Reverses some functions, speeds up rotation and translation.
-- **ESC** - Fullscreen Toggle and also exits console mode (return to **Game Mode**).
+- **ESC** - Fullscreen Toggle and also exits console modes (return to **Game Mode**).
 - **T** - Tool type selection, Shift+N for previous tool.
 - **X** - change active aXes, for non-uniform scaling, channels, segments.
 - **M** - Menu display mode (1, 3, or 40 lines, changes font size and hides GUI).
@@ -118,7 +118,7 @@ while simultaneously changing the color.
 - **H** - Hides the object, but it will continue to (invisibly) animate.
 - **F** - Freeze will stop the objects movement and lock editing it.
 
-### Move or Rotate Objects (Cam, Grid, Glyphs...)
+### Move, Rotate or Scale Objects
 
 - #### Move (WASD + QE)
 
@@ -142,11 +142,15 @@ while simultaneously changing the color.
   - **Alt+E** - CW (Z axis)
   - **Alt+Q** - CCW
 
-### Scale
-
 - **Z** - Scale objects up (**Shift+Z** for down).
   - **Alt+Z** - Spreads (grid) sub-nodes (translates not scales).
   - Applies ONLY to active axes (**X** key).
+
+### Translate Position Limits
+
+- Set Points restrict the translate_x/y/z range of an object.
+  - **[** (L bracket) - Low set point, object default is z = 0.0 for ground level.
+  - **]** (R bracket) - High set point, set points are specific to active (**X*** key) axes.
 
 ### Topology & Geometry
 
@@ -177,11 +181,6 @@ while simultaneously changing the color.
   - **B** - Background color, toggle between black and white
   - **8** - change transparency mode (3 alpha modes + none)
 
-### Translate Limits
-- Set Points restrict the translate_x/y/z range of an object.
-  - **[** (L bracket) - Low set point, object default is z = 0.0 for ground level.
-  - **]** (R bracket) - High set point, set points are specific to active (**X*** key) axes.
-
 ### Load & Save Files
 - **L** - Load CSV file using File Dialog
 - **K** - Save (Keep) writes a time-stamped (YrMoDaHrMnSe) dataset to '/usr/csv' folder.
@@ -207,6 +206,10 @@ while simultaneously changing the color.
 - **,** (comma) - Channel Up for selected nodes.
 - **.** (period) - Channel Down for selected nodes.
 
+### (Info) Text Tags
+
+- **I** (i key) - Info toggle for display of Text Tags (Outline Title, Color Title, Desc)
+- **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
 ### Browser URL & record_id Retrieval
 
 - **U** - Opens Tag title URL in the system browser, supports HTML href="...".
@@ -214,11 +217,6 @@ while simultaneously changing the color.
   - Can also open applications and files based on OS default mime type.
 
   - ALSO... launches URL as tag title ie: http://example.com or app.exe
-
-### Info Text Tags
-
-- **I** (i key) - Info toggle for display of Text Tags (Outline Title, Color Title, Desc)
-- **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
 
 ----
 ## [MySQL Menu](MySQL)
