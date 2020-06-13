@@ -30,28 +30,26 @@ Also, you can press the 'T' or click on the 'tool: ....' menu items.
   - **R - Hold** to drag a de-selection box (removes objects).
 
 ### Mouse Tools:
-  - Combo
-    - **L - Hold** drags selected objects in XY (L-R & Forward-Back).
-    - **R - Hold** scale objects up/down.
-  - Move
-    - **L - Hold** moves objects in XY (L-R & Forward-Back).
-    - **R - Hold** moves objects in XZ (L-R & Up-Down).
-  - Rotate
-    - **L - Hold** rotates objects on X & Y axes (Heading, Tilt).
-    - **R - Hold** rotates objects on Z axes (Roll)
-  - Hide, Freeze...
-R - Click to Hide ALL sub-branches of selected node
-L - Click to Show ALL sub-branches of selected node
+- **Combo**
+  - **L-Hold** drags selected objects in XY (L-R & Forward-Back).
+  - **R-Hold** scale objects up/down.
+- **Move**
+  - **L-Hold** moves objects in XY (L-R & Forward-Back).
+  - **R-Hold** moves objects in XZ (L-R & Up-Down).
+- **Rotate**
+  - **L-Hold** rotates objects on X & Y axes (Heading, Tilt).
+  - **R-Hold** rotates objects on Z axes (Roll)
+- **Hide, Freeze...**
+  - **R-Click** to Hide ALL sub-branches of selected node
+  - ** L-Click** to Show ALL sub-branches of selected node
 
-ALT+H - toggle 'Hide Tool'
-
-
-'\~' Tilda key - Default behavior is to toggle on/off selection of all nodes.
+- '\~' Tilda key - Default behavior is to toggle on/off selection of all nodes.
     With 'Hide' tool active it will progressively hide by branch level.
     With 'Text Tag' tool active it will hide all tags.
      (For tags, you may first need to press 'Esc' then '~' tilda.)
 
 ALT+I - toggle 'Info Tool'
+ALT+H - toggle 'Hide Tool'
 
 Right - Click to Hide Text Tag title
 Left - Click to Show tag title, additional clicks change display mode
@@ -143,14 +141,15 @@ while simultaneously changing the color.
 
 ### Texture, Color & Transparency
 
+- **V** - Video or Image texture map (Shift+V for previous)
 - Object Color Settings
-  - **V** - Video or Image texture map (Shift+V for previous)
+  - **+** (plus) - next (palette) index color.
+    - **Alt+'+'** (plus) - next color palette.
+  - **-** (minus) - previous index color.
+    - **Alt+'+'** (plus) - previous color palette.
 
   - **9** - Less opaque (more translucent).
   - **0** - More opaque (less translucent).
-
-  - **+** (plus) - next color.
-  - **-** (minus) - previous color.
 
 - Global Color Settings
   - **B** - Background color, toggle between black and white
@@ -158,13 +157,12 @@ while simultaneously changing the color.
 
 --- Set Points restrict the translate_x/y/z range of an object ---
 
-- **[** - Low set point, object default is z = 0.0 for ground level.
-- **]** - High set point (set points are applied to the active aXes)
+- **[** (L bracket) - Low set point, object default is z = 0.0 for ground level.
+- **]** (R bracket) - High set point, set points are specific to active (**X*** key) axes.
 
 ### Load & Save Files
 
 - **L** - Load CSV file using File Dialog
-    ALSO... launches URL as tag title ie: http://example.com or app.exe
 - **K** - Keep(SAVE) writes a time-stamped ANTzYrMoDaHrMnSe.csv
 
 - #### Quickload/save Scene 1/2/3
@@ -193,6 +191,8 @@ while simultaneously changing the color.
 - **U** - Opens Tag title URL in the system browser, supports HTML href="...".
   - If no URL in title, then uses default URL with record_id appended.
   - Can also open applications and files based on OS default mime type.
+
+  - ALSO... launches URL as tag title ie: http://example.com or app.exe
 
 ### GUI Console
 
