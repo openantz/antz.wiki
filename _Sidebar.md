@@ -6,6 +6,7 @@
 
 * [Tutorials](Tutorials)
 * [User Manual](User-Manual)
+  * [CheatSheet](CheatSheet)
   * [GUI Commands](User-Commands)
   * [Native Tables](Native-Tables)
   * [Scene Graph](Scene-Graph)
