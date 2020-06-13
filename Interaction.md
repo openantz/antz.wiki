@@ -92,7 +92,11 @@ while simultaneously changing the color.
 - **Up arrow** - select child, up a branch level (SHIFT jumps to leaf)
 - **Down arrow** - select parent, down a branch level (SHIFT jumps to root)
 
+### Select, Hide & Freeze
+
 - **Spacebar** - select or unselect currently active object
+- **H** - Hides the object, but it will continue to (invisibly) animate.
+- **F** - Freeze will stop the objects movement and lock editing it.
 
 ### Move or Rotate Objects (Cam, Grid, Glyphs...)
 
@@ -121,8 +125,8 @@ while simultaneously changing the color.
 ### Scale
 
 - **Z** - Scale objects up (**Shift+Z** for down).
-  - Applies ONLY to active axes (**X** key).
   - **Alt+Z** - Spreads (grid) sub-nodes (translates not scales).
+  - Applies ONLY to active axes (**X** key).
 
 ### Topology & Geometry
 
@@ -134,25 +138,23 @@ while simultaneously changing the color.
 - **Y** - (Grid) 'segments' added in X/Y (2D plane) and Z (3D) layers.
   - **Shift+Y** to subtract 'segments'.
   - **ALT+Y** - (Grid) 'spacing' increase (or **Shift+Alt+Y** to decrease).
+  - '**node**' table stores (grid) spacing as '**auxa.x/y/z**'.
   - Applies ONLY to active axes (**X** key).
-  - Node table stores (grid) spacing as 'auxa.x/y/z'.
 
-### Color & Transparency
+### Texture, Color & Transparency
 
-- **+** (plus) - next color.
-- **-** (minus) - previous color.
+- Object Color Settings
+  - **V** - Video or Image texture map (Shift+V for previous)
 
-- **9** - Less opaque (more translucent).
-- **0** - More opaque (less translucent).
+  - **9** - Less opaque (more translucent).
+  - **0** - More opaque (less translucent).
 
-- **B** - Background color, toggle between black and white
-- **R** - Rescale normals toggle, effects lighting of scaled objects
-- **8** - change transparency mode (3 alpha modes + none)
+  - **+** (plus) - next color.
+  - **-** (minus) - previous color.
 
-- **V** - Video or Image texture map (Shift+V for previous)
-
-- **F** - Freeze will stop the objects movement and lock editing it.
-- **H** - Hides the object, but it will continue to (invisibly) animate.
+- Global Color Settings
+  - **B** - Background color, toggle between black and white
+  - **8** - change transparency mode (3 alpha modes + none)
 
 --- Set Points restrict the translate_x/y/z range of an object ---
 
@@ -189,8 +191,8 @@ while simultaneously changing the color.
 ### Browser URL & record_id Retrieval
 
 - **U** - Opens Tag title URL in the system browser, supports HTML href="...".
-    If no URL in title, then uses default URL with record_id appended.
-    Will also open applications and files based on OS default mime type.
+  - If no URL in title, then uses default URL with record_id appended.
+  - Can also open applications and files based on OS default mime type.
 
 ### GUI Console
 
@@ -203,8 +205,8 @@ while simultaneously changing the color.
 
 ## (MySQL) Database Menu
 
-? - Menu Loader for databases, SHIFT+? to Save a time-stamped DB.
-; - Load DB update, SHIFT+; to Save an update to the active DB.
+- **?** - Menu Loader for databases, SHIFT+? to Save a time-stamped DB.
+- **;** - Load DB update, SHIFT+; to Save an update to the active DB.
 
 ## (GUI) Command Console
 
