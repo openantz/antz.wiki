@@ -20,11 +20,10 @@ Also, you can press the 'T' or click on the 'tool: ....' menu items.
   - **L+R - Hold** on background to **CIRCLE** object and **ZOOM** in/out.
   - **R - Hold** on background to **FLY** camera around scene.
   - #### Hints:
-    - Switch directly between camera orbit modes XZ and XY by continuing to **L-Hold** while pressing (or releasing) **R-Hold**.
+    - Switch directly between camera orbit and circle modes by using **L-Hold** while pressing (or releasing) **R-Hold**.
     - After using **FLY** mode (**R-Hold**) you will then be able to use **LOOK** mode using **L-Hold**.
 
 ### Mouse Selection
-- Select
   - **L - Click** on an object will select it (can select multiple).
   - **R - Click** on object de-selects it.
   - **L - Hold** to drag a selection box (add to selection).
