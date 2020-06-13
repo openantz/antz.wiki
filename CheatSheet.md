@@ -57,11 +57,8 @@ keyboard and key combo...)  So for example, you can do a rotation and zoom
 while simultaneously changing the color.
 
 - **SHIFT** - Reverses some functions, speeds up rotation and translation.
-
 - **ESC** - Fullscreen Toggle and also exits console mode (return to Game Mode.)
-
 - **T** - Tool type selection, Shift+N for previous tool.
-
 - **X** - change active aXes, for non-uniform scaling, channels, segments.
 
 ### Node Creation
@@ -76,11 +73,10 @@ while simultaneously changing the color.
 - **Tab** - Glyph mode, repeat to for next sibling.
 - **Shift+key** - For previous object.
 
-
 ### Traverse Forest & Trees
 
 - **Left arrow** - select left sibling (SHIFT+arrow to skip towards first node)
-- **Right arrow ** - select right sibling (SHIFT skips towards last node)
+- **Right arrow** - select right sibling (SHIFT skips towards last node)
 - **Up arrow** - select child, up a branch level (SHIFT jumps to leaf)
 - **Down arrow** - select parent, down a branch level (SHIFT jumps to root)
 
@@ -137,71 +133,79 @@ while simultaneously changing the color.
 - **9** - Less opaque (more translucent).
 - **0** - More opaque (less translucent).
 
-B - Background color, toggle between black and white
-R - Rescale normals toggle, effects lighting of scaled objects
-8 - change transparency mode (3 alpha modes + none)
+- **B** - Background color, toggle between black and white
+- **R** - Rescale normals toggle, effects lighting of scaled objects
+- **8** - change transparency mode (3 alpha modes + none)
 
-V - Video or Image texture map (SHIFT for previous)
+- **V** - Video or Image texture map (Shift+V for previous)
 
-F - Freeze;
-H - Hide;
+- **F** - Freeze will stop the objects movement and lock editing it.
+- **H** - Hides the object, but it will continue to (invisibly) animate.
 
 --- Set Points restrict the translate_x/y/z range of an object ---
 
 [ - Low set point, object default is z = 0.0 for ground level.
 ] - High set point (set points are applied to the active aXes)
 
---- State Files ---
+### Load & Save Files
 
-K - Keep(SAVE) writes a time-stamped ANTzYrMoDaHrMnSe.csv
-
-L - Load CSV file using File Dialog
+- **K** - Keep(SAVE) writes a time-stamped ANTzYrMoDaHrMnSe.csv
+- **L** - Load CSV file using File Dialog
     ALSO... launches URL as tag title ie: http://example.com or app.exe
 
-1 - Load ANTZ0001....CSV file set (SHIFT+1 to Save)
-2 - Load ANTZ0002....CSV
-3 - Load ANTZ0003....CSV
+- #### Quickload/save Scene 1/2/3
+  - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
+  - **2** - Load ANTZ0002....CSV
+  - **3**- Load ANTZ0003....CSV
 
---- Scene (hard-coded) Presets ---
+- **F4** - Take Screenshot, saved to usr/images/antz(timestamp)
 
-4 - Reserved for future VizCode (formally Selcect ALL, now '~' tilda)
+### Built-In Visualizations
 
-5 - Load FileViz choose directory tree dialog (alt+5 uses 'usr/fileviz')
-6 - Load GitViz from github repo (specified in npglobals.csv)
+- **4** - Reserved for future VizCode (formally Selcect ALL, now '~' tilda)
+- **5** - Load FileViz choose directory tree dialog (alt+5 uses 'usr/fileviz')
+- **6** - Load GitViz from github repo (specified in npglobals.csv)
+- **7** - Test Scene (used for to test app for > 100K nodes)
 
-7 - Test Scene (used for to test app for > 100K nodes)
+### IO Channels
 
-F4 - Take Screenshot, saved to usr/images/antz(timestamp).bmp
-
---- IO Channels ---
-P - Loads and Plays channels data (ANTzCh0001.csv & ANTzChMap0001.csv)
-> - Channel Up
-< - Channel Down
+- **P** - Loads and Plays channels data (ANTzCh0001.csv & ANTzChMap0001.csv)
+- **>** - Channel Up
+- **<** - Channel Down
 
 ... Pause and Play animation
 
---- Browser URL & record_id Retrieval ---
+### Browser URL & record_id Retrieval
+
 U - Opens Tag title URL in the system browser, supports HTML href="...".
     If no URL in title, then uses default URL with record_id appended.
     Will also open applications and files based on OS default mime type.
 
---- GUI Console ---
+### GUI Console
+
 M - Menu display mode (1, 3, or 40 lines, then off)
 
---- Info Text Tags ---
+### Info Text Tags
+
 I - Info toggle for display of Text Tags (Outline Title, Color Title, Desc)
 
 \ (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
 
---- Database ---
+### Database
+
 ? - Menu Loader for databases, SHIFT+? to Save a time-stamped DB.
 ; - Load DB update, SHIFT+; to Save an update to the active DB.
 
---- GUI Console ---
-Enter (Return) - enter Command Console for text entry.
-Esc  (Escape) - leave text Console and return keybaord to 'Game Mode.'
+### GUI Console
 
---- System Console ---
+- **Enter** (Return) - enter Command Console for text entry.
+- **?** (or 'help') - display command usage examples.
+- **Esc** (Escape) - leave text Console and return keybaord to 'Game Mode.'
+
+### OS System Console
+
 At OS system console type 'antz ?' for help on command line arguements.
 
---- OSC Setup ---
+### OSC Setup
+
+OSC port and IP config is stored in the globals table ('usr/csv/antzglobals.csv')
