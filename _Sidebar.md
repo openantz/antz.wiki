@@ -6,7 +6,7 @@
 
 * [Tutorials](Tutorials)
 * [User Manual](User-Manual)
-  * [Interaction](Interaction)
+  * [User Commands](User-Commands)
   * [DB Menu](DB-Menu)
   * [GUI Console](GUI-Console)
   * [Startup Config](Startup)
