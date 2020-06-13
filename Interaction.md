@@ -43,7 +43,7 @@ Also, you can press the 'T' or click on the 'tool: ....' menu items.
   - **R-Click** to Hide ALL sub-branches of selected node
   - ** L-Click** to Show ALL sub-branches of selected node
 
-- **`** (left single quote) - Default behavior is to toggle on/off selection of all nodes.
+- **`** (L single quote) - Default behavior is to toggle on/off selection of all nodes.
     With 'Hide' tool active it will progressively hide by branch level.
     With 'Text Tag' tool active it will hide all tags.
      (For tags, you may first need to press 'Esc' then '~' tilda.)
@@ -66,7 +66,7 @@ It is possible to press multiple keys at once (3-5 typical depending on the
 keyboard and key combo...)  So for example, you can do a rotation and zoom
 while simultaneously changing the color.
 
-- **SHIFT** - Reverses some functions, speeds up rotation and translation.
+- **Shift** - Reverses some functions, speeds up rotation and translation.
 - **ESC** - Fullscreen Toggle and also exits console mode (return to Game Mode.)
 - **T** - Tool type selection, Shift+N for previous tool.
 - **X** - change active aXes, for non-uniform scaling, channels, segments.
@@ -81,7 +81,7 @@ while simultaneously changing the color.
 - **C** - Camera mode, repeat to select next camera.
 - **G** - Grid mode, repeat to iterate through grids.
 - **Tab** - Glyph mode, repeat to for next sibling.
-- **Shift+key** - For previous object.
+- **Shift+(mode key)** - Selects previous object (within mode type).
 
 ### Traverse Forest & Trees
 
@@ -162,14 +162,14 @@ while simultaneously changing the color.
 
 ### Load & Save Files
 - **L** - Load CSV file using File Dialog
-- **K** - Keep(SAVE) writes a time-stamped ANTzYrMoDaHrMnSe.csv
+- **K** - Save (Keep) writes a time-stamped (YrMoDaHrMnSe) dataset to '/usr/csv' folder.
 
 - #### Quickload/save Scene 1/2/3
   - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
   - **2** - Load ANTZ0002....CSV
   - **3**- Load ANTZ0003....CSV
 
-- **F4** - Take Screenshot, saved to usr/images/antz(timestamp)
+- **F4** - Screenshot saved to usr/images/antz(timestamp).jpg
 
 ### Built-In Visualizations
 
@@ -199,13 +199,13 @@ while simultaneously changing the color.
 
 ### Info Text Tags
 
-- **I** - Info toggle for display of Text Tags (Outline Title, Color Title, Desc)
+- **I** (i key) - Info toggle for display of Text Tags (Outline Title, Color Title, Desc)
 - **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
 
 ## (MySQL) Database Menu
 
-- **?** - Menu Loader for databases, SHIFT+? to Save a time-stamped DB.
-- **;** - Load DB update, SHIFT+; to Save an update to the active DB.
+- **/** (forward slash) - Menu Loader for databases, SHIFT+? to Save a time-stamped DB.
+- **;** (semi colon) - Load DB update, SHIFT+; to Save an update to the active DB.
 
 ## (GUI) Command Console
 
