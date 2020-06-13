@@ -1,7 +1,3 @@
-## antz_cheatsheet_2020-06-13.txt                           http://openantz.com
-
-                   see the app 'docs' folder for more info
-----------------------------------------------------------------------------
 ## Overview
 
 - Create, Edit, Save and Load 3D scenes to file or DB.
