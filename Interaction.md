@@ -91,6 +91,7 @@ while simultaneously changing the color.
 - **ESC** - Fullscreen Toggle and also exits console mode (return to Game Mode.)
 - **T** - Tool type selection, Shift+N for previous tool.
 - **X** - change active aXes, for non-uniform scaling, channels, segments.
+- **M** - Menu display mode (1, 3, or 40 lines, changes font size and hides GUI).
 
 ### Node Creation
 
@@ -213,10 +214,6 @@ while simultaneously changing the color.
   - Can also open applications and files based on OS default mime type.
 
   - ALSO... launches URL as tag title ie: http://example.com or app.exe
-
-### GUI Console
-
-- **M** - Menu display mode (1, 3, or 40 lines, then off).
 
 ### Info Text Tags
 
