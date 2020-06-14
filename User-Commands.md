@@ -62,15 +62,15 @@ Left - Click to Show tag title, additional clicks change display mode
 - The "**3Dmouse: [tool]**" GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](Space-Mouse).
 - **L button** - changes mode between **Camera** (**blue**) and **Glyph** (**red**).
 - **R button** - changes **tool** type:
-  - Camera mode (**blue**) has two operation modes:
-    - **Orbit** circles around (XY) and zooms in/out (Z) of currently selected object.
-    - **Fly** around the scene (6DOF).
+  - Camera mode (**blue**) has two navigation methods:
+    - **Orbit** - around (XY) and zoom in/out (Z) of currently selected object.
+    - **Fly** - around the scene (6DOF).
   - Glyph mode (**red**) has several tools:
     - **Combo** - rotates (heading, tilt, roll) and translates (XYZ).
-    - **Move** - translates XYZ.
+    - **Move** - translates (XYZ).
     - **Rotate** - rotates (heading, tilt, roll).
     - **Size** - change uniform scale (XYZ) by pushing up/down, non-uniform using left/right or back/forward.
-    - **Color** - change transparency by pushing up/down, or rotate (XYZ) to change color.
+    - **Color** - change transparency by pushing up/down, or rotate (all axes) to change color.
   
 - Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
