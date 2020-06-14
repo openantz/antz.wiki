@@ -12,9 +12,10 @@
 ----
 ## [Mouse](Mouse)
 
-Behavoir is based on the active 'Mouse Tool' mode.
-Use the Mouse Wheel to change tool type.
-Also, you can press the 'T' or click on the 'tool: ....' menu items.
+Behavoir is based on the active '**mouse: [mode]**' and '**tool: [type]**'.
+- **Mouse Wheel** - changes tool type.
+- **L-Click** on '**mouse: [mode]**' indicator will switch between **Camera**, **Grid** & **Glyph** mode.
+- **L-Click** on any of menubar tool to set the '**tool: [type]**'.
 
 ### Mouse Navigation
   - **L - Hold** on scene background to **XY ORBIT** around current object.
@@ -25,10 +26,14 @@ Also, you can press the 'T' or click on the 'tool: ....' menu items.
     - After using **FLY** mode (**R-Hold**) you will then be able to use **LOOK** mode using **L-Hold**.
 
 ### Mouse Selection
-  - **L - Click** on an object will select it (can select multiple).
-  - **R - Click** on object de-selects it.
-  - **L - Hold** to drag a selection box (add to selection).
-  - **R - Hold** to drag a de-selection box (removes objects).
+
+It is possible to **L/R-Click** to select using several of the tools (Combo, Move, Scale, etc.) However other tools use the clicks to change the glyph attributes (topo, color, etc.)
+
+- With '**tool: select**' you can create a selection set:
+  - **L-Click** on an object will select it (can select multiple).
+  - **R-Click** on object de-selects it.
+  - **L-Hold** to drag a selection box (add to selection).
+  - **R-Hold** to drag a de-selection box (removes objects).
 
 ### Mouse Glyph Tools:
 - **Combo**
@@ -42,18 +47,14 @@ Also, you can press the 'T' or click on the 'tool: ....' menu items.
   - **R-Hold** rotates objects on Z axes (Roll)
 - **Hide, Freeze...**
   - **R-Click** to Hide ALL sub-branches of selected node
-  - ** L-Click** to Show ALL sub-branches of selected node
-
-- **`** (L single quote) - Default behavior is to toggle on/off selection of all nodes.
-    With 'Hide' tool active it will progressively hide by branch level.
-    With 'Text Tag' tool active it will hide all tags.
-     (For tags, you may first need to press 'Esc' then '~' tilda.)
-
-ALT+I - toggle 'Info Tool'
-ALT+H - toggle 'Hide Tool'
-
-Right - Click to Hide Text Tag title
-Left - Click to Show tag title, additional clicks change display mode
+  - **L-Click** to Show ALL sub-branches of selected node
+- **Text Tag**
+  - **L-Click** to select a glyph, and then use keyboard to modify or enter a new tag.
+    - Repeating **L-Click** on the same glyph will change it's draw style (color, size).
+  - **R-Click** will hide the tag (but the text will be retained).
+  - You can exit **Tag Console** and return keyboard to **Game Mode** by pressing '**Esc**'.
+    - In **Game Mode** (with **Text Tag** tool) you can hide all tags with **`** (left single quote).
+    - **Enter** - will return you back to the **Tag Console**. 
 
 ----
 ## [3D Connexion - SpaceMouse (6DOF family)](SpaceMouse)
@@ -124,6 +125,12 @@ while simultaneously changing the color.
 - **Spacebar** - select or unselect currently active object
 - **H** - Hides the object, but it will continue to (invisibly) animate.
 - **F** - Freeze will stop the objects movement and lock editing it.
+
+- **`** (left single quote) - Has different behavior based on tool mode:
+  - **Default** behavior is to toggle on/off selection of all nodes.
+  - With **Hide** tool active it will progressively hide by branch level.
+  - With **Text Tag** tool active it hides all tags 
+    - You may need to press '**Esc**' to exit the **Tag Console** and be in **Game Mode**.
 
 ### Move, Rotate or Scale Objects
 
