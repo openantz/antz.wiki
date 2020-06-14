@@ -58,16 +58,23 @@ Left - Click to Show tag title, additional clicks change display mode
 ----
 ## [3D Connexion - SpaceMouse (6DOF family)](SpaceMouse)
 
-- **L button** - changes mode from **Camera** to **Glyph** (displayed in GUI toolbar menu).
-- **R button** - changes **tool** type (displayed in GUI toolbar menu).
-- Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
-
-- Camera mode has two operation modes:
+- SpaceMouse manipulates the camera and glyphs selected by the keyboard, regular mouse or zSpace Stylus.
+- The (**3Dmouse: 'tool'**) GUI indicator is **ONLY** visible if a [3Dconnexion driver is installed](Space-Mouse).
+- **L button** - changes mode between **Camera** (**blue**) and **Glyph** (**red**).
+- **R button** - changes **tool** type:
+  - Camera mode (**blue**) has two operation modes:
     - **Orbit** circles around (XY) and zooms in/out (Z) of currently selected object.
     - **Fly** around the scene (6DOF).
+  - Glyph mode (**red**) has several tools:
+    - **Combo** - rotates (heading, tilt, roll) and translates (XYZ).
+    - **Move** - translates XYZ.
+    - **Rotate** - rotates (heading, tilt, roll).
+    - **Size** - change uniform scale (XYZ) by pushing up/down, non-uniform using left/right or back/forward.
+    - **Color** - change transparency by pushing up/down, or rotate (XYZ) to change color.
+  
+- Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
-- **Important**, you may need to [disable the 3D connexion GUI overlay](Space-Mouse) to prevent popping up on top of the app.  
-- Note that the GUI indicator is ONLY visible if a 3Dconnexion driver is installed.
+- **Important**, you may need to [disable the 3D connexion GUI overlay](Space-Mouse) to prevent popping up on top of the app.
 
 ----
 ## [zSpace AR - Stylus (6DOF)](zSpace)
