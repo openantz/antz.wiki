@@ -4,7 +4,7 @@
 - Navigate and modify the scene with the mouse, keyboard or AR/VR devices.
 - Open object URL records in your browser and/or launch local files and apps.
 - Texture map images or live video onto any geometry (custom 3D models).
-- Use the (GUI) command console to select branches, leafs, etc... by attribute.
+- (GUI) Command Console helps select by attribute: color, level, leafs, etc...
 - [FileViz](FileViz) local directory trees or online [GitViz](GitViz) (github issues via REST API).
 - Remote control the entire scene using live IO (OSC networking).
 - Animate using physics or your own tables of channel track data.
@@ -17,11 +17,11 @@ Use the Mouse Wheel to change tool type.
 Also, you can press the 'T' or click on the 'tool: ....' menu items.
 
 ### Mouse Navigation
-  - **L - Hold** on scene background to **ORBIT** around current object.
-  - **L+R - Hold** on background to **CIRCLE** object and **ZOOM** in/out.
+  - **L - Hold** on scene background to **XY ORBIT** around current object.
+  - **L+R - Hold** on background to **XZ ORBIT** circle and **ZOOM** in/out.
   - **R - Hold** on background to **FLY** camera around scene.
   - #### Hints:
-    - Switch directly between camera orbit and circle modes by using **L-Hold** while pressing (or releasing) **R-Hold**.
+    - Switch directly between camera orbit XY and XZ modes by using **L-Hold** while pressing (or releasing) **R-Hold**.
     - After using **FLY** mode (**R-Hold**) you will then be able to use **LOOK** mode using **L-Hold**.
 
 ### Mouse Selection
@@ -58,15 +58,15 @@ Left - Click to Show tag title, additional clicks change display mode
 ----
 ## [3D Connexion - SpaceMouse (6DOF family)](SpaceMouse)
 
-- **Important**, you may need to (disable the 3D connexion GUI)[Space-Mouse].
-
 - **L button** - changes mode from **Camera** to **Glyph** (displayed in GUI toolbar menu).
-  - Can also **L-click** on GUI indicator to change **mode** (with standard (2D) mouse or zSpace Stylus).
 - **R button** - changes **tool** type (displayed in GUI toolbar menu).
-  - **R-click** the GUI indicator to change **tool** type.
+- Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
-- Camera and Glyph tools are similar to standard mouse tools described above.
+- Camera mode has two operation modes:
+    - **Orbit** circles around (XY) and zooms in/out (Z) of currently selected object.
+    - **Fly** around the scene (6DOF).
 
+- **Important**, you may need to [disable the 3D connexion GUI overlay](Space-Mouse) to prevent popping up on top of the app.  
 - Note that the GUI indicator is ONLY visible if a 3Dconnexion driver is installed.
 
 ----
