@@ -9,6 +9,12 @@
 - Remote control the entire scene using live IO (OSC networking).
 - Animate using physics or your own tables of channel track data.
 
+
+----
+## Overview
+
+There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with SpaceMouse while changing glyph attributes with the keyboard or (2D) mouse.
+
 ----
 ## [Mouse](Mouse)
 
