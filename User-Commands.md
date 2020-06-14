@@ -192,7 +192,7 @@ while simultaneously changing the color.
 - **L** - Load CSV file using File Dialog
 - **K** - Save (Keep) writes a time-stamped (YrMoDaHrMnSe) dataset to '/usr/csv' folder.
 
-- #### Quickload/save Scene 1/2/3
+- #### Quick **load** or **save** Scene 1/2/3
   - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
   - **2** - Load ANTZ0002....CSV
   - **3**- Load ANTZ0003....CSV
@@ -201,14 +201,14 @@ while simultaneously changing the color.
 
 ### Built-In Visualizations
 
-- **4** - Reserved for future VizCode (formally Selcect ALL, now '~' tilda)
+- **4** - Reserved for future VizCode (formally Select ALL, now '~' tilda)
 - **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz')
 - **6** - GitViz issues from a github repo (specified in npglobals.csv)
 - **7** - Test Scene (used for to test app for > 100K nodes)
 
 ### Animation - Channels & Tracks
 
-- **P** - Plays track animation (specifided in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
+- **P** - Plays track animation (specified in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
   - Press **P** again to pause/play.
 - **,** (comma) - Channel Up for selected nodes.
 - **.** (period) - Channel Down for selected nodes.
@@ -250,7 +250,7 @@ while simultaneously changing the color.
 ----
 ## [System Console](System-Console)
 
-- Within (OS command line) system console type 'antz ?' for help on startup command line arguements.
+- Within (OS command line) system console type 'antz ?' for help on startup command line arguments.
 
 ----
 ## [OSC Setup](OSC)
