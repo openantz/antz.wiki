@@ -58,8 +58,8 @@ Left - Click to Show tag title, additional clicks change display mode
 ----
 ## [3D Connexion - SpaceMouse (6DOF family)](SpaceMouse)
 
-- SpaceMouse manipulates the camera and glyphs selected by the keyboard, regular mouse or zSpace Stylus.
-- The (**3Dmouse: 'tool'**) GUI indicator is **ONLY** visible if a [3Dconnexion driver is installed](Space-Mouse).
+- SpaceMouse manipulates the camera and glyphs selected by the keyboard, (2D) mouse or zSpace Stylus.
+- The "**3Dmouse: [tool]**" GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](Space-Mouse).
 - **L button** - changes mode between **Camera** (**blue**) and **Glyph** (**red**).
 - **R button** - changes **tool** type:
   - Camera mode (**blue**) has two operation modes:
