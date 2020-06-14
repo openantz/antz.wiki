@@ -12,7 +12,7 @@
 ----
 ## [Mouse](Mouse)
 
-Behaviour is based on the active 'Mouse Tool' mode.
+Behavoir is based on the active 'Mouse Tool' mode.
 Use the Mouse Wheel to change tool type.
 Also, you can press the 'T' or click on the 'tool: ....' menu items.
 
