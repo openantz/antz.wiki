@@ -35,13 +35,20 @@ Behavoir is based on the active '**mouse: [mode]**' and '**tool: [type]**'.
 
 It is possible to **L/R-Click** to select using several of the tools (Combo, Move, Scale, etc.) However other tools use the clicks to change the glyph attributes (topo, color, etc.)
 
-- With '**tool: select**' you can create a selection set:
+- With '**tool: Select**' you can create a selection set:
   - **L-Click** on an object will select it (can select multiple).
   - **R-Click** on object de-selects it.
   - **L-Hold** to drag a selection box (add to selection).
   - **R-Hold** to drag a de-selection box (removes objects).
 
 ### Mouse Glyph Tools:
+- **Create**
+  - **L-Click** on background creates a new hyperglyph (pin with torus).
+  - **L-Click** on a glyph creates a new (attached) child glyph.
+  - **R-Click** deletes glyph.
+- **Link**
+  - **L-Click** on the 'A' link end and then select the 'B' link end.
+  - **R-Click** cancels and resets for picking the 'A' link end.
 - **Combo**
   - **L-Hold** drags selected objects in XY (L-R & Forward-Back).
   - **R-Hold** scale objects up/down.
@@ -51,9 +58,13 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
 - **Rotate**
   - **L-Hold** rotates objects on X & Y axes (Heading, Tilt).
   - **R-Hold** rotates objects on Z axes (Roll)
-- **Hide, Freeze...**
-  - **R-Click** to Hide ALL sub-branches of selected node
-  - **L-Click** to Show ALL sub-branches of selected node
+- **Hide**
+  - **R-Click** to Hide all sub-branches of selected node.
+  - **L-Click** to un-Hide sub-branches.
+  - See **Keyboard Game Mode** commands below for hiding per branch level, etc.
+- **Topo, Geometry, Color, Texture**
+  - **L-Click** for next.
+  - **R-Click** for previous.
 - **Text Tag**
   - **L-Click** to select a glyph, and then use keyboard to modify or enter a new tag.
     - Repeating **L-Click** on the same glyph will change it's draw style (color, size).
