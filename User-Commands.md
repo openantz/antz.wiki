@@ -1,11 +1,11 @@
 ## Key Features
 
-- Create, Edit, Save and Load 3D scenes to file or DB.
+- Create, Edit, Save and Load 3D scenes (data-scapes) to file or DB.
 - Navigate and modify the scene with the mouse, keyboard or AR/VR devices.
 - Open object URL records in your browser and/or launch local files and apps.
 - Texture map images or live video onto any geometry (custom 3D models).
 - (GUI) Command Console helps select by attribute: color, level, leafs, etc...
-- [FileViz](FileViz) local directory trees or online [GitViz](GitViz) (github issues via REST API).
+- Built-in [FileViz](FileViz) your local directory trees or online [GitViz](GitViz) (github issues REST API).
 - Remote control the entire scene using live IO (OSC networking).
 - Animate using physics or your own tables of channel track data.
 
@@ -13,7 +13,7 @@
 ----
 ## Overview
 
-There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with SpaceMouse while changing glyph attributes with the keyboard or (2D) mouse.
+The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with SpaceMouse while changing glyph attributes with the keyboard or (2D) mouse.
 
 ----
 ## [Mouse](Mouse)
