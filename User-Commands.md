@@ -63,8 +63,8 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
   - **L-Click** to un-Hide sub-branches.
   - See **Keyboard Game Mode** commands below for hiding per branch level, etc.
 - **Topo, Geometry, Color, Texture**
-  - **L-Click** for next.
-  - **R-Click** for previous.
+  - **L-Click** for next (topo type, index color, texture map, etc...).
+  - **R-Click** for previous type.
 - **Text Tag**
   - **L-Click** to select a glyph, and then use keyboard to modify or enter a new tag.
     - Repeating **L-Click** on the same glyph will change it's draw style (color, size).
@@ -72,6 +72,14 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
   - You can exit **Tag Console** and return keyboard to **Game Mode** by pressing '**Esc**'.
     - In **Game Mode** (with **Text Tag** tool) you can hide all tags with **`** (left single quote).
     - **Enter** - will return you back to the **Tag Console**. 
+- **Hidden Tools - accessible via scrollwheel**
+  - **Alpha** - Changes glyph opacity (transparency).
+  - **Channel** - Animation channel (subscribes selected nodes to tracks).
+  - **Freeze** - Freezes animation and editing.
+  - **Set High** - Restricts the max position of a glyph to current location.
+  - **Set Low** - Restricts the minimum position (is specific to active axes **X** key).
+  
+- Hint: The console will display tips on tool usage when you switch to a new tool.
 
 ----
 ## [3D Connexion - SpaceMouse (6DOF family)](SpaceMouse)
@@ -267,9 +275,9 @@ while simultaneously changing the color.
 ----
 ## [(GUI) Command Console](GUI-Console)
 
-- **Enter** (Return) - enter Command Console for text entry.
-- **Esc** (Escape) - leave text Console and return to keyboard **Game Mode**.
+- **Enter** (Return) - Exits keyboard **Game Mode** and enters Command Console for text entry.
 - Type '**?**' (or 'help') and press **Enter** to display command usage examples.
+- **Esc** (Escape) - leave text Console and return to keyboard **Game Mode**.
 
 ----
 ## [System Console](System-Console)
