@@ -105,8 +105,12 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
 ----
 ## [zSpace AR - Stylus (6DOF)](zSpace)
 
-- Camera and Glyph tools are similar to standard mouse tools described above.
-
+- The "**zStylus: [tool]**" GUI indicator is visible (**ONLY**) when a [zSpace system](zSpace) is used.
+- The zStylus tool operates independently of other input devices (keyboard, mouse...).
+- The tools are similar to standard mouse tools described above.
+  - Center Button - is same as mouse L-Click.
+  - Left Button - is same as mouse R-Click.
+  - Right Button - changes tool type.
 ----
 ## [Keyboard - Game Mode](Game-Mode)
 
