@@ -18,7 +18,7 @@ The GUI is organized into 3 regions, the 3D scene, toolbar and console. There ar
 Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
 ----
-## Import, Load & Save
+## [Import, Load & Save Files](File-Types)
 - Load scene data:
   - **1, 2 or 3** key loads a preset scene from the '**usr/csv**' folder.
   - **L** key to load texture **images**, 3D **models** or (CSV) tables (node, tags, etc.) using the file dialog to select the file location.
