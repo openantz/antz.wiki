@@ -1,7 +1,25 @@
-## Tools - Create, Select, Edit and Modify
+## Tools & Modes to Create, Select, Edit and Modify
 
-### Mode
-There are (*currently) 3 modes
+This page details the (separate) operation modes of user interface tools and devices (keyboard, mouse, 6DOF, etc.) You may also want to look at the general overview of [User Commands](User-Commands).
+
+### Tool Mode
+There are (*actively) 4 HUD items in the toolbar that display the tool mode:
+- **3Dmouse: [tool]** - Subset of mouse tool functionality with two modes:
+  - Camera - (Blue) Fly or Orbit the currently selected camera.
+  - Glyph - (Red) Modify the actively selected glyphs (and grids).
+- **zStylus: [tool]** - Similar to the regular mouse tools with additional 6DOF interation.
+- **mode: [node type]** - Applies to the mouse and keyboard (but not Spacemouse nor zStylus).
+- **tool: [tool type]** - Applies to the mouse and keyboard.
+
+ - *Note that the **3Dmouse: [tool]** & **zStylus: [tool]** is only visible when a [SpaceMouse](SpaceMouse) or [zSpace](zSpace) device is installed.
+
+ tool mode is displayed in the toolbar (**mode: [Glyph]**) and determines what type of objects are selected, created and operated on.
+
+There are (*currently) 3 modes:
+ - Camera - Allows selecting, operating and creating new cameras.
+ - Grid - Allows selecting, modifying and creating new grids.
+ - Glyph
+ - *We plan to add a mode for Lights & HUD (custom user interface).
 
 #### Create
 
