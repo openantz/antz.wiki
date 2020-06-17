@@ -1,0 +1,4 @@
+Our [Scene Graph](scene-graph) is composed of a set of tables that can be saved or loaded using the CSV format. External media (texture images, 3D models, etc.) filepaths are referenced by the tables.
+- The [Native Tables](native-tables) use the standard CSV format (or a [MySQL DB](database)) with default location '**../usr/csv**'.
+- [3D Models](3d-models) are loaded using the [ASSIMP library](http://www.assimp.org/) which supports a wide variety of formats. The default location to load models is the apps '**..usr/global/models**' folder.
+- [Texture Map Images](texture-mapping) are loaded using the [FreeImage library](https://freeimage.sourceforge.io/features.html) which also supports a lot of formats, including RGBA transparency (ie: TIFF).
