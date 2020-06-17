@@ -269,7 +269,7 @@ Not (Yet) Implemented:
 - **.** (period) - Channel Down for selected nodes.
 
 ----
-## Text Tags & Console
+## [Text Tags & Console](Text-Tags)
 
 - **I** - Toggles the nodes Text Tag display mode.
 - **Alt+I** - Will active the **Text Tag Console**.
@@ -290,9 +290,9 @@ Not (Yet) Implemented:
 - **Esc** (Escape) - leave text Console and return to keyboard **Game Mode**.
 
 ----
-## [MySQL Menu](MySQL)
+## [DB Menu](MySQL)
 
-- **/** (forward slash) - Open MySQL Menu (exits Keyboard **Game Mode**).
+- **/** (forward slash) - Open (MySQL) DB Menu (exits Keyboard **Game Mode**).
   - Type a DB **item #** and press **Enter** to load.
   - Use **SELECT** command to select nodes in the scene.
      - Use **SET** command to change the node parameters.
