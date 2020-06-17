@@ -256,10 +256,10 @@ Not (Yet) Implemented:
 
 ### Built-In Visualizations
 
-- **4** - Reserved for future VizCode (formally Select ALL, now '~' tilda)
-- **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz')
-- **6** - GitViz issues from a github repo (specified in npglobals.csv)
-- **7** - Test Scene (used for to test app for > 100K nodes)
+- **4** - Reserved for future CoderViz (formally Select ALL, now '~' tilda).
+- **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz').
+- **6** - GitViz issues from a github repo (specified in npglobals.csv).
+- **7** - Test Scene (generates 250K nodes, perhaps 1st subsample with '**\**' key).
 
 ### Animation - Channels & Tracks
 
