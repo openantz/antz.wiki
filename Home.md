@@ -89,7 +89,7 @@ The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](N
 - <a href="http://khronos.org">Khronos Group</a> - OpenGL, OpenCL, COLLADA
 - <a href="http://freeglut.sourceforge.net">freeglut</a> - cross-platform application framework
 - <a href="http://glew.sourceforge.net">GLEW</a> - GL extension wrangler
-- <a href="http://assimp.sourceforge.net">Assimp</a> - 3D model import
+- <a href="http://www.assimp.org/">Assimp</a> - 3D model import
 - <a href="http://freeimage.sourceforge.net">FreeImage</a> - image formats
 - <a href="https://freetype.org">FreeType</a> - font rendering
 - <a href="https://mysql.com">MySQL</a> - database connector
