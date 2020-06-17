@@ -6,7 +6,7 @@ There are (*currently) 3 modes
 #### Create
 
 - [Create] - Will generate a new node based on the current mode: Camera, Grid, Glyph...
-  - [**N**](User-Commands#node-creation) key will create a new Camera, Grid or Glyph.
+  - [**N** key](User-Commands#node-creation) will create a new Camera, Grid or Glyph.
 
 #### Select
 
