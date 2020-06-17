@@ -100,7 +100,7 @@ The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](N
 
 ### [Supported Hardware](Hardware)
 - <a href="http://aja.com">AJA</a> - reliable video IO with <a href="https://developer.nvidia.com/gpudirect">GPUdirect</a>
-- <a href="http://blackmagicdesign.com">Blackmagicdesign<a> - affordable video IO
+- <a href="http://blackmagicdesign.com">Blackmagic Design<a> - affordable video IO
 - <a href="http://intopix.com">intoPIX<a> - ultra low latency JPEG2000 FPGA core
 - <a href="http://nvidia.com">nVidia</a> - low latency [GPUdirect](https://developer.nvidia.com/gpudirect) with Quadro series or [AGX](https://www.nvidia.com/en-us/self-driving-cars/drive-platform/hardware/)
 - <a href="http://violin-memory.com">Violin Systems<a> - AV compliant SSA (Flash Storage)
