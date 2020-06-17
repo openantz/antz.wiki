@@ -15,13 +15,15 @@
 
 The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with SpaceMouse while changing glyph attributes with the keyboard or (2D) mouse.
 
+Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes (Command Console, DB Menu or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
+
 ----
 ## Import, Load & Save
-- Load scene data by:
-  - **1, 2 or 3** key will load a preset scene from the '**usr/csv**' folder.
+- Load scene data:
+  - **1, 2 or 3** key loads a preset scene from the '**usr/csv**' folder.
   - **L** key to load texture **images**, 3D **models** or (CSV) tables (node, tags, etc.) using the file dialog to select the file location.
   - **Alt+L** or **Alt+[1, 2 or 3]** - Load entire scene as a child of the currently selected glyph (ie: load onto a sub-grid in the scene).
-- Save a scene by:
+- Save (part of or all of) a scene:
   - **Shift+[1, 2 or 3]** - will overwrite (replace) the preset with the current scene.
   - **K** - key will save a timestamped dataset to '**usr/csv**' folder.
   - **Alt+K** or **Alt+Shift+[1, 2 or 3]** - Save ONLY one currently selected glyph with its branches.
@@ -142,10 +144,15 @@ while simultaneously changing the color.
 - **X** - change active aXes, for non-uniform scaling, channels, segments.
 - **M** - Menu display mode (1, 3, or 40 lines, changes font size and hides GUI).
 
-### Node Creation
+### Create, Delete, Copy, Prune & Graft Glyphs
 
 - **N** - New node, creates nodes, (Shift+N to create a new primary torus)
 - **Del** - Delete node, deletes active node and all its child branches
+
+Not (Yet) Implemented:
+- **Ctrl+X** - To cut (prune) and store the glyph tree or branch on the clipboard.
+- **Ctrl+C** - To copy the glyph tree or branch to the clipboard.
+- **Ctrl+V** - To paste (or graft) the clipboard to the active glyph (or Grid).
 
 ### Set Object Mode (Cam, Grid, Glyph)
 
@@ -261,9 +268,11 @@ while simultaneously changing the color.
 - **,** (comma) - Channel Up for selected nodes.
 - **.** (period) - Channel Down for selected nodes.
 
-### (Info) Text Tags
+----
+## Text Tags & Console
 
-- **I** (i key) - Info toggle for display of Text Tags (Outline Title, Color Title, Desc)
+- **I** - Toggles the nodes Text Tag display mode.
+- **Alt+I** - Will active the **Text Tag Console**.
 - **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
 ### Browser URL & record_id Retrieval
 
@@ -272,6 +281,13 @@ while simultaneously changing the color.
   - Can also open applications and files based on OS default mime type.
 
   - ALSO... launches URL as tag title ie: http://example.com or app.exe
+
+----
+## [(GUI) Command Console](GUI-Console)
+
+- **Enter** (Return) - Exits keyboard **Game Mode** and enters Command Console for text entry.
+- Type '**?**' (or 'help') and press **Enter** to display command usage examples.
+- **Esc** (Escape) - leave text Console and return to keyboard **Game Mode**.
 
 ----
 ## [MySQL Menu](MySQL)
@@ -287,13 +303,6 @@ while simultaneously changing the color.
   - **Shift+?** (question mark) to Save a time-stamped DB.
   - **Shift+:** (colon) to Save an update to the active DB.
   - **;** (semi colon) - Load DB update.
-
-----
-## [(GUI) Command Console](GUI-Console)
-
-- **Enter** (Return) - Exits keyboard **Game Mode** and enters Command Console for text entry.
-- Type '**?**' (or 'help') and press **Enter** to display command usage examples.
-- **Esc** (Escape) - leave text Console and return to keyboard **Game Mode**.
 
 ----
 ## [System Console](System-Console)
