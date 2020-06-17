@@ -1,4 +1,4 @@
-##### All trademarks are owned by their respective owners.
+#### All trademarks are owned by their respective owners.
 ----
 ANTz code and documentation is Copyright 2020 Shane SAXON
 
