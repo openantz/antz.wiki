@@ -15,7 +15,7 @@
 
 The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with SpaceMouse while changing glyph attributes with the keyboard or (2D) mouse.
 
-Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes (Command Console, DB Menu or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
+Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
 ----
 ## Import, Load & Save
@@ -144,6 +144,13 @@ while simultaneously changing the color.
 - **X** - change active aXes, for non-uniform scaling, channels, segments.
 - **M** - Menu display mode (1, 3, or 40 lines, changes font size and hides GUI).
 
+### Set Object Mode (Cam, Grid, Glyph)
+
+- **C** - Camera mode, repeat to select next camera.
+- **G** - Grid mode, repeat to iterate through grids.
+- **Tab** - Glyph mode, repeat to for next sibling.
+- **Shift+(mode key)** - Selects previous object (within mode type).
+
 ### Create, Delete, Copy, Prune & Graft Glyphs
 
 - **N** - New node, creates nodes, (Shift+N to create a new primary torus)
@@ -153,13 +160,6 @@ Not (Yet) Implemented:
 - **Ctrl+X** - To cut (prune) and store the glyph tree or branch on the clipboard.
 - **Ctrl+C** - To copy the glyph tree or branch to the clipboard.
 - **Ctrl+V** - To paste (or graft) the clipboard to the active glyph (or Grid).
-
-### Set Object Mode (Cam, Grid, Glyph)
-
-- **C** - Camera mode, repeat to select next camera.
-- **G** - Grid mode, repeat to iterate through grids.
-- **Tab** - Glyph mode, repeat to for next sibling.
-- **Shift+(mode key)** - Selects previous object (within mode type).
 
 ### Traverse Forest & Trees
 
@@ -307,7 +307,8 @@ Not (Yet) Implemented:
 ----
 ## [System Console](System-Console)
 
-- Within (OS command line) system console type 'antz ?' for help on startup command line arguments.
+- Within (OS command prompt) system console type 'antz ?' for help on startup command line arguments.
+- ie: '**antz -f usr/csv/antz0001node.csv**' will start the app and load the specified file.
 
 ----
 ## [OSC Setup](OSC)
