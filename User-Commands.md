@@ -16,6 +16,18 @@
 The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with SpaceMouse while changing glyph attributes with the keyboard or (2D) mouse.
 
 ----
+## Import, Load & Save
+- Load scene data by:
+  - **1, 2 or 3** key will load a preset scene from the '**usr/csv**' folder.
+  - **L** key to load texture **images**, 3D **models** or (CSV) tables (node, tags, etc.) using the file dialog to select the file location.
+  - **Alt+L** or **Alt+[1, 2 or 3]** - Load entire scene as a child of the currently selected glyph (ie: load onto a sub-grid in the scene).
+- Save a scene by:
+  - **Shift+[1, 2 or 3]** - will overwrite (replace) the preset with the current scene.
+  - **K** - key will save a timestamped dataset to '**usr/csv**' folder.
+  - **Alt+K** or **Alt+Shift+[1, 2 or 3]** - Save ONLY one currently selected glyph with its branches.
+  - [**Save Selected**] - Toolbar button will save a scene dataset with ONLY the currently selected items.
+- *Note that media assets (3D models, images, etc.) are not (currently) saved, but are referenced by the scene table set.
+----
 ## [Mouse](Mouse)
 
 Behavoir is based on the active '**mouse: [mode]**' and '**tool: [type]**'.
