@@ -42,7 +42,7 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
   - **R-Hold** to drag a de-selection box (removes objects).
 
 ### Mouse Glyph Tools:
-- [**Create**](Create)
+- [**Create**](Tools)
   - **L-Click** on background creates a new hyperglyph (pin with torus).
   - **L-Click** on a glyph creates a new (attached) child glyph.
   - **R-Click** deletes glyph.
