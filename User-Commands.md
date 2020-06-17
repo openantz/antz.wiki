@@ -30,7 +30,7 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - [**Save Selected**] - Toolbar button will save a scene dataset with ONLY the currently selected items.
 - *Note that media assets (3D models, images, etc.) are not (currently) saved, but are referenced by the scene table set.
 ----
-## [Mouse](Mouse)
+## [Mouse, Trackball, Trackpad & Touchscreen](Mouse)
 
 Behavoir is based on the active '**mouse: [mode]**' and '**tool: [type]**'.
 - **Mouse Wheel** - changes tool type.
