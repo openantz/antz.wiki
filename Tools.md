@@ -27,7 +27,7 @@ There are (*currently) 3 modes:
 
 #### Create
 
-- **Create** - Tool (also **N** key) will generate a new node based on the current mode and selection.
+- **Create** - Tool (**N** key) will generate a new node based on the current mode and selection.
   - **mode: Camera** - Will generate a new camera attached to the root camera.
     - *Future feature will allow camera's to be attached to sub-grids (and maybe all glyphs).
   - **mode: Grid** - Will generate a new sub-grid attached to the currently selected node (the parent can be either a glyph or grid).
