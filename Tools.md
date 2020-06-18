@@ -8,7 +8,7 @@ There are (*actively) 4 HUD items in the toolbar that display the tool mode:
   - Camera - (Blue) Fly or Orbit the currently selected camera.
   - Glyph - (Red) Modify the actively selected glyphs (and grids).
 - **zStylus: [tool]** - Similar to the regular mouse tools with additional 6DOF interation.
-- **mode: [node type]** - Applies to the mouse and keyboard (but not Spacemouse nor zStylus).
+- **mode: [node topo/type]** - Applies to the mouse and keyboard (but not Spacemouse nor zStylus).
 - **tool: [tool type]** - Applies to the mouse and keyboard.
 
  - *Note that the **3Dmouse: [tool]** & **zStylus: [tool]** is only visible when a [SpaceMouse](SpaceMouse) or [zSpace](zSpace) device is installed.
