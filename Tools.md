@@ -16,7 +16,7 @@ The tool **mode** determines what type of nodes are created, selected and modifi
 There are (*currently) 3 modes:
  - **Camera** - Allows selecting, operating and creating new cameras.
  - **Grid** - Allows selecting, modifying and creating new grids.
-    - Changing to **Grid** does not select a grid, however if in **Grid** mode, pressing **G** key will select the next grid.
+    - Changing to '**mode: Grid**' does NOT select a grid, however if in **Grid** mode, pressing **G** key will select the next grid.
     - Note that grids are ONLY clickable in '**mode: Grid**', though it is also possible to select a sub-grid by using the arrow keys (which traverse hyperglyphs).
  - **Glyph** - Allows selecting, modifying and creating new glyphs.
     - 3 fundamental glyph types:
