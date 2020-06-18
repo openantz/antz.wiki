@@ -3,7 +3,7 @@
 This page details the (separate) operation modes of user interface tools and devices (keyboard, mouse, 6DOF, etc.) You may also want to look at the general overview of [User Commands](User-Commands).
 
 ### Tool Mode
-There are (*actively) 4 HUD items in the toolbar that display the tool mode:
+The tool **mode** determines what type of nodes are created, selected and modified. Each indicator works a little differently and independently. Currently, there are (*up to) 4 HUD items in the toolbar that display the tool mode:
 - **3Dmouse: [tool]** - Subset of mouse tool functionality with two modes:
   - Camera - (Blue) Fly or Orbit the currently selected camera.
   - Glyph - (Red) Modify the actively selected glyphs (and grids).
@@ -11,15 +11,13 @@ There are (*actively) 4 HUD items in the toolbar that display the tool mode:
 - **mode: [node topo/type]** - Applies to the mouse and keyboard (but not Spacemouse nor zStylus).
 - **tool: [tool type]** - Applies to the mouse and keyboard.
 
- - *Note that the **3Dmouse: [tool]** & **zStylus: [tool]** is only visible when a [SpaceMouse](SpaceMouse) or [zSpace](zSpace) device is installed.
-
- tool mode is displayed in the toolbar (**mode: [Glyph]**) and determines what type of objects are selected, created and operated on.
+*Note that the '**3Dmouse: [tool]**' and '**zStylus: [tool]**' are only visible when a [SpaceMouse](SpaceMouse) or [zSpace](zSpace) device is installed.
 
 There are (*currently) 3 modes:
- - Camera - Allows selecting, operating and creating new cameras.
- - Grid - Allows selecting, modifying and creating new grids.
+ - **Camera** - Allows selecting, operating and creating new cameras.
+ - **Grid** - Allows selecting, modifying and creating new grids.
     - Note that grids are ONLY clickable in '**mode: Grid**', though it is also possible to select a sub-grid by using the arrow keys (which traverse hyperglyphs).
- - Glyph - Allows selecting, modifying and creating new glyphs.
+ - **Glyph** - Allows selecting, modifying and creating new glyphs.
     - 3 fundamental glyph types:
       - Standard **Glyph** or just plain Glyph has a variety of topo types (solo or part of a hyperglyph tree), but excluding the special glyph types Link and Grid.
       - **Link** glyph which breaks the tree hierarchy, allowing any to glyphs to be connected.
