@@ -20,10 +20,10 @@ There are (*currently) 3 modes:
  - Grid - Allows selecting, modifying and creating new grids.
     - Note that grids are ONLY clickable in '**mode: Grid**', though it is also possible to select a sub-grid by using the arrow keys (which traverse hyperglyphs).
  - Glyph - Allows selecting, modifying and creating new glyphs.
-    - Note that there are 3 fundamental glyph types:
-      - **Standard Glyph** or just plain Glyph has a variety of topo types (solo or part of tree), but excluding the special glyph types Link and Grid.
+    - 3 fundamental glyph types:
+      - Standard **Glyph** or just plain Glyph has a variety of topo types (solo or part of a hyperglyph tree), but excluding the special glyph types Link and Grid.
       - **Link** glyph which breaks the tree hierarchy, allowing any to glyphs to be connected.
-      - Grid has topo = grid, and it interacts differently with the user interface and also resets the branch level of it's child glyphs, starting with root glyphs level = 1.
+      - **Grid** has topo = grid, and it interacts differently with the user interface and also resets the branch level of it's child glyphs, starting with root glyphs level = 1.
  - *We plan to add a mode for Lights & HUD (custom user interface).
 
 #### Create
