@@ -29,6 +29,13 @@ _*We may add support for storing native data using **JSON**._
 ------
 ### Changelog
 
+2020-06-19
+
+np_node table:
+- Grids are now type=kNPnodeGlyph=5 & topo=kNPtopoGrid. However the main grid 
+retains the original type=kNPnodeGrid=6 to differentiate at load time from
+other grids which can be anywhere in a glyph hierarchy including at root level.
+
 2017-06-01
 
 np_node table:
