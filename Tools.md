@@ -29,7 +29,7 @@ There are (*currently) 3 modes:
 
 - **Create** - Tool (**N** key) will generate a new node based on the current mode and selection.
   - **mode: Camera** - Will generate a new camera attached to the root camera.
-    - *Future feature will allow camera's to be attached to sub-grids (and maybe all glyphs).
+    - *Future feature - Camera's can be attached to sub-grids.
   - **mode: Grid** - Will generate a new sub-grid attached to the currently selected node (the parent can be either a glyph or grid).
   - **mode: Glyph** - If a root glyph is currently selected (or no glyphs at all) then a new root glyph (pin) with sub-torus is created and auto-distributed (based on number of siblings) onto the current (root or sub) grid.  Otherwise a new glyph is attached as a child, with distribution and topo type based on the parent glyphs topo.
     - Note that if you wish to attach a child to a root glyph you need to press **Shift+N** key combo.
