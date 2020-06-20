@@ -15,7 +15,7 @@
 
 This page is an overview of all User Commands (tools, modes, console(s), etc.)  You may also want to see detailed usage of:
 - [**Tools**](Tools)
-- [Text Consoles](Consoles)
+- [**Text Consoles**](Consoles)
 
 The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with SpaceMouse while changing glyph attributes with the keyboard or (2D) mouse.
 
