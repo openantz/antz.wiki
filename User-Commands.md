@@ -174,7 +174,7 @@ Not (Yet) Implemented:
 
 ### Select, Hide & Freeze
 
-- **Spacebar** - select or unselect currently active object
+- **Spacebar** - toggles **show** selection **ON/OFF**.
 - **H** - Hides the object, but it will continue to (invisibly) animate.
 - **F** - Freeze will stop the objects movement and lock editing it.
 
