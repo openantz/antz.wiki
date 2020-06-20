@@ -2,6 +2,26 @@ hosted at [openANTz.com](http://openantz.com/)
 
 #### We highly recommend looking at the [User Commands](User-Commands).
 
+* [Tutorials](Tutorials)
+* [User Manual](User-Manual)
+  * [User Commands](User-Commands)
+  * [DB Menu](MySQL)
+  * [GUI Console](GUI-Console)
+  * [Startup Config](Startup)
+  * [Native Tables](Native-Tables)
+  * [Scene Graph](Scene-Graph)
+  * [Animation](Animation)
+  * [Color](Color)
+  * [Transparency](Transparency)
+  * [Texture Mapping](Texture-Mapping)
+* Hardware
+  * [CPU+GPU](CPU+GPU)
+  * [Video IO & SYNC](Video)
+  * [zSpace VR](zSpace)
+  * [3D Mouse (6DOF)](3D-Mouse)
+----
+### LEGACY INFORMATION THAT CAN HELP (until we update all our docs of course!)
+
 [DOWNLOAD the User Manual - HERE](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
 - Note that it was written prior to the code being implemented.  It does not cover all features, but is still a good overview.
 
