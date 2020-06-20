@@ -1,6 +1,6 @@
 ## Tools & Modes to Create, Select, Edit and Modify
 
-This page details the (separate) operation modes of user interface tools and devices (keyboard, mouse, 6DOF, etc.) You may also want to look at the general overview of [User Commands](User-Commands).
+This page details tool usage and operation modes for various user interface devices (keyboard, mouse, 6DOF, etc.) You may want to first look at the general overview of [User Commands](User-Commands).
 
 ### Input Devices & Tool Mode
 The tool **mode** determines what type of nodes are created, selected and modified. Each indicator works a little differently and independently. Currently, there are (*up to) 4 HUD items in the toolbar that display the tool mode:
