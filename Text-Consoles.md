@@ -1,5 +1,5 @@
 ----
-## [Text Tags & Console](Text-Tags)
+## [Tag Console](Text-Tags)
 
 - **I** - Toggles the nodes Text Tag display mode.
 - **Alt+I** - Will active the **Text Tag Console**.
