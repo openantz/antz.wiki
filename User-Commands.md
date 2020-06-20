@@ -17,7 +17,7 @@ This page is an overview of all User Commands (tools, modes, console(s), etc.)  
 - [**Tools**](Tools)
 - [**Text Consoles**](Text-Consoles)
 
-The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with SpaceMouse while changing glyph attributes with the keyboard or (2D) mouse.
+The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with the [**SpaceMouse**](User-Commands#SpaceMouse) while changing glyph attributes with the [**Keyboard (Game Mode)**](User-Commands#keyboard-game-mode) or (2D) mouse.
 
 Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
@@ -101,9 +101,8 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
 - Hint: The console will display tips on tool usage when you switch to a new tool.
 
 ----
-## [3D Connexion - SpaceMouse (6DOF family)](SpaceMouse)
-
-- SpaceMouse manipulates the camera and glyphs selected by the keyboard, (2D) mouse or zSpace Stylus.
+## [SpaceMouse](SpaceMouse)
+The **3Dconnexion SpaceMouse** (family) are 6DOF devices that operate the camera and modify glyphs (currently selected by the keyboard, system mouse/trackpad/touchscreen or zSpace Stylus).
 - The **[3Dmouse: (tool) ]** GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](Space-Mouse).
 - **L button** - changes mode between **Camera** (**blue**) and **Glyph** (**red**).
 - **R button** - changes **tool** type:
@@ -122,10 +121,10 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
 - **Important**, you may need to [disable the 3D connexion GUI overlay](Space-Mouse) to prevent popping up on top of the app.
 
 ----
-## [zSpace AR - Stylus (6DOF)](zSpace)
-
-- The "**[zStylus: (tool) ]** GUI indicator is visible **ONLY** when a [zSpace system](zSpace) is used.
-- The **zStylus** operates independently of other input devices (keyboard, mouse...).
+## [zSpace Stylus](zSpace)
+The **zSpace System** (desktop/laptop) is an AR/VR device with a **6DOF** stylus (aka: zStylus).
+- The "**[zStylus: (tool) ]** GUI indicator is visible **ONLY** when a [zSpace System](zSpace) is used.
+- The **zStylus** tool operates independently of other input devices (keyboard, mouse...).
 - The tools are similar to standard mouse tools described above.
   - **Center Button** - is equivalent to mouse **L-Click**.
   - **Right Button** - is equivalent to **R-Click**.
