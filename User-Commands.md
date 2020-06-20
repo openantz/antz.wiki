@@ -2,7 +2,7 @@
 
 - Create, Edit, Save and Load 3D scenes (data-scapes) to file or DB.
 - Navigate and modify the scene with the mouse, keyboard or AR/VR devices.
-- Open object URL records in your browser and/or launch local files and apps.
+- Open glyph URL records in your browser and/or launch local files and apps.
 - Texture map images or live video onto any geometry (custom 3D models).
 - (GUI) Command Console helps select by attribute: color, level, leafs, etc...
 - Built-in [FileViz](FileViz) your local directory trees or online [GitViz](GitViz) (github issues REST API).
@@ -17,7 +17,7 @@ This page is an overview of all User Commands (tools, modes, console(s), etc.)  
 - [**Tools**](Tools)
 - [**Text Consoles**](Text-Consoles)
 
-The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scrollwheel or keyboard).  It is worth noting that the devices operate independtly, ie: Fly the camera with the [**SpaceMouse**](User-Commands#SpaceMouse) while changing glyph attributes with the [**Keyboard (Game Mode)**](User-Commands#keyboard-game-mode) or (2D) mouse.
+The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scroll-wheel or keyboard).  It is worth noting that the devices operate independently, ie: Fly the camera with the [**SpaceMouse**](User-Commands#SpaceMouse) while changing glyph attributes with the Keyboard ([**Game Mode**](User-Commands#keyboard-game---mode) or Command Console()) and [**system mouse**]().
 
 Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
@@ -60,7 +60,7 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
   - **L-Hold** to drag a selection box (add to selection).
   - **R-Hold** to drag a de-selection box (removes objects).
 
-### [Mouse Glyph Tools:](Tools#mouse)
+### [Mouse Tools](Tools#mouse)
 - [**[Create]**](Tools#create)
   - **L-Click** on background creates a new hyperglyph (pin with torus).
   - **L-Click** on a glyph creates a new (attached) child glyph.
@@ -130,7 +130,7 @@ The **zSpace System** (desktop/laptop) is an AR/VR device with a **6DOF** stylus
   - **Right Button** - is equivalent to **R-Click**.
   - **Left Button** - changes tool type.
 ----
-## [Keyboard - Game Mode](Game-Mode)
+## [Keyboard - Game Mode](Tools#keyboard-game-mode)
 
 Note: Numbers, -, =, etc apply to the main keyboard, not the number pad.
 
