@@ -1,5 +1,5 @@
-All trademarks are owned by their respective owners.
-
-ANTz source code and documentation are Copyright 2020 Shane Saxon. Licensed under [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0).
-
-homepage: [openANTz.com](http://openantz.com)
+<p align="center">
+<a href="http://openantz.com">openANTz.com</a><br>
+ANTz source code and documentation are Copyright 2020 Shane Saxon. Licensed under <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>.<br>
+<a>All trademarks are owned by their respective owners</a>
+</p>
