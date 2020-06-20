@@ -23,7 +23,7 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - **1, 2 or 3** key loads a preset scene from the '**usr/csv**' folder.
   - **L** key to load texture **images**, 3D **models** or (CSV) tables (node, tags, etc.) using the file dialog to select the file location.
   - **Alt+L** or **Alt+[1, 2 or 3]** - Load entire scene as a child of the currently selected glyph (ie: load onto a sub-grid in the scene).
-- Save (part of or all of) a scene:
+- Save (part or all of) a scene:
   - **Shift+[1, 2 or 3]** - will overwrite (replace) the preset with the current scene.
   - **K** - key will save a timestamped dataset to '**usr/csv**' folder.
   - **Alt+K** or **Alt+Shift+[1, 2 or 3]** - Save ONLY one currently selected glyph with its branches.
