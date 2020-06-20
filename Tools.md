@@ -4,17 +4,18 @@ This page details the (separate) operation modes of user interface tools and dev
 
 ### Input Devices & Tool Mode
 The tool **mode** determines what type of nodes are created, selected and modified. Each indicator works a little differently and independently. Currently, there are (*up to) 4 HUD items in the toolbar that display the tool mode:
-- **[3Dmouse: (tool) ]** - Subset of mouse tool functionality with two modes:
+- **Keyboard & Mouse**
+  - **[mode: (node type) ]** - Type of nodes to operate on (Camera, Grid, Glyph...)
+  - **[tool: (tool type) ]** - Tool type to use (described below).
+    - Note that the keyboard (**Game Mode**) can directly access many tools, but certain tools change it's behavior (see below for details).
+- **[3Dmouse: (tool) ]** - Used for modifying glyphs and navigation:
   - Camera - (Blue) Fly or Orbit the currently selected camera.
   - Glyph - (Red) Modify the actively selected glyphs (and grids).
 - **[zStylus: (tool) ]** - Similar to the regular mouse tools with additional 6DOF interation.
-- **Keyboard & Mouse**
-  - **[mode: (node topo/type) ]** - Applies to the mouse and keyboard (but not Spacemouse nor zStylus).
-  - **[tool: (tool type) ]** - Applies to the mouse and keyboard.
 
-*Note that the '**3Dmouse: [tool]**' and '**zStylus: [tool]**' are only visible when a [SpaceMouse](SpaceMouse) or [zSpace](zSpace) device is installed.
+*Note that the **[3Dmouse: (tool) ]** and **[zStylus: (tool) ]** are only visible when a [SpaceMouse](SpaceMouse) or [zSpace](zSpace) device is installed.
 
-There are (*currently) 3 modes:
+#### The **[mode: (node type) ]** determines which node types to operate on:
  - **Camera** - Allows selecting, operating and creating new cameras.
  - **Grid** - Allows selecting, modifying and creating new grids.
     - Changing to '**mode: Grid**' does NOT select a grid, however if in **Grid** mode, pressing **G** key will select the next grid.
