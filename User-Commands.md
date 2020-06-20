@@ -17,7 +17,7 @@ This page is an overview of all User Commands (tools, modes, console(s), etc.)  
 - [**Tools**](Tools)
 - [**Text Consoles**](Text-Consoles)
 
-The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scroll-wheel or keyboard).  It is worth noting that the devices operate independently, ie: Fly the camera with the [**SpaceMouse**](User-Commands#SpaceMouse) while changing glyph attributes with the Keyboard ([**Game Mode**](User-Commands#keyboard-game---mode) or Command Console()) and [**system mouse**]().
+The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays mode and tool indicators which you can click (or change mode with scroll-wheel or keyboard).  It is worth noting that the devices operate independently, ie: Fly the camera with the [**SpaceMouse**](User-Commands#SpaceMouse) while changing glyph attributes with the Keyboard ([**Game Mode**](User-Commands#keyboard-game---mode) or Command Console()) and [**system mouse**](User-Commands#mouse-trackball-trackpad--touchscreen).
 
 Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
@@ -101,9 +101,9 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
 - Hint: The console will display tips on tool usage when you switch to a new tool.
 
 ----
-## [SpaceMouse](SpaceMouse)
+## [SpaceMouse](3D-Mouse#spacemouse)
 The **3Dconnexion SpaceMouse** (family) are 6DOF devices that operate the camera and modify glyphs (currently selected by the keyboard, system mouse/trackpad/touchscreen or zSpace Stylus).
-- The **[3Dmouse: (tool) ]** GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](Space-Mouse).
+- The **[3Dmouse: (tool) ]** GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](3D-Mouse#spacemouse).
 - **L button** - changes mode between **Camera** (**blue**) and **Glyph** (**red**).
 - **R button** - changes **tool** type:
   - Camera mode (**blue**) has two navigation methods:
