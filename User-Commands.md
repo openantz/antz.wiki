@@ -22,20 +22,20 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 - Load scene data:
   - **1, 2 or 3** key loads a preset scene from the '**usr/csv**' folder.
   - **L** key to load texture **images**, 3D **models** or (CSV) tables (node, tags, etc.) using the file dialog to select the file location.
-  - **Alt+L** or **Alt+[1, 2 or 3]** - Load entire scene as a child of the currently selected glyph (ie: load onto a sub-grid in the scene).
+  - **Alt+L** or **Alt+(1, 2 or 3)** - Load entire scene as a child of the currently selected glyph (ie: load onto a sub-grid in the scene).
 - Save (part or all of) a scene:
-  - **Shift+[1, 2 or 3]** - will overwrite (replace) the preset with the current scene.
+  - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
   - **K** - key will save a timestamped dataset to '**usr/csv**' folder.
-  - **Alt+K** or **Alt+Shift+[1, 2 or 3]** - Save ONLY one currently selected glyph with its branches.
-  - [**Save Selected**] - Toolbar button will save a scene dataset with ONLY the currently selected items.
+  - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save ONLY one currently selected glyph with its branches.
+  - **[Save Selected]** - Toolbar button will save a scene dataset with ONLY the currently selected items.
 - *Note that media assets (3D models, images, etc.) are not (currently) saved, but are referenced by the scene table set.
 ----
 ## [Mouse, Trackball, Trackpad & Touchscreen](Mouse)
 
-Behavoir is based on the active '**mouse: [mode]**' and '**tool: [type]**'.
+Behavoir is based on the active **[mouse: (mode) ]** and **[tool: (type) ]**.
 - **Mouse Wheel** - changes tool type.
-- **L-Click** on '**mouse: [mode]**' indicator will switch between **Camera**, **Grid** & **Glyph** mode.
-- **L-Click** on any of menubar tool to set the '**tool: [type]**'.
+- **L-Click** on **[mouse: (mode) ]** indicator will switch between **Camera**, **Grid** & **Glyph** mode.
+- **L-Click** on any of menubar tool to set the **[tool: (type) ]**.
 
 ### Mouse Navigation
   - **L - Hold** on scene background to **XY ORBIT** around current object.
@@ -49,37 +49,37 @@ Behavoir is based on the active '**mouse: [mode]**' and '**tool: [type]**'.
 
 It is possible to **L/R-Click** to select using several of the tools (Combo, Move, Scale, etc.) However other tools use the clicks to change the glyph attributes (topo, color, etc.)
 
-- With '**tool: Select**' you can create a selection set:
+- With **[tool: Select]** you can create a selection set:
   - **L-Click** on an object will select it (can select multiple).
   - **R-Click** on object de-selects it.
   - **L-Hold** to drag a selection box (add to selection).
   - **R-Hold** to drag a de-selection box (removes objects).
 
 ### Mouse Glyph Tools:
-- [**Create**](Tools#create)
+- [**[Create]**](Tools#create)
   - **L-Click** on background creates a new hyperglyph (pin with torus).
   - **L-Click** on a glyph creates a new (attached) child glyph.
   - **R-Click** deletes glyph.
-- **Link**
+- **[Link]**
   - **L-Click** on the 'A' link end and then select the 'B' link end.
   - **R-Click** cancels and resets for picking the 'A' link end.
-- **Combo**
+- **[Combo]**
   - **L-Hold** drags selected objects in XY (L-R & Forward-Back).
   - **R-Hold** scale objects up/down.
-- **Move**
+- **[Move]**
   - **L-Hold** moves objects in XY (L-R & Forward-Back).
   - **R-Hold** moves objects in XZ (L-R & Up-Down).
-- **Rotate**
+- **[Rotate]**
   - **L-Hold** rotates objects on X & Y axes (Heading, Tilt).
   - **R-Hold** rotates objects on Z axes (Roll)
-- **Hide**
+- **[Hide]**
   - **R-Click** to Hide all sub-branches of selected node.
   - **L-Click** to un-Hide sub-branches.
   - See **Keyboard Game Mode** commands below for hiding per branch level, etc.
-- **Topo, Geometry, Color, Texture**
+- **[Topo], [Geometry], [Color], [Texture]**
   - **L-Click** for next (topo type, index color, texture map, etc...).
   - **R-Click** for previous type.
-- **Text Tag**
+- **[Text Tag]**
   - **L-Click** to select a glyph, and then use keyboard to modify or enter a new tag.
     - Repeating **L-Click** on the same glyph will change it's draw style (color, size).
   - **R-Click** will hide the tag (but the text will be retained).
@@ -87,11 +87,11 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
     - In **Game Mode** (with **Text Tag** tool) you can hide all tags with **`** (left single quote).
     - **Enter** - will return you back to the **Tag Console**. 
 - **Hidden Tools - accessible via scrollwheel**
-  - **Alpha** - Changes glyph opacity (transparency).
-  - **Channel** - Animation channel (subscribes selected nodes to tracks).
-  - **Freeze** - Freezes animation and editing.
-  - **Set High** - Restricts the max position of a glyph to current location.
-  - **Set Low** - Restricts the minimum position (is specific to active axes **X** key).
+  - **[Alpha]** - Changes glyph opacity (transparency).
+  - **[Channel]** - Animation channel (subscribes selected nodes to tracks).
+  - **[Freeze]** - Freezes animation and editing.
+  - **[Set High]** - Restricts the max position of a glyph to current location.
+  - **[Set Low]** - Restricts the minimum position (is specific to active axes **X** key).
   
 - Hint: The console will display tips on tool usage when you switch to a new tool.
 
@@ -99,18 +99,18 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
 ## [3D Connexion - SpaceMouse (6DOF family)](SpaceMouse)
 
 - SpaceMouse manipulates the camera and glyphs selected by the keyboard, (2D) mouse or zSpace Stylus.
-- The "**3Dmouse: [tool]**" GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](Space-Mouse).
+- The **[3Dmouse: (tool) ]** GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](Space-Mouse).
 - **L button** - changes mode between **Camera** (**blue**) and **Glyph** (**red**).
 - **R button** - changes **tool** type:
   - Camera mode (**blue**) has two navigation methods:
-    - **Orbit** - around (XY) and zoom in/out (Z) of currently selected object.
-    - **Fly** - around the scene (6DOF).
+    - **[Orbit]** - around (XY) and zoom in/out (Z) of currently selected object.
+    - **[Fly]** - around the scene (6DOF).
   - Glyph mode (**red**) has several tools:
-    - **Combo** - rotates (heading, tilt, roll) and translates (XYZ).
-    - **Move** - translates (XYZ).
-    - **Rotate** - rotates (heading, tilt, roll).
-    - **Size** - change uniform scale (XYZ) by pushing up/down, non-uniform using left/right or back/forward.
-    - **Color** - change transparency by pushing up/down, or rotate (all axes) to change color.
+    - **[Combo]** - rotates (heading, tilt, roll) and translates (XYZ).
+    - **[Move]** - translates (XYZ).
+    - **[Rotate]** - rotates (heading, tilt, roll).
+    - **[Size]** - change uniform scale (XYZ) by pushing up/down, non-uniform using left/right or back/forward.
+    - **[Color]** - change transparency by pushing up/down, or rotate (all axes) to change color.
   
 - Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
@@ -119,7 +119,7 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
 ----
 ## [zSpace AR - Stylus (6DOF)](zSpace)
 
-- The "**zStylus: [tool]**" GUI indicator is visible (**ONLY**) when a [zSpace system](zSpace) is used.
+- The "**[zStylus: (tool) ]** GUI indicator is visible **ONLY** when a [zSpace system](zSpace) is used.
 - The **zStylus** operates independently of other input devices (keyboard, mouse...).
 - The tools are similar to standard mouse tools described above.
   - **Center Button** - is equivalent to mouse **L-Click**.
@@ -232,9 +232,9 @@ Not (Yet) Implemented:
 - **V** - Video or Image texture map (Shift+V for previous)
 - Object Color Settings
   - **=** (equal) - next (palette) index color.
-    - **Alt+'+'** (plus) - next color palette.
+    - **Alt+'='** - next color palette.
   - **-** (minus) - previous index color.
-    - **Alt+'+'** (plus) - previous color palette.
+    - **Alt+'-'** - previous color palette.
 
   - **9** - Less opaque (more translucent).
   - **0** - More opaque (less translucent).
