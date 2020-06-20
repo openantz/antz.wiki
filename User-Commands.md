@@ -135,14 +135,16 @@ It is possible to press multiple keys at once (3-5 typical depending on the
 keyboard and key combo...)  So for example, you can do a rotation and zoom
 while simultaneously changing the color.
 
-- **Shift** - Reverses some functions, speeds up rotation and translation.
-- **ESC** - Fullscreen Toggle and also exits console modes (return to **Game Mode**).
-- **T** - Tool type selection, Shift+N for previous tool.
-- **X** - change active aXes, for non-uniform scaling, channels, segments.
-- **M** - Menu display mode (1, 3, or 40 lines, changes font size and hides GUI).
+### Global Settings
+- **Shift** - **Reverses** some functions, **speeds** up rotation and translation.
+- **ESC** - **Fullscreen** Toggle and also exits console modes (return to **Game Mode**).
+- **M** - **Menu** display mode (**1, 3 or 40** text lines, toolbar **size** and **hide** GUI).
+- **B** - Background **Black/White**.
+- **T** - **Tool** type selection, **Shift+N** for previous tool.
+- **X** - **Lock axes** so that the **current tool** only effects: **X, Y, XY, XYZ**...
+  - Hint: **Click** on the toolbar **[Coord (X/Y/Z): 0.0 ]** indicators to toggle an axis **ON/OFF**.
 
-### Set Object Mode (Cam, Grid, Glyph)
-
+### Operation Mode (Cam, Grid, Glyph)
 - **C** - Camera mode, repeat to select next camera.
 - **G** - Grid mode, repeat to iterate through grids.
 - **Tab** - Glyph mode, repeat to for next sibling.
