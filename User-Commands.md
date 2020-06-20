@@ -2,7 +2,7 @@
 - Create, Edit, Save and Load (nD) data-scapes using a DB or CSV files.
 - Navigate and modify the scene with the mouse, keyboard or AR/VR devices.
 - Open glyph URL records in your browser and/or launch local files and apps.
-- [Texture map images](Texture-Mapping) or [live video](Video-IO) onto any geometry ([import 3D models](3D-Models)).
+- [Texture map images](Texture-Mapping) or [live video](Video) onto any geometry ([import 3D models](3D-Models)).
 - (GUI) Command Console helps select by attribute: color, level, leafs, etc...
 - Built-in [FileViz](FileViz) your local directory trees or online [GitViz](GitViz) (github issues REST API).
 - Remote control the entire scene using live IO (OSC networking).
