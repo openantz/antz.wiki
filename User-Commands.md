@@ -1,5 +1,4 @@
 ## Key Features
-
 - Create, Edit, Save and Load 3D scenes (data-scapes) to file or DB.
 - Navigate and modify the scene with the mouse, keyboard or AR/VR devices.
 - Open glyph URL records in your browser and/or launch local files and apps.
@@ -8,11 +7,8 @@
 - Built-in [FileViz](FileViz) your local directory trees or online [GitViz](GitViz) (github issues REST API).
 - Remote control the entire scene using live IO (OSC networking).
 - Animate using physics or your own tables of channel track data.
-
-
 ----
 ## Overview
-
 This page is an overview of all User Commands (tools, modes, console(s), etc.)  You may also want to see detailed usage of:
 - [**Tools**](Tools)
 - [**Text Consoles**](Text-Consoles)
@@ -33,27 +29,26 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
     - Note that branches will be saved as root objects with their local coordinates.
   - **[Save Selected]** - Toolbar button will save a scene dataset with ONLY the currently selected items.
-- *Note that media assets (3D models, images, etc.) are not (currently) saved, but are referenced by the scene table set.
+
+*Note that media assets (3D models, images, etc.) are not (currently) saved, but are referenced by the scene table set.
+
 ----
 ## [Mouse, Trackball, Trackpad & Touchscreen](Mouse)
-
-Behavoir is based on the active **[mouse: (mode) ]** and **[tool: (type) ]**.
+Behavior is based on the active **[mouse: (mode) ]** and **[tool: (type) ]**.
 - **Mouse Wheel** - changes tool type.
 - **L-Click** on **[mouse: (mode) ]** indicator will switch between **Camera**, **Grid** & **Glyph** mode.
 - **L-Click** on any of menubar tool to set the **[tool: (type) ]**.
 
 ### Mouse Navigation
-  - **L - Hold** on scene background to **XY ORBIT** around current object.
-  - **L+R - Hold** on background to **XZ ORBIT** circle and **ZOOM** in/out.
-  - **R - Hold** on background to **FLY** camera around scene.
-  - #### Hints:
-    - Switch directly between camera orbit XY and XZ modes by using **L-Hold** while pressing (or releasing) **R-Hold**.
-    - After using **FLY** mode (**R-Hold**) you will then be able to use **LOOK** mode using **L-Hold**.
+- **L - Hold** on scene background to **XY ORBIT** around current object.
+- **L+R - Hold** on background to **XZ ORBIT** circle and **ZOOM** in/out.
+- **R - Hold** on background to **FLY** camera around scene.
+- **Hints:**
+  - Directly switch between camera orbit XY and XZ modes by using **L-Hold** while pressing (or releasing) **R-Hold**.
+  - After using **FLY** mode (**R-Hold**) you will then be able to use **LOOK** mode using **L-Hold**.
 
 ### Mouse Selection
-
 It is possible to **L/R-Click** to select using several of the tools (Combo, Move, Scale, etc.) However other tools use the clicks to change the glyph attributes (topo, color, etc.)
-
 - With **[tool: Select]** you can create a selection set:
   - **L-Click** on an object will select it (can select multiple).
   - **R-Click** on object de-selects it.
@@ -116,10 +111,9 @@ The **3Dconnexion SpaceMouse** (family) are 6DOF devices that operate the camera
     - **[Size]** - Uniform scale (**Up/Down**), non-uniform (**Left/Right**) & (**Forward/Back**).
     - **[Color]** - **Alpha** (**Up/Down**) or **RGB** color (**Twist/Tilt/Roll**).
   
-- Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
+Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
-- **Important**, you may need to [disable the 3D connexion GUI overlay](Space-Mouse) to prevent popping up on top of the app.
-
+**Important**, you may need to [disable the 3D connexion GUI overlay](Space-Mouse) to prevent popping up on top of the app.
 ----
 ## [zSpace Stylus](zSpace)
 The **zSpace System** (desktop/laptop) is an AR/VR device with a **6DOF** stylus (aka: zStylus).
@@ -156,7 +150,6 @@ while simultaneously changing the color.
 - **Shift+(mode key)** - Selects previous object (within mode type).
 
 ### Create, Delete, Copy, Prune & Graft Glyphs
-
 - **N** - New node, creates nodes, (Shift+N to create a new primary torus)
 - **Del** - Delete node, deletes active node and all its child branches
 
@@ -166,18 +159,15 @@ Not (Yet) Implemented:
 - **Ctrl+V** - To paste (or graft) the clipboard to the active glyph (or Grid).
 
 ### Traverse Forest & Trees
-
 - **Left arrow** - select left sibling (SHIFT+arrow to skip towards first node)
 - **Right arrow** - select right sibling (SHIFT skips towards last node)
 - **Up arrow** - select child, up a branch level (SHIFT jumps to leaf)
 - **Down arrow** - select parent, down a branch level (SHIFT jumps to root)
 
 ### Select, Hide & Freeze
-
 - **Spacebar** - toggles **show** selection **ON/OFF**.
 - **H** - Hides the object, but it will continue to (invisibly) animate.
 - **F** - Freeze will stop the objects movement and lock editing it.
-
 - **`** (left single quote) - Has different behavior based on tool mode:
   - **Default** behavior is to toggle **Select ALL/NONE** glyphs.
     - **Alt+`** will invert the selection (*future feature).
@@ -186,44 +176,32 @@ Not (Yet) Implemented:
     - You may need to press '**Esc**' to exit the **Tag Console** and be in **Game Mode**.
 
 ### Move, Rotate or Scale Objects
-
 - #### Move (WASD + QE)
-
   - **D** - increase X position (translate)
   - **A** - decrease X
-
   - **W** - increase Y
   - **S** - decrease Y
-
   - **E** - increase Z
   - **Q** - decrease Z
-
 - #### Rotate (same as Move with **Alt** key)
-
   - **Alt+D** - Right (rotate about Y axis)
   - **Alt+A** - Left
-
   - **Alt+W** - Up (X axis)
   - **Alt+S** - Down
-
   - **Alt+E** - CW (Z axis)
   - **Alt+Q** - CCW
-
 - **Z** - Scale objects up (**Shift+Z** for down).
   - **Alt+Z** - Spreads (grid) sub-nodes (translates not scales).
   - Applies ONLY to active axes (**X** key).
 
 ### Translate Position Limits
-
 - Set Points restrict the translate_x/y/z range of an object.
   - **[** (L bracket) - Low set point, object default is z = 0.0 for ground level.
   - **]** (R bracket) - High set point, set points are specific to active (**X*** key) axes.
 
 ### Topology & Geometry
-
 - **J** - Next 'topo' type, **Shift+J** for previous topo.
   - **ALT+J** will change which parent facet (on a cube...).
-
 - **O** - Object geometry, does not change the 'topo' type.
 - **R** - Ratio sets inner radius of a torus, **Shift+R** to reduce.
 - **Y** - (Grid) 'segments' added in X/Y (2D plane) and Z (3D) layers.
@@ -233,14 +211,12 @@ Not (Yet) Implemented:
   - Applies ONLY to active axes (**X** key).
 
 ### Texture, Color & Transparency
-
 - **V** - Video or Image texture map (Shift+V for previous)
 - Object Color Settings
   - **=** (equal) - next (palette) index color.
     - **Alt+'='** - next color palette.
   - **-** (minus) - previous index color.
     - **Alt+'-'** - previous color palette.
-
   - **9** - Less opaque (more translucent).
   - **0** - More opaque (less translucent).
 
@@ -251,23 +227,19 @@ Not (Yet) Implemented:
 ### Load & Save Files
 - **L** - Load CSV file using File Dialog
 - **K** - Save (Keep) writes a time-stamped (YrMoDaHrMnSe) dataset to '/usr/csv' folder.
-
-- #### Quick **load** or **save** Scene 1/2/3
+- #### Dataset Preset keys:
   - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
   - **2** - Load ANTZ0002....CSV
-  - **3**- Load ANTZ0003....CSV
-
+  - **3** - Load ANTZ0003....CSV
 - **F4** - Screenshot saved to usr/images/antz(timestamp).jpg
 
 ### Built-In Visualizations
-
 - **4** - Reserved for future CoderViz (formally Select ALL, now '~' tilda).
 - **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz').
 - **6** - GitViz issues from a github repo (specified in npglobals.csv).
 - **7** - Test Scene (generates 250K nodes, perhaps 1st subsample with '**\**' key).
 
 ### Animation - Channels & Tracks
-
 - **P** - Plays track animation (specified in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
   - Press **P** again to pause/play.
 - **,** (comma) - Channel Up for selected nodes.
@@ -275,39 +247,34 @@ Not (Yet) Implemented:
 
 ----
 ## [Text Tags & Console](Text-Tags)
-
 - **I** - Toggles the nodes Text Tag display mode.
 - **Alt+I** - Will active the **Text Tag Console**.
 - **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
-### Browser URL & record_id Retrieval
 
+### Browser URL & record_id Retrieval
 - **U** - Opens Tag title URL in the system browser, supports HTML href="...".
   - If no URL in title, then uses default URL with record_id appended.
   - Can also open applications and files based on OS default mime type.
-
   - ALSO... launches URL as tag title ie: http://example.com or app.exe
 
 ----
 ## [(GUI) Command Console](GUI-Console)
-
 - **Enter** (Return) - Exits keyboard **Game Mode** and enters Command Console for text entry.
 - Type '**?**' (or 'help') and press **Enter** to display command usage examples.
 - **Esc** (Escape) - leave text Console and return to keyboard **Game Mode**.
 
 ----
 ## [DB Menu](MySQL)
-
 - **/** (forward slash) - Open (MySQL) DB Menu (exits Keyboard **Game Mode**).
   - Type a DB **item #** and press **Enter** to load.
   - Use **SELECT** command to select nodes in the scene.
      - Use **SET** command to change the node parameters.
   - Type '**?**' (or 'help') and press **Enter** to display command usage examples.
      - Can DROP (delete), LOAD, UPDATE, etc...
-
-- **Esc** to return to Keyboard **Game Mode**, and can use:
-  - **Shift+?** (question mark) to Save a time-stamped DB.
-  - **Shift+:** (colon) to Save an update to the active DB.
-  - **;** (semi colon) - Load DB update.
+- **Esc** returns to Keyboard **Game Mode** where:
+  - **Shift+/** (slash) - Save a time-stamped DB.
+  - **Shift+:** (colon) - Save an update to the active DB.
+  - **;** (semicolon) - Load DB update.
 
 ----
 ## [System Console](System-Console)
@@ -318,5 +285,4 @@ The app excepts command line arguments at startup to load with specific settings
 
 ----
 ## [OSC Setup](OSC)
-
 - OSC port and IP config is stored in the globals table ('usr/csv/antzglobals.csv')
