@@ -56,7 +56,7 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
   - **L-Hold** to drag a selection box (add to selection).
   - **R-Hold** to drag a de-selection box (removes objects).
 
-### Mouse Glyph Tools:
+### [Mouse Glyph Tools:](Tools#mouse)
 - [**[Create]**](Tools#create)
   - **L-Click** on background creates a new hyperglyph (pin with torus).
   - **L-Click** on a glyph creates a new (attached) child glyph.
