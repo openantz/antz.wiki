@@ -112,6 +112,7 @@ The **3Dconnexion SpaceMouse** (family) are 6DOF devices that operate the camera
 Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
 **Important**, you may need to [disable the 3D connexion GUI overlay](Space-Mouse) to prevent popping up on top of the app.
+
 ----
 ## [zSpace Stylus](zSpace)
 The **zSpace System** (desktop/laptop) is an AR/VR device with a **6DOF** stylus (aka: zStylus).
