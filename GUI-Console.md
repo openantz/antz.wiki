@@ -1,5 +1,5 @@
 ## (GUI) Command Console
-There are several different consoles, you may want to see
+There are several different consoles, you may want to see:
 - [**Text Consoles**](Text-Consoles)
 
 **Command Console** usage:
