@@ -22,8 +22,9 @@ Known **NOT** working:
 ### Controls
 
 Navigation:
-- **mode: Camera**
-- **tool: Orbit, Fly & Look**
+- **[3Dmouse: (Fly/Orbit) ]** displays with a **blue** box.
+  - **[3Dmouse: Orbit ]** - Rotate XYZ)
+  - **[3Dmouse: Fly &nbsp; &nbsp; ]** - Fly around the scene (**6DOF**).
 
 Edit Tools:
 - **mode: Edit**
@@ -92,11 +93,6 @@ Related Issue:
 - [#165 - VR support for 6DoF interaction](../issues/165)
 
 ToDo:
-- 6dof camera plane object movement.
-- 6dof manipulate current selection set.
+- 6dof camera plane object movement for sub-nodes (non-root glyph).
 - 6dof HLS color control, (custom user pallete?)
-- 6dof separate tool mode?
-- 6dof Single (up/down) axis for scale XYZ/XY/Z.
 - 6dof remove proprietary lib, (solve 3dconnexion scrollwheel issue).
-- 6dof bug: on start displays 'Orbit' mode w/ no objects and IS in fly mode. If you create an object, it diplays camera mode, but acts as if in edit mode, until 6dof click.
-- Selection highlight (wireframe) for cam mode (spacebar toggles ON/OFF).
