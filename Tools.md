@@ -40,3 +40,38 @@ The tool **mode** determines what type of nodes are created, selected and modifi
 #### Select
 
 - Allows you to select glyphs (or grids) by picking individual items, branches or selecting a region (with filters).
+
+- **[Link]**
+  - **L-Click** on the 'A' link end and then select the 'B' link end.
+  - **R-Click** cancels and resets for picking the 'A' link end.
+- **[Combo]**
+  - **L-Hold** drags selected objects in XY (L-R & Forward-Back).
+  - **R-Hold** scale objects up/down.
+- **[Move]**
+  - **L-Hold** moves objects in XY (L-R & Forward-Back).
+  - **R-Hold** moves objects in XZ (L-R & Up-Down).
+- **[Rotate]**
+  - **L-Hold** rotates objects on X & Y axes (Heading, Tilt).
+  - **R-Hold** rotates objects on Z axes (Roll)
+- **[Hide]**
+  - **R-Click** to Hide all sub-branches of selected node.
+  - **L-Click** to un-Hide sub-branches.
+  - See **Keyboard Game Mode** commands below for hiding per branch level, etc.
+- **[Topo], [Geometry], [Color], [Texture]**
+  - **L-Click** for next (topo type, index color, texture map, etc...).
+  - **R-Click** for previous type.
+- **[Text Tag]**
+  - **L-Click** to select a glyph, and then use keyboard to modify or enter a new tag.
+    - Repeating **L-Click** on the same glyph will change it's draw style (color, size).
+  - **R-Click** will hide the tag (but the text will be retained).
+  - You can exit **Tag Console** and return keyboard to **Game Mode** by pressing '**Esc**'.
+    - In **Game Mode** (with **Text Tag** tool) you can hide all tags with **`** (left single quote).
+    - **Enter** - will return you back to the **Tag Console**. 
+- **Hidden Tools - accessible via scrollwheel**
+  - **[Alpha]** - Changes glyph opacity (transparency).
+  - **[Channel]** - An animation channel subscribes selected nodes to tracks. Each node (glyph, camera, grid, etc.) can be subscribed to an **input channel** and a seperate ***output channel**.  The channels are defined in the **'np_ch'** table and map columns from the **'np_track'** table directly to any node attribute.  Multiple nodes can use the same **input channel** (*but only one node can write to an **output channel**.)
+    - *Feature feature will support **output channel** ('ch_out' field in the 'np_node' table).
+  - **[Freeze]** - Freezes animation and editing.
+  - **[Set High]** - Restricts the max position of a glyph to current location.
+  - **[Set Low]** - Restricts the minimum position (is specific to active axes **X** key).
+  
