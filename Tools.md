@@ -9,14 +9,14 @@ The tool **mode** determines what type of nodes are created, selected and modifi
   - **[tool: (tool type) ]** - Tool type to use (described below).
     - Note that the keyboard (**Game Mode**) can directly access many tools, but certain tools change it's behavior (see below for details).
 - **[3Dmouse: (tool) ]** - Used for modifying glyphs and navigation:
-  - Camera - (Blue) Fly or Orbit the currently selected camera.
+  - Camera - (Blue) **Fly** or **Orbit (XYZ)** the currently selected camera.
   - Glyph - (Red) Modify the actively selected glyphs (and grids).
 - **[zStylus: (tool) ]** - Similar to the regular mouse tools with additional 6DOF interation.
 
 *Note that the **[3Dmouse: (tool) ]** and **[zStylus: (tool) ]** are only visible when a [SpaceMouse](SpaceMouse) or [zSpace](zSpace) device is installed.
 
 #### The **[mode: (node type) ]** determines which node types to operate on:
- - **Camera** - Allows selecting, operating and creating new cameras.
+ - **Camera** - Navigates the scene (**Fly, Orbit (XY/XZ), Look (XY)**) .
  - **Grid** - Allows selecting, modifying and creating new grids.
     - Changing to '**mode: Grid**' does NOT select a grid, however if in **Grid** mode, pressing **G** key will select the next grid.
     - Note that grids are ONLY clickable in '**mode: Grid**', though it is also possible to select a sub-grid by using the arrow keys (which traverse hyperglyphs).
