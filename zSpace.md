@@ -1,5 +1,5 @@
 We support the [**zSpace**](https://zspace.com) System (AR/VR Desktop & Laptop).
-- [Contact](http://openantz.com/contact.html) us for the latest code.
+- [Contact](http://openantz.com/contact.html) us for source code.
 
 OR download the (compiled) app here:
 - http://openantz.com/download/msw/
