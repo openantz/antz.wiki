@@ -1,6 +1,6 @@
 ## (GUI) Command Console
 There are several different consoles, you may want to see
-- [**Text Console**](Text-Consoles)
+- [**Text Consoles**](Text-Consoles)
 
 **Command Console** usage:
 - **Enter** (Return) - Exits keyboard **Game Mode** and enters Command Console for text entry.
