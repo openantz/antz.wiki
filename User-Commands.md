@@ -26,7 +26,8 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 - Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
   - **K** - key will save a timestamped dataset to '**usr/csv**' folder.
-  - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save ONLY one currently selected glyph with its branches.
+  - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
+    - Note that branches will be saved as root objects with their local coordinates.
   - **[Save Selected]** - Toolbar button will save a scene dataset with ONLY the currently selected items.
 - *Note that media assets (3D models, images, etc.) are not (currently) saved, but are referenced by the scene table set.
 ----
