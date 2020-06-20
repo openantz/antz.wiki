@@ -179,7 +179,8 @@ Not (Yet) Implemented:
 - **F** - Freeze will stop the objects movement and lock editing it.
 
 - **`** (left single quote) - Has different behavior based on tool mode:
-  - **Default** behavior is to toggle on/off selection of all nodes.
+  - **Default** behavior is to toggle **Select ALL/NONE** glyphs.
+    - **Alt+`** will invert the selection (*future feature).
   - With **Hide** tool active it will progressively hide by branch level.
   - With **Text Tag** tool active it hides all tags 
     - You may need to press '**Esc**' to exit the **Tag Console** and be in **Game Mode**.
