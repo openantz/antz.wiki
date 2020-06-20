@@ -1,8 +1,8 @@
-### 6DOF support for 3Dconnexion (3DX) devices
+### 3D Mouse - 6DOF devices
 
-ANTz supports 3Dconnexion 'Space' products using **freeglut 3.2.0 Spaceball** API.
+We support the [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family of products (Compact, Pro, etc) .
 
-Tested working **3Dconnexion** models:
+Tested (working) models:
 - **SpaceMouse Compact**
 - **SpaceMouse Pro**
 
