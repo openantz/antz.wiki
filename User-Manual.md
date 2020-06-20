@@ -1,6 +1,4 @@
-hosted at [openANTz.com](http://openantz.com/)
-
-#### We highly recommend looking at the [User Commands](User-Commands).
+### We highly recommend looking at the [User Commands](User-Commands).
 
 * [Tutorials](Tutorials)
 * [User Manual](User-Manual)
