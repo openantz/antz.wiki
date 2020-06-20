@@ -310,11 +310,10 @@ Not (Yet) Implemented:
 
 ----
 ## [System Console](System-Console)
-
-- The app excepts command line arguments at startup to load with specific settings and/or files. At the system console (terminal) command prompt type:
-- '**antz ?**' (and enter) for a list of startup command line arguments.
-  - You can set global parameters or launch with a specific dataset, etc.
-  - ie: `antz -f usr/csv/antz0001node.csv` will start the app and load the specified file.
+The app excepts command line arguments at startup to load with specific settings and/or files. At the system console (terminal) command prompt:
+- Type `antz ?` (and enter) for help on startup command line arguments.
+- You can set global parameters or launch with a specific dataset, etc.
+- ie: `antz -f usr/csv/antz0001node.csv` will start the app and load the specified file.
 
 ----
 ## [OSC Setup](OSC)
