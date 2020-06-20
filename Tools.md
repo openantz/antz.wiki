@@ -19,7 +19,7 @@ The tool **mode** determines what type of nodes are created, selected and modifi
  - **Camera** - Navigates the scene (**Fly, Orbit (XY/XZ), Look (XY)**) .
  - **Grid** - Allows selecting, modifying and creating new grids.
     - Changing to '**mode: Grid**' does NOT select a grid, however if in **Grid** mode, pressing **G** key will select the next grid.
-    - Note that grids are ONLY clickable in '**mode: Grid**', though it is also possible to select a sub-grid by using the [**arrow keys**](User-Commands#arrow-keys) (which traverse hyperglyphs).
+    - Note that grids are ONLY clickable in '**mode: Grid**', though it is also possible to select a sub-grid by using the **Arrow Keys** [traverse hyperglyphs](User-Commands#traverse-forest--trees).
  - **Glyph** - Allows selecting, modifying and creating new glyphs.
     - 3 fundamental glyph types:
       - Standard **Glyph** or just plain Glyph has a variety of topo types (solo or part of a hyperglyph tree), but excluding the special glyph types Link and Grid.
