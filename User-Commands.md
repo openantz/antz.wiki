@@ -311,8 +311,9 @@ Not (Yet) Implemented:
 ----
 ## [System Console](System-Console)
 
-- Within (OS command prompt) system console type 'antz ?' for help on startup command line arguments.
-- ie: '**antz -f usr/csv/antz0001node.csv**' will start the app and load the specified file.
+- The app excepts command line arguments at startup to load with specific settings and/or files. At the system console (terminal) command prompt type:
+- '**antz ?**' (and enter) for a list of startup command line arguments.
+  - ie: `**antz -f usr/csv/antz0001node.csv**` will start the app and load the specified file.
 
 ----
 ## [OSC Setup](OSC)
