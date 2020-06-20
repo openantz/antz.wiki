@@ -110,11 +110,11 @@ The **3Dconnexion SpaceMouse** (family) are 6DOF devices that operate the camera
     - **[Orbit]** - around (**Twist/Tilt**) and zoom in/out (**Forward/Back**) of currently selected object.
     - **[Fly]** - around the scene (6DOF).
   - Glyph mode (**red**) has several tools:
-    - **[Combo]** - rotates (**Twist/Tilt/Roll**) and translates (**Push XYZ**).
-    - **[Move]** - translates (**Push XYZ**).
-    - **[Rotate]** - rotates (**Twist/Tilt/Roll**).
-    - **[Size]** - change uniform scale (XYZ) by pushing **Up/Down**, non-uniform by pushing **Left/Right** (**X**) or **Forward/Back** (**Y**).
-    - **[Color]** - change **alpha** transparency by pushing **Up/Down**, or rotate (**Twist/Tilt/Roll**) to change color.
+    - **[Combo]** - orientation (**Twist/Tilt/Roll**) and translate (**Push XYZ**).
+    - **[Move]** - translate (**Push XYZ**).
+    - **[Rotate]** - orientation (**Twist/Tilt/Roll**).
+    - **[Size]** - Uniform scale (**Up/Down**), non-uniform (**Left/Right**) & (**Forward/Back**).
+    - **[Color]** - **Alpha** (**Up/Down**) or **RGB** color (**Twist/Tilt/Roll**).
   
 - Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
