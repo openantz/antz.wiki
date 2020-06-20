@@ -10,7 +10,7 @@ Known **NOT** working:
 - **SpaceMouse Enterprise** (related to freeglut 3.2.0 SpaceBall HID implementation).
 
 ### Untested Devices
-- In 2014, **freeglut ver 3.2.0** updated the support for **3Dconnexion** devices using the traditional **glutSpaceBall()** event callbacks. In theory all 3DX devices should work
+- In 2014, **freeglut ver 3.2.0** updated the support for **3Dconnexion** devices using the traditional **glutSpaceBall()** event callbacks. In theory all 3DX devices prior to 2014 should work.
 - 3Dconnexion devices listed here: https://en.wikipedia.org/wiki/3Dconnexion#Products
 
 ### Installation
