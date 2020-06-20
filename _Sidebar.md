@@ -7,7 +7,7 @@
 * [Tutorials](Tutorials)
 * [User Manual](User-Manual)
   * [User Commands](User-Commands)
-  * [DB Menu](DB-Menu)
+  * [DB Menu](MySQL)
   * [GUI Console](GUI-Console)
   * [Startup Config](Startup)
   * [Native Tables](Native-Tables)
