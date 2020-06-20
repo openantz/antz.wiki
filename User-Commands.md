@@ -313,7 +313,8 @@ Not (Yet) Implemented:
 
 - The app excepts command line arguments at startup to load with specific settings and/or files. At the system console (terminal) command prompt type:
 - '**antz ?**' (and enter) for a list of startup command line arguments.
-  - ie: `**antz -f usr/csv/antz0001node.csv**` will start the app and load the specified file.
+  - You can set global parameters or launch with a specific dataset, etc.
+  - ie: `antz -f usr/csv/antz0001node.csv` will start the app and load the specified file.
 
 ----
 ## [OSC Setup](OSC)
