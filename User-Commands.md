@@ -1,12 +1,13 @@
 ## Key Features
-- Create, Edit, Save and Load (nD) data-scapes using a DB or CSV files.
-- Navigate and modify the scene with the mouse, keyboard or AR/VR devices.
-- Open glyph URL records in your browser and/or launch local files and apps.
-- [Texture map images](Texture-Mapping) or [live video](Video) onto any geometry ([import 3D models](3D-Models)).
-- (GUI) Command Console helps select by attribute: color, level, leafs, etc...
-- Built-in [FileViz](FileViz) your local directory trees or online [GitViz](GitViz) (github issues REST API).
-- Remote control the entire scene using live IO (OSC networking).
-- Animate using physics or your own tables of channel track data.
+- [**Hyperglyph**](Hyperglyph) datascapes facilitate deeper levels of **insight**.
+- Store [**nD Scene Graphs**](Scene-Graph) in basic tables using a [**MySQL DB**](MySQL) or [**CSV files**](Native-Tables).
+- Navigate and **transform** the scene with the mouse, keyboard or **AR/VR** devices.
+- Open **glyph URL records** in your browser and/or launch local files and apps.
+- [**Texture map**](Texture-Mapping) images or [**live video**](Video) onto any geometry (import [**3D models**](3D-Models)).
+- **Command Console** to help select by attribute: color, level, leafs, etc...
+- [**FileViz**](FileViz) your local directory trees or [**GitViz**](GitViz) online github issues (**REST API**).
+- **Remote** control the entire scene using [**OSC networking**](API-OSC) for live IO.
+- **Animate** using **physics** or your own tables of [**channel track**](Native-Tables) data.
 ----
 ## Overview
 This page is an overview of all User Commands (tools, modes, console(s), etc.)  You may also want to see the **detailed usage** pages on [**Tools**](Tools) or [**Text Consoles**](Text-Consoles).
