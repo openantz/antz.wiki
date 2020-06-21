@@ -20,7 +20,7 @@
   * [CPU+GPU](CPU+GPU)
   * [Video IO & SYNC](Video)
   * [zSpace AR/VR](zSpace)
-  * [SpaceMouse](3D-Mouse)
+  * [SpaceMouse (6DOF)](3D-Mouse)
 
 </details>
 
