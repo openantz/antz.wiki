@@ -19,8 +19,8 @@
 * Hardware
   * [CPU+GPU](CPU+GPU)
   * [Video IO & SYNC](Video)
-  * [zSpace VR](zSpace)
-  * [3D Mouse (6DOF)](3D-Mouse)
+  * [zSpace AR/VR](zSpace)
+  * [SpaceMouse (6DOF)](3D-Mouse)
 
 </details>
 
