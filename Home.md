@@ -19,8 +19,8 @@ The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](N
 - [Download](http://openantz.com/software.html) unzip and simply run the 'antz' app.
   - OSX requires [authorizing the app in the System Preferences!](OSX-Install)
 - Press '1' key to viz (in app) help docs.
-- Click on a (3D) doc object and press 'U' key to open it!
-- Command ['cheatsheet'](../tree/master/doc/cheatsheet.txt) is in the apps ['doc'](../tree/master/doc/) folder.
+- Click on a (3D glyph) doc object and press 'U' key to open it!
+- Also, see the ['User-Commands'](User-Commands) PDF in the apps ['doc'](../tree/master/doc/) folder.
 
 ### User Guides
 
