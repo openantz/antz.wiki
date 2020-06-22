@@ -1,17 +1,18 @@
 ### 3D Mouse - 6DOF devices
 
-We *support the [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family of products (Compact, Pro, etc).
+We *support the [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family of products (**Compact**, **Pro**, etc).
 
-***Developers**: The 3DX license allows distribution of (compiled) 'object code' only. So feel free to [contact us](http://openantz.com/contact.html) for the relevant ANTz (np3dx.c file) source code in order to compile the app with 3DX support.
+***Developers**: The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. So feel free to [contact us](http://openantz.com/contact.html) for the relevant ANTz (np3dx.c file) source code in order to compile the app with 3DX support.  Also, we are happy to assist folks (ie: freeglut community, etc) with creating an open source solution that works with current devices (and on Windows too).
 
-Tested (working) models:
+----
+### Tested (**working**) models:
 - **SpaceMouse Compact**
 - **SpaceMouse Pro**
 
 Known **NOT** working:
 - **SpaceMouse Enterprise** (related to freeglut 3.2.0 SpaceBall HID implementation).
 
-### Untested Devices
+Untested Devices:
 - In 2014, **freeglut ver 3.2.0** updated the support for **3Dconnexion** devices using the traditional **glutSpaceBall()** event callbacks. In theory all 3DX devices prior to 2014 should work.
 - 3Dconnexion devices listed here: https://en.wikipedia.org/wiki/3Dconnexion#Products
 
@@ -100,4 +101,5 @@ ToDo:
 - 6dof remove proprietary lib, (solve 3dconnexion scrollwheel issue).
 
 ----
-3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2018. All rights reserved.
+#### 3Dconnexion attribution:
+"3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2018. All rights reserved."
