@@ -100,4 +100,4 @@ ToDo:
 - 6dof remove proprietary lib, (solve 3dconnexion scrollwheel issue).
 
 ----
-Attribution: "3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2018. All rights reserved."
+3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2018. All rights reserved.
