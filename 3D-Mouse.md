@@ -9,7 +9,13 @@ For how multiple devices (keyboard, mouse, 6DOF, etc) interact, you may want to 
 - [**User Commands**](User-Commands)
 
 ----
-### Tested (**working**) models:
+### Installation
+- Download and install device driver from: https://www.3dconnexion.com/
+- Run ANTz and configure 3Dconnexion settings (see below).
+
+*Note that the OS will see a 'Logitech SpaceNavigator' device driver.
+
+#### Tested (working) models:
 - **SpaceMouse Compact**
 - **SpaceMouse Pro**
 
@@ -20,27 +26,28 @@ Untested Devices:
 - In 2014, **freeglut ver 3.2.0** updated the support for **3Dconnexion** devices using the traditional **glutSpaceBall()** event callbacks. In theory all 3DX devices prior to 2014 should work.
 - 3Dconnexion devices listed here: https://en.wikipedia.org/wiki/3Dconnexion#Products
 
-### Installation
-- Download and install device driver from: https://www.3dconnexion.com/
-- Run ANTz and configure 3Dconnexion settings (see below).
-
-*Note that the OS will see a 'Logitech SpaceNavigator' device driver.
-
+----
 ### Controls
 
-Navigation:
-- **[3Dmouse: (Fly/Orbit) ]** displays with a **blue** box.
-  - **[3Dmouse: Orbit ]** - Rotate XYZ)
-  - **[3Dmouse: Fly &nbsp; &nbsp; ]** - Fly around the scene (**6DOF**).
+The **3Dconnexion SpaceMouse** (family) are 6DOF devices that operate the camera and modify glyphs (currently selected by the keyboard, system mouse/trackpad/touchscreen or zSpace Stylus).
+- The **[3Dmouse: (tool) ]** GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](3D-Mouse#spacemouse).
+- **L button** - changes mode between **Camera** (**blue**) and **Glyph** (**red**).
+- **R button** - changes **tool** type:
+  - Camera mode (**blue**) has two navigation methods:
+    - **[Orbit]** - around (**Twist/Tilt**) and zoom in/out (**Forward/Back**) of currently selected object.
+    - **[Fly]** - around the scene (6DOF).
+  - Glyph mode (**red**) has several tools:
+    - **[Combo]** - orientation (**Twist/Tilt/Roll**) and translate (**Push XYZ**).
+    - **[Move]** - translate (**Push XYZ**).
+    - **[Rotate]** - orientation (**Twist/Tilt/Roll**).
+    - **[Size]** - Uniform scale (**Up/Down**), non-uniform (**Left/Right**) & (**Forward/Back**).
+    - **[Color]** - **Alpha** (**Up/Down**) or **RGB** color (**Twist/Tilt/Roll**).
+  
+Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
-Edit Tools:
-- **mode: Edit**
-- **tool: Combo, Move, Rotate, Scale & Color**
+**Important**, you may need to [disable the 3D connexion GUI overlay](Space-Mouse) to prevent popping up on top of the app.
 
-**SpaceMouse Compact** buttons:
-- Left-button switches between Camera modes: **Orbit** and **Fly**.
-- Right-button switches to **'mode: Edit'**.
-
+----
 ### IMPORTANT 3Dconnexion SETTINGS!!!!
 
 TO AVOID strange behavior (like scrollwheel from the SpaceMouse), you MIGHT NEED to config the 3Dconnexion settings.
