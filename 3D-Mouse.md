@@ -1,6 +1,8 @@
 ### 3D Mouse - 6DOF devices
 
-We support the [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family of products (Compact, Pro, etc) .
+We *support the [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family of products (Compact, Pro, etc).
+
+***Developers**: The 3DX license allows distribution of (compiled) 'object code' only. So feel free to [contact us](http://openantz.com/contact.html) for the relevant ANTz (np3dx.c file) source code in order to compile the app with 3DX support.
 
 Tested (working) models:
 - **SpaceMouse Compact**
@@ -96,3 +98,6 @@ ToDo:
 - 6dof camera plane object movement for sub-nodes (non-root glyph).
 - 6dof HLS color control, (custom user pallete?)
 - 6dof remove proprietary lib, (solve 3dconnexion scrollwheel issue).
+
+----
+Attribution: "3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2018. All rights reserved."
