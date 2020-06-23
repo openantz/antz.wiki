@@ -26,7 +26,7 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 - [**Keyboard - Game Mode**](User-Commands#keyboard---game-mode)
   - [Create, Delete, Copy, Prune & Graft Glyphs](create-delete-copy-prune--graft-glyphs)
   - [Traverse Forest & Trees](#traverse-forest--trees)
-  - []()
+  - [Select, Hide & Freeze](User-Commands#select-hide--freeze)
 - [**Text Tags & Console**](User-Commands#text-tags--console) - Glyph tags, web URL records and local files
 - [**(GUI) Command Console**](User-Commands#gui-command-console) - Select glyphs by branch, color, topo...
 - [**DB Menu**](User-Commands#db-menu) - Load, Save, Select and Update
