@@ -236,7 +236,8 @@ Not (Yet) Implemented:
   - Applies ONLY to active axes (**X** key).
 
 ### Texture, Color & Transparency
-- **V** - Video or Image texture map (Shift+V for previous)
+- **V** - Video or image Texture map (Shift+V for previous)
+- **Alt+T** - Wireframe Thickness (**Shift+Alt+T** reverses).
 - Object Color Settings
   - **=** (equal) - next (palette) index color.
     - **Alt+'='** - next color palette.
@@ -247,7 +248,7 @@ Not (Yet) Implemented:
 
 - Global Color Settings
   - **B** - Background color, toggle between black and white
-  - **8** - change transparency mode (3 alpha modes + none)
+  - **8** - Transparency mode (subtractive, additive, dark, none)
 
 ### Load & Save Files
 - **L** - Load CSV file using File Dialog
