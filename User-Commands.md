@@ -25,8 +25,14 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 - [**Zspace Stylus**](User-Commands#zspace-stylus) - 6DOF device to pick, nav and modify
 - [**Keyboard - Game Mode**](User-Commands#keyboard---game-mode)
   - [Create, Delete, Copy, Prune & Graft Glyphs](create-delete-copy-prune--graft-glyphs)
-  - [Traverse Forest & Trees](#traverse-forest--trees)
+  - [Traverse Forest & Trees](User-Commands#traverse-forest--trees)
   - [Select, Hide & Freeze](User-Commands#select-hide--freeze)
+  - [Move, Rotate or Scale Objects](User-Commands#move-rotate-or-scale-objects)
+  - [Topology & Geometry](User-Commands#topology--geometry)
+  - [Texture, Color & Transparency](User-Commands#texture-color--transparency)
+  - [Load & Save Files](User-Commands#load--save-files)
+  - [Built-In Visualizations](User-Commands#built-in-visualizations) - FileViz, GitViz, Tests...
+  - [Animation - Channels & Tracks](/User-Commands#animation---channels--tracks)
 - [**Text Tags & Console**](User-Commands#text-tags--console) - Glyph tags, web URL records and local files
 - [**(GUI) Command Console**](User-Commands#gui-command-console) - Select glyphs by branch, color, topo...
 - [**DB Menu**](User-Commands#db-menu) - Load, Save, Select and Update
