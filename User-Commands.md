@@ -263,7 +263,7 @@ Not (Yet) Implemented:
 - **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz').
 - **6** - GitViz issues from a github repo (specified in npglobals.csv).
 - **7** - Test Scene (generates 250K nodes, perhaps 1st subsample with '**\**' key).
-- **Alt+8 - Generate a set of glyphs with the color palette colors.
+- **Alt+8** - Generate a set of glyphs with the color palette colors.
 
 ### Animation - Channels & Tracks
 - **P** - Plays track animation (specified in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
