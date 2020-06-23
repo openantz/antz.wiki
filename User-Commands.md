@@ -262,8 +262,8 @@ Not (Yet) Implemented:
 - **4** - Reserved for future CoderViz (formally Select ALL, now '~' tilda).
 - **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz').
 - **6** - GitViz issues from a github repo (specified in npglobals.csv).
-- **7** - Test Scene (generates 250K nodes, perhaps 1st subsample with '**\**' key).
-- **Alt+8** - Generate a set of glyphs with the color palette colors.
+- **7** -  Color palette colors.
+- **Alt+8** - Test Scene (generates 256K nodes).
 
 ### Animation - Channels & Tracks
 - **P** - Plays track animation (specified in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
