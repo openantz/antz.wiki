@@ -8,13 +8,6 @@
 - [**FileViz**](FileViz) your local directory trees or [**GitViz**](GitViz) online github issues (**REST API**).
 - **Remote** control the entire scene using [**OSC networking**](API-OSC) for **live IO**.
 - **Animate** using **physics** or your own tables of [**channel track**](Native-Tables) data.
-----
-## Overview
-This page is an overview of all User Commands (tools, modes, console(s), etc.)  You may also want to see the **detailed usage** pages on [**Tools**](Tools) or [**Text Consoles**](Text-Consoles).
-
-The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays **mode** and **tool** indicators which you can click (or change mode with **scroll-wheel** or keyboard).  It is worth noting that the devices operate **simultaneously**, ie: **Fly** the camera with the [**SpaceMouse**](User-Commands#SpaceMouse) while modifying glyphs with the system [**mouse**](User-Commands#mouse-trackball-trackpad--touchscreen) **AND** use the Keyboard ([**Game Mode**](User-Commands#keyboard---game-mode) or [**Console**](User-Commands#text-tags--console)).
-
-Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
 ----
 ## Topics
@@ -38,6 +31,14 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 - [**DB Menu**](User-Commands#db-menu) - Load, Save, Select and Update
 - [**System Console**](https://github.com/openantz/antz/wiki/User-Commands#system-console) - Startup command line arguments
 - [**OSC Setup**](https://github.com/openantz/antz/wiki/User-Commands#osc-setup) - Local network control of entire Scene Graph and commands.
+
+----
+## Overview
+This page is an overview of all User Commands (tools, modes, console(s), etc.)  You may also want to see the **detailed usage** pages on [**Tools**](Tools) or [**Text Consoles**](Text-Consoles).
+
+The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays **mode** and **tool** indicators which you can click (or change mode with **scroll-wheel** or keyboard).  It is worth noting that the devices operate **simultaneously**, ie: **Fly** the camera with the [**SpaceMouse**](User-Commands#SpaceMouse) while modifying glyphs with the system [**mouse**](User-Commands#mouse-trackball-trackpad--touchscreen) **AND** use the Keyboard ([**Game Mode**](User-Commands#keyboard---game-mode) or [**Console**](User-Commands#text-tags--console)).
+
+Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
 ----
 ## [Import, Load & Save Files](File-Types)
@@ -238,6 +239,7 @@ Not (Yet) Implemented:
 ### Texture, Color & Transparency
 - **V** - Video or image Texture map (Shift+V for previous)
 - **Alt+T** - Wireframe Thickness (**Shift+Alt+T** reverses).
+  - *Not supported on VMware (10.1)
 - Object Color Settings
   - **=** (equal) - next (palette) index color.
     - **Alt+'='** - next color palette.
