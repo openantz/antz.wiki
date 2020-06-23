@@ -17,6 +17,23 @@ The GUI is organized into 3 regions, the 3D scene, toolbar and console. There ar
 Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
 ----
+## Topics
+- [**Import, Load & Save Files**](User-Commands#import-load--save-files)
+- [**Mouse, Trackball, Trackpad & Touchscreen**](User-Commands#mouse-trackball-trackpad--touchscreen)
+  - [Mouse Tools](ser-Commands#mouse-tools)
+- [**SpaceMouse**](User-Commands#spacemouse) - 6DOF device to navigate and modify
+- [**Zspace Stylus**](User-Commands#zspace-stylus) - 6DOF device to pick, nav and modify
+- [**Keyboard - Game Mode**](User-Commands#keyboard---game-mode)
+  - [Create, Delete, Copy, Prune & Graft Glyphs](create-delete-copy-prune--graft-glyphs)
+  - [Traverse Forest & Trees](#traverse-forest--trees)
+  - []()
+- [**Text Tags & Console**](User-Commands#text-tags--console) - Glyph tags, web URL records and local files
+- [**(GUI) Command Console**](User-Commands#gui-command-console) - Select glyphs by branch, color, topo...
+- [**DB Menu**](User-Commands#db-menu) - Load, Save, Select and Update
+- [**System Console**](https://github.com/openantz/antz/wiki/User-Commands#system-console) - Startup command line arguments
+- [**OSC Setup**](https://github.com/openantz/antz/wiki/User-Commands#osc-setup) - Local network control of entire Scene Graph and commands.
+
+----
 ## [Import, Load & Save Files](File-Types)
 - Load scene data:
   - **1, 2 or 3** key loads a preset scene from the '**usr/csv**' folder.
