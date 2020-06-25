@@ -29,12 +29,16 @@ _*We may add support for storing native data using **JSON**._
 ------
 ### Changelog
 
-2020-06-19
+2020-06-25
 
 np_node table:
-- Grids are now type=kNPnodeGlyph=5 & topo=kNPtopoGrid. However the main grid 
-retains the original type=kNPnodeGrid=6 to differentiate at load time from
-other grids which can be anywhere in a glyph hierarchy including at root level.
+- New (Glyph) Grid **topo** = 8 (kNPtopoGrid):
+  - This allows a grid anywhere in a hyperglyph tree.
+  - New grids are now node **type** = 5 (kNPnodeGlyph) with **topo** = 8 (kNPtopoGrid).
+    - Currently, one exception is the main **root grid** which is still **type** = 6 (*may change to 5 soon).
+  - Grid spacing is stored using **aux_a_x/y/z**.
+
+*Near Future plan is to have all grids (including sub-grids) have branch_level = 0 and the attached glyphs will have a (root) branch_level = 1.  This will allow compositing multiple datasets in a hierarchy (of grids) that retain their original branch_level.
 
 2017-06-01
 
