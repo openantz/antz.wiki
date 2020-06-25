@@ -247,6 +247,13 @@ Not (Yet) Implemented:
     - **Alt+'-'** - previous color palette.
   - **9** - Less opaque (more translucent).
   - **0** - More opaque (less translucent).
+- **texture_id** attribute parameter in node file
+- Note on file type
+  - Desired image should be saved in 'Images' folder
+  - Labeled **map0000n**; use n in texture_id column to indicate which file to use
+  - File type should be **png**
+  - If jpg file type is included, antz will override and use that by default
+  - Pixel size should be at least 1000x1000
 
 - Global Color Settings
   - **B** - Background color, toggle between black and white
