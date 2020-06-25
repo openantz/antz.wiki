@@ -43,11 +43,13 @@ np_node table:
 2017-06-01
 
 np_node table:
-- Changed field name 'id' to 'np_node_id' for better table identification.
-- Replaced 'format_id' with 'np_tag_id' to allow multiple unique tags per record.
+- *Changed field name 'id' to 'np_node_id' for better table identification.
+- *Replaced 'format_id' with 'np_tag_id' to allow multiple unique tags per record.
 - Implemented 'shader' column for two-sided rendering option:
   - shader = 0 for single-sided rendering (default for nodes).
   - shader = 1 for two-sided rendering (default for sub-grids).
+
+*Not yet implemented (as of 2020-06-25).
 
 ------
 ### Our CSV Conventions
