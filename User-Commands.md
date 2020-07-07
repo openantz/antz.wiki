@@ -263,7 +263,7 @@ Not (Yet) Implemented:
 - **L** - Load CSV file using File Dialog
 - **K** - Save (Keep) writes a time-stamped (YrMoDaHrMnSe) dataset to '/usr/csv' folder.
 - **F4** - Screenshot saved to usr/images/antz(timestamp).jpg
-  - **Alt+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
+  - **Shift+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
 - #### Dataset Preset Files:
   - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
   - **2** - Load ANTZ0002....CSV
