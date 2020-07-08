@@ -74,4 +74,28 @@ The tool **mode** determines what type of nodes are created, selected and modifi
   - **[Freeze]** - Freezes animation and editing.
   - **[Set High]** - Restricts the max position of a glyph to current location.
   - **[Set Low]** - Restricts the minimum position (is specific to active axes **X** key).
+
+-----
+### Future Feature - Save Selected Sub-Nodes & Branches with World Positions.
+
+Implementing a basic 'Save Selected Branches' feature.  Which when saving sub-nodes (without root parent) will use their local coordinates (not world position).
+
+However, in the future...
+Would like to be able to save (sub)nodes such that they appear in the scene in the same position(translate/rotate) & scale.  This brings up some (conceptually and technically) difficult coordinate issues:
+
+Translate (easiest) & Rotate (medium difficult) - local to (global) world is straight forward. But, perhaps (when applicable or by user preference) we want the coordinates to be relative to their sub-grid-world rather than the root-grid-world.
+
+Scale (difficult/tricky) - the challenge is (currently) we allow inherited non-uniform scale which results in an arbitrary non-uniform scale orientation.
+   Possible solutions:
+      1) We ignore inherited scale when saving sub-nodes.
+      2) Approximate inherited scale and apply it as a uniform scale.
+      3) We store the node hierarchy as hidden glyphs.
+      4) We deprecate non-uniform scale inheritance:
+            - allow ONLY uniform scale to be inherited.
+                - yet still allow node to have a local non-uniform scale.
+                - inherit just one axis and/or a sum of scale axes.
+       5) Add parameters for (non-uniform) scale orientation.
+ 
+Each of these has trade-offs (complexity, backwards compatibility, etc).  And I don't plan to implement this today, however it is worth plotting a route (as this is the start of such an implementation).
+
   
