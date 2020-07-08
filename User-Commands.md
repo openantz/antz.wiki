@@ -15,7 +15,7 @@
 - [**Mouse, Trackball, Trackpad & Touchscreen**](User-Commands#mouse-trackball-trackpad--touchscreen)
   - [Mouse Tools](ser-Commands#mouse-tools)
 - [**SpaceMouse**](User-Commands#spacemouse) - 6DOF device to navigate and modify
-- [**Zspace Stylus**](User-Commands#zspace-stylus) - 6DOF device to pick, nav and modify
+- [**zSpace Stylus**](User-Commands#zspace-stylus) - 6DOF device to pick, nav and modify
 - [**Keyboard - Game Mode**](User-Commands#keyboard---game-mode)
   - [Create, Delete, Copy, Prune & Graft Glyphs](create-delete-copy-prune--graft-glyphs)
   - [Traverse Forest & Trees](User-Commands#traverse-forest--trees)
@@ -51,7 +51,9 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - **K** - key will save a timestamped dataset to '**usr/csv**' folder.
   - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
     - Note that branches will be saved as root objects with their local coordinates.
-  - **[Save Selected]** - Toolbar button will save a scene dataset with ONLY the currently selected items.
+  - **[Save Selected]** - Toolbar button will save selected items to a node table.
+    - **L-click** to save ONLY selected nodes (with relative local coordinates).
+    - **R-click** to save selected nodes with all sub-branches.
 
 *Note that media assets (3D models, images, etc.) are not (currently) saved, but are referenced by the scene table set.
 
