@@ -9,10 +9,13 @@ You can enter tags using the '**Text Tag**' tool and save then with the scene to
 
 #### Custom URL's and filepaths encoded in the tag:
 
-- URL tag format ex: `<a href="http://openantz.com">OpenANTz</a>` will display '**OpenANTz**'.
-- Filepath tags can be absolute or relative:
-  - Absolute filepath ex: 'C:/data/antz/usr/images/map00001.jpg' will display '**map00001.jpg**'.
-  - Relative filepath ex: 'usr/images/map00001.jpg'
+- URL tag format can start with either **`<a href="...`** or **`www.`** or **`http`**, ie:
+  - `<a href="http://openantz.com">OpenANTz</a>`
+  - `www.openantz.com`
+  - `https://openantz.com`
+- Filepath tags need to start with **`<a href="...`** and can be absolute or relative:
+  - `<a href="C:/data/antz/usr/images/map00001.jpg</a>`
+  - `<a href="usr/images/map00001.jpg</a>`
 
 ## Tag Console
 
