@@ -26,12 +26,12 @@
 </details>
 
 <details>
-  <summary>Data & Media</summary>
+  <summary>Data Exchange</summary>
 
-* [Asset Types](Data-&-Media)
-  - [3D Models](Data-&-Media#3D-Models)
-  - [Texture Maps](Data-&-Media#Texture-Maps)
-  - [CSV, JSON & MySQL](Data-&-Media#CSV--JSON-&-MySQL)
+* [Asset Types](Data-Exchange)
+  - [3D Models](Data-Exchange#3d-models)
+  - [Texture Maps](Data-Exchange#texture-maps)
+  - [CSV, JSON & MySQL](Data-Exchange#csv-json--mysql)
 * [Native Tables](Native-Tables)
   - [Scene Graph](Native-Tables#Scene-Graph)
     * [np_globals](Native-Tables#np_globals)
