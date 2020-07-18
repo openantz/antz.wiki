@@ -26,20 +26,9 @@
 </details>
 
 <details>
-  <summary>Built-in Viz</summary>
+  <summary>Data & Media</summary>
 
-  * [GaiaViz](GaiaViz)
-  * [WikiViz](WikiViz)
-  * [CoderViz](CoderViz)
-  * [FileViz](FileViz)
-  * [GitViz](GitViz)
-  * [7viz](http://7viz.com)
-</details>
-
-<details>
-  <summary>Data Exchange</summary>
-
-* [Content Types](Content)
+* [Asset Types](Data-&&-Media)
   - [3D Models](3D-Models)
   - [Textures](Texture-Mapping)
   - [CSV, JSON & MySQL](Table-Storage)
@@ -55,6 +44,17 @@
     * [np_models](Native-Tables#np_models)
     * [np_textures](Native-Tables#np_textures)
 
+</details>
+
+<details>
+  <summary>Built-in Viz</summary>
+
+  * [GaiaViz](GaiaViz)
+  * [WikiViz](WikiViz)
+  * [CoderViz](CoderViz)
+  * [FileViz](FileViz)
+  * [GitViz](GitViz)
+  * [7viz](http://7viz.com)
 </details>
 
 ### Developer
