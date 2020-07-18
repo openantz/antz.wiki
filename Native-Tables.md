@@ -99,7 +99,7 @@ np_node table:
 | **np_node_id** | INT | The **primary key** (row id) for this table. |
 
 Related Issues:
-[#197 - Add 'tag_id' to node table, so that unique tags can share a record](../issues/197)
+- [#197 - Add 'tag_id' to node table, so that unique tags can share a record](../issues/197)
 
 ----
 ### np_tag
@@ -115,8 +115,8 @@ Related Issues:
 See [Text Tags] for usage and formatting.
 
 Related Issues:
-[#287 - Set groups of tags](../issues/287)
-[#197 - Add 'tag_id' to node table, so that unique tags can share a record](../issues/197)
+- [#287 - Set groups of tags](../issues/287)
+- [#197 - Add 'tag_id' to node table, so that unique tags can share a record](../issues/197)
 
 ----
 ### np_models
