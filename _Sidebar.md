@@ -30,7 +30,7 @@
 
 * [Asset Types](Data-&-Media)
   - [3D Models](Data-&-Media#3D-Models)
-  - [Texture Mapping](Data-&-Media#Texture-Mapping)
+  - [Texture Mapping](Data-&-Media#Texture-Maps)
   - [CSV, JSON & MySQL](Data-&-Media#CSV--JSON-&-MySQL)
 * [Native Tables](Native-Tables)
   - [Scene Graph](Native-Tables#Scene-Graph)
