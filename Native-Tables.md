@@ -108,11 +108,11 @@ Related Issues:
 | ----- | ---- | :---------- |
 | **np_tag_id** | INT | The **primary key** (row id) for this table. |
 | **record_id** | INT | An **alternate key** refering to the external record. |
-| **table_id** | INT | An **alternate key** refering to the external records table. |
+| **table_id** | INT | An **alternate key** refering to the external records table (set). |
 | **title** | VARCHAR | Tag title, can be [plain text or an HTML hyperlink](Text-Tags). |
-| **description** | VARCHAR | An **alternate key**. |
+| **description** | VARCHAR | *Reserved for future use (record abstract). |
 
-See [Text Tags] for usage and formatting.
+For usage and (title) formatting see [Text Tags](Text-Tags).
 
 Related Issues:
 - [#287 - Set groups of tags](../issues/287)
