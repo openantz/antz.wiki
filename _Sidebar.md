@@ -28,10 +28,10 @@
 <details>
   <summary>Data & Media</summary>
 
-* [Asset Types](Data-&&-Media)
-  - [3D Models](3D-Models)
-  - [Textures](Texture-Mapping)
-  - [CSV, JSON & MySQL](Table-Storage)
+* [Asset Types](Data-&-Media)
+  - [3D Models](Data-&-Media#3D-Models)
+  - [Texture Mapping](Data-&-Media#Texture-Mapping)
+  - [CSV, JSON & MySQL](Data-&-Media#CSV--JSON-&-MySQL)
 * [Native Tables](Native-Tables)
   - [Scene Graph](Native-Tables#Scene-Graph)
     * [np_globals](Native-Tables#np_globals)
