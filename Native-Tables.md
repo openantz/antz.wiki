@@ -74,6 +74,24 @@ For a general discussion on CSV formats see "Towards standardization" on wikiped
 
 http://en.wikipedia.org/wiki/Comma-separated_values
 
+----
+#### np_models
+
+Field | Value | Description
+------------ | ------------- | -------------
+**np_models_id** | int | row id is referenced by parent_id.
+**parent_id** | int | specifies the **models_id** object hierarchy, 0 for root objects.
+**geometry_id** | int | per object, starts at **1001** (lower id's are reserved for primitives).
+**topo_id** | int | defines topology and (if missing vertex normals) type of texture coords.
+**texture_id** | int | links texture map files using the [**np_texture** table](Texture-Mapping).
+**center_x/y/z** | float | Center XYZ is auto-calculated using a bounding box.
+**rotate_x/y/z** | float | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models).
+**scale_x/y/z** | float | XYZ is auto-normalized to fit into a 2 unit cube.
+**flags** | string | set the import filter, ie: "GTXXXXXXXXXX" will load (only) geometry and textures.
+**object** | string |  name in the models scene file.
+**file** | string | File name.
+**path** | string | File folder location.
+
 ----------------
 ### Texture Mapping
 
