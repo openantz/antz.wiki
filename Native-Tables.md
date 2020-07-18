@@ -112,7 +112,7 @@ np_node table:
 See [Text Tags] for usage and formatting.
 
 Related Issues:
-Issue #42
+[#42 - tags ](../issues/42)
 
 ----
 ### np_models
