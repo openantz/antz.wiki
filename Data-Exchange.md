@@ -16,7 +16,7 @@ First Header | Second Header
 ------------ | -------------
 Content from cell 1 | Content from cell 2
 Content in the first column | Content in the second column
-[**np_models**]Native-Tables#np_models) table fields:
+[**np_models**](Native-Tables#np_models) table fields:
 
 - **np_models_id** row id is referenced by parent_id.
 - **parent_id** specifies the **models_id** object hierarchy, 0 for root objects.
