@@ -75,22 +75,23 @@ For a general discussion on CSV formats see "Towards standardization" on wikiped
 http://en.wikipedia.org/wiki/Comma-separated_values
 
 ----
-#### np_models
+### np_models
 
-Field | Value | Description
------------- | ------------- | -------------
-**np_models_id** | int | row id is referenced by parent_id.
-**parent_id** | int | specifies the **models_id** object hierarchy, 0 for root objects.
-**geometry_id** | int | per object, starts at **1001** (lower id's are reserved for primitives).
-**topo_id** | int | defines topology and (if missing vertex normals) type of texture coords.
-**texture_id** | int | links texture map files using the [**np_texture** table](Texture-Mapping).
-**center_x/y/z** | float | Center XYZ is auto-calculated using a bounding box.
-**rotate_x/y/z** | float | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models).
-**scale_x/y/z** | float | XYZ is auto-normalized to fit into a 2 unit cube.
-**flags** | string | set the import filter, ie: "GTXXXXXXXXXX" will load (only) geometry and textures.
-**object** | string |  name in the models scene file.
-**file** | string | File name.
-**path** | string | File folder location.
+Field | Data Type | Description
+------------------ | ------------- | -------------
+**np_models_id** | INT | The **primary key** (row id) for this table.
+**parent_id** | INT | Is a **foreign key** to this tables **primary key** (**np_models_id** ) that designates object hierarchy, the root object is 0.
+**geometry_id** | INT | An **alternate key** referenced by the '**geometry**' field  in the [np_node](Native-Tables#np_node) table. Starts at **1001** (lower id's are reserved for primitives).
+**topo_id** | INT | A **foreign key** to the [np_topo](Native-Tables#np_topo) table.
+**texture_id** | INT | A **foreign key** to the [**np_texture**](Texture-Mapping) table.
+**tex_coords_id** | INT | A **foreign key** to the [np_tex_coords](Native-Tables#np_tex_coords) table, 0 to use vertex normals in the models file.
+**center_x / y / z** | FLOAT | Center XYZ is auto-calculated using a bounding box.
+**rotate_x / y / z** | FLOAT | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models).
+**scale_x/y/z** | FLOAT | Uniform scale is auto-normalized to fit into a 2 unit cube.
+**flags** | CHAR | Import filter flags, ie: "GTXXXXXXXXXX" will load (only) **G**eometry and **T**extures (details below).
+**object** | VARCHAR |  name in the models scene file.
+**file** | VARCHAR | File name.
+**path** | VARCHAR | File folder location.
 
 ----------------
 ### Texture Mapping
