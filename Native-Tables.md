@@ -129,9 +129,9 @@ Related Issues:
 | **topo_id** | INT | A **foreign key** to the [np_topo](Native-Tables#np_topo) table. |
 | **texture_id** | INT | A **foreign key** to the [**np_texture**](Texture-Mapping) table. |
 | **tex_coords_id** | INT | A **foreign key** to the [np_tex_coords](Native-Tables#np_tex_coords) table, 0 to use vertex normals in the models file. |
-| **center_x / y / z** | FLOAT | Center XYZ is auto-calculated using a bounding box. |
-| **rotate_x / y / z** | FLOAT | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models). |
-| **scale_x / y / z** | FLOAT | Uniform scale is auto-normalized to fit into a 2 unit cube. |
+| **center_x/y/z** | FLOAT | Center XYZ is auto-calculated using a bounding box. |
+| **rotate_x/y/z** | FLOAT | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models). |
+| **scale_x/y/z** | FLOAT | Uniform scale is auto-normalized to fit into a 2 unit cube. |
 | **flags** | CHAR | Import filter flags, ie: "GTXXXXXXXXXX" will load (only) **G**eometry and **T**extures (details below). |
 | **object** | VARCHAR |  name in the models scene file. |
 | **file** | VARCHAR | File name. |
