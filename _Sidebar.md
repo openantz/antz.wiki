@@ -5,6 +5,7 @@
   <summary>User Guides</summary>
 
 * [Tutorials](Tutorials)
+
 * [User Manual](User-Manual)
   * [User Commands](User-Commands)
   * [DB Menu](MySQL)
@@ -25,9 +26,8 @@
 </details>
 
 <details>
-  <summary>Built-in Data Viz</summary>
+  <summary>Built-in Viz</summary>
 
-  * [Help Docs](Help)
   * [GaiaViz](GaiaViz)
   * [WikiViz](WikiViz)
   * [CoderViz](CoderViz)
@@ -37,27 +37,23 @@
 </details>
 
 <details>
-  <summary>Import Data</summary>
+  <summary>Data Exchange</summary>
 
-* [Images](Texture-Mapping)
-* [3D Models](3D-Models)
-* [CSV, JSON & MySQL](Table-Storage)
-* [Native Table Sets](Native-Tables)
-  - Scene Graph
-    * [np_globals](globals)
-    * [np_node](np_node)
-    * [np_edge](np_edge)
-    * [np_tag](np_tag)
-  - Animation
-    * [np_channel](np_channel)
-    * [np_tracks](np_tracks)
-  - Assets
-    * [np_models](np_models)
-    * [np_images](np_images)
-  - Templates
-    * [np_fileviz](np_fileviz)
-    * [np_gitviz](np_gitviz)
-    * [np_gaiaviz](np_gaiaviz)
+* [Content Types](Content)
+  - [3D Models](3D-Models)
+  - [Textures](Texture-Mapping)
+  - [CSV, JSON & MySQL](Table-Storage)
+* [Native Tables](Native-Tables)
+  - [Scene Graph](Native-Tables#Scene-Graph)
+    * [np_globals](Native-Tables#np_globals)
+    * [np_node](Native-Tables#np_node)
+    * [np_tag](Native-Tables#np_tag)
+  - [Animation](Native-Tables#Animation)
+    * [np_channel](Native-Tables#np_channel)
+    * [np_tracks](Native-Tables#np_tracks)
+  - [Media Assets](Native-Tables#Media-Assets)
+    * [np_models](Native-Tables#np_models)
+    * [np_textures](Native-Tables#np_textures)
 
 </details>
 
