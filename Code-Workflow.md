@@ -1,4 +1,4 @@
-# Don't knno git!
+# Don't know git!
 ## And don't want to learn it, NO PROBLEM!!!
 ### [Contact us](http://openantz.com/contact.html) if you wish to contribute via email (or sneaker net), we'll handle the repo's for you!
 
