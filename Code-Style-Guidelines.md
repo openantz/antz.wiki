@@ -7,7 +7,7 @@ We are significantly dependent on the OpenGL library and borrow some conventions
 In general we try and keep the code in a consistent style to help with readability and maintainability.
 
 Code Conventions:
-- All files part of the core code ('sdk/src/' folder) must have the CC0 Public Domain declaration at the top.
+- All files part of the core code ('sdk/src/' folder) must have the LICENSE declaration at the top.
 - Keep width to 80 characters, (exceptions okay when necessary or practical.)
 - Include headers should use double quotes unless its a standard library,   
 ie: #include "curl.h" VS \<stdio.h\>
