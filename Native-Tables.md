@@ -350,11 +350,11 @@ The table read process is agnostic to record order. Orphan nodes (child nodes th
 ----
 #### np_node_id
 
-The **np_node_id** field is used to build the topo tree hierarchy and link to additional node type specific data. The **np_node_id** must be unique within the file. 
+The **np_node_id** field is used to build the topo tree hierarchy and is unique within the table (and scene). 
 
-In general, (most) nodes create a new object on load and are re-assigned ID's.  Two exceptions are the primary main camera and main grid which are updated/overwritten. All others nodes are assigned session unique IDs.  Which means that you can merge multiple datasets, but when saving the 
+In general, (most) nodes create a new object on import and are re-assigned ID's.  Two exceptions are the primary main camera and main grid which are never re-created, but are updated. All others nodes are assigned session unique IDs.  Which means that you can merge multiple datasets.
 
-Note that if you save a file, then read it back in, delete and/or add some nodes, then re-save, you will get a different set of IDs. Use the 'record_id' to keep track of nodes over time (throughout multiple sessions.)
+Note that if you save a file, then read it back in, delete and/or add some nodes, then re-save, you will get a different set of IDs. To keep track of nodes over multiple sessions, use **record_id** (with **np_table_id**). 
 
 ---
 #### parent_id
