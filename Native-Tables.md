@@ -341,7 +341,7 @@ It is possible to merge scenes from multiple tables.  This can be done by the us
 ----
 ## Tree Hierarchy & Links
 
-Tree hierarchy is defined in the [**np_node**](Native-Tables#np_node) table using the '**parent_id**' field which corresponts to the parents (**primary key**) in the first column: **np_node_id**. 
+Tree hierarchy is defined in the [**np_node**](Native-Tables#np_node) table using the '**parent_id**' field which corresponts to the parents **np_node_id** (**primary key**) in the first column. 
 
 Links have two ends, the A-end is defined by **parent_id** and the B-end is defined by **child_id**.
 
