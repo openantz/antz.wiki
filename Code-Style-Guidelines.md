@@ -8,7 +8,7 @@ In general we try and keep the code in a consistent style to help with readabili
 
 Code Conventions:
 - All files part of the core code ('sdk/src/' folder) must have the LICENSE declaration at the top.
-- Use [Doxygen](Doxygen-with-Graphviz) comments in the code (especially for function definitions and defining (enum) constants).
+- Use [Doxygen](Doxygen-with-Graphviz) comments (function definitions and constants).
 - Add your initials where changing code (ie: //zz).
 - Keep width to 80 characters, (exceptions okay when necessary or practical.)
 - Include headers should use double quotes unless its a standard library,   
