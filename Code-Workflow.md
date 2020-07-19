@@ -1,6 +1,6 @@
-# Don't no git!
+# Don't knno git!
 ## And don't want to learn it, NO PROBLEM!!!
-[Contact us](http://openantz.com/contact.html) if you wish to contribute via email (or sneaker net), we'll handle the repo's for you!
+### [Contact us](http://openantz.com/contact.html) if you wish to contribute via email (or sneaker net), we'll handle the repo's for you!
 
 -----
 ANTz team uses a ['Forking Workflow'](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) with each developer having their own pair of repositories individually organized using ['Gitflow Workflow'](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) conventions.
