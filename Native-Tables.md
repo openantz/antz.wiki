@@ -186,45 +186,45 @@ Example globals table (default as of 2020-07-18):
 | **point_size** | float | Point size. |
 | **ratio** | float | Ration of torus (inner/outer radius) and rod (thickness). |
 | **color_index** | int | Palette color. |
-| color_r | ubyte | Red (RGBA) color componet. |
+| **color_r** | ubyte | Red (RGBA) color componet. |
 | **color_g** | ubyte| Green (RGBA) color componet. |
 | **color_b** | ubyte | Blue (RGBA) color componet. |
 | **color_a** | ubyte | Alpha transparency (RGBA) component. |
-| **color_fade** | INT | Reserved. |
-| **np_texture_id** | INT | |
-| hide | int | Hides the node. |
-| freeze | int | Freezes node animation and locks editing. |
-| topo | int | Topology applied to nodes children. |
-| facet | int | Topology sub-space (ie: facet of a cube). |
-| auto_zoom_x | INT | Reserved. |
-| auto_zoom_y | INT | Reserved. |
-| auto_zoom_z | INT | Reserved. |
-| trigger_hi_x | INT | Reserved. |
-| trigger_hi_y | INT | Reserved. |
-| trigger_hi_z | INT | Reserved. |
-| trigger_lo_x | INT | Reserved. |
-| trigger_lo_y | INT | Reserved. |
-| trigger_lo_z | INT | Reserved. |
-| set_hi_x | INT | Upper limit for translate_x.  |
-| set_hi_y | INT | Upper limit for translate_y.  |
-| set_hi_z | INT | Upper limit for translate_z.  |
-| set_lo_x | INT | Lower limit for translate_x. |
-| set_lo_y | INT | Lower limit for translate_y. |
-| set_lo_z | INT | Lower limit for translate_z. |
-| proximity_x | INT | Reserved. |
-| proximity_y | INT | Reserved. |
-| proximity_z | INT | Reserved. |
-| proximity_mode_x | int | Reserved. |
-| proximity_mode_y | int | Reserved. |
-| proximity_mode_z | int | Reserved. |
-| segments_x | int | Geometries (grid or wireframe) segment count. |
-| segments_y | int | ... |
-| segments_z | int | Vertical segments and grid layers. |
-| tag_mode | INT | Text tag color and size display mode: 1, 2, 3, etc... and 0 is off. |
-| format_id | INT | Foreign key to format table which specifies external record conversion. |
-| table_id | INT | External records table identifier. |
-| record_id | bigint | External record (row) identifier. |
-| size | INT | Size in bytes of the node C-struct, does not include auxillary data (currently 420). |
+| **color_fade** | int | Reserved. |
+| **np_texture_id** | int | |
+| **hide** | int | Hides the node. |
+| **freeze** | int | Freezes node animation and locks editing. |
+| **topo** | int | Topology applied to nodes children. |
+| **facet** | int | Topology sub-space (ie: facet of a cube). |
+| **auto_zoom_x** | float | Reserved. |
+| **auto_zoom_y** | float | Reserved. |
+| **auto_zoom_z** | float | Reserved. |
+| **trigger_hi_x** | float | Reserved. |
+| **trigger_hi_y** | float | Reserved. |
+| **trigger_hi_z** | float | Reserved. |
+| **trigger_lo_x** | float | Reserved. |
+| **trigger_lo_y** | float | Reserved. |
+| **trigger_lo_z** | float | Reserved. |
+| **set_hi_x** | float | Upper limit for translate_x.  |
+| **set_hi_y** | float | Upper limit for translate_y.  |
+| **set_hi_z** | float | Upper limit for translate_z.  |
+| **set_lo_x** | float | Lower limit for translate_x. |
+| **set_lo_y** | float | Lower limit for translate_y. |
+| **set_lo_z** | float | Lower limit for translate_z. |
+| **proximity_x** | float | Reserved. |
+| **proximity_y** | float | Reserved. |
+| **proximity_z** | float | Reserved. |
+| **proximity_mode_x** | int | Reserved. |
+| **proximity_mode_y** | int | Reserved. |
+| **proximity_mode_z** | int | Reserved. |
+| **segments_x** | int | Geometries (grid or wireframe) segment count. |
+| **segments_y** | int | ... |
+| **segments_z** | int | Vertical segments and grid layers. |
+| **tag_mode** | int | Text tag color and size display mode: 1, 2, 3, etc... and 0 is off. |
+| **format_id** | int | Foreign key to format table which specifies external record conversion. |
+| **table_id** | int | External records table identifier. |
+| **record_id** | int64 | External record (row) identifier. |
+| **size** | int | Size in bytes of the node C-struct, does not include auxillary data (currently 420). |
 
 Related Issues:
 - [#197 - Add 'tag_id' to node table, so that unique tags can share a record](../issues/197)
