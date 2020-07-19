@@ -2,7 +2,7 @@
 - [**Tables**](Native-Tables#tables)
 - [**Table Field Constants**](Native-Tables#table-field-constants)
 - [**Table Field Details**](Native-Tables#table-field-details)
-  - [Tree Hierarchy & Links](Native-Tables#tree-hierarchy)
+  - [Tree Hierarchy & Links](Native-Tables#tree-hierarchy--links)
   - [Coordinates](Native-Tables#coordinates)
 - [**CSV Conventions**](Native-Tables#csv-conventions)
 - [**MySQL Conventions**](Native-Tables#mysql-conventions)
