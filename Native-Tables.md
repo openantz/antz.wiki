@@ -1,24 +1,21 @@
 - [**Overview**](Native-Tables#overview)
 - [**Tables**](Native-Tables#tables)
 - [**Table Field Constants**](Native-Tables#table-field-constants)
-- **Field Details:**
-  - [Tree Hierarchy](Native-Tables#tree-hierarchy)
+- [**Table Field Details**](Native-Tables#table-field-details)
+  - [Tree Hierarchy & Links](Native-Tables#tree-hierarchy)
   - [Coordinates](Native-Tables#coordinates)
-- [**CSV Conventions**](Native-Tables#our-csv-conventions)
+- [**CSV Conventions**](Native-Tables#csv-conventions)
+- [**MySQL Conventions**](Native-Tables#mysql-conventions)
 - [**Changelog**](Native-Tables#changelog)
 
-Note that **DB tables** use the underscore naming convention (**np_node**), where as the CSV files do NOT have underscores (**npnodeXXXX.csv**).
-
-_*We may add support for storing native data using **JSON**._
+_*We plan to add **JSON** support._
 
 ----
 ## Overview
 
 Our **Native [Scene Graph](Scene-Graph)** can be stored and loaded as a set of files located in the '**usr**' sub-folders (relative to the app). The primary table is the '**np_node**' table, which defines node attributes and tree hierarchy. Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_textures, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
 
-One of the easiest way to get familiar with the table structure is to create a simple scene with one or two nodes, save it (press 'K' key) and then manually modify the '**npnodeXXXX.csv**' (where 'XXXX' designates the timestamp) using a spreadsheet program.  You can use the file open dialog ('L' key) to load your edited file.  The node table also contains the (default) cameras and grids in the first few rows.
-
-*_Legacy_ CSV format (mostly the same) is documented here: [2012 ANTz User Manual](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
+A good way to get familiar with the table structure is to create a simple scene with one or two nodes, save it (press 'K' key) and then try changing a few attributes by editing the file '**antznodeYYMMDDHHMMSS.csv**' (timestamp appended) using a spreadsheet program.  Then load your modified node table ('L' key) to see your changes.
 
 ----
 ## Tables
@@ -281,6 +278,8 @@ The log is designed to capture all user actions, status events and errors genera
 - Each record must terminate with a line ending (**CRLF**).
 - The file is expected to have one extra line break at the end, (the last line is blank.) .
 
+Note that **DB tables** use the np_[table] naming convention (ie: **np_node**), where as the CSV files use **antz[table][dataset].csv**, where '**dataset**' is typically a 4 digit number or timestamp (YYMMDDHHMMSS), ie: **antznode0001.csv** or **antznode2007191317**.
+
 *Reading is tolerant to different line endings CRLF(MSW), CR(OSX) and LF(Linux). Writes using CRLF.
 
 For a general discussion on CSV formats see "Towards standardization" on wikipedia CSV page:
@@ -340,18 +339,20 @@ The **np_node** table also stores velocity rates that result in animation. Howev
 It is possible to merge scenes from multiple tables.  This can be done by the user at runtime or at launch by passing in multiple file names.
 
 ----
-## Tree Hierarchy
+## Tree Hierarchy & Links
 
-CSV files are written such that the nodes are grouped by root tree, child nodes are sorted using a recursive algorithm.  It is not usually necessary to understand (or retain) the node ordering in the CSV file.  However, for those who want to know....  The file write process iterates through all root nodes sequentially. First writes the root-node, then recursively calls itself for all child nodes. The parent node is always written before its child nodes. After the last child branch is traversed, the process starts over on the next root-node.
+Tree hierarchy is defined in the [**np_node**](Native-Tables#np_node) table using the '**parent_id**' field which corresponts to the parents (**primary key**) in the first column: **np_node_id**. 
 
-The CSV Read process is agnostic to node ordering within the file, the only parameter that defines the hierarchy is the 'parent_id'. Orphan nodes that are out of order in the file are sorted and attached to there parents after reading the entire file.
+Links have two ends, the A-end is defined by **parent_id** and the B-end is defined by **child_id**.
+
+The table read process is agnostic to record order. Orphan nodes (child nodes that precede their parent) are sorted and attached after reading the entire file (or discarded if no parent exists).
 
 ----
 #### np_node_id
 
-The 'id' field is used to build the topo tree hierarchy and link to additional node type specific data. The node ID is only unique within the file. Whenever a file is opened (or imported,) a new set of IDs are generated. This allows for merging multiple files that contain overlapping node IDs without any contention. 
+The **np_node_id** field is used to build the topo tree hierarchy and link to additional node type specific data. The **np_node_id** must be unique within the file. 
 
-An exception is the primary Root-Camera and Root-Grid which are always overwritten. This is also true for the first 4 child cams at branch level 1. All others nodes are created as 'New' and are assigned session unique IDs.
+In general, (most) nodes create a new object on load and are re-assigned ID's.  Two exceptions are the primary main camera and main grid which are updated/overwritten. All others nodes are assigned session unique IDs.  Which means that you can merge multiple datasets, but when saving the 
 
 Note that if you save a file, then read it back in, delete and/or add some nodes, then re-save, you will get a different set of IDs. Use the 'record_id' to keep track of nodes over time (throughout multiple sessions.)
 
@@ -359,22 +360,26 @@ Note that if you save a file, then read it back in, delete and/or add some nodes
 #### parent_id
 
 The parent ID determines the tree hierarchy.  Root-Nodes are set to zero, all child nodes must specify the 'parent_id', which is the only parameter used to build the hierarchy. 
+----
+#### child_id
+
+The **child_id** has two uses:
+ - It specifies which branch was last traversed (for user navigation behavior).
+ - For links, it defines the **B-end**, for details see node [**type = link**](Native-Tables#type).
 
 ---
 #### branch_level
 
-Root-Nodes have 'branch_level' = 0. The first child, such as a primary torus is set to 1, each additional sub-child adds one. So a child of a primary torus is 'branch_level' = 2, and so on.... The 'branch_level' is automatically set during the node creation process and the CSV value ignored. It is included in the CSV file for convenience of 3rd party analysis.
+Root nodes have 'branch_level' = 1. The level increases with each additional child branch, ie: the primary torus (on a default pin) is set to level = 2.  All grids (regardless of location in a hierarchy) have branch_level = 0, which resets their attached root nodes to level 1.
+
+Note that the **branch_level** is automatically set during the import process. Which is to say that the **branch_level** field is simply for convieance when 3rd party tools are used to process the tables.
 
 ----
 #### record_id
 
-Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the record that the node represents. It is retained by the node and is not modified by the application. This may be used to reference the original DB record that the node was based on.
+Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the orginal (internal or external) record that the node represents. It is retained by the node and is not modified by the application. This may be used in conjuction with **np_table_id** to reference the external DB record that the node was based on. Both the **np_table_id** and **np_record_id** are used attach tags from the **np_tag** table.
 
-----
-#### child_id
-
-- Specifies which node child was last selected (for user tree traversal)
-- Also, stores the **B-end** for nodes of [**type**](Native-Tables#type) **link** , (A-end is the [**parent_id**](Native-Tables#parent_id)).
+*In the future we plan to switch to using the *np_tag_id** to attach tags to nodes, as it will allow for multiple tags to belong to a single external record.
 
 ----
 ## Coordinates
