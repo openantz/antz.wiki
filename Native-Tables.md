@@ -1,33 +1,8 @@
 - [**Overview**](Native-Tables#overview)
+- [**Tables**](Native-Tables#tables)
+- [**Table Constants**](Native-Tables#table-constants)
 - [**CSV Conventions**](Native-Tables#our-csv-conventions)
 - [**Changelog**](Native-Tables#changelog)
-
-----
-## Tables
-
-Our [Scene Graph](Scene-Graph) data and user environment is stored using either MySQL DB tables or CSV files.
-
-- [**np_globals**](Native-Tables#np_globals) - User environment (fullscreen, menu mode, etc.) & network configs (MySQL, OSC).
-- [**np_node**](Native-Tables#np_node) - Node parameters (hierarchy, color, topology, etc.), cameras and grids.
-- [**np_tag**](Native-Tables#np_tag) - Node text tags (referenced in the node table using '**tag_id**').
-- [**np_models**](Native-Tables#np_models) - File paths for loading 3D models ('**geometry_id**') with textures & metadata.
-- [**np_textures**](Native-Tables#np_textures) - File paths of texture map images ('**texture_id**')
-- [**np_ch**](Native-Tables#np_ch) - Node animation by mapping raw track data to node attributes ('**ch_in**').
-- [**np_track**](Native-Tables#np_track) - Raw track data.
-
-Proposed Tables:
-- **np_topo** - To describe built-in and custom topologies.
-- **np_tables** - To list all tables belonging to a dataset (and where they are).
-- A set of tables to map external (3rd party) data to glyphs.
-
-Table Field Constants:
-
-- np_node table
-  - type
-  - topo
-  - geometry
-- np_globals
-- np_ch
 
 Note that **DB tables** use the underscore naming convention (**np_node**), where as the CSV files do NOT have underscores (**npnodeXXXX.csv**).
 
@@ -43,67 +18,39 @@ One of the easiest way to get familiar with the table structure is to create a s
 *_Legacy_ CSV format (mostly the same) is documented here: [2012 ANTz User Manual](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
 
 ----
-## Our CSV Conventions
+## Tables
 
-- **CRLF** line endings (DOS style, which works with Linux, OSX & MSW).
-- First **row** is the field names (for readability and used by DB's).
-- First **cell** (upper-left) is the '**id**' column (and table name), ie: **np_node_id**.
-- Records start on the 2nd row.
-- Numbers do NOT need to be quoted (ie: 42,0.1,777,3.14).
-- Most numbers are natively stored with **32bit** precision (signed) **int** or **float**.
-- Some exceptions to **32bit** are color (**8bit uchar**) and **record_id** (**64bit double**).
-- Each record must terminate with a line ending (**CRLF**).
-- Comma (,) is used as the field deliminator.
-- Double quotes designate (**ASCII**) text strings (ie: 42,"My Text",...).
-- A quote within a text string must use **two double quotes**.
-  - example: "My ""quoted text""" -> My "quoted text"
-- Fields containing a line-break, double-quote and/or commas must be quoted. 
+Our [Scene Graph](Scene-Graph) data and user environment is stored using either MySQL DB tables or CSV files.
 
-*Reading is tolerant to different line endings CRLF(MSW), CR(OSX) and LF(Linux). Writes using CRLF.
+- [**np_globals**](Native-Tables#np_globals) - User environment (fullscreen, menu mode, etc.) & network configs (MySQL, OSC).
+- [**np_node**](Native-Tables#np_node) - Node parameters (hierarchy, color, topology, etc.), cameras and grids.
+- [**np_tag**](Native-Tables#np_tag) - Node text tags (referenced in the node table using '**tag_id**').
+- [**np_ch**](Native-Tables#np_ch) - Node animation by mapping raw track data to node attributes ('**ch_in**').
+- [**np_track**](Native-Tables#np_track) - Raw track data.
 
-For a general discussion on CSV formats see "Towards standardization" on wikipedia CSV page:
-
-http://en.wikipedia.org/wiki/Comma-separated_values
-
-----
-## Changelog
-
-2020-06-25
-
-np_node table:
-- New (Glyph) Grid **topo** = 8 (kNPtopoGrid):
-  - This allows a grid anywhere in a hyperglyph tree.
-  - New grids are now node **type** = 5 (kNPnodeGlyph) with **topo** = 8 (kNPtopoGrid).
-    - Currently, one exception is the main **root grid** which is still **type** = 6 (*may change to 5 soon).
-  - Grid spacing is stored using **aux_a_x/y/z**.
-
-*Near Future plan is to have all grids (including sub-grids) have branch_level = 0 and the attached glyphs will have a (root) branch_level = 1.  This will allow compositing multiple datasets in a hierarchy (of grids) that retain their original branch_level.
-
-2017-06-01
-
-np_node table:
-- *Changed field name 'id' to 'np_node_id' for better table identification.
-- *Replaced 'format_id' with 'np_tag_id' to allow multiple unique tags per record.
-- Implemented 'shader' column for two-sided rendering option:
-  - shader = 0 for single-sided rendering (default for nodes).
-  - shader = 1 for two-sided rendering (default for sub-grids).
-
-*Not yet implemented (as of 2020-06-25).
+Planned Tables (not yet implemented):
+- **np_log** - To record console output.
+- [**np_models**](Native-Tables#np_models) - File paths for loading 3D models ('**geometry_id**') with textures & metadata.
+- [**np_textures**](Native-Tables#np_textures) - File paths of texture map images ('**texture_id**').
+- **np_palette** - To allow for loading custom color palettes.
+- **np_topo** - To describe built-in and custom topologies.
+- **np_tables** - To list all tables belonging to a dataset (and where they are).
+- **np_format** - To convert between glyphs and external records (perhaps a set of tables).
 
 ----
 ### np_globals
 
 | Field | Type | Description |
 | ----- | ---- | :---------- |
-| **np_globals_id** | INT | The **primary key** (row id) for this table. |
-| **map_path** | VARCHAR | Root data type (ie: np_gl, np_mouse, np_mouse). |
-| **item_id** | INT | Data instance (which window, mouse, DB, etc.) |
-| **element** | VARCHAR | The data item's (sub-member) element. |
-| **type** | VARCHAR | The **value** data type (using OSC syntax). |
-| **permisions** | INT | Reserved. |
-| **name** | VARCHAR | UI name. |
-| **desc** | VARCHAR | UI description. |
-| **value** | VARCHAR | The elements value formatted as a CSV string (set). |
+| **np_globals_id** | int | The **primary key** (row id) for this table. |
+| **map_path** | char | Root data type (ie: np_gl, np_mouse, np_mouse). |
+| **item_id** | int | Data instance (which window, mouse, DB, etc.) |
+| **element** | char | The data item's (sub-member) element. |
+| **type** | char | The **value** data type (using OSC syntax). |
+| **permisions** | int | Reserved. |
+| **name** | char | UI name. |
+| **desc** | char | UI description. |
+| **value** | char | The elements value formatted as a CSV string (set). |
 
 Example globals table (default as of 2020-07-18):
 
@@ -240,11 +187,11 @@ Related Issues:
 
 | Field | Type | Description |
 | ----- | ---- | :---------- |
-| **np_tag_id** | INT | The **primary key** (row id) for this table. |
-| **record_id** | INT | An **alternate key** refering to the external record. |
-| **table_id** | INT | An **alternate key** refering to the external records table (set). |
-| **title** | VARCHAR | Tag title, can be [plain text or an HTML hyperlink](Text-Tags). |
-| **description** | VARCHAR | *Reserved for future use (record abstract). |
+| **np_tag_id** | int | The **primary key** (row id) for this table. |
+| **record_id** | int | An **alternate key** refering to the external record. |
+| **table_id** | int | An **alternate key** refering to the external records table (set). |
+| **title** | cahr | Tag title, can be [plain text or an HTML hyperlink](Text-Tags). |
+| **description** | char | *Reserved for future use (record abstract). |
 
 For usage and (title) formatting see [Text Tags](Text-Tags).
 
@@ -257,41 +204,104 @@ Related Issues:
 
 | Field | Type | Description |
 | ----- | ---- | :---------- |
-| **np_models_id** | INT | The **primary key** (row id) for this table. |
-| **parent_id** | INT | Is a **foreign key** to this tables **primary key** (**np_models_id** ) that designates object hierarchy, the root object is 0. |
-| **geometry_id** | INT | An **alternate key** referenced by the '**geometry**' field  in the [np_node](Native-Tables#np_node) table.  || Starts at **1001** (lower id's are reserved for primitives). |
-| **topo_id** | INT | A **foreign key** to the [np_topo](Native-Tables#np_topo) table. |
-| **texture_id** | INT | A **foreign key** to the [**np_texture**](Texture-Mapping) table. |
-| **tex_coords_id** | INT | A **foreign key** to the [np_tex_coords](Native-Tables#np_tex_coords) table, 0 to use vertex normals in the models file. |
-| **center_x/y/z** | FLOAT | Center XYZ is auto-calculated using a bounding box. |
-| **rotate_x/y/z** | FLOAT | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models). |
-| **scale_x/y/z** | FLOAT | Uniform scale is auto-normalized to fit into a 2 unit cube. |
-| **flags** | CHAR | Import filter flags, ie: "GTXXXXXXXXXX" will load (only) **G**eometry and **T**extures (details below). |
-| **object** | VARCHAR |  name in the models scene file. |
-| **file** | VARCHAR | File name. |
-| **path** | VARCHAR | File folder location. |
+| **np_models_id** | int | The **primary key** (row id) for this table. |
+| **parent_id** | int | Is a **foreign key** to this tables **primary key** (**np_models_id** ) that designates object hierarchy, the root object is 0. |
+| **geometry_id** | int | An **alternate key** referenced by the '**geometry**' field  in the [np_node](Native-Tables#np_node) table.  || Starts at **1001** (lower id's are reserved for primitives). |
+| **topo_id** | int | A **foreign key** to the [np_topo](Native-Tables#np_topo) table. |
+| **texture_id** | int | A **foreign key** to the [**np_texture**](Texture-Mapping) table. |
+| **tex_coords_id** | int | A **foreign key** to the [np_tex_coords](Native-Tables#np_tex_coords) table, 0 to use vertex normals in the models file. |
+| **center_x/y/z** | float | Center XYZ is auto-calculated using a bounding box. |
+| **rotate_x/y/z** | float | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models). |
+| **scale_x/y/z** | float | Uniform scale is auto-normalized to fit into a 2 unit cube. |
+| **flags** | char | Import filter flags, ie: "GTXXXXXXXXXX" will load (only) **G**eometry and **T**extures (details below). |
+| **object** | char |  name in the models scene file. |
+| **file** | char | File name. |
+| **path** | char | File folder location. |
 
 ----
 ### np_texture
 
 | Field | Type | Description |
 | ----- | ---- | :---------- |
-| **np_texture_id** | INT | The **primary key** (row id) for this table. |
+| **np_texture_id** | int | The **primary key** (row id) for this table. |
 
 ----
 ### np_ch
 
 | Field | Type | Description |
 | ----- | ---- | :---------- |
-| **np_ch_id** | INT | The **primary key** (row id) for this table. |
+| **np_ch_id** | int | The **primary key** (row id) for this table. |
 
 ----
 ### np_track
 
 | Field | Type | Description |
 | ----- | ---- | :---------- |
-| **np_track_id** | INT | The **primary key** (row id) for this table. |
+| **np_track_id** | int | The **primary key** (row id) for this table. |
 
+----
+----
+## Table Constants
+
+- np_node table
+  - type
+  - topo
+  - geometry
+- np_globals
+- np_ch
+
+----
+## Our CSV Conventions
+
+- **CRLF** line endings (DOS style, which works with Linux, OSX & MSW).
+- First **row** is the field names (for readability and used by DB's).
+- First **cell** (upper-left) is the '**id**' column (and table name), ie: **np_node_id**.
+- Records start on the 2nd row.
+- Numbers do NOT need to be quoted (ie: 42,0.1,777,3.14).
+- Most numbers are natively stored with **32bit** precision (signed) **int** or **float**.
+- Some exceptions to **32bit** are color (**8bit uchar**) and **record_id** (**64bit double**).
+- Each record must terminate with a line ending (**CRLF**).
+- Comma (,) is used as the field deliminator.
+- Double quotes designate (**ASCII**) text strings (ie: 42,"My Text",...).
+- A quote within a text string must use **two double quotes**.
+  - example: "My ""quoted text""" -> My "quoted text"
+- Fields containing a line-break, double-quote and/or commas must be quoted. 
+
+*Reading is tolerant to different line endings CRLF(MSW), CR(OSX) and LF(Linux). Writes using CRLF.
+
+For a general discussion on CSV formats see "Towards standardization" on wikipedia CSV page:
+
+http://en.wikipedia.org/wiki/Comma-separated_values
+
+----
+## Changelog
+
+2020-06-25
+
+np_node table:
+- New (Glyph) Grid **topo** = 8 (kNPtopoGrid):
+  - This allows a grid anywhere in a hyperglyph tree.
+  - New grids are now node **type** = 5 (kNPnodeGlyph) with **topo** = 8 (kNPtopoGrid).
+    - Currently, one exception is the main **root grid** which is still **type** = 6 (*may change to 5 soon).
+  - Grid spacing is stored using **aux_a_x/y/z**.
+
+*Near Future plan is to have all grids (including sub-grids) have branch_level = 0 and the attached glyphs will have a (root) branch_level = 1.  This will allow compositing multiple datasets in a hierarchy (of grids) that retain their original branch_level.
+
+2017-06-01
+
+np_node table:
+- *Changed field name 'id' to 'np_node_id' for better table identification.
+- *Replaced 'format_id' with 'np_tag_id' to allow multiple unique tags per record.
+- Implemented 'shader' column for two-sided rendering option:
+  - shader = 0 for single-sided rendering (default for nodes).
+  - shader = 1 for two-sided rendering (default for sub-grids).
+
+*Not yet implemented (as of 2020-06-25).
+
+----
+----
+----
+----
 ----------------
 ### Texture Mapping
 
