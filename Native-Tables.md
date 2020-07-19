@@ -1,6 +1,3 @@
-### updated 2020-07-18
-
-----
 - [**Overview**](Native-Tables#overview)
 - [**CSV Conventions**](Native-Tables#our-csv-conventions)
 - [**Changelog**](Native-Tables#changelog)
@@ -22,6 +19,15 @@ Proposed Tables:
 - **np_topo** - To describe built-in and custom topologies.
 - **np_tables** - To list all tables belonging to a dataset (and where they are).
 - A set of tables to map external (3rd party) data to glyphs.
+
+Table Field Constants:
+
+- np_node table
+  - type
+  - topo
+  - geometry
+- np_globals
+- np_ch
 
 Note that **DB tables** use the underscore naming convention (**np_node**), where as the CSV files do NOT have underscores (**npnodeXXXX.csv**).
 
