@@ -315,13 +315,9 @@ np_node table:
 ----
 ----
 ----
-----------------
-### Texture Mapping
-
-We use the [FreeImage](http://freeimage.sourceforge.net) library to load textures, which [supports a large variety of image formats](http://freeimage.sourceforge.net/features.html). The file loading routine first scans the folder 'usr/images' for files named antzXXXX.jpg and then loads files (in the same folder) with any other name. It will also load textures when loading a 3D model (as specified in the model file) and any files specified in a '**np_texture**' table.
 
 -----------
-<b>!!! Below is copied from the legacy user guide !!!</b>
+<b>!!! Below is draft edits in progress !!!</b>
 
 ---------------------------------
 Section 7:  File Types
@@ -334,62 +330,14 @@ The secondary data file type is the Channels file which allows for data that cha
 
 Additionally, various image formats are supported for texture mapping.
 
--------
-7.1    CSV
+----
+## Getting Started with Tables
 
-**image of dataset loaded in from a CSV file.
+The **np_node** table (ie: antznode0001.csv) is a snapshot of the entire scene geometry.  It contains all information needed to represent the spatial characteristics of the scene at the specific moment the file is generated.  However, some global parameters are not stored in the file, such as window position, Alpha Mode (transparency type), and grid spacing....
 
-The antz000x.CSV is a snapshot of the entire scene.  It contains all information needed to represent the spatial characteristics of the scene at the specific moment the file is generated.  However, some global parameters are not stored in the file, such as window position, Alpha Mode (transparency type), and grid spacing....
+The **np_node** table also stores velocity rates that result in animation. However, the data that changes over time (per cycle) is stored in the **np_track** tables and mapped by the **np_ch** table, wich tracks assigned using **np_ch_input** and **np_ch_output** fields.
 
-The State File also stores velocity rates that result in animation. However, the data that changes over time (per cycle) is stored in the Channels file.
-
-It is possible to merge scenes from multiple files.  This can be done by the user at runtime or at launch by passing in multiple file names.
-
-See the 'Commands – State File' section on how to Load and Save files. Also 'Commands – Command Line' on how to load files upon application launch.
-
-See the Appendix for file formatting and parameter descriptions.
-
--------
-7.2    Channels
-
-The 'antzch000x.CSV' contains time based channel information.  The channels can be used to modulate (animate) objects position, scale and color.  Each object has up to 3 channels assigned to it.  To change the assigned channel use the '<' and '>' keys, applies the currently active axes, ('X' key.)
-
-Channels effect different parameters based on the object type.  For root pins the X and Y channels effect the X and Y position and Z effects the color.  For children, X is rotation around the parent, Y is scale, and Z is color.
-
-See the 'Command' section on how to Load the Channels file or the appendix on how to format the file.
-
-*Future support to include mapping channels to more parameters.
-
--------
-7.4    Texture Map - .JPG, .TGA...
-
-Textures are located in a sub-folder of the main application named "usr\images".  The texture maps need to be sequentially numbered to be properly organized, starting with 'map00001.jpg' on up to 'map00256.jpg'.
-
-By default the grid uses 'map00001.jpg', this can be changed. See the 'Commands - Keyboard - Texture Maps' section for information on how to assign the textures to objects.
-
-Be aware that non-sequential texture names can be used, but there numbers will not correspond to the textureID stored in the CSV State file.  (Also they must be named with the ".JPG" extension, but do NOT need to be a JPEG format...  A variety of image types can be read in, but they must have the names specified.  Yes it's strange to rename a PNG image to 'map00008.jpg', but it will work.)
-
-The textures are automatically loaded at launch and may cause a significant delay if they are numerous and large.  Note that the application will appear to not be responding until all textures are loaded (can be minutes.)
-
-The GPU memory determines the total size of the textures loaded.  Maximum texture size depends on GPU hardware, however the user does not need to be concerned as the loading routine will down-convert large textures (if required by the hardware.)  A typical GPU today will support maximum size of either 1024x1024 or 2048x2048, some support 4096x4096.  Power of 2 sizes are also no longer required in most hardware, the texture loader will handle any necessary scaling.  
-
-All textures are converted to 8-bits per channel.  Both RGB and RGBA with alpha channel is supported.
-
-Readable Image Formats:
-
-	BMP - non-1bpp, non-RLE (from stb_image documentation)
-	PNG - non-interlaced (from stb_image documentation)
-	JPG - JPEG baseline (from stb_image documentation)
-	TGA - greyscale or RGB or RGBA or indexed, uncompressed or RLE
-	DDS - DXT1/2/3/4/5, uncompressed, cubemaps (can't read 3D DDS)
-	PSD - (from stb_image documentation)
-	HDR - converted to LDR, unless loaded with *HDR* functions (RGBE or
-		RGBdivA or RGBdivA2)
-
-
-*Future Feature - Allow for selecting a specific texture map with any name and file path. The path will be stored in the CSV Table Map file and/or DB.
-
-*Tip: You can load an image sequence and play it back by creating an **np_track** table with the **texture_id** sequence and assign it to a node with **np_ch_input** defined in the **np_ch** table.
+It is possible to merge scenes from multiple tables.  This can be done by the user at runtime or at launch by passing in multiple file names.
 
 ----
 ## Tree Hierarchy
@@ -583,3 +531,51 @@ The 'ratio' sets the inner and outer radius of a torus. Range is between 0.01 an
 '**color_a**' sets the alpha transparency and is not set by the '**color_index**'. Texture maps can be RGBA with per pixel alpha values.
 
 Note that you may set the color to any custom RGBA you choose, but if the user changes the color, the custom color will be lost.
+
+----------------
+### Texture Mapping
+
+We use the [FreeImage](http://freeimage.sourceforge.net) library to load textures, which [supports a large variety of image formats](http://freeimage.sourceforge.net/features.html). The file loading routine first scans the folder 'usr/images' for files named antzXXXX.jpg and then loads files (in the same folder) with any other name. It will also load textures when loading a 3D model (as specified in the model file) and any files specified in a '**np_texture**' table.
+
+-------
+## Texture Maps
+
+Textures are located in a sub-folder of the main application named "usr\images".  The texture maps need to be sequentially numbered to be properly organized, starting with 'map00001.jpg' on up to 'map00256.jpg'.
+
+By default the grid uses 'map00001.jpg', this can be changed. See the 'Commands - Keyboard - Texture Maps' section for information on how to assign the textures to objects.
+
+Be aware that non-sequential texture names can be used, but there numbers will not correspond to the textureID stored in the CSV State file.  (Also they must be named with the ".JPG" extension, but do NOT need to be a JPEG format...  A variety of image types can be read in, but they must have the names specified.  Yes it's strange to rename a PNG image to 'map00008.jpg', but it will work.)
+
+The textures are automatically loaded at launch and may cause a significant delay if they are numerous and large.  Note that the application will appear to not be responding until all textures are loaded (can be minutes.)
+
+The GPU memory determines the total size of the textures loaded.  Maximum texture size depends on GPU hardware, however the user does not need to be concerned as the loading routine will down-convert large textures (if required by the hardware.)  A typical GPU today will support maximum size of either 1024x1024 or 2048x2048, some support 4096x4096.  Power of 2 sizes are also no longer required in most hardware, the texture loader will handle any necessary scaling.  
+
+All textures are converted to 8-bits per channel.  Both RGB and RGBA with alpha channel is supported.
+
+Readable Image Formats:
+
+	BMP - non-1bpp, non-RLE (from stb_image documentation)
+	PNG - non-interlaced (from stb_image documentation)
+	JPG - JPEG baseline (from stb_image documentation)
+	TGA - greyscale or RGB or RGBA or indexed, uncompressed or RLE
+	DDS - DXT1/2/3/4/5, uncompressed, cubemaps (can't read 3D DDS)
+	PSD - (from stb_image documentation)
+	HDR - converted to LDR, unless loaded with *HDR* functions (RGBE or
+		RGBdivA or RGBdivA2)
+
+
+----
+## Channels & Tracks
+
+The 'antzch000x.CSV' contains time based channel information.  The channels can be used to modulate (animate) objects position, scale and color.  Each object has up to 3 channels assigned to it.  To change the assigned channel use the '<' and '>' keys, applies the currently active axes, ('X' key.)
+
+Channels effect different parameters based on the object type.  For root pins the X and Y channels effect the X and Y position and Z effects the color.  For children, X is rotation around the parent, Y is scale, and Z is color.
+
+See the 'Command' section on how to Load the Channels file or the appendix on how to format the file.
+
+*Future support to include mapping channels to more parameters.
+
+
+*Future Feature - Allow for selecting a specific texture map with any name and file path. The path will be stored in the CSV Table Map file and/or DB.
+
+*Tip: You can load an image sequence and play it back by creating an **np_track** table with the **texture_id** sequence and assign it to a node with **np_ch_input** defined in the **np_ch** table.
