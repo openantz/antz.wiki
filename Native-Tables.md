@@ -129,9 +129,102 @@ Example globals table (default as of 2020-07-18):
 ----
 ### np_node
 
-| Field | Type | Description |
+| field_name | type | description |
 | ----- | ---- | :---------- |
-| **np_node_id** | INT | The **primary key** (row id) for this table. |
+| **np_node_id** | int | The **primary key** (row id) for this table. Used by 'parent_id' and 'child_id' for graph relationships. |
+| **type** | int | Node type - camera, grid, pin, etc... (see key table). |
+| **data** | int | Auxillary node specific data, defined by the node type. |
+| **selected** | int | Selection set status, 1 if part of active set, 0 if not. |
+| **parent_id** | int | This nodes parent np_node_id, 0 for root nodes. |
+| **branch_level** | int | All grids start at level = 0 and attached root nodes have level = 1 and child nodes increase 1 level with each branch. |
+| **child_id** | int | same as nodeID. |
+| **child_index** | int | currently selected child node also used for link node end B. |
+| **np_palette_id** | int | Color table **foreign key**, used with **color_index**. |
+| **ch_input_id** | int | Nodes input channel (tracks) ID. |
+| **ch_output_id** | int | Nodes output to channel (tracks) ID. |
+| **ch_last_updated** | int | Last track row read by channel input. |
+| **average** | int | Type of averaging to apply to track data. |
+| **samples** | int | Sample size used for averaging. |
+| **aux_a_x** | float | Node auxillary (custom) data, used for grid spacing. |
+| **aux_a_y** | float | Node auxillary (custom) data, used for grid spacing. |
+| **aux_a_z** | float | Node auxillary (custom) data, used for grid spacing. |
+| **aux_b_x** | float | Node auxillary (custom) data. |
+| **aux_b_y** | float | Node auxillary (custom) data. |
+| **aux_b_z** | float | Node auxillary (custom) data. |
+| **color_shift** | float | Shifts the nodes color hue. |
+| **rotate_vec_x** | float | Reserved. |
+| **rotate_vec_y** | float | Reserved. |
+| **rotate_vec_z** | float | Reserved. |
+| **rotate_vec_s** | float | Reserved. |
+| **scale_x** | float | Node scale x-axis, (negative value will invert geometry). |
+| **scale_y** | float | Node scale y-axis. |
+| **scale_z** | float | Node scale z-axis. |
+| **translate_x** | float | Local longitude position relative to parent topo (KML coordinates). |
+| **translate_y** | float | Local latitude position relative to parent topo (KML coordinates). |
+| **translate_z** | float | Local height position relative to parent topo (normalized with lat/long). |
+| **tag_offset_x** | float | Offsets tag position relative to it's node. |
+| **tag_offset_y** | float | ... |
+| **tag_offset_z** | float | ... |
+| **rotate_rate_x** | float | Rotate rate (spins objects). |
+| **rotate_rate_y** | float | ... |
+| **rotate_rate_z** | float | ... |
+| **rotate_x** | float | Local orientation using KML coordinates. |
+| **rotate_y** | float | ... |
+| **rotate_z** | float | ... |
+| **scale_rate_x** | float | Scaling rate (careful). |
+| **scale_rate_y** | float | ... |
+| **scale_rate_z** | float | ... |
+| **translate_rate_x** | float | Translate (position) velocity. |
+| **translate_rate_y** | float | ... |
+| **translate_rate_z** | float | ... |
+| **translate_vec_x** | float | Reserved. |
+| **translate_vec_y** | float | Reserved. |
+| **translate_vec_z** | float | Reserved. |
+| **shader** | int | Shading type: phong =  0, flat = 1... |
+| **geometry** | int | Geometry type. |
+| **line_width** | float | Wireframe thickness. |
+| **point_size** | float | Point size. |
+| **ratio** | float | Ration of torus (inner/outer radius) and rod (thickness). |
+| **color_index** | int | Palette color. |
+| color_r | ubyte | Red (RGBA) color componet. |
+| **color_g** | ubyte| Green (RGBA) color componet. |
+| **color_b** | ubyte | Blue (RGBA) color componet. |
+| **color_a** | ubyte | Alpha transparency (RGBA) component. |
+| **color_fade** | INT | Reserved. |
+| **np_texture_id** | INT | |
+| hide | int | Hides the node. |
+| freeze | int | Freezes node animation and locks editing. |
+| topo | int | Topology applied to nodes children. |
+| facet | int | Topology sub-space (ie: facet of a cube). |
+| auto_zoom_x | INT | Reserved. |
+| auto_zoom_y | INT | Reserved. |
+| auto_zoom_z | INT | Reserved. |
+| trigger_hi_x | INT | Reserved. |
+| trigger_hi_y | INT | Reserved. |
+| trigger_hi_z | INT | Reserved. |
+| trigger_lo_x | INT | Reserved. |
+| trigger_lo_y | INT | Reserved. |
+| trigger_lo_z | INT | Reserved. |
+| set_hi_x | INT | Upper limit for translate_x.  |
+| set_hi_y | INT | Upper limit for translate_y.  |
+| set_hi_z | INT | Upper limit for translate_z.  |
+| set_lo_x | INT | Lower limit for translate_x. |
+| set_lo_y | INT | Lower limit for translate_y. |
+| set_lo_z | INT | Lower limit for translate_z. |
+| proximity_x | INT | Reserved. |
+| proximity_y | INT | Reserved. |
+| proximity_z | INT | Reserved. |
+| proximity_mode_x | int | Reserved. |
+| proximity_mode_y | int | Reserved. |
+| proximity_mode_z | int | Reserved. |
+| segments_x | int | Geometries (grid or wireframe) segment count. |
+| segments_y | int | ... |
+| segments_z | int | Vertical segments and grid layers. |
+| tag_mode | INT | Text tag color and size display mode: 1, 2, 3, etc... and 0 is off. |
+| format_id | INT | Foreign key to format table which specifies external record conversion. |
+| table_id | INT | External records table identifier. |
+| record_id | bigint | External record (row) identifier. |
+| size | INT | Size in bytes of the node C-struct, does not include auxillary data (currently 420). |
 
 Related Issues:
 - [#197 - Add 'tag_id' to node table, so that unique tags can share a record](../issues/197)
