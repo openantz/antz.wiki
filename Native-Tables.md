@@ -342,8 +342,8 @@ np_node table:
   - [**child_id**](Native-Tables#child_id)
   - [**branch_level**](Native-Tables#branch_level)
 - [Coordinates](Native-Tables#coordinates)
-  - [**translate_x/y/z**](Native-Tables#translate_x/y/z)
-  - [**rotate_x/y/z**](Native-Tables#rotate_x/y/z)
+  - [**Translate**](Native-Tables#translate)
+  - [**Rotate**](Native-Tables#rotate)
   - [**Camera Position**](Native-Tables#camera-position)
 - [Text Tags](Native-Tables#text-tags)
   - [**np_tag_id**](Native-Tables#np_tag_id)
@@ -468,7 +468,7 @@ The following table describes the coordinate system for a KML based Sphere in co
   </tr>
 </table>
 
-#### translate_x/y/z
+#### Translate
 Position is based on translation, rotation and scale (of the parent.) Root nodes are relative to the global origin. Child node coordinates are relative to (or inherent) there parents position and topo type.
 
 'topo' types include default, cube, sphere, torus, surface, pin and grid. Each defines a coordinate system with a unique set of operations that transform the position, orientation and scale of any attached child nodes.
@@ -483,9 +483,9 @@ Translational velocity is set by 'translate_rate_x/y/z' and is the delta distanc
 Typically you do not assign a 'translate_rate' to a root-node as it will continue to move until it disappears by leaving the scene boundaries, (at the clipping planes.) However, child nodes will typically limit or wrap there coordinates when boundaries are hit, (depends on parent topo type.)
 
 ----
-### rotate
+#### Rotate
 
-The 'rotate_x/y/z' sets the node orientation with units in degrees. Order of operation is:
+The **rotate_x/y/z** sets the node orientation with units in degrees. Order of operation is:
 
 1st rotate about z-axis by the Heading, rotate_y
 2nd rotate about x-axis by the Tilt, rotate_x
