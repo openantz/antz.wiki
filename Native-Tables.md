@@ -145,9 +145,9 @@ Example globals table (default as of 2020-07-18):
 | **branch_level** | int | All grids start at level = 0 and attached root nodes have level = 1 and child nodes increase 1 level with each branch. |
 | **child_id** | int | same as nodeID. |
 | **child_index** | int | currently selected child node also used for link node end B. |
-| **np_palette_id** | int | Color table **foreign key**, used with **color_index**. |
-| **ch_input_id** | int | Nodes input channel (tracks) ID. |
-| **ch_output_id** | int | Nodes output to channel (tracks) ID. |
+| **np_palette_id** | int | Color palette **foreign key** to (**np_palette** table](Native-Table#np_palette). |
+| **ch_input_id** | int | Channel input (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
+| **ch_output_id** | int | Channel output (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
 | **ch_last_updated** | int | Last track row read by channel input. |
 | **average** | int | Type of averaging to apply to track data. |
 | **samples** | int | Sample size used for averaging. |
@@ -191,13 +191,13 @@ Example globals table (default as of 2020-07-18):
 | **line_width** | float | Wireframe thickness. |
 | **point_size** | float | Point size. |
 | **ratio** | float | Ration of torus (inner/outer radius) and rod (thickness). |
-| **color_index** | int | Palette color. |
+| **color_index** | int | Color index **foreign key** to (**np_palette** table](Native-Table#np_palette). |
 | **color_r** | ubyte | Red (RGBA) color componet. |
 | **color_g** | ubyte| Green (RGBA) color componet. |
 | **color_b** | ubyte | Blue (RGBA) color componet. |
 | **color_a** | ubyte | Alpha transparency (RGBA) component. |
 | **color_fade** | int | Reserved. |
-| **np_texture_id** | int | |
+| **np_texture_id** | int | Texture map **foreign key** to (**np_texture** table](Native-Table#np_texture). |
 | **hide** | int | Hides the node. |
 | **freeze** | int | Freezes node animation and locks editing. |
 | **topo** | int | Topology applied to nodes children. |
@@ -227,9 +227,9 @@ Example globals table (default as of 2020-07-18):
 | **segments_y** | int | ... |
 | **segments_z** | int | Vertical segments and grid layers. |
 | **tag_mode** | int | Text tag color and size display mode: 1, 2, 3, etc... and 0 is off. |
-| **format_id** | int | Foreign key to format table which specifies external record conversion. |
-| **table_id** | int | External records table identifier. |
-| **record_id** | int64 | External record (row) identifier. |
+| **np_format_id** | int | External record format conversion **foreign key** to (**np_format** map](Native-Table#np_format). |
+| **np_table_id** | int | External table map **foreign key** to (**np_table** map](Native-Table#np_table). |
+| **record_id** | int64 | External record (row) identifier used with (**np_table** map](Native-Table#np_table). |
 | **size** | int | Size in bytes of the node C-struct, does not include auxillary data (currently 420). |
 
 Related Issues:
