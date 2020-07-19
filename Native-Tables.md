@@ -17,6 +17,25 @@ Our **Native [Scene Graph](Scene-Graph)** can be stored and loaded as a set of f
 
 A good way to get familiar with the table structure is to create a simple scene with one or two nodes, save it (press 'K' key) and then try changing a few attributes by editing the file '**antznodeYYMMDDHHMMSS.csv**' (timestamp appended) using a spreadsheet program.  Then load your modified node table ('L' key) to see your changes.
 
+
+
+This section is designed to be an overview of the file types supported by the application. Please see the appendix on information on how CSV files are formatted. The 'Commands' section explains how to Load and Save the CSV files. Texture Maps are loaded at application launch.
+
+The primary file type is the State File, it is used to store and retrieve the entire state of the current scene. 
+
+The secondary data file type is the Channels file which allows for data that changes over time, such as audio, EEG, position, etc.... It is used to animate object parameters.
+
+Additionally, various image formats are supported for texture mapping.
+
+----
+## Getting Started with Tables
+
+The **np_node** table (ie: antznode0001.csv) is a snapshot of the entire scene geometry.  It contains all information needed to represent the spatial characteristics of the scene at the specific moment the file is generated.  However, some global parameters are not stored in the file, such as window position, Alpha Mode (transparency type), and grid spacing....
+
+The **np_node** table also stores velocity rates that result in animation. However, the data that changes over time (per cycle) is stored in the **np_track** tables and mapped by the **np_ch** table, wich tracks assigned using **np_ch_input** and **np_ch_output** fields.
+
+It is possible to merge scenes from multiple tables.  This can be done by the user at runtime or at launch by passing in multiple file names.
+
 ----
 ## Tables
 
@@ -311,32 +330,22 @@ np_node table:
 *Not yet implemented (as of 2020-06-25).
 
 ----
-----
-----
-----
+## Table Field Details
 
------------
-<b>!!! Below is draft edits in progress !!!</b>
-
----------------------------------
-Section 7:  File Types
-
-This section is designed to be an overview of the file types supported by the application. Please see the appendix on information on how CSV files are formatted. The 'Commands' section explains how to Load and Save the CSV files. Texture Maps are loaded at application launch.
-
-The primary file type is the State File, it is used to store and retrieve the entire state of the current scene. 
-
-The secondary data file type is the Channels file which allows for data that changes over time, such as audio, EEG, position, etc.... It is used to animate object parameters.
-
-Additionally, various image formats are supported for texture mapping.
-
-----
-## Getting Started with Tables
-
-The **np_node** table (ie: antznode0001.csv) is a snapshot of the entire scene geometry.  It contains all information needed to represent the spatial characteristics of the scene at the specific moment the file is generated.  However, some global parameters are not stored in the file, such as window position, Alpha Mode (transparency type), and grid spacing....
-
-The **np_node** table also stores velocity rates that result in animation. However, the data that changes over time (per cycle) is stored in the **np_track** tables and mapped by the **np_ch** table, wich tracks assigned using **np_ch_input** and **np_ch_output** fields.
-
-It is possible to merge scenes from multiple tables.  This can be done by the user at runtime or at launch by passing in multiple file names.
+- [Tree Hierarchy & Links](Native-Tables#tree-hierarchy--links)
+  - [**np_node_id**](Native-Tables#np_node_id)
+  - [**parent_id**](Native-Tables#parent_id)
+  - [**child_id**](Native-Tables#child_id)
+  - [**branch_level**](Native-Tables#branch_level)
+- [Coordinates](Native-Tables#coordinates)
+  - [**translate_x/y/z**](Native-Tables#translate_x/y/z)
+  - [**rotate_x/y/z**](Native-Tables#rotate_x/y/z)
+  - [**Camera Position**](Native-Tables#camera-position)
+- [Text Tags](Native-Tables#text-tags)
+  - [**np_tag_id**](Native-Tables#np_tag_id)
+  - [**np_table_id**](Native-Tables#np_table_id)
+  - [**record_id**](Native-Tables#record_id)
+  - [**title**](Native-Tables#title)
 
 ----
 ## Tree Hierarchy & Links
@@ -373,8 +382,9 @@ The **child_id** has two uses:
 Root nodes have 'branch_level' = 1. The level increases with each additional child branch, ie: the primary torus (on a default pin) is set to level = 2.  All grids (regardless of location in a hierarchy) have branch_level = 0, which resets their attached root nodes to level 1.
 
 Note that the **branch_level** is automatically set during the import process. Which is to say that the **branch_level** field is simply for convieance when 3rd party tools are used to process the tables.
-
 ----
+### Text Tags
+
 #### record_id
 
 Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the orginal (internal or external) record that the node represents. It is retained by the node and is not modified by the application. This may be used in conjuction with **np_table_id** to reference the external DB record that the node was based on. Both the **np_table_id** and **np_record_id** are used attach tags from the **np_tag** table.
@@ -382,7 +392,7 @@ Because the node 'id' is subject to automatic re-assignment by the app, the 'rec
 *In the future we plan to switch to using the *np_tag_id** to attach tags to nodes, as it will allow for multiple tags to belong to a single external record.
 
 ----
-## Coordinates
+### Coordinates
 
 <table width="720" border="1" cellspacing="0" cellpadding="0">
   <tr>
@@ -529,11 +539,14 @@ The 'ratio' sets the inner and outer radius of a torus. Range is between 0.01 an
 ----
 ### Texture Maps & Color
 
-'**texture_id**' specifies which texture map to apply. When texture_id = 0 the texture map is disabled, zero is the default for most objects. The root-grid has a default texture_id = 1 that is loaded from 'map00001.jpg'. For detail see 'File - Texture Maps' section.
+#### texture_id
+Specifies which texture map to apply. When texture_id = 0 the texture map is disabled, zero is the default for most objects. The root-grid has a default texture_id = 1 that is loaded from 'map00001.jpg'. For detail see 'File - Texture Maps' section.
 
-'**color_r/g/b/a**' sets the RGBA of a node and is usually based on the 'color_index' that maps to a palette of colors, default palette has 20 colors, larger index numbers are mapped into the palette range. T
+#### color_r/g/b/a
+Sets the RGBA of a node and is usually based on the 'color_index' that maps to a palette of colors, default palette has 20 colors, larger index numbers are mapped into the palette range. T
 
-'**color_a**' sets the alpha transparency and is not set by the '**color_index**'. Texture maps can be RGBA with per pixel alpha values.
+#### color_a
+Sets the alpha transparency and is not set by the '**color_index**'. Texture maps can be RGBA with per pixel alpha values.
 
 Note that you may set the color to any custom RGBA you choose, but if the user changes the color, the custom color will be lost.
 
