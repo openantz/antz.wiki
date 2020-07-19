@@ -1,7 +1,7 @@
 - [**Overview**](Native-Tables#overview)
 - [**Tables**](Native-Tables#tables)
-- [**Table Constants**](Native-Tables#table-constants)
-- [**Field Details**](Native-Tables#table-constants)
+- [**Table Field Constants**](Native-Tables#table-field-constants)
+- **Field Details:**
   - [Tree Hierarchy](Native-Tables#tree-hierarchy)
   - [Coordinates](Native-Tables#coordinates)
 - [**CSV Conventions**](Native-Tables#our-csv-conventions)
@@ -244,7 +244,7 @@ Related Issues:
 
 ----
 ----
-## Table Constants
+## Table Field Constants
 
 - np_node table
   - type
