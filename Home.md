@@ -104,6 +104,7 @@ The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](N
 - <a href="http://intopix.com">intoPIX<a> - ultra low latency JPEG2000 FPGA core
 - <a href="http://nvidia.com">nVidia</a> - low latency [GPUdirect](https://developer.nvidia.com/gpudirect) with Quadro series or [AGX](https://www.nvidia.com/en-us/self-driving-cars/drive-platform/hardware/)
 - <a href="http://violin-memory.com">Violin Systems<a> - AV compliant SSA (Flash Storage)
-- <a href="http://zspace.com">zSpace<a> desktop VR
+- [3Dconnexion SpaceMouse](3D-Mouse)
+- [zSpace](zSpace) desktop VR
 
 Disclaimer: Hardware libraries often need to be obtained directly from the vendor. Also, you may need to get 'NON-public' ANTz source code by <a href="http://openantz.com/contact.html">contacting us</a>.
