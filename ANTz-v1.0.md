@@ -70,6 +70,7 @@ We are constructing version 1.0 based on experience gained from the ANTz v0.x.x 
 - SDL (app on MSW, OSX & Linux)
 - GLFW (possible alternate to SDL)
 - feeglut (current framework, plan to deprecate)
+- [magnum engine](https://magnum.graphics)
 
 ## Core Base Libraries
 - OpenGL
