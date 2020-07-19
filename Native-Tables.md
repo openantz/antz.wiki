@@ -1,6 +1,9 @@
 - [**Overview**](Native-Tables#overview)
 - [**Tables**](Native-Tables#tables)
 - [**Table Constants**](Native-Tables#table-constants)
+- [**Field Details**](Native-Tables#table-constants)
+  - [Tree Hierarchy](Native-Tables#tree-hierarchy)
+  - [Coordinates](Native-Tables#coordinates)
 - [**CSV Conventions**](Native-Tables#our-csv-conventions)
 - [**Changelog**](Native-Tables#changelog)
 
@@ -414,14 +417,14 @@ B.1  Node State File Overview
 
 The scene 'State' file is written in CSV format (Comma Separated Values). The first line contains the field names for the columns. Individual node records start on the second line and continue with one node per line until the last node is reached. The file is terminated with an extra line return at the end, (the last line is blank.) All values are either 32bit signed integers or 32bit signed floats.
 
----
-B.1.1 Tree Hierarchy
+----
+## Tree Hierarchy
 
 CSV files are written such that the nodes are grouped by root tree, child nodes are sorted using a recursive algorithm.  It is not usually necessary to understand (or retain) the node ordering in the CSV file.  However, for those who want to know....  The file write process iterates through all root nodes sequentially. First writes the root-node, then recursively calls itself for all child nodes. The parent node is always written before its child nodes. After the last child branch is traversed, the process starts over on the next root-node.
 
 The CSV Read process is agnostic to node ordering within the file, the only parameter that defines the hierarchy is the 'parent_id'. Orphan nodes that are out of order in the file are sorted and attached to there parents after reading the entire file.
 
----
+----
 id (node ID)
 
 The 'id' field is used to build the topo tree hierarchy and link to additional node type specific data. The node ID is only unique within the file. Whenever a file is opened (or imported,) a new set of IDs are generated. This allows for merging multiple files that contain overlapping node IDs without any contention. 
@@ -451,8 +454,8 @@ child_count - the number of child nodes directly attached to the node at the cur
 ---
 child_index - Specifies which child node that is actively selected, used mostly for keyboard navigation of the tree topology. Basically this allows the application to remember which child branch was last active.
 
----
-B.1.2  Position & Coordinates
+----
+## Coordinates
 
 Position is based on translation, rotation and scale (of the parent.) Root nodes are relative to the global origin. Child node coordinates are relative to (or inherent) there parents position and topo type.
 
