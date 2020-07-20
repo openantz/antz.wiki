@@ -38,7 +38,7 @@ Our [Scene Graph](Scene-Graph) data and user environment is stored using either 
 - [**np_globals**](Native-Tables#np_globals) - User environment (fullscreen, menu mode, etc.) & network configs (MySQL, OSC).
 - [**np_node**](Native-Tables#np_node) - Node parameters (hierarchy, color, topology, etc.), cameras and grids.
 - [**np_tag**](Native-Tables#np_tag) - Node text tags (referenced in the node table using '**tag_id**').
-- [**np_ch**](Native-Tables#np_ch) - Node animation by mapping raw track data to node attributes ('**ch_in**').
+- [**np_chmap**](Native-Tables#np_chmap) - Node animation by mapping raw track data to node attributes ('**ch_in**').
 - [**np_track**](Native-Tables#np_track) - Raw track data.
 
 Planned Tables (not yet implemented):
