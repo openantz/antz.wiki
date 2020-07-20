@@ -1,4 +1,4 @@
-Our Native Scene Graph is a multi-dimensional <a href="https://en.wikipedia.org/wiki/Force-directed_graph_drawing">Force-directed graph</a> visualization based on topologies governed by a <a href="http://neuralphysics.org">Neural Physics Engine (NPE)</a>.
+## - DRAFT in progress -
 
 *Insert image of topo tree with links (both directed and not).
 
@@ -6,5 +6,6 @@ The Native Scene Graph is a collection of topological trees with LINKS. Our topo
 
 We use a table of nodes, edges and links. Effectively the links are edges that are not part of the tree structure, and do not effect the tree in the same manor. Hence, links may be drawn between a pair of nodes belonging to the same tree which causes a closed loop. You may also link nodes from two seperate trees.
 
+Our Native Scene Graph is a multi-dimensional visualization based on topologies governed by a <a href="http://neuralphysics.org">Neural Physics Engine (NPE)</a>.
 
-
+ <a href="https://en.wikipedia.org/wiki/Force-directed_graph_drawing">Force-directed graph</a> 
