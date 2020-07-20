@@ -342,23 +342,26 @@ np_node table:
 ----
 ## Table Field Details
 
-- [Tree Hierarchy & Links](Native-Tables#tree-hierarchy--links)
+- [**Tree Hierarchy & Links**](Native-Tables#tree-hierarchy--links)
   - [**np_node_id**](Native-Tables#np_node_id)
   - [**parent_id**](Native-Tables#parent_id)
   - [**child_id**](Native-Tables#child_id)
   - [**branch_level**](Native-Tables#branch_level)
-- [Coordinates](Native-Tables#coordinates)
+- [**Coordinates**](Native-Tables#coordinates)
   - [**Translate**](Native-Tables#translate)
   - [**Rotate**](Native-Tables#rotate)
   - [**Camera Position**](Native-Tables#camera-position)
-- [Text Tags](Native-Tables#text-tags)
+- [**Text Tags**](Native-Tables#text-tags)
   - [**np_tag_id**](Native-Tables#np_tag_id)
   - [**np_table_id**](Native-Tables#np_table_id)
   - [**record_id**](Native-Tables#record_id)
   - [**title**](Native-Tables#title)
+- [**External Assets**](Native-Tables#External Assets)
+  - [**np_models**](Native-Tables#3D Models)
+  - [**np_texture**](Native-Tables#Texture Maps)
 
 ----
-## Tree Hierarchy & Links
+### Tree Hierarchy & Links
 
 Tree hierarchy is defined in the [**np_node**](Native-Tables#np_node) table using the '**parent_id**' field which corresponts to the parents **np_node_id** (**primary key**) in the first column. 
 
@@ -549,11 +552,8 @@ The 'ratio' sets the inner and outer radius of a torus. Range is between 0.01 an
 
 *Ratio may effect other characteristics depending on geometry and topo type.
 
-----
-### Texture Maps & Color
-
-#### texture_id
-Specifies which texture map to apply. When texture_id = 0 the texture map is disabled, zero is the default for most objects. The root-grid has a default texture_id = 1 that is loaded from 'map00001.jpg'. For detail see 'File - Texture Maps' section.
+---
+### color
 
 #### color_r/g/b/a
 Sets the RGBA of a node and is usually based on the 'color_index' that maps to a palette of colors, default palette has 20 colors, larger index numbers are mapped into the palette range. T
@@ -564,7 +564,26 @@ Sets the alpha transparency and is not set by the '**color_index**'. Texture map
 Note that you may set the color to any custom RGBA you choose, but if the user changes the color, the custom color will be lost.
 
 ----
-#### Texture Maps
+### Channels & Tracks
+
+Channels map track data to node attributes to modulate (animate) objects position, scale, color, etc.  Each node has an input channel (**np_ch_input_id**) that corresponds to the **np_chmap** table (**channel_id**).  Multiple nodes can share the same channel input, but only one node can use a (**np_ch_output_id**).
+
+A single channel can map multiple tracks to a single node. In example, move a node using GPS data by mapping 3 tracks to: translate_x, translate_y & translate_z.
+
+*Tip: You can load an image sequence and play it back by creating an **np_track** table with the **texture_id** sequence and assign it to a node with **np_ch_input** defined in the **np_ch** table.
+
+----
+### 3D Models
+
+Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in **np_models** table). Note that at draw time, grid objects are scaled to fit the grid extents (and it is assumed the geometry is normalized).
+
+Future planned import **flags** are "GTKSNMPGLCAT" for: Geometry, Textures, Kinematics, Shading, Nurbs, Morphing, Particles, Geolocation, Lights, Cameras, (track) Animation and Tags. At this time, we only import geometry and its texture map, so "GTXXXXXXXXXX" are the current default flags. 
+
+----
+### Texture Maps
+
+#### texture_id
+Specifies which texture map to apply. When texture_id = 0 the texture map is disabled, zero is the default for most objects. The root-grid has a default texture_id = 1 that is loaded from 'map00001.jpg'. For detail see 'File - Texture Maps' section.
 
 We use the [FreeImage](http://freeimage.sourceforge.net) library to load textures, which [supports a large variety of image formats](http://freeimage.sourceforge.net/features.html). The file loading routine first scans the folder 'usr/images' for files named antzXXXX.jpg and then loads files (in the same folder) with any other name. It will also load textures when loading a 3D model (as specified in the model file) and any files specified in a '**np_texture**' table.
 
@@ -575,12 +594,3 @@ By default the main grid has a default np_texture_id = 1, which corresponds to '
 The GPU memory determines the total size of the textures loaded.  Maximum texture size depends on GPU hardware, however the user does not need to be concerned as the loading routine will down-convert large textures (if required by the hardware.)  A typical GPU today will support a maximum size between 4096x4096 to 16384x16384.  Power of 2 sizes are also no longer required in most hardware, the texture loader will handle any necessary scaling.  
 
 All textures are converted to 8-bits per channel.  Both RGB and RGBA with alpha channel is supported.
-
-----
-## Channels & Tracks
-
-Channels map track data to node attributes to modulate (animate) objects position, scale, color, etc.  Each node has an input channel (**np_ch_input_id**) that corresponds to the **np_chmap** table (**channel_id**).  Multiple nodes can share the same channel input, but only one node can use a (**np_ch_output_id**).
-
-A single channel can map multiple tracks to a single node. In example, move a node using GPS data by mapping 3 tracks to: translate_x, translate_y & translate_z.
-
-*Tip: You can load an image sequence and play it back by creating an **np_track** table with the **texture_id** sequence and assign it to a node with **np_ch_input** defined in the **np_ch** table.
