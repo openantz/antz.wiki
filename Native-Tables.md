@@ -563,37 +563,18 @@ Sets the alpha transparency and is not set by the '**color_index**'. Texture map
 
 Note that you may set the color to any custom RGBA you choose, but if the user changes the color, the custom color will be lost.
 
-----------------
-### Texture Mapping
+----
+#### Texture Maps
 
 We use the [FreeImage](http://freeimage.sourceforge.net) library to load textures, which [supports a large variety of image formats](http://freeimage.sourceforge.net/features.html). The file loading routine first scans the folder 'usr/images' for files named antzXXXX.jpg and then loads files (in the same folder) with any other name. It will also load textures when loading a 3D model (as specified in the model file) and any files specified in a '**np_texture**' table.
 
--------
-## Texture Maps
+Textures are automatically loaded from the '../usr/image' folder at launch and may cause a significant delay if they are numerous and/or large.
 
-Textures are located in a sub-folder of the main application named "usr\images".  The texture maps need to be sequentially numbered to be properly organized, starting with 'map00001.jpg' on up to 'map00256.jpg'.
+By default the main grid has a default np_texture_id = 1, which corresponds to 'map00001.jpg'.
 
-By default the grid uses 'map00001.jpg', this can be changed. See the 'Commands - Keyboard - Texture Maps' section for information on how to assign the textures to objects.
-
-Be aware that non-sequential texture names can be used, but there numbers will not correspond to the textureID stored in the CSV State file.  (Also they must be named with the ".JPG" extension, but do NOT need to be a JPEG format...  A variety of image types can be read in, but they must have the names specified.  Yes it's strange to rename a PNG image to 'map00008.jpg', but it will work.)
-
-The textures are automatically loaded at launch and may cause a significant delay if they are numerous and large.  Note that the application will appear to not be responding until all textures are loaded (can be minutes.)
-
-The GPU memory determines the total size of the textures loaded.  Maximum texture size depends on GPU hardware, however the user does not need to be concerned as the loading routine will down-convert large textures (if required by the hardware.)  A typical GPU today will support maximum size of either 1024x1024 or 2048x2048, some support 4096x4096.  Power of 2 sizes are also no longer required in most hardware, the texture loader will handle any necessary scaling.  
+The GPU memory determines the total size of the textures loaded.  Maximum texture size depends on GPU hardware, however the user does not need to be concerned as the loading routine will down-convert large textures (if required by the hardware.)  A typical GPU today will support a maximum size between 4096x4096 to 16384x16384.  Power of 2 sizes are also no longer required in most hardware, the texture loader will handle any necessary scaling.  
 
 All textures are converted to 8-bits per channel.  Both RGB and RGBA with alpha channel is supported.
-
-Readable Image Formats:
-
-	BMP - non-1bpp, non-RLE (from stb_image documentation)
-	PNG - non-interlaced (from stb_image documentation)
-	JPG - JPEG baseline (from stb_image documentation)
-	TGA - greyscale or RGB or RGBA or indexed, uncompressed or RLE
-	DDS - DXT1/2/3/4/5, uncompressed, cubemaps (can't read 3D DDS)
-	PSD - (from stb_image documentation)
-	HDR - converted to LDR, unless loaded with *HDR* functions (RGBE or
-		RGBdivA or RGBdivA2)
-
 
 ----
 ## Channels & Tracks
