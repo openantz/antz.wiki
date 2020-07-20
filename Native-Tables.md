@@ -42,13 +42,13 @@ Our [Scene Graph](Scene-Graph) data and user environment is stored using either 
 - [**np_track**](Native-Tables#np_track) - Raw track data.
 
 Planned Tables (not yet implemented):
-- **np_log** - To record console output.
 - [**np_models**](Native-Tables#np_models) - File paths for loading 3D models ('**geometry_id**') with textures & metadata.
 - [**np_textures**](Native-Tables#np_textures) - File paths of texture map images ('**texture_id**').
-- **np_palette** - To allow for loading custom color palettes.
-- **np_topo** - To describe built-in and custom topologies.
 - **np_tables** - To list all tables belonging to a dataset (and where they are).
 - **np_format** - To convert between glyphs and external records (perhaps a set of tables).
+- **np_palette** - To allow for loading custom color palettes.
+- **np_topo** - To describe built-in and custom topologies.
+- **np_log** - To record console output.
 
 ----
 ### np_globals
