@@ -239,11 +239,27 @@ Related Issues:
 | **np_texture_id** | int | The **primary key** (row id) for this table. |
 
 ----
-### np_ch
+### np_chmap
 
 | Field | Type | Description |
 | ----- | ---- | :---------- |
-| **np_ch_id** | int | The **primary key** (row id) for this table. |
+| **channel_id** | int | Channel ID used by **np_ch_input**, there are typically multiple rows with same ID to form a channel set of tracks. |
+| **track_id** | int |  column |
+| **attribute** | char string | node field 'name' attribute  |
+| **track_table_id** | int | specifies which track table |
+| **chmap_table_id** | int | ? |
+| **record_id** | int | same as in node table |
+
+----
+### np_track
+
+| Field | Type | Description |
+| ----- | ---- | :---------- |
+| **id** | int | track row ID |
+| **track_1** | int/float | track 1 data |
+| **track_2** | int/float | track 2 data |
+| **track_[#]** | int/float | n columns of track data |
+| ... | int/float | ... |
 
 ----
 ### np_log
