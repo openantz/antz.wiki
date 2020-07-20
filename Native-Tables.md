@@ -285,61 +285,6 @@ The log is designed to capture all user actions, status events and errors genera
 - np_ch
 
 ----
-## CSV Conventions
-
-**Comma Separated Values** (CSV) files are easily imported from spreadsheet programs and databases, but they lack standardization! So here is our convention:
-
-- Comma (,) is used for the field seperator.
-- **CRLF** line endings (DOS style, which works with Linux, OSX & MSW).
-- First **row** is the field names (for readability).
-- First **cell** (upper-left) is the '**id**' column (and table name), ie: **np_node_id**.
-- The first **record** (data) starts on the 2nd row.
-  - For convienance, we often start with a null record (unused by scene) to show default values.
-- Numbers (float, int, uchar, etc.)
-  - Numbers do NOT need to be quoted (ie: 42,0.1,777,3.14).
-  - By default, numbers are single precision **32bit** (signed) **int** or **float**.
-  - Some exceptions include color components (**8bit**) and **record_id** (**64bit**).
-- Text Strings:
-  - Double quotes designate (**ASCII**) text strings (ie: 42,"My Text",...).
-  - A quote within a text string must use **two double quotes**.
-  - example: "My ""quoted text""" -> My "quoted text"
-  - Fields containing a line-break, double-quote and/or commas must be quoted. 
-- Each record must terminate with a line ending (**CRLF**).
-- The file is expected to have one extra line break at the end, (the last line is blank.) .
-
-Note that **DB tables** use the np_[table] naming convention (ie: **np_node**), where as the CSV files use **antz[table][dataset].csv**, where '**dataset**' is typically a 4 digit number or timestamp (YYMMDDHHMMSS), ie: **antznode0001.csv** or **antznode2007191317**.
-
-*Reading is tolerant to different line endings CRLF(MSW), CR(OSX) and LF(Linux). Writes using CRLF.
-
-For a general discussion on CSV formats see "Towards standardization" on wikipedia CSV page:
-- http://en.wikipedia.org/wiki/Comma-separated_values
-
-----
-## Changelog
-
-2020-06-25
-
-np_node table:
-- New (Glyph) Grid **topo** = 8 (kNPtopoGrid):
-  - This allows a grid anywhere in a hyperglyph tree.
-  - New grids are now node **type** = 5 (kNPnodeGlyph) with **topo** = 8 (kNPtopoGrid).
-    - Currently, one exception is the main **root grid** which is still **type** = 6 (*may change to 5 soon).
-  - Grid spacing is stored using **aux_a_x/y/z**.
-
-*Near Future plan is to have all grids (including sub-grids) have branch_level = 0 and the attached glyphs will have a (root) branch_level = 1.  This will allow compositing multiple datasets in a hierarchy (of grids) that retain their original branch_level.
-
-2017-06-01
-
-np_node table:
-- *Changed field name 'id' to 'np_node_id' for better table identification.
-- *Replaced 'format_id' with 'np_tag_id' to allow multiple unique tags per record.
-- Implemented 'shader' column for two-sided rendering option:
-  - shader = 0 for single-sided rendering (default for nodes).
-  - shader = 1 for two-sided rendering (default for sub-grids).
-
-*Not yet implemented (as of 2020-06-25).
-
-----
 ## Table Field Details
 
 - [**Tree Hierarchy & Links**](Native-Tables#tree-hierarchy--links)
@@ -398,9 +343,17 @@ Note that the **branch_level** is automatically set during the import process. W
 
 #### record_id
 
-Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the orginal (internal or external) record that the node represents. It is retained by the node and is not modified by the application. This may be used in conjuction with **np_table_id** to reference the external DB record that the node was based on. Both the **np_table_id** and **np_record_id** are used attach tags from the **np_tag** table.
+Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the orginal (internal or external) record that the node represents. It is retained by the node and is not modified by the application. This may be used in conjuction with **np_table_id** to reference which external DB table the record originates.
 
-*In the future we plan to switch to using the *np_tag_id** to attach tags to nodes, as it will allow for multiple tags to belong to a single external record.
+#### table_id
+
+Both the **np_table_id** and **np_record_id** are used to attach tags to nodes. So they need to match across tables (**np_tag** & **np_node**).
+
+*In the future we plan to switch to using the *np_tag_id** (adding it to the **np_node** table) to attach tags to nodes, as this will allow for multiple tags to belong to a single external record.
+
+#### title
+
+The tag title can be plain (ASCII) text or formatted as a URL path.  For details see: [Text Tags](Text-Tags) usage.
 
 ----
 ### Coordinates
@@ -474,6 +427,7 @@ The following table describes the coordinate system for a KML based Sphere in co
 </table>
 
 #### Translate
+
 Position is based on translation, rotation and scale (of the parent.) Root nodes are relative to the global origin. Child node coordinates are relative to (or inherent) there parents position and topo type.
 
 'topo' types include default, cube, sphere, torus, surface, pin and grid. Each defines a coordinate system with a unique set of operations that transform the position, orientation and scale of any attached child nodes.
@@ -590,3 +544,58 @@ All textures are converted to 8-bits per channel.  Both RGB and RGBA with alpha 
 Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in **np_models** table). Note that at draw time, grid objects are scaled to fit the grid extents (and it is assumed the geometry is normalized).
 
 Future planned import **flags** are "GTKSNMPGLCAT" for: Geometry, Textures, Kinematics, Shading, Nurbs, Morphing, Particles, Geolocation, Lights, Cameras, (track) Animation and Tags. At this time, we only import geometry and its texture map, so "GTXXXXXXXXXX" are the current default flags. 
+
+----
+## CSV Conventions
+
+**Comma Separated Values** (CSV) files are easily imported from spreadsheet programs and databases, but they lack standardization! So here is our convention:
+
+- Comma (,) is used for the field seperator.
+- **CRLF** line endings (DOS style, which works with Linux, OSX & MSW).
+- First **row** is the field names (for readability).
+- First **cell** (upper-left) is the '**id**' column (and table name), ie: **np_node_id**.
+- The first **record** (data) starts on the 2nd row.
+  - For convienance, we often start with a null record (unused by scene) to show default values.
+- Numbers (float, int, uchar, etc.)
+  - Numbers do NOT need to be quoted (ie: 42,0.1,777,3.14).
+  - By default, numbers are single precision **32bit** (signed) **int** or **float**.
+  - Some exceptions include color components (**8bit**) and **record_id** (**64bit**).
+- Text Strings:
+  - Double quotes designate (**ASCII**) text strings (ie: 42,"My Text",...).
+  - A quote within a text string must use **two double quotes**.
+  - example: "My ""quoted text""" -> My "quoted text"
+  - Fields containing a line-break, double-quote and/or commas must be quoted. 
+- Each record must terminate with a line ending (**CRLF**).
+- The file is expected to have one extra line break at the end, (the last line is blank.) .
+
+Note that **DB tables** use the np_[table] naming convention (ie: **np_node**), where as the CSV files use **antz[table][dataset].csv**, where '**dataset**' is typically a 4 digit number or timestamp (YYMMDDHHMMSS), ie: **antznode0001.csv** or **antznode2007191317**.
+
+*Reading is tolerant to different line endings CRLF(MSW), CR(OSX) and LF(Linux). Writes using CRLF.
+
+For a general discussion on CSV formats see "Towards standardization" on wikipedia CSV page:
+- http://en.wikipedia.org/wiki/Comma-separated_values
+
+----
+## Changelog
+
+2020-06-25
+
+np_node table:
+- New (Glyph) Grid **topo** = 8 (kNPtopoGrid):
+  - This allows a grid anywhere in a hyperglyph tree.
+  - New grids are now node **type** = 5 (kNPnodeGlyph) with **topo** = 8 (kNPtopoGrid).
+    - Currently, one exception is the main **root grid** which is still **type** = 6 (*may change to 5 soon).
+  - Grid spacing is stored using **aux_a_x/y/z**.
+
+*Near Future plan is to have all grids (including sub-grids) have branch_level = 0 and the attached glyphs will have a (root) branch_level = 1.  This will allow compositing multiple datasets in a hierarchy (of grids) that retain their original branch_level.
+
+2017-06-01
+
+np_node table:
+- *Changed field name 'id' to 'np_node_id' for better table identification.
+- *Replaced 'format_id' with 'np_tag_id' to allow multiple unique tags per record.
+- Implemented 'shader' column for two-sided rendering option:
+  - shader = 0 for single-sided rendering (default for nodes).
+  - shader = 1 for two-sided rendering (default for sub-grids).
+
+*Not yet implemented (as of 2020-06-25).
