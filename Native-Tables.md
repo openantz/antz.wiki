@@ -598,15 +598,8 @@ Readable Image Formats:
 ----
 ## Channels & Tracks
 
-The 'antzch000x.CSV' contains time based channel information.  The channels can be used to modulate (animate) objects position, scale and color.  Each object has up to 3 channels assigned to it.  To change the assigned channel use the '<' and '>' keys, applies the currently active axes, ('X' key.)
+Channels map track data to node attributes to modulate (animate) objects position, scale, color, etc.  Each node has an input channel (**np_ch_input_id**) that corresponds to the **np_chmap** table (**channel_id**).  Multiple nodes can share the same channel input, but only one node can use a (**np_ch_output_id**).
 
-Channels effect different parameters based on the object type.  For root pins the X and Y channels effect the X and Y position and Z effects the color.  For children, X is rotation around the parent, Y is scale, and Z is color.
-
-See the 'Command' section on how to Load the Channels file or the appendix on how to format the file.
-
-*Future support to include mapping channels to more parameters.
-
-
-*Future Feature - Allow for selecting a specific texture map with any name and file path. The path will be stored in the CSV Table Map file and/or DB.
+A single channel can map multiple tracks to a single node. In example, move a node using GPS data by mapping 3 tracks to: translate_x, translate_y & translate_z.
 
 *Tip: You can load an image sequence and play it back by creating an **np_track** table with the **texture_id** sequence and assign it to a node with **np_ch_input** defined in the **np_ch** table.
