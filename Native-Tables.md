@@ -356,9 +356,9 @@ np_node table:
   - [**np_table_id**](Native-Tables#np_table_id)
   - [**record_id**](Native-Tables#record_id)
   - [**title**](Native-Tables#title)
-- [**External Assets**](Native-Tables#External Assets)
-  - [**np_models**](Native-Tables#3D Models)
-  - [**np_texture**](Native-Tables#Texture Maps)
+- [**External Assets**](Native-Tables#external-assets)
+  - [**np_texture**](Native-Tables#texture-maps)
+  - [**np_models**](Native-Tables#3D-models)
 
 ----
 ### Tree Hierarchy & Links
@@ -369,7 +369,6 @@ Links have two ends, the A-end is defined by **parent_id** and the B-end is defi
 
 The table read process is agnostic to record order. Orphan nodes (child nodes that precede their parent) are sorted and attached after reading the entire file (or discarded if no parent exists).
 
-----
 #### np_node_id
 
 The **np_node_id** field is used to build the topo tree hierarchy and is unique within the table (and scene). 
@@ -378,19 +377,16 @@ In general, (most) nodes create a new object on import and are re-assigned ID's.
 
 Note that if you save a file, then read it back in, delete and/or add some nodes, then re-save, you will get a different set of IDs. To keep track of nodes over multiple sessions, use **record_id** (with **np_table_id**). 
 
----
 #### parent_id
 
 The parent ID determines the tree hierarchy.  Root-Nodes are set to zero, all child nodes must specify the 'parent_id', which is the only parameter used to build the hierarchy.
 
-----
 #### child_id
 
 The **child_id** has two uses:
  - It specifies which branch was last traversed (for user navigation behavior).
  - For links, it defines the **B-end**, for details see node [**type = link**](Native-Tables#type).
 
----
 #### branch_level
 
 Root nodes have 'branch_level' = 1. The level increases with each additional child branch, ie: the primary torus (on a default pin) is set to level = 2.  All grids (regardless of location in a hierarchy) have branch_level = 0, which resets their attached root nodes to level 1.
@@ -573,13 +569,6 @@ A single channel can map multiple tracks to a single node. In example, move a no
 *Tip: You can load an image sequence and play it back by creating an **np_track** table with the **texture_id** sequence and assign it to a node with **np_ch_input** defined in the **np_ch** table.
 
 ----
-### 3D Models
-
-Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in **np_models** table). Note that at draw time, grid objects are scaled to fit the grid extents (and it is assumed the geometry is normalized).
-
-Future planned import **flags** are "GTKSNMPGLCAT" for: Geometry, Textures, Kinematics, Shading, Nurbs, Morphing, Particles, Geolocation, Lights, Cameras, (track) Animation and Tags. At this time, we only import geometry and its texture map, so "GTXXXXXXXXXX" are the current default flags. 
-
-----
 ### Texture Maps
 
 #### texture_id
@@ -594,3 +583,10 @@ By default the main grid has a default np_texture_id = 1, which corresponds to '
 The GPU memory determines the total size of the textures loaded.  Maximum texture size depends on GPU hardware, however the user does not need to be concerned as the loading routine will down-convert large textures (if required by the hardware.)  A typical GPU today will support a maximum size between 4096x4096 to 16384x16384.  Power of 2 sizes are also no longer required in most hardware, the texture loader will handle any necessary scaling.  
 
 All textures are converted to 8-bits per channel.  Both RGB and RGBA with alpha channel is supported.
+
+----
+### 3D Models
+
+Tip: You can re-generate the (bounding box) **scale** and (geometric) **center** by setting the x/y/z **scale** to zero (in **np_models** table). Note that at draw time, grid objects are scaled to fit the grid extents (and it is assumed the geometry is normalized).
+
+Future planned import **flags** are "GTKSNMPGLCAT" for: Geometry, Textures, Kinematics, Shading, Nurbs, Morphing, Particles, Geolocation, Lights, Cameras, (track) Animation and Tags. At this time, we only import geometry and its texture map, so "GTXXXXXXXXXX" are the current default flags. 
