@@ -1,7 +1,7 @@
 Users can control the global transparency **alpha_mode** and transparent **RGBA** images are supported.
 
 - Press '**8**' key to change the scenes **alpha_mode**.
-  - [**np_globals**](Native-Tables#np_globals) table stores the transparency alpha_mode.
+  - [**np_globals**](Native-Tables#np_globals) table stores the transparency **alpha_mode**.
 - Press '**9**' or '**0**' to change selected objects alpha value.
   - [**np_node**](Native-Tables#np_node) table stores the nodes transparency **color_a** (alpha) transparency.
 - See [**Texture Mapping**](Texture-Mapping) for transparent image formats.
