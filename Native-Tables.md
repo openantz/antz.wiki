@@ -65,31 +65,14 @@ Planned Tables (not yet implemented):
 | **desc** | char | UI description. |
 | **value** | char | The elements value formatted as a CSV string (set). |
 
-Example globals table (default as of 2020-07-18):
+Example rows for globals table:
 
-```np_globals_id,map_path,item_id,element,type,permisions,name,desc,value
+```
 1,"np_gl",1,"alpha_mode","i",0,"","","1"
-2,"np_gl",1,"background_rgba","ffff",0,"","","0.000000,0.000000,0.000000,0.000000"
-3,"np_gl",1,"fullscreen","i",0,"","","0"
+...
 4,"np_gl",1,"window_size_xy","ii",0,"","","964,565"
-5,"np_gl",1,"position_xy","ii",0,"","","312,324"
-6,"np_gl",1,"hud_level","i",0,"","","4"
-7,"np_gl",1,"subsample","i",0,"","","1"
-8,"np_mouse",1,"tool","i",0,"","","6"
-9,"np_mouse",1,"cam_mode","i",0,"","","0"
-10,"np_mouse",1,"pick_mode","i",0,"","","3"
-11,"np_db",1,"host_ip","s",0,"","","127.0.0.1"
-12,"np_db",1,"user","s",0,"","","root"
-13,"np_db",1,"password","s",0,"","","admin"
-14,"np_db",1,"db_type","s",0,"","","mysql"
-15,"np_osc",1,"tx_ip","s",0,"","","127.0.0.1"
-16,"np_osc",1,"rx_ip","s",0,"","","127.0.0.1"
-17,"np_osc",1,"tx_port","i",0,"","","8000"
-18,"np_osc",1,"rx_port","i",0,"","","9000"
+...
 19,"np_browser",1,"url","s",0,"","","http://openantz.com/docs/id.html?id="
-20,"np_git",1,"repo","s",0,"","","openantz/antz"
-21,"np_key",1,"layout","i",0,"","","0"
-22,"np_globals",1,"item_count","i",1,"","","22"
 ```
 
 ----
@@ -286,16 +269,17 @@ The log is designed to capture all user actions, status events and errors genera
 
 ----
 ## Table Field Details
-
-- [**Tree Hierarchy & Links**](Native-Tables#tree-hierarchy--links)
-  - [**np_node_id**](Native-Tables#np_node_id)
-  - [**parent_id**](Native-Tables#parent_id)
-  - [**child_id**](Native-Tables#child_id)
-  - [**branch_level**](Native-Tables#branch_level)
-- [**Coordinates**](Native-Tables#coordinates)
-  - [**Translate**](Native-Tables#translate)
-  - [**Rotate**](Native-Tables#rotate)
-  - [**Camera Position**](Native-Tables#camera-position)
+- [**np_globals** details](Native-Tables#np_globals-details)
+- **np_node details**
+  - [**Tree Hierarchy & Links**](Native-Tables#tree-hierarchy--links)
+    - [**np_node_id**](Native-Tables#np_node_id)
+    - [**parent_id**](Native-Tables#parent_id)
+    - [**child_id**](Native-Tables#child_id)
+    - [**branch_level**](Native-Tables#branch_level)
+  - [**Coordinates**](Native-Tables#coordinates)
+    - [**Translate**](Native-Tables#translate)
+    - [**Rotate**](Native-Tables#rotate)
+    - [**Camera Position**](Native-Tables#camera-position)
 - [**Text Tags**](Native-Tables#text-tags)
   - [**np_tag_id**](Native-Tables#np_tag_id)
   - [**np_table_id**](Native-Tables#np_table_id)
@@ -304,6 +288,36 @@ The log is designed to capture all user actions, status events and errors genera
 - [**External Assets**](Native-Tables#external-assets)
   - [**np_texture**](Native-Tables#texture-maps)
   - [**np_models**](Native-Tables#3D-models)
+
+----
+### np_globals details
+
+Here is an example of the globals table (as of 2020-07-21):
+
+```np_globals_id,map_path,item_id,element,type,permisions,name,desc,value
+1,"np_gl",1,"alpha_mode","i",0,"","","1"
+2,"np_gl",1,"background_rgba","ffff",0,"","","0.000000,0.000000,0.000000,0.000000"
+3,"np_gl",1,"fullscreen","i",0,"","","0"
+4,"np_gl",1,"window_size_xy","ii",0,"","","964,565"
+5,"np_gl",1,"position_xy","ii",0,"","","312,324"
+6,"np_gl",1,"hud_level","i",0,"","","4"
+7,"np_gl",1,"subsample","i",0,"","","1"
+8,"np_mouse",1,"tool","i",0,"","","6"
+9,"np_mouse",1,"cam_mode","i",0,"","","0"
+10,"np_mouse",1,"pick_mode","i",0,"","","3"
+11,"np_db",1,"host_ip","s",0,"","","127.0.0.1"
+12,"np_db",1,"user","s",0,"","","root"
+13,"np_db",1,"password","s",0,"","","admin"
+14,"np_db",1,"db_type","s",0,"","","mysql"
+15,"np_osc",1,"tx_ip","s",0,"","","127.0.0.1"
+16,"np_osc",1,"rx_ip","s",0,"","","127.0.0.1"
+17,"np_osc",1,"tx_port","i",0,"","","8000"
+18,"np_osc",1,"rx_port","i",0,"","","9000"
+19,"np_browser",1,"url","s",0,"","","http://openantz.com/docs/id.html?id="
+20,"np_git",1,"repo","s",0,"","","openantz/antz"
+21,"np_key",1,"layout","i",0,"","","0"
+22,"np_globals",1,"item_count","i",1,"","","22"
+```
 
 ----
 ### Tree Hierarchy & Links
