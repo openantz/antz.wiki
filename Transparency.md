@@ -1,7 +1,7 @@
 Users can control the glboal 'alpha_mode' and transparent images are supported.
 
-- Press '8' key to change the alpha_mode, see cheatsheet.txt for usage.
-- [globals](globals) table stores the transparency alpha_mode.
+- Press '8' key to change the **alpha_mode**.
+- [np_globals](Native-Tables#np_globals) table stores the transparency alpha_mode.
 - See [Texture Mapping](Texture-Mapping) for transparent image formats.
 
 ------
