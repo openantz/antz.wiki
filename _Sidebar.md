@@ -36,10 +36,10 @@
   - [Animation](Native-Tables#Animation)
     * [np_channel](Native-Tables#np_channel)
     * [np_tracks](Native-Tables#np_tracks)
-  - [Media Assets](Native-Tables#Media-Assets)
+  - [Media Metadata](Native-Tables#media-metadata)
     * [np_models](Native-Tables#np_models)
     * [np_textures](Native-Tables#np_textures)
-* [External Assets](Data-Exchange)
+* [Media Assets](Data-Exchange)
   - [3D Models](Data-Exchange#3d-models)
   - [Texture Maps](Data-Exchange#texture-maps)
 
