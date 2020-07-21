@@ -277,13 +277,17 @@ The log is designed to capture all user actions, status events and errors genera
 ----
 ## Table Field Constants
 
-- np_node table
-  - type
-  - topo
-  - geometry
-- np_globals
+- **np_globals**
   - [**alpha_mode**](Native-Tables#knp_gl_alpha_mode)
-- np_ch
+- **np_node** table
+  - **type**
+  - **topo**
+  - **geometry_id**
+- **np_ch**
+  - node field names
+- **np_palette**
+  - **palette_id**
+  - **color_id**
 
 #### kNP_GL_ALPHA_MODE
 | alpha_mode | GL state | Description |
