@@ -301,15 +301,17 @@ The log is designed to capture all user actions, status events and errors genera
 ----
 ## Table Field Details
 
-- [**Tree Hierarchy & Links**](Native-Tables#tree-hierarchy--links)
-  - [**np_node_id**](Native-Tables#np_node_id)
-  - [**parent_id**](Native-Tables#parent_id)
-  - [**child_id**](Native-Tables#child_id)
-  - [**branch_level**](Native-Tables#branch_level)
-- [**Coordinates**](Native-Tables#coordinates)
-  - [**Translate**](Native-Tables#translate)
-  - [**Rotate**](Native-Tables#rotate)
-  - [**Camera Position**](Native-Tables#camera-position)
+- Node Attributes
+  - [**Tree Hierarchy & Links**](Native-Tables#tree-hierarchy--links)
+    - [**np_node_id**](Native-Tables#np_node_id)
+    - [**parent_id**](Native-Tables#parent_id)
+    - [**child_id**](Native-Tables#child_id)
+    - [**branch_level**](Native-Tables#branch_level)
+  - [**Coordinates**](Native-Tables#coordinates)
+    - [**Translate**](Native-Tables#translate)
+    - [**Rotate**](Native-Tables#rotate)
+    - [**Camera Position**](Native-Tables#camera-position)
+  - [Color, Transparency & Palettes](Native-Tables#color-transparency--palettes)
 - [**Text Tags**](Native-Tables#text-tags)
   - [**np_tag_id**](Native-Tables#np_tag_id)
   - [**np_table_id**](Native-Tables#np_table_id)
@@ -351,23 +353,6 @@ The **child_id** has two uses:
 Root nodes have 'branch_level' = 1. The level increases with each additional child branch, ie: the primary torus (on a default pin) is set to level = 2.  All grids (regardless of location in a hierarchy) have branch_level = 0, which resets their attached root nodes to level 1.
 
 Note that the **branch_level** is automatically set during the import process. Which is to say that the **branch_level** field is simply for convieance when 3rd party tools are used to process the tables.
-
-----
-### Text Tags
-
-#### record_id
-
-Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the orginal (internal or external) record that the node represents. It is retained by the node and is not modified by the application. This may be used in conjuction with **np_table_id** to reference which external DB table the record originates.
-
-#### table_id
-
-Both the **np_table_id** and **np_record_id** are used to attach tags to nodes. So they need to match across tables (**np_tag** & **np_node**).
-
-*In the future we plan to switch to using the *np_tag_id** (adding it to the **np_node** table) to attach tags to nodes, as this will allow for multiple tags to belong to a single external record.
-
-#### title
-
-The tag title can be plain (ASCII) text or formatted as a URL path.  For details see: [Text Tags](Text-Tags) usage.
 
 ----
 ### Coordinates
@@ -502,7 +487,7 @@ http://code.google.com/apis/kml/documentation/kmlreference.html
 
 *At this time, all cameras coordinates are relative to the World Origin, which is flat cartesian space, (non-spherical coordinates.) Future updates will allow for attaching a camera to any node. Attaching a camera to a parent with a Sphere topo type would result in polar coordinates.
 
----
+----
 ### scale
 
 Object size is set by 'scale_x/y/z'. A scale value of 0.5 is equivalent to a 50% reduction, default is 1.0 which results in no change in size. Valid scale values can be very small or large. A negative value results in an inversion of the geometry, including all child nodes of the current node. For uniform scaling the x, y and z values must be identical. Individual axes may have different scale values. This results in non-uniform scaling which causes an object to appear stretched or squished.
@@ -516,7 +501,7 @@ The 'ratio' sets the inner and outer radius of a torus. Range is between 0.01 an
 
 *Ratio may effect other characteristics depending on geometry and topo type.
 
----
+----
 ### Color, Transparency & Palettes
 
 A nodes RGB color is (*usually) based on the color index set using both the **np_palette_id** and **color_id**. The default palette (**np_palette_id = 0**) has 20 distinct colors.  The rest (i**np_palette_id >= 1**) are various gradients. You can see a list of (hard-coded) palettes here:
@@ -535,6 +520,24 @@ Sets the alpha transparency and is not set by the '**color_index**'. Texture map
 #### np_palette_id & color_id
 
 Specifies the nodes RGB values based on the **index color** for the specified palette_id. The color_a (alpha) is not effected by changing/setting the index color.
+
+
+----
+### Text Tags
+
+#### record_id
+
+Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the orginal (internal or external) record that the node represents. It is retained by the node and is not modified by the application. This may be used in conjuction with **np_table_id** to reference which external DB table the record originates.
+
+#### table_id
+
+Both the **np_table_id** and **np_record_id** are used to attach tags to nodes. So they need to match across tables (**np_tag** & **np_node**).
+
+*In the future we plan to switch to using the *np_tag_id** (adding it to the **np_node** table) to attach tags to nodes, as this will allow for multiple tags to belong to a single external record.
+
+#### title
+
+The tag title can be plain (ASCII) text or formatted as a URL path.  For details see: [Text Tags](Text-Tags) usage.
 
 ----
 ### Channels & Tracks
