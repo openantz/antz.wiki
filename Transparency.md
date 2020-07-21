@@ -1,13 +1,27 @@
-Users can control the global **alpha_mode** and transparent images are supported.
+Users can control the global transparency **alpha_mode** and transparent **RGBA** images are supported.
 
-- Press '8' key to change the **alpha_mode**.
-- [np_globals](Native-Tables#np_globals) table stores the transparency alpha_mode.
-- See [Texture Mapping](Texture-Mapping) for transparent image formats.
+- Press '**8**' key to change the scenes **alpha_mode**.
+  - [**np_globals**](Native-Tables#np_globals) table stores the transparency alpha_mode.
+- Press '**9**' or '**0**' to change selected objects alpha value.
+  - [**np_node**](Native-Tables#np_node) table stores the nodes transparency **color_a** (alpha) transparency.
+- See [**Texture Mapping**](Texture-Mapping) for transparent image formats.
+- [**Transparency Behavior**](Transparency#transparency-behavior-is-complicated) it's not what you'd assume!
 
-------
-### Transparency behavior is complicated!!!
+----
+### alpha_mode
 
-A Short Explanation
+#### kNP_GL_ALPHA_MODE
+| alpha_mode | GL state | Description |
+| ---------- | :------- | :---------- |
+| 0 | glDisable (GL_BLEND) | **Transparency OFF**, all objects are solid. |
+| 1 | GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA | **Subtractive** transparency is similar to layers of stained glass, (**default**). |
+| 2 | GL_SRC_ALPHA, GL_DST_COLOR | **Additive** transparency is akin to the glow of a flame that adds light on top of the background. |
+| 3 | GL_SRC_COLOR, GL_ONE_MINUS_SRC_ALPHA | **Dark** transparency is an interesting effect that is similar to additive transparency, but does not have a real-world analogy. |
+
+----
+### Transparency Behavior is Complicated!!!
+
+A Short Explanation..............
 
 First, one must understand that Transparency does NOT work the way you would intuitively expect and that there is no such thing as 'standard transparency.'
 
@@ -31,7 +45,7 @@ The easiest (and fastest,) method of transparency is just to turn on blending. H
 
 Currently we are doing what is typically considered 'proper' transparency and performing a z-sort on objects and then drawing the scene back to front. That is background objects are drawn first and then you work your way towards the foreground. Once again, GL does not provide these methods, just the underlying low-level alpha blending.
 
-So we employ our own custom z-sort draw method which calculates the distance of all root pins relative to the camera. Then applies a q-sort that generates a list that is ordered such that the furthest pins are rendered first and the closest are processed last. The algorithm is relatively efficient as demonstrated by the ability to have about 50,000 objects drawn in realtime. Remember that all these calculations are done for every frame. Which is to say we can process on order of about a million objects per second.
+So we employ our own custom z-sort draw method which calculates the distance of all root pins relative to the camera. Then applies a q-sort that generates a list that is ordered such that the furthest pins are rendered first and the closest are processed last. The algorithm is relatively efficient as demonstrated by the ability to draw tens of thousands of objects in realtime. Remember that all these calculations are done for every frame. Which is to say, we process on order of a million objects per second.
 
 Conflicts in depth arise from a variety of different cases. First of all we are not calculating the position of sub-objects of a pin. The sub-objects, (child-branches) are drawn immediately after its parent, (starts with the root pin, then children.) This provides proper transparency for the portions of the child object that are in front of the parent object, because it is drawn second, (remember back to front for proper transparency.) But not the other way around. Which is to say the portion of a child object that is behind its parent will not show up, (even if the parent is transparent.) Further, sibling objects are drawn simply in the order they were created. So multiple tori around a parent ring will typically show up properly on one side (right/left) of the parent torus, but not on the other. If you think thats bad, think about the conflict that arises of a torus that is around another torus. Who is in front, neither is the proper answer. Each torus is partially in front and in back. Let's call it the Toroidal Paradox!
 
@@ -41,7 +55,7 @@ The who's-in-front problem also arises when objects become imbedded or intersect
 
 Another technique is to calculate the z position relative to the camera of each facet. However this would handle the Toroidal Paradox and dealing with imbedded objects, but not when facets intersect. For that, you need to calculate where facets intersect and create new facets along the line of intersect, then calculate the z-depth of the new polygons structure. Once again this needs to be done for every frame. At the moment a default torus has about a 1000 facets. So with face based techniques the CPU performance, (GL does not do this, so it is CPU process,) of 50 tori is akin to 50,000 tori. So in general speed vs accuracy needs to be balanced.
 
-Remember this is the short explanation, literally hundreds if not thousands of transparency techniques have been implemented or tried. We expect to enhance transparency capabilities over the years. Just really looking forward to that neural-network holographic quantum computer based on a diamond substrate, (not joking.)
+Remember this is the short explanation, literally hundreds if not thousands of transparency techniques have been implemented or tried. We expect to enhance transparency capabilities over the years. Just really looking forward to that neural-network holographic quantum computer based on a diamond substrate, (seriousaly, why not!)
 
 **Embedded objects using Additive Transparency (left) and inverted normals (right)
 ![Toroidal Paradox](http://openantz.com/docs/git/images/antz_embed_med.jpg)
