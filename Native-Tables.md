@@ -282,7 +282,7 @@ The log is designed to capture all user actions, status events and errors genera
   - topo
   - geometry
 - np_globals
-  - [**alpha_mode**](kNP_GL_ALPHA_MODE)
+  - [**alpha_mode**](Native-Tables#knp_alpha_mode)
 - np_ch
 
 #### kNP_GL_ALPHA_MODE
