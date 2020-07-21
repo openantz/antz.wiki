@@ -517,15 +517,24 @@ The 'ratio' sets the inner and outer radius of a torus. Range is between 0.01 an
 *Ratio may effect other characteristics depending on geometry and topo type.
 
 ---
-### color
+### Color, Transparency & Palettes
 
-#### color_r/g/b/a
-Sets the RGBA of a node and is usually based on the 'color_index' that maps to a palette of colors, default palette has 20 colors, larger index numbers are mapped into the palette range. T
+A nodes RGB color is (*usually) based on the color index set using both the **np_palette_id** and **color_id**. The default palette (**np_palette_id = 0**) has 20 distinct colors.  The rest (i**np_palette_id >= 1**) are various gradients. You can see a list of (hard-coded) palettes here:
+
+[**np_palette_id**](Native-Tables#np_palette_id)
+
+*Note that you may set the color_r/g/b to any custom RGB value you choose, but if the user changes the color_id or np_palette_id, the index color will assigned and the custom color will be lost.
+
+#### color_r/g/b
+
 
 #### color_a
+
 Sets the alpha transparency and is not set by the '**color_index**'. Texture maps can be RGBA with per pixel alpha values.
 
-Note that you may set the color to any custom RGBA you choose, but if the user changes the color, the custom color will be lost.
+#### np_palette_id & color_id
+
+Specifies the nodes RGB values based on the **index color** for the specified palette_id. The color_a (alpha) is not effected by changing/setting the index color.
 
 ----
 ### Channels & Tracks
