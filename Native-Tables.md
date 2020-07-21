@@ -5,7 +5,7 @@
 - [**Overview**](Native-Tables#overview)
 - [**Tables**](Native-Tables#tables)
 - [**Table Field Constants**](Native-Tables#table-field-constants)
-- [**Table Field Details**](Native-Tables#table-field-details)
+- [**Table Explained**](Native-Tables#table-explained)
   - [Tree Hierarchy & Links](Native-Tables#tree-hierarchy--links)
   - [Coordinates](Native-Tables#coordinates)
 - [**CSV Conventions**](Native-Tables#csv-conventions)
@@ -268,9 +268,10 @@ The log is designed to capture all user actions, status events and errors genera
 - np_ch
 
 ----
-## Table Field Details
+## Tables Explained
+
 - [**np_globals** details](Native-Tables#np_globals-details)
-- **np_node details**
+- **Nodes**
   - [**Tree Hierarchy & Links**](Native-Tables#tree-hierarchy--links)
     - [**np_node_id**](Native-Tables#np_node_id)
     - [**parent_id**](Native-Tables#parent_id)
@@ -280,11 +281,22 @@ The log is designed to capture all user actions, status events and errors genera
     - [**Translate**](Native-Tables#translate)
     - [**Rotate**](Native-Tables#rotate)
     - [**Camera Position**](Native-Tables#camera-position)
+  - [**Color**]((Native-Tables#color)
+    - [color_r/g/b/a]()
+    - [color_id]()
+    - [palette_id]()
+  - [Other Attributes]
+    - [topo]()
+    - [geometry_id]()
+    - [ratio]()
 - [**Text Tags**](Native-Tables#text-tags)
   - [**np_tag_id**](Native-Tables#np_tag_id)
   - [**np_table_id**](Native-Tables#np_table_id)
   - [**record_id**](Native-Tables#record_id)
   - [**title**](Native-Tables#title)
+- [**Channels & Tracks**](Native-Tables#channels--tracks)
+  - **np_chmap**
+  - **np_track**
 - [**External Assets**](Native-Tables#external-assets)
   - [**np_texture**](Native-Tables#texture-maps)
   - [**np_models**](Native-Tables#3D-models)
@@ -351,23 +363,6 @@ The **child_id** has two uses:
 Root nodes have 'branch_level' = 1. The level increases with each additional child branch, ie: the primary torus (on a default pin) is set to level = 2.  All grids (regardless of location in a hierarchy) have branch_level = 0, which resets their attached root nodes to level 1.
 
 Note that the **branch_level** is automatically set during the import process. Which is to say that the **branch_level** field is simply for convieance when 3rd party tools are used to process the tables.
-
-----
-### Text Tags
-
-#### record_id
-
-Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the orginal (internal or external) record that the node represents. It is retained by the node and is not modified by the application. This may be used in conjuction with **np_table_id** to reference which external DB table the record originates.
-
-#### table_id
-
-Both the **np_table_id** and **np_record_id** are used to attach tags to nodes. So they need to match across tables (**np_tag** & **np_node**).
-
-*In the future we plan to switch to using the *np_tag_id** (adding it to the **np_node** table) to attach tags to nodes, as this will allow for multiple tags to belong to a single external record.
-
-#### title
-
-The tag title can be plain (ASCII) text or formatted as a URL path.  For details see: [Text Tags](Text-Tags) usage.
 
 ----
 ### Coordinates
@@ -517,7 +512,7 @@ The 'ratio' sets the inner and outer radius of a torus. Range is between 0.01 an
 *Ratio may effect other characteristics depending on geometry and topo type.
 
 ---
-### color
+### Color
 
 #### color_r/g/b/a
 Sets the RGBA of a node and is usually based on the 'color_index' that maps to a palette of colors, default palette has 20 colors, larger index numbers are mapped into the palette range. T
@@ -526,6 +521,27 @@ Sets the RGBA of a node and is usually based on the 'color_index' that maps to a
 Sets the alpha transparency and is not set by the '**color_index**'. Texture maps can be RGBA with per pixel alpha values.
 
 Note that you may set the color to any custom RGBA you choose, but if the user changes the color, the custom color will be lost.
+
+#### color_id
+
+#### palette_id
+
+----
+### Text Tags
+
+#### record_id
+
+Because the node 'id' is subject to automatic re-assignment by the app, the 'record_id' is provided for the user to keep track of the orginal (internal or external) record that the node represents. It is retained by the node and is not modified by the application. This may be used in conjuction with **np_table_id** to reference which external DB table the record originates.
+
+#### table_id
+
+Both the **np_table_id** and **np_record_id** are used to attach tags to nodes. So they need to match across tables (**np_tag** & **np_node**).
+
+*In the future we plan to switch to using the *np_tag_id** (adding it to the **np_node** table) to attach tags to nodes, as this will allow for multiple tags to belong to a single external record.
+
+#### title
+
+The tag title can be plain (ASCII) text or formatted as a URL path.  For details see: [Text Tags](Text-Tags) usage.
 
 ----
 ### Channels & Tracks
