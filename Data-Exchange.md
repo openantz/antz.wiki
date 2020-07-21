@@ -1,9 +1,10 @@
 ## Data Types
 - 3D Models
 - Texture Maps
-- Tables - CSV & MySQL
-- REST (JSON)
-- OSC
+- Scene Graph
+  - [Native Tables - CSV & MySQL](Data-Exchange#csv--mysql)
+  - REST (JSON)
+- OSC - Live IO
 
 ----
 ### 3D Models
@@ -33,4 +34,7 @@ Note there are millions of paid and free models available on the web.
 ### Texture Maps
 
 ----
-### CSV, JSON & MySQL
+### CSV & MySQL
+
+Our [Scene Graph](Scene-Graph) is stored using a set of native tables that allow the dataset (all of the scene attributes) to be stored as either using a [MySQL](MySQL) DB or a set of CSV files, for details see:
+ - [Native Tables](Native-Tables)
