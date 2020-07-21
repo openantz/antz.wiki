@@ -28,10 +28,6 @@
 <details>
   <summary>Data Exchange</summary>
 
-* [Asset Types](Data-Exchange)
-  - [3D Models](Data-Exchange#3d-models)
-  - [Texture Maps](Data-Exchange#texture-maps)
-  - [CSV, JSON & MySQL](Data-Exchange#csv-json--mysql)
 * [Native Tables](Native-Tables)
   - [Scene Graph](Native-Tables#Scene-Graph)
     * [np_globals](Native-Tables#np_globals)
@@ -43,6 +39,9 @@
   - [Media Assets](Native-Tables#Media-Assets)
     * [np_models](Native-Tables#np_models)
     * [np_textures](Native-Tables#np_textures)
+* [External Assets](Data-Exchange)
+  - [3D Models](Data-Exchange#3d-models)
+  - [Texture Maps](Data-Exchange#texture-maps)
 
 </details>
 
