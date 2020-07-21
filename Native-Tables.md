@@ -282,8 +282,18 @@ The log is designed to capture all user actions, status events and errors genera
   - topo
   - geometry
 - np_globals
+  - [**alpha_mode**](kNP_GL_ALPHA_MODE)
 - np_ch
 
+#### kNP_GL_ALPHA_MODE
+| alpha_mode | GL state | Description |
+| ---------- | :------- | :---------- |
+| 0 | glDisable (GL_BLEND) | **Transparency OFF**, all objects are solid. |
+| 1 | GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA | **Subtractive** transparency is similar to layers of stained glass, (**default**). |
+| 2 | GL_SRC_ALPHA, GL_DST_COLOR | **Additive** transparency is akin to the glow of a flame that adds light on top of the background. |
+| 3 | GL_SRC_COLOR, GL_ONE_MINUS_SRC_ALPHA | **Dark** transparency is an interesting effect that is similar to additive transparency, but does not have a real-world analogy. |
+
+----
 ----
 ## Table Field Details
 
