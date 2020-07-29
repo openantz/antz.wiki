@@ -1,3 +1,5 @@
+### ANTz accepts command line arguments to set attributes and load files on startup.
+
 C:\data\code\antz-xr_2020-07-28>antz ?
 ANTz v0.221.1
 
@@ -44,11 +46,7 @@ ANTz v0.221.1
 | URL points to a web service page generated per record_id   |
 | Launches default browser with record_id of active node.    |
 |                                                            |
-| ex: "http://openantz.com/docs/query.php?record_id=42"      |
-|                                                            |
 +------------------------------------------------------------+
-
-'Esc' exits or 'space' continues...
 
 +------------------------------------------------------------+
 | '-p'  Ports to use for networking such as OSC over UDP     |
