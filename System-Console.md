@@ -3,7 +3,6 @@
 C:\data\code\antz-xr_2020-07-28>antz ?
 ANTz v0.221.1
 
-+------------------------------------------------------------+
 |              ANTz Console Help... DON'T PANIC!             |
 |------------------------------------------------------------|
 |                                                            |
@@ -21,13 +20,6 @@ ANTz v0.221.1
 | '-f' to load file antz0001.csv                             |
 | '-o' with IP = 0 will autoset IP by listening to Rx port   |
 |                                                            |
-|------------------------------------------------------------|
-|         ANTz is dedicated to the Public Domain, CC0        |
-+------------------------------------------------------------+
-
- 'Esc' exits or 'space' continues...
-
-+------------------------------------------------------------+
 | '-f'  File name to load, can include file path.            |
 |                                                            |
 | ex: antz -f antz0001.csv                                   |
@@ -46,9 +38,6 @@ ANTz v0.221.1
 | URL points to a web service page generated per record_id   |
 | Launches default browser with record_id of active node.    |
 |                                                            |
-+------------------------------------------------------------+
-
-+------------------------------------------------------------+
 | '-p'  Ports to use for networking such as OSC over UDP     |
 |                                                            |
 | ex: antz -p 9000 8000                                      |
@@ -69,11 +58,6 @@ ANTz v0.221.1
 |                                                            |
 | ex: antz -o 0 9000 0 8000                                  |
 |                                                            |
-+------------------------------------------------------------+
-
-'Esc' exits or 'space' continues...
-
-+------------------------------------------------------------+
 | '-n'  Any mapItem & value, formatted as CSV row in quotes. |
 |                                                            |
 | uses 5 parameters: imagesPath item element type value      |
@@ -91,8 +75,5 @@ ANTz v0.221.1
 |                                                            |
 | antzglobals.csv for mapping global startup values.         |
 | antzosc.csv for mapping data and commands to OSC Schema.   |
-|                                                            |
-+------------------------------------------------------------+
- - END HELP -
 
-'Esc' exits or 'Enter' to Startup...
+END HELP
