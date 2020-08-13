@@ -236,7 +236,7 @@ Not (Yet) Implemented:
   - Actions ONLY apply to the active **axes** (**X** key) component(s).
   - **Shift+Y** to subtract 'segments'.
   - **ALT+Y** - (Grid) 'spacing' increase (or **Shift+Alt+Y** to decrease).
-    - '**node**' table stores (grid) spacing as '**auxa.x/y/z**'.
+    - '**node**' table stores (grid) spacing as '**auxa_x/y/z**'.
 
 ### Texture, Color & Transparency
 - **V** - Video or image Texture map (Shift+V for previous)
