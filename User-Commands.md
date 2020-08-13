@@ -233,10 +233,10 @@ Not (Yet) Implemented:
 - **O** - Object geometry, does not change the 'topo' type.
 - **R** - Ratio sets inner radius of a torus, **Shift+R** to reduce.
 - **Y** - (Grid) 'segments' added in X/Y (2D plane) and Z (3D) layers.
+  - Actions ONLY apply to the active **axes** (**X** key) component(s).
   - **Shift+Y** to subtract 'segments'.
   - **ALT+Y** - (Grid) 'spacing' increase (or **Shift+Alt+Y** to decrease).
-  - '**node**' table stores (grid) spacing as '**auxa.x/y/z**'.
-  - Applies ONLY to active axes (**X** key).
+    - '**node**' table stores (grid) spacing as '**auxa.x/y/z**'.
 
 ### Texture, Color & Transparency
 - **V** - Video or image Texture map (Shift+V for previous)
