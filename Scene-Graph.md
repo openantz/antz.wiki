@@ -8,4 +8,13 @@ We use a table of nodes, edges and links. Effectively the links are edges that a
 
 Our Native Scene Graph is a multi-dimensional visualization based on topologies governed by a <a href="http://neuralphysics.org">Neural Physics Engine (NPE)</a>.
 
- <a href="https://en.wikipedia.org/wiki/Force-directed_graph_drawing">Force-directed graph</a> 
+ <a href="https://en.wikipedia.org/wiki/Force-directed_graph_drawing">Force-directed graph</a>
+
+----
+## Node Tree Traversal (our graph is a 'hybrid' tree with links).
+
+![Node Tree Traversal Diagram](https://openantz.com/docs/images/node-tree-traversal.png)
+
+Our scene graph is a (hybrid) forest of trees. Where each hyperglyph is a (kinematic) topological tree hierarchy. A 'link' can be created between any two glyph (nodes) in the scene, which (of course) is an exception to the tree structure, (hence a hybrid forest). Also, links have a direction, from A-end (node->parent) to B-end (node->child[0]). Links are treated as siblings (to other glyphs) attached to both parents at A-end and B-end.
+
+Note that grid (topo) nodes can be anywhere in a tree hierarchy and have the special property of reseting the branch level to zero. This allows for nesting datasets by treating all nodes connected to a sub-grid (including sub-grids) to behave as a distinct dataset that retains most of it's properties.
