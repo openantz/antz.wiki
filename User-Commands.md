@@ -174,6 +174,7 @@ while simultaneously changing the color.
 ### Operation Mode (Cam, Grid, Glyph)
 - **C** - Camera mode, repeat to select next camera.
 - **G** - Grid mode, repeat to iterate through grids.
+  - To set grid attributes see [Topology & Geometry](User-Commands#topology--geometry)
 - **Tab** - Glyph mode, repeat to for next sibling.
 - **Shift+(mode key)** - Selects previous object (within mode type).
 
@@ -237,6 +238,7 @@ Not (Yet) Implemented:
   - **Shift+Y** to subtract 'segments'.
   - **ALT+Y** - (Grid) 'spacing' increase (or **Shift+Alt+Y** to decrease).
     - '**node**' table stores (grid) spacing as '**auxa_x/y/z**'.
+- **ALT+G** - Set current glyph node to be a grid (topo and geometry).
 
 ### Texture, Color & Transparency
 - **V** - Video or image Texture map (Shift+V for previous)
