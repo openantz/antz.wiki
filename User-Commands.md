@@ -233,12 +233,12 @@ Not (Yet) Implemented:
   - **ALT+J** will change which parent facet (on a cube...).
 - **O** - Object geometry, does not change the 'topo' type.
 - **R** - Ratio sets inner radius of a torus, **Shift+R** to reduce.
+- **ALT+G** - Set current glyph node to be a grid (topo and geometry).
 - **Y** - (Grid) 'segments' added in X/Y (2D plane) and Z (3D) layers.
   - Actions ONLY apply to the active **axes** (**X** key) component(s).
   - **Shift+Y** to subtract 'segments'.
   - **ALT+Y** - (Grid) 'spacing' increase (or **Shift+Alt+Y** to decrease).
     - '**node**' table stores (grid) spacing as '**auxa_x/y/z**'.
-- **ALT+G** - Set current glyph node to be a grid (topo and geometry).
 
 ### Texture, Color & Transparency
 - **V** - Video or image Texture map (Shift+V for previous)
