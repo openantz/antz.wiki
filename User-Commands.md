@@ -278,7 +278,7 @@ Not (Yet) Implemented:
 - **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz').
 - **6** - GitViz issues from a github repo (specified in npglobals.csv).
 - **7** -  Color palettes with a node for each index color.
-  - **Alt+7** - Test Scene (generates 144K varied nodes).
+  - **Alt+7** - Test Scene (generates 252K varied nodes).
 
 ### Animation - Channels & Tracks
 - **P** - Plays track animation (specified in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
