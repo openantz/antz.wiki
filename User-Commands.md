@@ -179,18 +179,24 @@ while simultaneously changing the color.
 - **C** - Camera mode, repeat to select next camera.
   - **N** - to create new camera. Remember to use **R-Click** on background scene to fly camera to different positions.
 - **G** - Grid mode, repeat to iterate through grids.
-  - To set grid attributes see [Topology & Geometry](User-Commands#topology--geometry)
 - **Tab** - Glyph mode, repeat to move selection to next sibling.
 - **Shift+(mode key)** - Selects previous object (within mode type).
 
 ### Grid Mode
-- **N** - Create new sub-grids
+- **N** - Create new sub-grids, overlaying primary grid. Each new grid will be parent_id=0, with a new unique id. 
+  - Grids are type = 6. 
+  - If a node object is selected while in Grid mode, then **N** will create a sub-grid as a child on that selected node.
+- To move grids, see [Move, Rotate or Scale Objects](User-Commands#move, rotate or scale objects)
+- To change color, texture, or transparency, see [Texture, Color & Transparency](texture, color--transparency)
+- **ALT-G** toggles an object between **Glyph** and **Grid** types.
 
 ### Create, Delete, Copy, Prune & Graft Glyphs
-- **N** - New node, creates nodes, (Shift+N to create a new primary torus)
+- **N** - New node, creates nodes.
+  - Use **Shift+N** when creating a Level 2 child node off the Level 1 root node.
+  - Glyphs are type = 5.
+  - In order to add glyphs to grids, go to Grid Mode, make sure the grid on which you want to add the node is **selected ON**, go back to Glyph Mode and then hit **N**.
+  - A glyph with **parent_id=0** will be attached to the main grid.
 - **Del** - Delete node, deletes active node and all its child branches
-
-Not (Yet) Implemented:
 - **Ctrl+X** - To cut (prune) and store the glyph tree or branch on the clipboard.
 - **Ctrl+C** - To copy the glyph tree or branch to the clipboard.
 - **Ctrl+V** - To paste (or graft) the clipboard to the active glyph (or Grid).
@@ -259,6 +265,7 @@ Not (Yet) Implemented:
     - **Alt+'-'** - previous color palette.
   - **9** - Less opaque (more translucent).
   - **0** - More opaque (less translucent).
+
 - **texture_id** attribute parameter in node file
 - Note on file type
   - Desired image should be saved in 'Images' folder
