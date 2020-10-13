@@ -3,6 +3,8 @@
 - Draw color is based on 8bit (0-255) **RGBA**: **color_r, color_g, color_b** and **color_a**.
 - **RGB** values are updated when the user changes either: **palette_id** & **color_id**.
 - **RGBA** values also effect [Texture Maps](Texture-Mapping).
+- RGB color (auto) set using 'color_id' when color_r/g/b are all zero's.
+- Black requires a valid ID pair, (ie: palette_id=0, color_id=19).
 
 #### Users can set the color by palette index:
 - Press '-' or '+' key to change **color_id**.
