@@ -48,7 +48,7 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - **Alt+L** or **Alt+(1, 2 or 3)** - Load entire scene as a child of the currently selected glyph (ie: load onto a sub-grid in the scene).
 - Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
-  - **K** - key will save a timestamped dataset to '**usr/csv**' folder.
+  - **K** - key will save a timestamped dataset to '**usr/csv**' folder, and a screenshot from that camera angle to '**usr/images**' folder. **FIX**
   - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
     - Note that branches will be saved as root objects with their local coordinates.
   - **[Save Selected]** - Toolbar button will save selected items to a node table.
@@ -83,27 +83,31 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
 ### [Mouse Tools](Tools#mouse)
 - [**[Create]**](Tools#create)
   - **L-Click** on background creates a new hyperglyph (pin with torus).
-  - **L-Click** on a glyph creates a new (attached) child glyph.
+  - **L-Click** on a glyph creates a new (attached) child glyph. (Note: if you wish to create a child node off of a root node, you will need to hold **Shift L-Click**.)
   - **R-Click** deletes glyph.
 - **[Link]**
   - **L-Click** on the 'A' link end and then select the 'B' link end.
   - **R-Click** cancels and resets for picking the 'A' link end.
+  - Note: You can only connect root nodes to other root nodes.
 - **[Combo]**
   - **L-Hold** drags selected objects in XY (L-R & Forward-Back).
-  - **R-Hold** scale objects up/down.
+  - **R-Hold** scale objects up/down, and increases/decreases ratio.
 - **[Move]**
   - **L-Hold** moves objects in XY (L-R & Forward-Back).
   - **R-Hold** moves objects in XZ (L-R & Up-Down).
 - **[Rotate]**
   - **L-Hold** rotates objects on X & Y axes (Heading, Tilt).
   - **R-Hold** rotates objects on Z axes (Roll)
+- **[Size]**
+  - **L-Click*** to increase/decrease scale.
+  - **R-Click** to increase/decrease ratio.
+- **[Topo], [Geometry], [Color], [Texture]**
+  - **L-Click** for next (topo type, index color, texture map, etc...).
+  - **R-Click** for previous type.
 - **[Hide]**
   - **R-Click** to Hide all sub-branches of selected node.
   - **L-Click** to un-Hide sub-branches.
   - See **Keyboard Game Mode** commands below for hiding per branch level, etc.
-- **[Topo], [Geometry], [Color], [Texture]**
-  - **L-Click** for next (topo type, index color, texture map, etc...).
-  - **R-Click** for previous type.
 - **[Text Tag]**
   - **L-Click** to select a glyph, and then use keyboard to modify or enter a new tag.
     - Repeating **L-Click** on the same glyph will change it's draw style (color, size).
@@ -167,16 +171,20 @@ while simultaneously changing the color.
 - **ESC** - **Fullscreen** Toggle and also exits console modes (return to **Game Mode**).
 - **M** - **Menu** display mode (**1, 3 or 40** text lines, toolbar **size** and **hide** GUI).
 - **B** - Background **Black/White**.
-- **T** - **Tool** type selection, **Shift+N** for previous tool.
+- **T** - **Tool** type selection, **Shift+T** for previous tool.
 - **X** - **Lock axes** so that the **current tool** only effects: **X, Y, XY, XYZ**...
-  - Hint: **Click** on the toolbar **[Coord (X/Y/Z): 0.0 ]** indicators to toggle an axis **ON/OFF**.
+  - Hint: **Click** on the toolbar menu axes **[Coord (X/Y/Z): 0.0 ]** to toggle an axis **ON/OFF**.
 
 ### Operation Mode (Cam, Grid, Glyph)
 - **C** - Camera mode, repeat to select next camera.
+  - **N** - to create new camera. Remember to use **R-Click** on background scene to fly camera to different positions.
 - **G** - Grid mode, repeat to iterate through grids.
   - To set grid attributes see [Topology & Geometry](User-Commands#topology--geometry)
-- **Tab** - Glyph mode, repeat to for next sibling.
+- **Tab** - Glyph mode, repeat to move selection to next sibling.
 - **Shift+(mode key)** - Selects previous object (within mode type).
+
+### Grid Mode
+- **N** - Create new sub-grids
 
 ### Create, Delete, Copy, Prune & Graft Glyphs
 - **N** - New node, creates nodes, (Shift+N to create a new primary torus)
@@ -194,7 +202,7 @@ Not (Yet) Implemented:
 - **Down arrow** - select parent, down a branch level (SHIFT jumps to root)
 
 ### Select, Hide & Freeze
-- **Spacebar** - toggles **show** selection **ON/OFF**.
+- **Spacebar** - toggles the wireframe that indicates a node is selected **ON/OFF**.
 - **H** - Hides the object, but it will continue to (invisibly) animate.
 - **F** - Freeze will stop the objects movement and lock editing it.
 - **`** (left single quote) - Has different behavior based on tool mode:
