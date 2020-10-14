@@ -67,6 +67,7 @@ Behavior is based on the active **[mouse: (mode) ]** and **[tool: (type) ]**.
 ### Mouse Navigation
 - **L - Hold** on scene background to **XY ORBIT** around current object.
 - **L+R - Hold** on background to **XZ ORBIT** circle and **ZOOM** in/out.
+- **Mouse scroll** - Camera zooms in/ out with 2D mouse scroll wheel (when in Camera Orbit active).
 - **R - Hold** on background to **FLY** camera around scene.
 - **Hints:**
   - Directly switch between camera orbit XY and XZ modes by using **L-Hold** while pressing (or releasing) **R-Hold**.
@@ -198,8 +199,13 @@ while simultaneously changing the color.
   - A glyph with **parent_id=0** will be attached to the main grid.
 - **Del** - Delete node, deletes active node and all its child branches
 - **Ctrl+X** - To cut (prune) and store the glyph tree or branch on the clipboard.
+  - **Shift+Ctrl+X** - To cut (prune) to clipboard, with branch base in world coordinates.
 - **Ctrl+C** - To copy the glyph tree or branch to the clipboard.
+  - **Shift+Ctrl+C** - To copy to clipboard, with branch base in world coordinates.
 - **Ctrl+V** - To paste (or graft) the clipboard to the active glyph (or Grid).
+- **Ctrl+S** - Saves all selected nodes with sub-branches (timestamped).
+  - **Shift+Ctrl+S** - Saves just the selected nodes (without sub-branches).
+  - **Tool_Save Selected** - Saves entire branch(es) of selected nodes.
 
 ### Traverse Forest & Trees
 - **Left arrow** - select left sibling (SHIFT+arrow to skip towards first node)
@@ -209,14 +215,23 @@ while simultaneously changing the color.
 
 ### Select, Hide & Freeze
 - **Spacebar** - toggles the wireframe that indicates a node is selected **ON/OFF**.
+  - **Alt+Spacebar** - toggles current node selection **ON/OFF**.
 - **H** - Hides the object, but it will continue to (invisibly) animate.
-- **F** - Freeze will stop the objects movement and lock editing it.
-- **`** (left single quote) - Has different behavior based on tool mode:
-  - **Default** behavior is to toggle **Select ALL/NONE** glyphs.
+  - **Shift+H** to unhide all nodes.
+  - **Alt+H** to hide nodes by increasing branch level.
+  - **Shift+Alt+H** to hide nodes by decreasing branch level.
+- **F** - Freeze will stop the object's movement and lock editing it.
+- **`** (left single quote) - **Default** behavior is to toggle **Select ALL/NONE** glyphs.
     - **Alt+`** will invert the selection (*future feature).
-  - With **Hide** tool active it will progressively hide by branch level.
-  - With **Text Tag** tool active it hides all tags 
-    - You may need to press '**Esc**' to exit the **Tag Console** and be in **Game Mode**.
+- **'** & **Shift+'** (right single quote) - will either move up or down (with Shift) a branch level from the selected node and select all nodes at that new branch level on that particular glyph. 
+- **Ctrl+A** - Also toggles select **ALL ON/OFF**.
+- **Alt+~** - Inverses selection set.
+
+### Subsample
+- **\** (backslash) - Subsamples nodes to draw faster
+  - **Shift+\** - Reverses subsampling
+  - Reduces number of root nodes by half with each **\**. 
+- **Alt+\** and **Shift+Alt+\** specifies the branch level to apply sub-sampling. 
 
 ### Move, Rotate or Scale Objects
 - #### Move (WASD + QE)
@@ -236,6 +251,7 @@ while simultaneously changing the color.
 - **Z** - Scale objects up (**Shift+Z** for down).
   - **Alt+Z** - Spreads (grid) sub-nodes (translates not scales).
   - Applies ONLY to active axes (**X** key).
+- **R** - Ratio sets inner radius of a torus, **Shift+R** to reduce.
 
 ### Translate Position Limits
 - Set Points restrict the translate_x/y/z range of an object.
@@ -246,35 +262,34 @@ while simultaneously changing the color.
 - **J** - Next 'topo' type, **Shift+J** for previous topo.
   - **ALT+J** will change which parent facet (on a cube...).
 - **O** - Object geometry, does not change the 'topo' type.
-- **R** - Ratio sets inner radius of a torus, **Shift+R** to reduce.
 - **ALT+G** - Set current glyph node to be a grid (topo and geometry).
-- **Y** - (Grid) 'segments' added in X/Y (2D plane) and Z (3D) layers.
+- **Y** - (Grid Mode) 'segments' added in X/Y (2D plane) and Z (3D) layers.
   - Actions ONLY apply to the active **axes** (**X** key) component(s).
   - **Shift+Y** to subtract 'segments'.
   - **ALT+Y** - (Grid) 'spacing' increase (or **Shift+Alt+Y** to decrease).
     - '**node**' table stores (grid) spacing as '**auxa_x/y/z**'.
 
 ### Texture, Color & Transparency
-- **V** - Video or image Texture map (Shift+V for previous)
-- **Alt+T** - Wireframe Thickness (**Shift+Alt+T** reverses).
+- **Texture Settings** 
+  - **V** - Video or image Texture map (Shift+V for previous)
+  - **Alt+T** - Wireframe Thickness (**Shift+Alt+T** reverses).
   - *Not supported on VMware (10.1)
-- Object Color Settings
+  - **texture_id** attribute parameter in node file
+  - Note on file type
+    - Desired image should be saved in 'Images' folder
+    - Labeled **map0000n**; use n in texture_id column to indicate which file to use
+    - File type should be **png**
+    - If jpg file type is included, antz will override and use that by default
+    - Pixel size should be at least 1000x1000
+- **Object Color Settings**
   - **=** (equal) - next (palette) index color.
     - **Alt+'='** - next color palette.
   - **-** (minus) - previous index color.
     - **Alt+'-'** - previous color palette.
+- **Transparency Settings**
   - **9** - Less opaque (more translucent).
   - **0** - More opaque (less translucent).
-
-- **texture_id** attribute parameter in node file
-- Note on file type
-  - Desired image should be saved in 'Images' folder
-  - Labeled **map0000n**; use n in texture_id column to indicate which file to use
-  - File type should be **png**
-  - If jpg file type is included, antz will override and use that by default
-  - Pixel size should be at least 1000x1000
-
-- Global Color Settings
+- **Global Color Settings**
   - **B** - Background color, toggle between black and white
   - **8** - Transparency mode (subtractive, additive, dark, none)
 
@@ -303,9 +318,8 @@ while simultaneously changing the color.
 
 ----
 ## [Text Tags & Console](Text-Tags)
-- **I** - Toggles the nodes Text Tag display mode.
-- **Alt+I** - Will active the **Text Tag Console**.
-- **\\** (backslash) - Subsamples nodes to draw faster, SHIFT key reverses
+- **I** - Toggles the nodes Text Tag display mode for selected node.
+- **Alt+I** - To hide all text tags
 
 ### Browser URL & record_id Retrieval
 - **U** - Opens Tag title URL in the system browser, supports HTML href="...".
