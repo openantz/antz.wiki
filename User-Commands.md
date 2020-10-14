@@ -114,7 +114,7 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
     - Repeating **L-Click** on the same glyph will change it's draw style (color, size).
   - **R-Click** will hide the tag (but the text will be retained).
   - You can exit **Tag Console** and return keyboard to **Game Mode** by pressing '**Esc**'.
-    - In **Game Mode** (with **Text Tag** tool) you can hide all tags with **`** (left single quote).
+    - In **Game Mode** (with **Text Tag** tool) you can hide all tags with **Alt+I** (left single quote).
     - **Enter** - will return you back to the **Tag Console**. 
 - **Hidden Tools - accessible via scrollwheel**
   - **[Alpha]** - Changes glyph opacity (transparency).
