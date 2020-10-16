@@ -61,7 +61,7 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - **F4** - Screenshot saved to usr/images/antz(timestamp).jpg
     - **Shift+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
 
-- #### Dataset Preset Files:
+### Dataset Preset Files:
   - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
   - **2** - Load ANTZ0002....CSV
   - **3** - Load ANTZ0003....CSV
