@@ -42,12 +42,15 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 
 ----
 ## [Import, Load & Save Files](File-Types)
-- Load scene data:
+### Load scene data:
   - **1, 2 or 3** key loads a preset scene from the '**usr/csv**' folder.
   - **L** key to load texture **images**, 3D **models** or (CSV) tables (node, tags, etc.) using the file dialog to select the file location.
   - **Alt+L** or **Alt+(1, 2 or 3)** - Load entire scene as a child of the currently selected glyph (ie: load onto a sub-grid in the scene).
+  - Load using [**System Console**](User-Commands#system-console), type `C:\apps\antz-msw>antz ?` **[Enter]** for help on startup command line arguments.
+  - Can load multiple files this way: ie: 'antz -f antz0001node.csv -f antz0001tag.csv'
+    - To make it easy to reuse... create a .BAT file, a plain ASCII text file 'example.bat' with the command line string in it... then at the command line you just type 'example' (or can double click the .bat file from file manager/explorer).
 
-- Save (part or all of) a scene:
+### Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
   - **K** - Save (Keep) writes a time-stamped (YrMoDaHrMnSe) dataset to '/usr/csv' folder, and a screenshot from that camera angle to '**usr/images/screenshots**' folder. 
   - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
