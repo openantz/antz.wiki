@@ -46,15 +46,29 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - **1, 2 or 3** key loads a preset scene from the '**usr/csv**' folder.
   - **L** key to load texture **images**, 3D **models** or (CSV) tables (node, tags, etc.) using the file dialog to select the file location.
   - **Alt+L** or **Alt+(1, 2 or 3)** - Load entire scene as a child of the currently selected glyph (ie: load onto a sub-grid in the scene).
+
 - Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
-  - **K** - key will save a timestamped dataset to '**usr/csv**' folder, and a screenshot from that camera angle to '**usr/images**' folder. **FIX**
+  - **K** - Save (Keep) writes a time-stamped (YrMoDaHrMnSe) dataset to '/usr/csv' folder, and a screenshot from that camera angle to '**usr/images/screenshots**' folder. 
   - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
     - Note that branches will be saved as root objects with their local coordinates.
   - **[Save Selected]** - Toolbar button will save selected items to a node table.
     - **L-click** to save ONLY selected nodes (with relative local coordinates).
     - **R-click** to save selected nodes with all sub-branches.
+  - **F4** - Screenshot saved to usr/images/antz(timestamp).jpg
+    - **Shift+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
 
+- #### Dataset Preset Files:
+  - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
+  - **2** - Load ANTZ0002....CSV
+  - **3** - Load ANTZ0003....CSV
+
+### Built-In Visualizations
+- **4** - Reserved for future CoderViz (formally Select ALL, now '~' tilda).
+- **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz').
+- **6** - GitViz issues from a github repo (specified in npglobals.csv).
+- **7** -  Color palettes with a node for each index color.
+  - **Alt+7** - Test Scene (generates 252K varied nodes).
 *Note that media assets (3D models, images, etc.) are not (currently) saved, but are referenced by the scene table set.
 
 ----
@@ -292,23 +306,6 @@ while simultaneously changing the color.
 - **Global Color Settings**
   - **B** - Background color, toggle between black and white
   - **8** - Transparency mode (subtractive, additive, dark, none)
-
-### Load & Save Files
-- **L** - Load CSV file using File Dialog
-- **K** - Save (Keep) writes a time-stamped (YrMoDaHrMnSe) dataset to '/usr/csv' folder.
-- **F4** - Screenshot saved to usr/images/antz(timestamp).jpg
-  - **Shift+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
-- #### Dataset Preset Files:
-  - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
-  - **2** - Load ANTZ0002....CSV
-  - **3** - Load ANTZ0003....CSV
-
-### Built-In Visualizations
-- **4** - Reserved for future CoderViz (formally Select ALL, now '~' tilda).
-- **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz').
-- **6** - GitViz issues from a github repo (specified in npglobals.csv).
-- **7** -  Color palettes with a node for each index color.
-  - **Alt+7** - Test Scene (generates 252K varied nodes).
 
 ### Animation - Channels & Tracks
 - **P** - Plays track animation (specified in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
