@@ -200,6 +200,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **Tab** - Glyph mode, repeat to select next sibling.
 
 *Note that **Shift+(mode key)** will select previous sibling (of same node type).
+
 **The 3D Mouse (ie: SpaceMouse) and zSpace Stylus have operation modes that are completely independent of the (2D) mouse mode.
 
 ### Grid Mode
