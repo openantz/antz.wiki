@@ -204,6 +204,8 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 **The 3D Mouse (ie: SpaceMouse) and zSpace Stylus have operation modes that are completely independent of the (2D) mouse mode.
 
 ### Grid Mode
+- **G** - Switches to 'Grid Mode' and iterates active grid selection.
+- **ALT-G** - toggles an object between **Glyph** and **Grid** types. 
 - **N** - Will create a new sub-grid (when 'mouse: grid' mode is active) attached to the currently selectd node (can be a glyph or grid). 
 - All grids have branch level = 0, regardless of their parent's branch level. Meaning that any glyphs that are directly attached will be a root (trunk) level = 1.
 - Grids are node type = 6.
@@ -212,7 +214,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - Scaling the grid changes the translation (spacing) of attatched (root/trunk) nodes but not their size, and is axis specific, ie: you can scale the Z-axis of the grid to compact or expand stacks of glyphs.
 - To move grids, see [Move, Rotate or Scale Objects](User-Commands#move-rotate-or-scale-objects).
 - To change color, texture, or transparency, see [Texture, Color & Transparency](User-Commands#texture-color--transparency).
-- **ALT-G** toggles an object between **Glyph** and **Grid** types.  
+ 
 
 ### Create, Delete, Copy, Prune & Graft Glyphs
 - **N** - New node, creates nodes.
