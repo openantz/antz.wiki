@@ -212,7 +212,7 @@ Related Issues:
 | **flags** | char | Import filter flags, ie: "GTXXXXXXXXXX" will load (only) **G**eometry and **T**extures (details below). |
 | **object** | char | Object name in the models scene file. |
 | **file** | char | File name. |
-| **path** | char | File folder location. |
+| **path** | char | Directory or URL path to folder with the file. |
 
 ----
 ### np_texture
@@ -228,8 +228,8 @@ Related Issues:
 | **crop_bottom** | int | Bottom pixels to crop. |
 | **crop_top** | int | Top pixels to crop. |
 | **aspect_ratio** | float | Pixel aspect ratio, default = 1.0 for square pixels. |
-| **name** | char | Filename. | 
-| **path** | char | Directory path. | 
+| **file** | char | Filename. | 
+| **path** | char | Directory or URL path to folder with the file. | 
 
 ----
 ### np_chmap
