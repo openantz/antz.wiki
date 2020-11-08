@@ -210,7 +210,7 @@ Related Issues:
 | **rotate_x/y/z** | float | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models). |
 | **scale_x/y/z** | float | Uniform scale is auto-normalized to fit into a 2 unit cube. |
 | **flags** | char | Import filter flags, ie: "GTXXXXXXXXXX" will load (only) **G**eometry and **T**extures (details below). |
-| **object** | char |  name in the models scene file. |
+| **object** | char | Object name in the models scene file. |
 | **file** | char | File name. |
 | **path** | char | File folder location. |
 
