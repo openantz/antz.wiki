@@ -43,7 +43,7 @@ Our [Scene Graph](Scene-Graph) data and user environment is stored using either 
 
 Planned Tables (not yet implemented):
 - [**np_models**](Native-Tables#np_models) - File paths for loading 3D models ('**geometry_id**') with textures & metadata.
-- [**np_textures**](Native-Tables#np_textures) - File paths of texture map images ('**texture_id**').
+- [**np_texture**](Native-Tables#np_texture) - File paths of texture map images ('**texture_id**').
 - **np_tables** - To list all tables belonging to a dataset (and where they are).
 - **np_format** - To convert between glyphs and external records (perhaps a set of tables).
 - **np_palette** - To allow for loading custom color palettes.
@@ -201,11 +201,11 @@ Related Issues:
 | Field | Type | Description |
 | ----- | ---- | :---------- |
 | **np_models_id** | int | The **primary key** (row id) for this table. |
-| **parent_id** | int | Is a **foreign key** to this tables **primary key** (**np_models_id** ) that designates object hierarchy, the root object is 0. |
-| **geometry_id** | int | An **alternate key** referenced by the '**geometry**' field  in the [np_node](Native-Tables#np_node) table.  || Starts at **1001** (lower id's are reserved for primitives). |
-| **topo_id** | int | A **foreign key** to the [np_topo](Native-Tables#np_topo) table. |
-| **texture_id** | int | A **foreign key** to the [**np_texture**](Texture-Mapping) table. |
-| **tex_coords_id** | int | A **foreign key** to the [np_tex_coords](Native-Tables#np_tex_coords) table, 0 to use vertex normals in the models file. |
+| **parent_id** | int | Reserved for future use to designate multi-object model hierarchy, default is 0. |
+| **geometry_id** | int | Foreign key used by np_node table to specificy the geometry, id's 0-999 are reserved for hard-coded primitives, so models start at id = 1000 and go up.. |
+| **np_topo_id** | int | A **foreign key** to the [np_topo](Native-Tables#np_topo) table. |
+| **np_texture_id** | int | A **foreign key** to the [**np_texture**](Texture-Mapping) table. |
+| **tex_map** | int | Defualt = 0 will use the models UV texture map coordinates OR if none then uses planar mapping. Otherwise planar = 1, cylindrical = 2, spherical = 3, cube = 4. |
 | **center_x/y/z** | float | Center XYZ is auto-calculated using a bounding box. |
 | **rotate_x/y/z** | float | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models). |
 | **scale_x/y/z** | float | Uniform scale is auto-normalized to fit into a 2 unit cube. |
