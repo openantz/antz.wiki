@@ -205,7 +205,7 @@ Related Issues:
 | **geometry_id** | int | Foreign key used by np_node table to specificy the geometry, id's 0-999 are reserved for hard-coded primitives, so models start at id = 1000 and go up.. |
 | **np_topo_id** | int | A **foreign key** to the [np_topo](Native-Tables#np_topo) table. |
 | **np_texture_id** | int | A **foreign key** to the [**np_texture**](Texture-Mapping) table. |
-| **tex_map** | int | Defualt = 0 will use the models UV texture map coordinates OR if none then uses planar mapping. Otherwise planar = 1, cylindrical = 2, spherical = 3, cube = 4. |
+| **tex_coords** | int | Defualt = 0 will use the models UV texture map coordinates OR if none then uses planar mapping. Otherwise planar = 1, cylindrical = 2, spherical = 3, cube = 4. |
 | **center_x/y/z** | float | Center XYZ is auto-calculated using a bounding box. |
 | **rotate_x/y/z** | float | Orienation is manually set using [KML Model Orientation](https://developers.google.com/kml/documentation/models). |
 | **scale_x/y/z** | float | Uniform scale is auto-normalized to fit into a 2 unit cube. |
