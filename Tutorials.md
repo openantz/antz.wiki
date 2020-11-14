@@ -1,6 +1,6 @@
 A variety of Tutorials have been made over time.
 
-[PEARC2018 presentation slides](https://openantz.com/docs/git/Hyperglyphs_PEARC2018_tutorial_wkg1.pdf)
+[PEARC2018 presentation slides](https://openantz.com/docs/tutorial/Hyperglyphs_PEARC2018_tutorial_wkg1.pdf)
 
 [Tutorial Intro](http://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/index.html)
 
