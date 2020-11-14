@@ -1,8 +1,8 @@
 A variety of Tutorials have been made over time.
 
-[PEARC2018 presentation slides](http://www.iluvdata.org/.com/antz/toroids/tutorials/intro_lessons/Hyperglyphs_PEARC2018_tutorial_wkg1.pdf)
+[PEARC2018 presentation slides](https://openantz.com/docs/git/Hyperglyphs_PEARC2018_tutorial_wkg1.pdf)
 
-[Tutorial Intro](http://www.iluvdata.com/antz/toroids/tutorials/intro_lessons/index.html)
+[Tutorial Intro](http://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/index.html)
 
 Original (older) Tutorial Videos:
 * [Introduction to ANTz 3D Data Visualization Software - Video Tutorial 1](https://youtu.be/Zq_8AcZXbyg)
