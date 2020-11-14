@@ -1,4 +1,4 @@
-We reccomend the ANTz tutorials created by [**Jeff Sale**](http://www.iluvdata.org/):
+We reccomend the ANTz tutorials created by [**Jeff Sale**](http://www.iluvdata.org/) here:
 
 [**Hyperglyph Tutorial**](http://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/index.html)
 
