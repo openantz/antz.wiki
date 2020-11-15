@@ -19,10 +19,12 @@
   * [Video IO & SYNC](Video)
   * [zSpace VR](zSpace)
   * [3D Mouse (6DOF)](3D-Mouse)
+
+----
 ----
 ### LEGACY INFORMATION THAT CAN HELP (until we update all our docs of course!)
 
-[DOWNLOAD the User Manual - HERE](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
+[DOWNLOAD the 2012 User Manual - HERE](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
 - Note that it was written prior to the code being implemented.  It does not cover all features, but is still a good overview.
 
 
