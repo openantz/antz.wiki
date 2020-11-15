@@ -1,6 +1,12 @@
-ANTz tutorials created by [**Jeff Sale**](http://www.iluvdata.org/) here:
+ANTz tutorials created by [**Jeff Sale**](https://www.iluvdata.org/) here:
 
-[**Hyperglyph Tutorial**](http://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/index.html)
+[**Hyperglyph Tutorial Home**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/intro.html) - hosted at www.iluvdata.org
+- [**Lesson 1: Introduction to Hyperglyphs**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/intro.html)
+- [**Lesson 2: Jumping Into It**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/jump_into_it.html)
+- [**Lesson 3: DIY Hyperglyphs**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/diy_hyperglyphs.html)
+- [**Lesson 4: A Simple Link Example**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/simple_example.html)
+- [**Lesson 5: Importing and Visualizing Data**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/import_data.html)
+- [**Lesson 6: Animations With Channels**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/animations_with_channels.html)
 
 Jeff has also provided excellent insight into hyperglyph concepts. We reccomend watching his presentation titled "**Pushing the Limits of Glyph Structure to Gain Insights Into Large Datasets**", linked here:
 
