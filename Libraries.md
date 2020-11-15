@@ -14,7 +14,7 @@
 
 ----
 ### Addons - [contact for code](http://openantz.com/contact.html)
-Note that the code used by the addons is not currently distributed while we sort out licensing issues. However, feel free to contact use for code or further details. You may [DOWNLOAD HERE](https://openantz.com/download/msw/proto/) the latest compiled app that supports zSpace and 3Dconnexion SpaceMouse (Compact & Pro editions).  Support for Video IO (AJA, BMD) is coming soon.
+Note that the code used by the addons is not currently distributed while we sort out licensing issues. However, feel free to contact use for code or further details. You may [DOWNLOAD HERE](https://openantz.com/download/msw/proto/) the latest compiled app that supports zSpace VR (laptop & desktop) and 3Dconnexion SpaceMouse (Compact & Pro editions).  Support for Video IO (AJA, BMD) is coming soon.
 
 - <a href="https://aja.com">AJA</a> - broadcast video IO
 - <a href="https://blackmagicdesign.com">Blackmagic Design</a> - professional video IO
