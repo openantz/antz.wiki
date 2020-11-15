@@ -1,4 +1,4 @@
-# ANTz (on the web)
+# ANTz (related websites)
 
 * [openANTz.com](http://openantz.com) - ANTz homepage
 * [MatriDesign.com](https://www.matridesign.com) - ANTz team data analytics service
