@@ -24,4 +24,5 @@ Note that the code used by the addons is not currently distributed while we sort
 - <a href="http://khronos.org">Khronos Group</a> - OpenCL, GLSL, glTF, OpenXR
 - <a href="http://glew.sourceforge.net">GLEW</a> - GL Extension Wrangler
 - <a href="https://freetype.org">FreeType</a> - International Fonts
+- [CGLM](https://cglm.readthedocs.io/en/latest) - GL math
 - <a href="https://python.org">Python 3</a> - scripting language
