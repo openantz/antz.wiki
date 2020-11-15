@@ -4,9 +4,9 @@ ANTz tutorials created by [**Jeff Sale**](http://www.iluvdata.org/) here:
 
 Jeff has also provided excellent insight into hyperglyph concepts. We reccomend watching his presentation titled "**Pushing the Limits of Glyph Structure to Gain Insights Into Large Datasets**", linked here:
 
-[**PEARC 2018 Symposium - Video**](https://youtu.be/gAtSCHqdZNk?t=1763)
+[**XSEDE ECSS SYMPOSIUM JANUARY 2019 - Video**](https://youtu.be/gAtSCHqdZNk?t=1763)
 
-[**PEARC 2018 Symposium - PDF**](https://openantz.com/docs/tutorial/Hyperglyphs_PEARC2018_tutorial_wkg1.pdf)
+[**Presentation Slides - PDF**](https://openantz.com/docs/tutorial/Hyperglyphs_PEARC2018_tutorial_wkg1.pdf)
 
 ----
 
