@@ -12,6 +12,8 @@ Jeff has also provided excellent insight into hyperglyph concepts. We reccomend 
 
 [**XSEDE ECSS SYMPOSIUM JANUARY 2019 - Video**](https://youtu.be/gAtSCHqdZNk?t=1763)
 
+\- and related -
+
 [**PEARC 2018 Presentation Slides - PDF**](https://openantz.com/docs/tutorial/Hyperglyphs_PEARC2018_tutorial_wkg1.pdf)
 
 ----
