@@ -1,6 +1,6 @@
 ANTz tutorials created by [**Jeff Sale**](https://www.iluvdata.org/) here:
 
-[**Hyperglyph Tutorial Home**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/intro.html) - hosted at www.iluvdata.org
+[**Hyperglyph Tutorial Home**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/index.html) - hosted at www.iluvdata.org
 - [**Lesson 1: Introduction to Hyperglyphs**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/intro.html)
 - [**Lesson 2: Jumping Into It**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/jump_into_it.html)
 - [**Lesson 3: DIY Hyperglyphs**](https://www.iluvdata.org/antz/toroids/tutorials/intro_lessons/diy_hyperglyphs.html)
