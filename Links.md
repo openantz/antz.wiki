@@ -16,6 +16,7 @@
 ## Videos:
 
 * [XCEDE ECSS Symposium Jan 2019](https://www.youtube.com/watch?v=gAtSCHqdZNk&feature=youtu.be&t=1763)
+* [VT Group, SynGlyphX](https://www.youtube.com/watch?v=kMWjxqBo4D0) - ANTz glyphs in hospitality
 * [Jeff Sale - Aviation, Weather, Fukishima](https://www.youtube.com/watch?v=JKQoctnJipM)
 * [Antzers on youtube](https://www.youtube.com/user/Antzers)
 * [ICCM 2012 Crisis Mappers: Dave Warner](https://www.youtube.com/watch?v=gtSk9HFyiG8)
