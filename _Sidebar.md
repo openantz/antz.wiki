@@ -29,7 +29,7 @@
   <summary>Tables & Media</summary>
 
 * [Native Tables](Native-Tables)
-  - [Scene Graph](Native-Tables#Scene-Graph)
+  - [Static Scene Graph](Native-Tables#Scene-Graph)
     * [np_globals](Native-Tables#np_globals)
     * [np_node](Native-Tables#np_node)
     * [np_tag](Native-Tables#np_tag)
