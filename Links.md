@@ -23,7 +23,8 @@
 ## ANTz Glyphs Related Articles:
 
 * [XSEDE ECSS hyperglyphs 2019-01-25](https://www.xsede.org/news/science-stories/-/asset_publisher/9JovW1UTN10Q/content/xsede-ecss-symposium-exploring-new-levels-of-complexity-in-%E2%80%98hyper-glyphs%E2%80%99-reveal-new-insights-in-visualized-data)
-* [Gannon University Student Retention](https://www.globenewswire.com/news-release/2018/04/24/1486581/0/en/Gannon-University-Increases-Student-Retention-by-5-Saving-2-Million-with-Help-of-GlyphEd-Data-Visualization-Software.html) - "Gannon University Increases Student Retention by 5%, Saving $2 Million...."
+
+* [Gannon University Student Retention](https://www.globenewswire.com/news-release/2018/04/24/1486581/0/en/Gannon-University-Increases-Student-Retention-by-5-Saving-2-Million-with-Help-of-GlyphEd-Data-Visualization-Software.html) - "Gannon University Increases Student Retention by 5%, Saving $2 Million...." - GlobeNewswire
 
 <!--
 ## Quotes:
