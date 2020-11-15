@@ -1,6 +1,6 @@
 ## Library Dependencies
 
-### ANTz Core (open source libs)
+### ANTz core libs
 - <a href="http://khronos.org">OpenGL</a> - Khronos Group
 - <a href="http://freeglut.sourceforge.net">freeglut</a> - our application framework (MSW & Linux)
 - <a href="http://developer.apple.com">Apple GLUT</a> - app framework (OSX only)
