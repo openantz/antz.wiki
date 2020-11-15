@@ -10,9 +10,9 @@
 - <a href="https://curl.haxx.se">curl</a> - URL based data transfer
 - <a href="http://digip.org/jansson">Jannson</a> - encode decode JSON
 - <a href="http://rossbencina.com/code/oscpack">oscpack</a> - OSC networking
-- <a href="https://mysql.com">MySQL</a> - database connector (currently in the core)
+- <a href="https://mysql.com">MySQL</a> - database connector (WARNING! paid license required for commercial use).
 
-### Proprietary Hardware Addons - [contact for code](http://openantz.com/contact.html)
+### Proprietary Addons - [contact for code](http://openantz.com/contact.html)
 
 - <a href="https://aja.com">AJA</a> - broadcast video IO
 - <a href="https://blackmagicdesign.com">Blackmagic Design</a> - professional video IO
