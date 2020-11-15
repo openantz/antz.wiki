@@ -26,7 +26,7 @@
 </details>
 
 <details>
-  <summary>Data Exchange</summary>
+  <summary>Tables & Media</summary>
 
 * [Native Tables](Native-Tables)
   - [Scene Graph](Native-Tables#Scene-Graph)
