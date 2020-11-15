@@ -12,6 +12,7 @@
 - <a href="http://rossbencina.com/code/oscpack">oscpack</a> - OSC networking
 - <a href="https://mysql.com">MySQL</a> - database connector (WARNING! paid license required for commercial use).
 
+----
 ### Addons - [contact for code](http://openantz.com/contact.html)
 Note that the code used by the addons is not currently distributed while we sort out licensing issues. However, feel free to contact use for code or further details. You may [DOWNLOAD HERE](https://openantz.com/download/msw/proto/) the latest compiled app that supports zSpace and 3Dconnexion SpaceMouse (Compact & Pro editions).  Support for Video IO (AJA, BMD) is coming soon.
 
@@ -20,6 +21,7 @@ Note that the code used by the addons is not currently distributed while we sort
 - <a href="https://zspace.com">zSpace</a> - VR desktop
 - <a href="https://3dconnexion.com">3Dconnexion</a> - SpaceMouse family
 
+----
 ### Planned (as of 2019-03-28)
 - <a href="http://khronos.org">Khronos Group</a> - OpenCL, GLSL, glTF, OpenXR
 - <a href="http://glew.sourceforge.net">GLEW</a> - GL Extension Wrangler
