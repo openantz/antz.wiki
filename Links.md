@@ -15,15 +15,15 @@
 
 ## Videos:
 
-* [XCEDE ECSS Symposium Jan 2019](https://www.youtube.com/watch?v=gAtSCHqdZNk&feature=youtu.be&t=1763)
+* [XCEDE ECSS Symposium Jan 2019](https://www.youtube.com/watch?v=gAtSCHqdZNk&feature=youtu.be&t=1763) - Hyperglyph concepts
 * [VT Group, SynGlyphX](https://www.youtube.com/watch?v=kMWjxqBo4D0) - ANTz glyphs in hospitality
-* [Jeff Sale - Aviation, Weather, Fukishima](https://www.youtube.com/watch?v=JKQoctnJipM)
-* [Antzers on youtube](https://www.youtube.com/user/Antzers)
-* [ICCM 2012 Crisis Mappers: Dave Warner](https://www.youtube.com/watch?v=gtSk9HFyiG8)
+* [Jeff Sale - Aviation, Weather, Fukishima](https://www.youtube.com/watch?v=JKQoctnJipM) - ANTz applied
+* [Antzers on youtube](https://www.youtube.com/user/Antzers) - misc examples
+* [ICCM 2012 Crisis Mappers: Dave Warner](https://www.youtube.com/watch?v=gtSk9HFyiG8) - ANTz insight
 
 ## ANTz Glyphs Related Articles:
 
-* [XSEDE ECSS hyperglyphs 2019-01-25](https://www.xsede.org/news/science-stories/-/asset_publisher/9JovW1UTN10Q/content/xsede-ecss-symposium-exploring-new-levels-of-complexity-in-%E2%80%98hyper-glyphs%E2%80%99-reveal-new-insights-in-visualized-data)
+* [XSEDE ECSS hyperglyphs 2019-01-25](https://www.xsede.org/news/science-stories/-/asset_publisher/9JovW1UTN10Q/content/xsede-ecss-symposium-exploring-new-levels-of-complexity-in-%E2%80%98hyper-glyphs%E2%80%99-reveal-new-insights-in-visualized-data) - Hyperglyph concepts PDF
 
 * [Gannon University Student Retention](https://www.globenewswire.com/news-release/2018/04/24/1486581/0/en/Gannon-University-Increases-Student-Retention-by-5-Saving-2-Million-with-Help-of-GlyphEd-Data-Visualization-Software.html) - "Gannon University Increases Student Retention by 5%, Saving $2 Million...." - GlobeNewswire
 
