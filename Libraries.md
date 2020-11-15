@@ -1,4 +1,4 @@
-## 3rd Party Library Dependencies
+## Library Dependencies
 
 ### ANTz Core (open source libs)
 - <a href="http://khronos.org">OpenGL</a> - Khronos Group
