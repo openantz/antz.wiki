@@ -27,7 +27,7 @@
 [DOWNLOAD the 2012 User Manual - HERE](http://openantz.com/docs/antz_user_manual_2012_01_23.pdf)
 - Note that it was written prior to the code being implemented.  It does not cover all features, but is still a good overview.
 
-<--
+<!--
 ### - BELOW IS AN EXCERPT FROM THE USER MANUAL - 
 
 4.6    Animation
@@ -40,7 +40,7 @@ First start moving the object using a velocity key, translate keys (W,A,S,D,Q,E)
 *This 'feature' is a result of a bug... selecting another object while the key is pressed down results in the object never receiving the key-up event that would normally set the velocity back to zero. In the future will be made into an explicit method.
 
 *Physics is currently limited to basic velocity rates, including rotation, and collision with specified boundaries such as the Root Grid floor... significant enhancements are planned.... ranging from Newtonian mechanics to allowing for Relativistic Flight Sim, QED and nD user defined basis.
--->
+
 **Torus orbiting parent with translate_rate_x velocity ('A' key).
 ![Animation](http://openantz.com/images/manual/antz_animation_med.jpg)
-
+--->
