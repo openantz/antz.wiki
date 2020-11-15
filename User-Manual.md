@@ -1,6 +1,8 @@
-#### We highly recommend looking at the [User Commands](User-Commands).
+### See [User Commands](User-Commands) for an up-to-date command overview.
 
-* [Tutorials](Tutorials)
+- Also see [Tutorials](Tutorials) for key concepts on creating hyperglyphs.
+
+----
 * [User Manual](User-Manual)
   * [User Commands](User-Commands)
   * [DB Menu](MySQL)
