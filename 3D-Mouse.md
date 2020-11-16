@@ -1,4 +1,4 @@
-### Spacemice - 6DOF Device Support
+## Spacemice - from 1988 Spaceball to 2020 SpaceMouse
 
 We *support the [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family of products (**Compact**, **Pro**, etc).
 
@@ -15,7 +15,10 @@ For how multiple devices (keyboard, mouse, 6DOF, etc) interact, you may want to 
 
 *Note that the OS will see a 'Logitech SpaceNavigator' device driver.
 
-#### Tested (working) models:
+----
+### Current 3Dconnexion SpaceMouse Products
+
+Tested **working** models:
 - **SpaceMouse Compact**
 - **SpaceMouse Pro**
 
@@ -23,7 +26,12 @@ Known **NOT** working:
 - **SpaceMouse Enterprise**
 - **SpaceMouse Wireless**
 
-Untested Devices:
+Un-tested:
+
+- **SpaceMouse Pro Wireless**
+
+Updates in Progress:
+- We are currently working to update FreeGLUT to support the current SpaceMouse family. We wish to fix the known **NOT** working devices listed above and also test the SpaceMouse Pro Wireless, (we currently do not have one to test).
 - In 2014, **freeglut ver 3.2.0** updated the support for **3Dconnexion** devices using the traditional **glutSpaceBall()** event callbacks.
 - All known '**Spacemice**' devices shown here: http://spacemice.org/index.php?title=Gallery
 
