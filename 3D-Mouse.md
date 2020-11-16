@@ -1,4 +1,4 @@
-### 3D Mouse (6DOF)
+### Spacemice - 6DOF Device Support
 
 We *support the [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family of products (**Compact**, **Pro**, etc).
 
