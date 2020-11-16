@@ -4,7 +4,7 @@ We *support the [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** fa
 
 ***Developers**: The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. So feel free to [contact us](http://openantz.com/contact.html) for the relevant ANTz (np3dx.c file) source code in order to compile the app with 3DX support.  Also, we are happy to assist folks (ie: freeglut community, etc) with creating an open source solution that works with current devices (and on Windows too).
 
-For how multiple devices (keyboard, mouse, 6DOF, etc) interact, you may want to see:
+For how multiple devices (keyboard, mouse, 6DOF, etc) interact together, you may want to see:
 
 - [**User Commands**](User-Commands)
 
@@ -16,7 +16,7 @@ For how multiple devices (keyboard, mouse, 6DOF, etc) interact, you may want to 
 *Note that the OS will see a 'Logitech SpaceNavigator' device driver.
 
 ----
-### Current 3Dconnexion SpaceMouse Products
+### Current 3Dconnexion SpaceMouse Support
 
 Tested **working** models:
 - **SpaceMouse Compact**
