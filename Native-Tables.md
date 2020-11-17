@@ -148,12 +148,12 @@ Example rows for globals table:
 | **auto_zoom_x** | float | Reserved. |
 | **auto_zoom_y** | float | Reserved. |
 | **auto_zoom_z** | float | Reserved. |
-| **trigger_hi_x** | float | Reserved. |
-| **trigger_hi_y** | float | Reserved. |
-| **trigger_hi_z** | float | Reserved. |
-| **trigger_lo_x** | float | Reserved. |
-| **trigger_lo_y** | float | Reserved. |
-| **trigger_lo_z** | float | Reserved. |
+| **trigger_hi_x** | int | 0 = OFF, 1 = ON for set_hi_x. |
+| **trigger_hi_y** | int | 0 = OFF, 1 = ON for set_hi_y. |
+| **trigger_hi_z** | int | 0 = OFF, 1 = ON for set_hi_z. |
+| **trigger_lo_x** | int | 0 = OFF, 1 = ON for set_lo_x. |
+| **trigger_lo_y** | int | 0 = OFF, 1 = ON for set_lo_y. |
+| **trigger_lo_z** | int | 0 = OFF, 1 = ON for set_lo_z. |
 | **set_hi_x** | float | Upper limit for translate_x.  |
 | **set_hi_y** | float | Upper limit for translate_y.  |
 | **set_hi_z** | float | Upper limit for translate_z.  |
