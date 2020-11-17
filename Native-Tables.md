@@ -154,12 +154,12 @@ Example rows for globals table:
 | **trigger_lo_x** | int | 0 = OFF, 1 = ON for set_lo_x. |
 | **trigger_lo_y** | int | 0 = OFF, 1 = ON for set_lo_y. |
 | **trigger_lo_z** | int | 0 = OFF, 1 = ON for set_lo_z. |
-| **set_hi_x** | float | Upper limit for translate_x.  |
-| **set_hi_y** | float | Upper limit for translate_y.  |
-| **set_hi_z** | float | Upper limit for translate_z.  |
-| **set_lo_x** | float | Lower limit for translate_x. |
-| **set_lo_y** | float | Lower limit for translate_y. |
-| **set_lo_z** | float | Lower limit for translate_z. |
+| **set_hi_x** | float | Restrict upper limit for translate_x (when trigger_hi_x = 1). |
+| **set_hi_y** | float | Restrict upper limit for translate_y (when trigger_hi_y = 1). |
+| **set_hi_z** | float | Restrict upper limit for translate_z (when trigger_hi_z = 1). |
+| **set_lo_x** | float | Restrict lower limit for translate_x (when trigger_lo_x = 1). |
+| **set_lo_y** | float | Restrict lower limit for translate_y (when trigger_lo_y = 1). |
+| **set_lo_z** | float | Restrict lower limit for translate_z (when trigger_lo_z = 1). |
 | **proximity_x** | float | Reserved. |
 | **proximity_y** | float | Reserved. |
 | **proximity_z** | float | Reserved. |
