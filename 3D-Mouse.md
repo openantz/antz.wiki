@@ -1,19 +1,14 @@
 ## Spacemice - from 1988 Spaceball to 2020 SpaceMouse
 
-We *support the [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family of products (**Compact**, **Pro**, etc).
-
-***Developers**: The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. So feel free to [contact us](http://openantz.com/contact.html) for the relevant ANTz (np3dx.c file) source code in order to compile the app with 3DX support.  Also, we are happy to assist folks (ie: freeglut community, etc) with creating an open source solution that works with current devices (and on Windows too).
-
-For how multiple devices (keyboard, mouse, 6DOF, etc) interact together, you may want to see:
-
-- [**User Commands**](User-Commands)
+We support current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** devices and some legacy ones too.
 
 ----
-### Installation
+### Installation (3Dconnexion)
 - Download and install device driver from: https://www.3dconnexion.com/
-- Run ANTz and configure 3Dconnexion settings (see below).
+- Run ANTz and [configure 3Dconnexion settings](3D-Mouse#important-3dconnexion-settings).
 
-*Note that the OS will see a 'Logitech SpaceNavigator' device driver.
+For older devices and general info you may want to see:
+- http://spacemice.org
 
 ----
 ### Tested (working) 3Dconnexion Spacemice:
@@ -27,7 +22,7 @@ Tested **working** models:
 *Works with current ANTz-xr_2020-11-20 using a custom patched freeglut.dll (v3.2.0x) with added support the new 3Dconnexion VID=0x256F based devices (ie: SpaceMouse Wireless & Enterprise). We expect that the patch will be rolled into future versions of FreeGLUT.
 
 ----
-Un-tested (might work):
+### Un-tested (may work):
 - Current (2020-11-20) 3Dconnexion devices with VID = 0x256F:
   - SpaceMouse Pro Wireless
   - SpaceMouse Compact
@@ -40,11 +35,14 @@ Un-tested (might work):
   - Space Explorer 3D Mouse 
   - Space Navigator for Notebooks
   - SpacePilot Pro 3D Mouse
-- Older Spacemice may work, (perhaps all the way back to 1988).
-  - All known '**Spacemice**': http://spacemice.org/index.php?title=Gallery
+- Older Spacemice may work, perhaps starting with the first **Spaceball 1003** in 1988.
+  - Find '**Spacemice**' info at: http://spacemice.org
 
 ----
 ### Controls
+
+For how multiple devices (keyboard, mouse, 6DOF, etc) interact together, you may want to see:
+- [**User Commands**](User-Commands)
 
 The **3Dconnexion SpaceMouse** (family) are 6DOF devices that operate the camera and modify glyphs (currently selected by the keyboard, system mouse/trackpad/touchscreen or zSpace Stylus).
 - The **[3Dmouse: (tool) ]** GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](3D-Mouse#spacemouse).
@@ -92,6 +90,8 @@ TO AVOID strange behavior (like scrollwheel from the SpaceMouse), you MIGHT NEED
 
 -----
 ### Developers
+
+***Developers**: The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. So feel free to [contact us](http://openantz.com/contact.html) for the relevant ANTz (np3dx.c file) source code in order to compile the app with 3DX support.  Also, we are happy to assist folks (ie: freeglut community, etc) with creating an open source solution that works with current devices (and on Windows too).
 
 You can activate the 3Dconnexion lib by:
 - Comment back-in: #define NP_ADDON_3DX' located in 'nptypes.h'
