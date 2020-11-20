@@ -16,24 +16,32 @@ For how multiple devices (keyboard, mouse, 6DOF, etc) interact together, you may
 *Note that the OS will see a 'Logitech SpaceNavigator' device driver.
 
 ----
-### Current 3Dconnexion SpaceMouse Support
+### Tested (working) 3Dconnexion Spacemice:
 
 Tested **working** models:
-- **SpaceMouse Compact**
-- **SpaceMouse Pro**
-
-Known **NOT** working:
-- **SpaceMouse Enterprise**
+- **SpaceMouse Navigator**
+- **Space Mouse Pro**
 - **SpaceMouse Wireless**
+- **SpaceMouse Enterprise**
 
-Un-tested:
+*Works with current ANTz-xr_2020-11-20 using a custom patched freeglut.dll (v3.2.0x) with added support the new 3Dconnexion VID=0x256F based devices (ie: SpaceMouse Wireless & Enterprise). We expect that the patch will be rolled into future versions of FreeGLUT.
 
-- **SpaceMouse Pro Wireless**
-
-Updates in Progress:
-- We are currently working to update FreeGLUT to support the current SpaceMouse family. We wish to fix the known **NOT** working devices listed above and also test the SpaceMouse Pro Wireless, (we currently do not have one to test).
-- In 2014, **freeglut ver 3.2.0** updated the support for **3Dconnexion** devices using the traditional **glutSpaceBall()** event callbacks.
-- All known '**Spacemice**' devices shown here: http://spacemice.org/index.php?title=Gallery
+----
+Un-tested (might work):
+- Current (2020-11-20) 3Dconnexion devices with VID = 0x256F:
+  - SpaceMouse Pro Wireless
+  - SpaceMouse Compact
+- Former 3Dconnexion devices with Logitech VID = 0x042D:
+  - Spacemouse Plus XT
+  - Spacemouse Classic
+  - Spaceball 5000
+  - Space Traveller 3D Mouse
+  - Space Pilot 3D Mouse
+  - Space Explorer 3D Mouse 
+  - Space Navigator for Notebooks
+  - SpacePilot Pro 3D Mouse
+- Older Spacemice may work, (perhaps all the way back to 1988).
+  - All known '**Spacemice**': http://spacemice.org/index.php?title=Gallery
 
 ----
 ### Controls
