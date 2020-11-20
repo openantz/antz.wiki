@@ -1,6 +1,6 @@
-## Spacemice - from 1988 Spaceball to 2020 SpaceMouse
+## 6DOF Spacemice - Spaceball to SpaceMouse (1988-2020)
 
-We support current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** devices and some legacy ones too.
+We support the current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** devices and some legacy ones too.
 
 ----
 ### Installation (3Dconnexion)
@@ -129,5 +129,5 @@ ToDo:
 - 6dof remove proprietary lib, (solve 3dconnexion scrollwheel issue).
 
 ----
-#### 3Dconnexion attribution:
+#### 3Dconnexion (SDK) attribution:
 "3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2018. All rights reserved."
