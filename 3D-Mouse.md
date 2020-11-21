@@ -139,7 +139,6 @@ OSX:
 ----
 Bugs:
 - Continual drift occurs if the scope of the current object(s) change while manipulating them.  This is due to the velocity rates (move/rotate/scale) not being reset to zero when another object is selected.  This can also be used as a feature, such as setting a continual rotation rate.
-- 3Dconnexion Spacemouse Enterprise does not work. Related to the freeglut support for Spaceball done in 2014.
 
 Related Issue:
 - [#165 - VR support for 6DoF interaction](../issues/165)
