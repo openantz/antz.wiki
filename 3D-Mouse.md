@@ -27,10 +27,10 @@ Tested **working** models:
 
 ----
 ### Un-tested (may work):
-- 2nd generation devices with (new) 3Dconnexion VID = 0x256F:
+- 2nd generation devices with (new) **3Dconnexion VID = 0x256F**
   - SpaceMouse Pro Wireless
   - SpaceMouse Compact
-- 1st generation 3Dconnexion devices with (original) Logitech VID = 0x042D:
+- 1st generation 3Dconnexion devices with (original) **Logitech VID = 0x042D**
   - Spacemouse Plus XT
   - Spacemouse Classic
   - Spaceball 5000
