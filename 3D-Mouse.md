@@ -16,12 +16,12 @@ For older devices and general info you may want to see:
 ### Tested (working) 3Dconnexion Spacemice:
 
 Tested **working** models:
-- 1st Generation
-  - **SpaceMouse Navigator**
-  - **SpaceMouse Pro**
 - 2nd Generation
   - **SpaceMouse Wireless**
   - **SpaceMouse Enterprise**
+- 1st Generation
+  - **SpaceMouse Navigator**
+  - **SpaceMouse Pro**
 
 *Tested with [antz-xr_2020-11-20.zip](https://openantz.com/download/msw/proto/antz-xr_2020-11-20.zip) which has a custom patched freeglut.dll (v3.2.0x) which adds support for the 2nd generation of 3Dconnexion devices, which now use VID=0x256F (ie: SpaceMouse Wireless & Enterprise). We expect that this patch will be rolled into future versions of FreeGLUT.
 
