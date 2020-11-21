@@ -22,8 +22,9 @@ Tested **working** models:
   - **SpaceMouse Wireless**
   - **SpaceMouse Enterprise**
 - 1st Generation
-  - **SpaceMouse Navigator**
   - **SpaceMouse Pro**
+  - **Space Navigator 3D Mouse**
+
 
 ----
 ### Un-tested (may work):
@@ -147,6 +148,11 @@ ToDo:
 - 6dof camera plane object movement for sub-nodes (non-root glyph).
 - 6dof HLS color control, (custom user pallete?)
 - 6dof remove proprietary lib, (solve 3dconnexion scrollwheel issue).
+- SpaceMouse doesn't work when connected via a USB hub in ANTz (works in 3DX viewer).
+- Figure how to handle the various data packet sizes for different Spacemice:
+ - https://forum.3dconnexion.com/viewtopic.php?t=3721
+ - https://forum.3dconnexion.com/viewtopic.php?f=19&t=10653&p=39060&hilit=packets#p39060
+ - https://forum.3dconnexion.com/viewtopic.php?f=20&t=488&p=69509&hilit=packets#p69509
 
 ----
 #### 3Dconnexion (SDK) attribution:
