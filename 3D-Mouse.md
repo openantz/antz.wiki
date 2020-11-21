@@ -71,7 +71,7 @@ For how multiple devices (keyboard, mouse, 6DOF, etc) interact together, you may
 ### 3Dconnexion Properties!!!
 You may observe strange behaviour like the SpaceMouse acting as a scrollwheel or the buttons launching popup menus. While some Spacemice models work fine with the default settings, others require configuring the **3Dconnexion Properties** to get proper behavior with our app.
 
-Two things you may NEED TO KNOW:
+#### Two things you may NEED TO KNOW:
 - Button behavior **VARIES** from one device to another.
 - Property settings are **APPLICATION SPECIFIC**, (not global). That is, the properties have to be individually configured for each application.
   - Run **ANTz** and make sure it is the **CURRENTLY** active window.
@@ -82,13 +82,13 @@ Two things you may NEED TO KNOW:
     - For each button (needed by ANTz), click its rollout, then select '**3Dconnexion**' (sub-rollout) and select the option '**Disabled**'. See below for some device specific examples.
 
 #### Example Device Configurations:
-- SpaceMouse Enterprise
-  - For ANTz LEFT mouse action, set [Buttons] -> [MENU] -> [Disabled]
-  - For ANTz RIGHT mouse action, set [Buttons] -> [FIT] -> [Disabled]
 - Space Navigator
   - For ANTz LEFT mouse action, set [Buttons] -> [Left] -> [Disabled]
   - For ANTz RIGHT mouse action, set [Buttons] -> [Right] -> [Disabled]
   - And perhaps to prevent unwanted scrollwheel behavior, deselect ALL 'Navigation' checkboxes in the 3Dconnexion Properties 'Advanced Settings'.
+- SpaceMouse Enterprise
+  - For ANTz LEFT mouse action, set [Buttons] -> [MENU] -> [Disabled]
+  - For ANTz RIGHT mouse action, set [Buttons] -> [FIT] -> [Disabled]
 
 *Default settings for 3Dconnexion buttons vary with the model.
 
@@ -96,14 +96,18 @@ Two things you may NEED TO KNOW:
 ### Space Navigator
 <img width="1440" alt="ANTz-3Dconnexion-config" src="https://user-images.githubusercontent.com/8144433/67290416-e53f9f80-f494-11e9-86ff-8955976683e7.png">
 
+
 -----
-### SpaceMouse (standard edition) -  Disable both L&R **'Buttons'**
+### Space Navigator - PROBLEM: Floating Dialog is triggered by pressing a button.
+![3dconnexion_Radial-Menu](https://user-images.githubusercontent.com/8144433/67290745-6ac34f80-f495-11e9-93dc-723d987a4568.png)
+
+-----
+### Space Navigator -  SOLUTION: Disabled both LEFT and RIGHT **'Buttons'**.
 <img width="920" alt="3Dconnexion_Disable-Buttons" src="https://user-images.githubusercontent.com/8144433/67289891-2e432400-f494-11e9-8c48-bb82bfd7b72b.png">
 
 -----
-### SpaceMouse (standard edition)
-### Example of Floating Dialog triggered by button config.
-![3dconnexion_Radial-Menu](https://user-images.githubusercontent.com/8144433/67290745-6ac34f80-f495-11e9-93dc-723d987a4568.png)
+### SpaceMouse Enterprise - SOLUTION: Disabled 'MENU' and 'FIT' buttons.
+![3Dconnexion Disable 'MENU' and 'FIT' Buttons Enterprise](https://openantz.com/docs/images/3Dconnexion_Disable-Buttons-Enterprise.jpg)
 
 -----
 ### Developers
