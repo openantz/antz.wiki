@@ -1,11 +1,13 @@
 ## 6DOF Spacemice - Spaceball to SpaceMouse (1988-2020)
 
+The **Spacemice** (family) are a type of 3D Mouse (6DOF) device that we use to operate the camera and modify glyphs. When a Spacemice device (driver) is detected and indicator labeled **[3Dmouse: (mode) ]** will appear in the ANTz GUI. 
+
 We support the current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** devices and some legacy ones too.
 
 ----
-### Installation (3Dconnexion)
-- Download and install device driver from: https://www.3dconnexion.com/
-- Run ANTz and [configure 3Dconnexion settings](3D-Mouse#important-3dconnexion-settings).
+### Quick Setup
+- Download and install device driver from: https://www.3dconnexion.com
+- Run **ANTz** and if needed [configure 3Dconnexion Properties](3D-Mouse#3dconnexion-properties).
 
 For older devices and general info you may want to see:
 - http://spacemice.org
@@ -14,19 +16,21 @@ For older devices and general info you may want to see:
 ### Tested (working) 3Dconnexion Spacemice:
 
 Tested **working** models:
-- **SpaceMouse Navigator**
-- **Space Mouse Pro**
-- **SpaceMouse Wireless**
-- **SpaceMouse Enterprise**
+- 1st Generation
+  - **SpaceMouse Navigator**
+  - **SpaceMouse Pro**
+- 2nd Generation
+  - **SpaceMouse Wireless**
+  - **SpaceMouse Enterprise**
 
-*Works with current ANTz-xr_2020-11-20 using a custom patched freeglut.dll (v3.2.0x) with added support the new 3Dconnexion VID=0x256F based devices (ie: SpaceMouse Wireless & Enterprise). We expect that the patch will be rolled into future versions of FreeGLUT.
+*Tested with [antz-xr_2020-11-20.zip](https://openantz.com/download/msw/proto/antz-xr_2020-11-20.zip) which has a custom patched freeglut.dll (v3.2.0x) which adds support for the 2nd generation of 3Dconnexion devices, which now use VID=0x256F (ie: SpaceMouse Wireless & Enterprise). We expect that this patch will be rolled into future versions of FreeGLUT.
 
 ----
 ### Un-tested (may work):
-- Current (2020-11-20) 3Dconnexion devices with VID = 0x256F:
+- 2nd generation devices with (new) 3Dconnexion VID = 0x256F:
   - SpaceMouse Pro Wireless
   - SpaceMouse Compact
-- Former 3Dconnexion devices with Logitech VID = 0x042D:
+- 1st generation 3Dconnexion devices with (original) Logitech VID = 0x042D:
   - Spacemouse Plus XT
   - Spacemouse Classic
   - Spaceball 5000
@@ -35,48 +39,61 @@ Tested **working** models:
   - Space Explorer 3D Mouse 
   - Space Navigator for Notebooks
   - SpacePilot Pro 3D Mouse
-- Older Spacemice may work, perhaps starting with the first **Spaceball 1003** in 1988.
+- Older Spacemice may work, perhaps as far back as the first **Spaceball 1003** in 1988.
   - Find '**Spacemice**' info at: http://spacemice.org
 
 ----
 ### Controls
 
-For how multiple devices (keyboard, mouse, 6DOF, etc) interact together, you may want to see:
-- [**User Commands**](User-Commands)
+- **[3Dmouse: (mode) ]** GUI indicator is (**ONLY**) visible when a 3D mouse device driver is installed.
 
-The **3Dconnexion SpaceMouse** (family) are 6DOF devices that operate the camera and modify glyphs (currently selected by the keyboard, system mouse/trackpad/touchscreen or zSpace Stylus).
-- The **[3Dmouse: (tool) ]** GUI indicator is visible (**ONLY**) when a [3Dconnexion driver is installed](3D-Mouse#spacemouse).
-- **L button** - changes mode between **Camera** (**blue**) and **Glyph** (**red**).
-- **R button** - changes **tool** type:
-  - Camera mode (**blue**) has two navigation methods:
-    - **[Orbit]** - around (**Twist/Tilt**) and zoom in/out (**Forward/Back**) of currently selected object.
-    - **[Fly]** - around the scene (6DOF).
+The indicator is either BLUE in camera mode or RED in glyph edit mode. Edit mode will apply to all glyphs selected by the keyboard, system mouse/trackpad/touchscreen or zSpace Stylus.
+- **LEFT button** - toggles between **Camera** (**blue**) and glyph **Edit** (**red**).
+- **RIGHT button** - changes **tool** type:
+  - Camera mode (**blue**) has two navigation tools:
+    - **[3Dmouse: Orbit ]** - around (**Twist/Tilt**) and zoom in/out (**Forward/Back**) of currently selected object.
+    - **[3Dmouse: Fly   ]** - around the scene (6DOF).
   - Glyph mode (**red**) has several tools:
-    - **[Combo]** - orientation (**Twist/Tilt/Roll**) and translate (**Push XYZ**).
-    - **[Move]** - translate (**Push XYZ**).
-    - **[Rotate]** - orientation (**Twist/Tilt/Roll**).
-    - **[Size]** - Uniform scale (**Up/Down**), non-uniform (**Left/Right**) & (**Forward/Back**).
-    - **[Color]** - **Alpha** (**Up/Down**) or **RGB** color (**Twist/Tilt/Roll**).
-  
+    - **[3Dmouse: Combo ]** - orientation (**Twist/Tilt/Roll**) and translate (**Push XYZ**).
+    - **[3Dmouse: Move  ]** - translate (**Push XYZ**).
+    - **[3Dmouse: Rotate]** - orientation (**Twist/Tilt/Roll**).
+    - **[3Dmouse: Size  ]** - Uniform scale (**Up/Down**), non-uniform (**Left/Right**) & (**Forward/Back**).
+    - **[3Dmouse: Color ]** - **Alpha** (**Up/Down**) or **RGB** color (**Twist/Tilt/Roll**).
+
 Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
-**Important**, you may need to [disable the 3D connexion GUI overlay](Space-Mouse) to prevent popping up on top of the app.
+For how multiple devices (keyboard, mouse, 6DOF, etc) interact together, you may want to see:
+- [**User Commands**](User-Commands)
+ 
+**Important**, you may need to disable the 3Dconnexion GUI overlay, described below.
 
 ----
-### IMPORTANT 3Dconnexion SETTINGS!!!!
+### 3Dconnexion Properties!!!
+You may observe strange behaviour like the SpaceMouse acting as a scrollwheel or the buttons launching popup menus. While some Spacemice models work fine with the default settings, others require configuring the **3Dconnexion Properties** to get proper behavior with our app.
 
-TO AVOID strange behavior (like scrollwheel from the SpaceMouse), you MIGHT NEED to config the 3Dconnexion settings.
+Two things you may NEED TO KNOW:
+- Button behavior **VARIES** from one device to another.
+- Property settings are **APPLICATION SPECIFIC**, (not global). That is, the properties have to be individually configured for each application.
+  - Run **ANTz** and make sure it is the **CURRENTLY** active window.
+  - Open the **3Dconnexion Properties** (or '**Settings**' from the **3Dconnexion Home** utility).
+  - Ascert that the '**ANTz**' app name is displayed within the 3DX properties window, (see picture below). If not, you can click on the ANTz window and then click on the 3DX window (and ANTz should now appear in the 3DX dialog).
+  - Disable menu actions associated with the LEFT and RIGHT buttons used by ANTz. To set to '**Disabled**' you will need to:
+    - From the 3DX Properties/Settings window, click on 'Buttons' to get a list of all avialable buttons.
+    - For each button (needed by ANTz), click its rollout, then select '**3Dconnexion**' (sub-rollout) and select the option '**Disabled**'. See below for some device specific examples.
 
-- 1st - MAKE SURE that ANTz is running and IS the MOST RECENT active window when changing the settings, (the app name 'antz' will be displayed in the 3Dconnexion settings dialog, see picture below).  This is because **3Dconnexion settings are specific to each app**.
-
-- 2nd - Deselect ALL 'Navigation' checkboxes in the 3Dconnexion 'Advanced Settings' preferences (to prevent unwanted scrollwheel behavior.)
-
-- 3rd - Set both L&R buttons to 'Disabled' (to prevent floating utility dialogs from popping up).
+#### Example Device Configurations:
+- SpaceMouse Enterprise
+  - For ANTz LEFT mouse action, set [Buttons] -> [MENU] -> [Disabled]
+  - For ANTz RIGHT mouse action, set [Buttons] -> [FIT] -> [Disabled]
+- Space Navigator
+  - For ANTz LEFT mouse action, set [Buttons] -> [Left] -> [Disabled]
+  - For ANTz RIGHT mouse action, set [Buttons] -> [Right] -> [Disabled]
+  - And perhaps to prevent unwanted scrollwheel behavior, deselect ALL 'Navigation' checkboxes in the 3Dconnexion Properties 'Advanced Settings'.
 
 *Default settings for 3Dconnexion buttons vary with the model.
 
 -----
-### SpaceMouse (standard edition) - Uncheck ALL boxes in **'Advanced Settings'**
+### Space Navigator
 <img width="1440" alt="ANTz-3Dconnexion-config" src="https://user-images.githubusercontent.com/8144433/67290416-e53f9f80-f494-11e9-86ff-8955976683e7.png">
 
 -----
