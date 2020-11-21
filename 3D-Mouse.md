@@ -54,11 +54,11 @@ The indicator is either BLUE in camera mode or RED in glyph edit mode. Edit mode
     - **[3Dmouse: Orbit ]** - around (**Twist/Tilt**) and zoom in/out (**Forward/Back**) of currently selected object.
     - **[3Dmouse: Fly   ]** - around the scene (6DOF).
   - Glyph mode (**red**) has several tools:
-    - **[3Dmouse: Combo ]** - orientation (**Twist/Tilt/Roll**) and translate (**Push XYZ**).
+    - **[3Dmouse: Combo ]** - rotate (**Twist/Tilt/Roll**) and translate (**Push XYZ**).
     - **[3Dmouse: Move  ]** - translate (**Push XYZ**).
-    - **[3Dmouse: Rotate]** - orientation (**Twist/Tilt/Roll**).
-    - **[3Dmouse: Size  ]** - Uniform scale (**Up/Down**), non-uniform (**Left/Right**) & (**Forward/Back**).
-    - **[3Dmouse: Color ]** - **Alpha** (**Up/Down**) or **RGB** color (**Twist/Tilt/Roll**).
+    - **[3Dmouse: Rotate]** - rotate (**Twist/Tilt/Roll**).
+    - **[3Dmouse: Size  ]** - uniform scale (**Up/Down**), non-uniform (**Left/Right**) & (**Forward/Back**).
+    - **[3Dmouse: Color ]** - **alpha** (**Up/Down**) or **RGB** color (**Twist/Tilt/Roll**).
 
 Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
