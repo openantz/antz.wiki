@@ -1,6 +1,6 @@
 ## 6DOF Spacemice - Spaceball to SpaceMouse (1988-2020)
 
-The **Spacemice** (family) are a type of 3D Mouse (6DOF) device that we use to operate the camera and modify glyphs. When a Spacemice device (driver) is detected and indicator labeled **[3Dmouse: (mode) ]** will appear in the ANTz GUI. 
+The **Spacemice** (family) are a type of 3D Mouse (6DOF) device that we use to operate the camera and modify glyphs. When a Spacemice device (driver) is detected the **[3Dmouse: (mode) ]** indicator will appear in the ANTz GUI. 
 
 We support the current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** devices and some legacy ones too.
 
