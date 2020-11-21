@@ -39,7 +39,7 @@ Tested **working** models:
   - Space Explorer 3D Mouse 
   - Space Navigator for Notebooks
   - SpacePilot Pro 3D Mouse
-- Older Spacemice may work, perhaps as far back as the first **Spaceball 1003** in 1988.
+- Vintage Spacemice may work, perhaps as far back as the first **Spaceball 1003** in 1988.
   - Find '**Spacemice**' info at: http://spacemice.org
 
 ----
