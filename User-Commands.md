@@ -214,6 +214,8 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - Scaling the grid changes the translation (spacing) of attatched (root/trunk) nodes but not their size, and is axis specific, ie: you can scale the Z-axis of the grid to compact or expand stacks of glyphs.
 - To move grids, see [Move, Rotate or Scale Objects](User-Commands#move-rotate-or-scale-objects).
 - To change color, texture, or transparency, see [Texture, Color & Transparency](User-Commands#texture-color--transparency).
+- **V** and **Shift-V** Rotates through files in the **Images** folder (within **usr** folder).
+  - **Remove Grid Lines** - If you don't want to see the grid lines, when accompanied with a texture image file, you will need to expand the segment size (using aux_a_x,yz, attributes), and have only one segment per axis. 
  
 
 ### Create, Delete, Copy, Prune & Graft Glyphs
