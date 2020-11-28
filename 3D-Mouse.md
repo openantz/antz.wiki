@@ -28,10 +28,10 @@ Tested **working** models:
 
 ----
 ### Un-tested (may work):
-- 2nd generation devices with (new) **3Dconnexion VID = 0x256F**
+- 2nd generation devices with (new) **3Dconnexion VID = 0x256f**
   - SpaceMouse Pro Wireless
   - SpaceMouse Compact
-- 1st generation 3Dconnexion devices with (original) **Logitech VID = 0x042D**
+- 1st generation 3Dconnexion devices with (original) **Logitech VID = 0x046d**
   - Spacemouse Plus XT
   - Spacemouse Classic
   - Spaceball 5000
@@ -153,6 +153,86 @@ ToDo:
  - https://forum.3dconnexion.com/viewtopic.php?t=3721
  - https://forum.3dconnexion.com/viewtopic.php?f=19&t=10653&p=39060&hilit=packets#p39060
  - https://forum.3dconnexion.com/viewtopic.php?f=20&t=488&p=69509&hilit=packets#p69509
+
+----
+## 3Dconnexion HID Data Packets
+
+- Logitech VID = 0x042d (Legacy 3Dconnexion)
+- 3Dconnexion VID = 0x256f (New SpaceMouse family) 
+
+#### 6DOF - Spacemice Families (USB)
+VID | PID | Name
+| --- | ---- | :---- |
+0x046D | 0xC603 | Spacemouse Plus XT
+0x046D | 0xC605 | CADman
+0x046D | 0xC606 | Spacemouse Classic
+0x046D | 0xC621 | Spaceball 5000
+0x046D | 0xC623 | Space Traveller 3D Mouse
+0x046D | 0xC625 | Space Pilot 3D Mouse
+0x046D | 0xC626 | Space Navigator 3D Mouse
+0x046D | 0xC627 | Space Explorer 3D Mouse
+0x046D | 0xC628 | Space Navigator for Notebooks
+0x046D | 0xC629 | SpacePilot Pro 3D Mouse
+0x046D | 0xC62B | Space Mouse Pro (original)
+0x256F | 0xC62E | SpaceMouse Wireless (cabled)
+0x256F | 0xC62F | SpaceMouse Wireless Receiver
+0x256F | 0xC631 | SpaceMouse Pro Wireless (cabled)
+0x256F | 0xC631 | SpaceMouse Pro Wireless
+0x256F | 0xC632 | SpaceMouse Pro Wireless Receiver
+0x256F | 0xC633 | SpaceMouse Enterprise
+0x256F | 0xC635 | SpaceMouse Compact
+
+#### NOT Spacemice:
+VID | PID | Name
+| --- | ---- | :--- |
+0x256F | 0xC651 | CadMouse Wireless
+0x256F | 0xC652 | Universal Receiver
+0x256F | 0xC654 | CadMouse Pro Wireless
+0x256F | 0xC657 | CadMouse Pro Wireless Left
+
+The 1st byte of all (multi-axis 0x08) 3Dconnexion HID data packets are the (ReportID) 'Event' number.
+
+Logitech (legacy 3Dconnexion) VID=0x046d devices PID (Space Pilot / Navigator / Explorer / Pilot Pro and Space Mouse Pro (wired):
+Event | Data Packet Bytes | Data Format | Details
+| ---- | ---- | ---- | :---------- |
+0x01 | 1 + 6 | X,Y,Z | Translate motion.
+0x02 | 1 + 6 | rX,rY,rZ | Rotate.
+0x03 | 1 + 2, 3 or 4 | buttons BITWISE | Space Pilot = 24bits, Space Pilot Pro = Space Mouse Pro = 32bits.
+
+*Need to verify the (bitwise) button data bits for all devices with VID=0x046d:
+Bits | Buttons | Devices
+| ---- | ---- | :---------- |
+16bits | 2-?  | Space Navigator (and all other VID=0x046d devices).
+24bits | 15   | Space Pilot (only)
+32bits | 31   | Space Pilot Pro (original) and Space Mouse Pro.
+
+VID=0x256f devices (SpaceMouse Pro Wireless (2nd Gen) / Wireless / Enterprise / Compact):
+Event | Data Packet Bytes | Data Format | Details
+| ---- | ---- | ---- | :---------- |
+0x01 | 1+12| X,Y,Z,rX,rY,rZ (6X - 2 bytes) | SM Enterprise and maybe all VID=0x256f?
+0x02 | n/a | Verify this does not exist?
+0x03 | 1+4 | bitwise buttons (32bits)| SM Pro and Enterprise.
+0x16 | 1+? | button (? bytes) | Is ONLY the V3DK_VIRTUALLCD key for SpaceMouse Pro Wireless?
+0x1c | 1+4 | 2X int16 buttons (hi, low) | All VID=0x256f devices?
+0x1d | 1+4 | 2X int16 buttons (hi, low) | Dual function (HELD) buttons for SM Pro and Enterprise.
+
+#### Button Event Behavior for VID=0x256f devices:
+Note that BITWISE data values (for event 0x03) include the current key state of ALL standard keys (non-dual function). For single key presses (or if you mask them) you get the same INTEGER value(s) as event 0x1c (from the defined key constants). However There are the following notable exceptions:
+- Key combo's with the special 'dual function' keys can generate odd results (see BUG below).
+- Event 0x1c will alternate up to 4 different key codes:
+  - Press 2 keys and you get alternating values every 1 sec with a value in the lower (int16) word.
+  - Press 3 keys and you get an alternating events every 1 sec. The first event has a pair of (int16) key values (low and high word). Then it is followed in the next second by an event with a single (3rd) key in the low word, (may not always be the low-word, more testing needed!) In general, the order appears to be related to key value, (not the order in which keys are pressed).
+  - Press 4 keys and you get a pair of alternating dual events.
+  - Press 5+ keys and same as 4 keys (the highest value key(s) will not show up).
+  - The BITWISE key event 0x03 doe NOT seem to have a limit on the number of keys.
+
+
+A set of device specific key events are defined in the 'Base.xml' file found within the 3DX Windows driver folder at '../Program Files/3Dconnexion/3DxWare/3DxWinCore64/Base.xml'. These are device subsets of the complete key list defined in the 'virtualkeys.hpp' SDK header file. This information is a from a (helpful) discussion here:
+
+https://forum.3dconnexion.com/viewtopic.php?f=19&t=39870
+
+BUG:
+There appears to be a HW bug with the SpaceMouse Enterprise, where if you press and hold 3 (or 4) of the dual function keys (eg. ROTATE + T + F), you get the event = 0x03 and 0x1c with (partial = some, but not all related) key values. The usual behavior (with 1 or 2 keys held) is that a key-down (HOLD) event = 0x1d is followed by a pair of 'clear-all' key-up events 0x03 and 0x1d (with value = all zero's). Note that this is a corner case, but the app developer should know to ignore any event = 0x03 values during event = 0x1d, (until the all clear-all key-up event 0x1d with all zero's).
 
 ----
 #### 3Dconnexion (SDK) attribution:
