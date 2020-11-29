@@ -257,7 +257,10 @@ A set of device specific key events are defined in the 'Base.xml' file found wit
 
 https://forum.3dconnexion.com/viewtopic.php?f=19&t=39870
 
-BUG:
+Note that the Base.xml file contains reference to a key 'VIRTUALLCD' that does NOT appear in the enumerated list of key constants. Also, that if you hold such keys (eg. SM Enterprise 6, 7, 8, 9), that you will get the same behavior as other Dual Function keys (eg. Event 0x1d with the same key value as a short press 0x1c event.)
+
+----
+#### HW BUG in SpaceMouse Enterprise:
 There appears to be a HW bug with the SpaceMouse Enterprise, where if you press and hold 3 (or 4) of the dual function keys (eg. ROTATE + T + F), you get the event = 0x03 and 0x1c with (partial = some, but not all related) key values. The usual behavior (with 1 or 2 keys held) is that a key-down (HOLD) event = 0x1d is followed by a pair of 'clear-all' key-up events 0x03 and 0x1d (with value = all zero's). Note that this is a corner case, but the app developer should know to ignore any event = 0x03 values during event = 0x1d, (until the all clear-all key-up event 0x1d with all zero's).
 
 ----
