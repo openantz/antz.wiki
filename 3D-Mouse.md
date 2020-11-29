@@ -160,40 +160,42 @@ ToDo:
 - **Logitech VID = 0x042d** (legacy 3Dconnexion).
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
-### VID & PID device list:
-| VID | PID | Name |
-| --- | ---- | :---- |
-0x046D | 0xC603 | Spacemouse Plus XT
-0x046D | 0xC605 | CADman
-0x046D | 0xC606 | Spacemouse Classic
-0x046D | 0xC621 | Spaceball 5000
-0x046D | 0xC623 | Space Traveller 3D Mouse
-0x046D | 0xC625 | Space Pilot 3D Mouse
-0x046D | 0xC626 | Space Navigator 3D Mouse
-0x046D | 0xC627 | Space Explorer 3D Mouse
-0x046D | 0xC628 | Space Navigator for Notebooks
-0x046D | 0xC629 | SpacePilot Pro 3D Mouse
-0x046D | 0xC62B | Space Mouse Pro (original)
-0x256F | 0xC62E | SpaceMouse Wireless (cabled)
-0x256F | 0xC62F | SpaceMouse Wireless Receiver
-0x256F | 0xC631 | SpaceMouse Pro Wireless (cabled)
-0x256F | 0xC631 | SpaceMouse Pro Wireless
-0x256F | 0xC632 | SpaceMouse Pro Wireless Receiver
-0x256F | 0xC633 | SpaceMouse Enterprise
-0x256F | 0xC635 | SpaceMouse Compact
+### 3Dconexion Device List
+| VID | PID | Buttons | Name
+| --- | ---- | ---- | :---- |
+0x046D | 0xC603 | 10 | Spacemouse Plus XT
+0x046D | 0xC605 | 4 | CADman
+0x046D | 0xC606 | 8 | Spacemouse Classic
+0x046D | 0xC621 | 12 | Spaceball 5000
+0x046D | 0xC623 | 8 | Space Traveller 3D Mouse
+0x046D | 0xC625 | 21 | Space Pilot 3D Mouse
+0x046D | 0xC626 | 2 | Space Navigator 3D Mouse
+0x046D | 0xC627 | 15 | Space Explorer 3D Mouse
+0x046D | 0xC628 | 2 | Space Navigator for Notebooks
+0x046D | 0xC629 | 31 | SpacePilot Pro 3D Mouse
+0x046D | 0xC62B | 15 | Space Mouse Pro (original)
+0x256F | 0xC62E | 2 | SpaceMouse Wireless (cabled)
+0x256F | 0xC62F | 2 | SpaceMouse Wireless Receiver
+0x256F | 0xC631 | 15+ | SpaceMouse Pro Wireless (cabled)
+0x256F | 0xC631 | 15+ | SpaceMouse Pro Wireless
+0x256F | 0xC633 | 31+20 | SpaceMouse Enterprise
+0x256F | 0xC635 | 2 | SpaceMouse Compact
 
 ### NOT Spacemice:
 | VID | PID | Name |
 | --- | ---- | :--- |
+0x256F | 0xC632 | SpaceMouse Pro Wireless Receiver
 0x256F | 0xC651 | CadMouse Wireless
 0x256F | 0xC652 | Universal Receiver
 0x256F | 0xC654 | CadMouse Pro Wireless
 0x256F | 0xC657 | CadMouse Pro Wireless Left
 
+
 ### Data Packet Structure
 The 1st byte of a data packet is the (ReportID) 'Event' number. This is followed by n parameter bytes, (total packet size = 1 + n, and can be: 3, 4, 5, 7 or 13 Bytes).
 
 ---
+**NEED TO VERIFY event for Space Pilot / Pro and Space Mouse Pro.**
 **Logitech VID=0x046d** devices have 3 events types: Translate, Rotate, Buttons. 
 | Event | Word(Bytes) | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | :--- |
@@ -201,13 +203,23 @@ The 1st byte of a data packet is the (ReportID) 'Event' number. This is followed
 0x02 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate (Right Hand Rule).
 0x03 | 1+2/3/4 | BITWISE | 16, 24, 32bits | Each bit is 1 button (combos allowed).
 
-The number of (in use) valid bitwise button bits ranges from 2 to 31, depending on the device. Most of the (VID=0x42d) devices use 16bits (2 byte word) to represent the buttons. However there are 3 notable exceptions:
-- Space Pilot = 24bit (3 bytes)
-- Space Pilot Pro = 32bit (4 bytes)
-- Space Mouse Pro (wired) = 32 bit (4 bytes)
+The number of (in use) valid bitwise button bits ranges from 2 to 31, depending on the device:
+- 2 Button Models and Space Explorer = 16bit (2 bytes).
+- Space Pilot = 24bit (3 bytes).
+- Space Pilot Pro = 32bit (4 bytes).
+- Space Mouse Pro = 32bit (4 bytes).
 
 ----
-**3Dconnexion VID=0x256f** devices have 5 event types: 6DOF Motion (translate+rotate) and 4 types of button events.
+*NEED TO VERIFY THIS!!***
+**SpaceMouse Pro Wireless (2nd gen.)** has 4 event types: 6DOF Motion (translate+rotate) and 2 types of button events.
+| Event | Word(Bytes) | Type | Valid Range | Description |
+| ---- | ---- | ---- | ---- | :--- |
+0x01 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate (Right Handed).
+0x03 | 1+4 | BITWISE | 32bits | Each bit is 1 button (combos allowed).
+0x16 | 1+2+2 | UINT16 | 0, 18-21 | Long press (HOLD) Integer key code for buttons: 1, 2, 3, 4.
+
+----
+**SpaceMouse Enterprise** has 4 event types: 6DOF Motion (translate+rotate) and 3 types of button events.
 | Event | Word(Bytes) | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | :--- |
 0x01 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate (Right Handed).
