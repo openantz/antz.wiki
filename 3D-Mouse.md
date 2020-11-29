@@ -161,32 +161,32 @@ ToDo:
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
 ### Device List with Buttons (physical + virtual) and Event ID's size (excludes 1st byte):
-| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 BITS |
+| VID | PID | Name | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | Buttons 
 | --- | ---- | ---- | ---- | ---- | ---- | :---- |
-0x046d | 0xc603 | Spacemouse Plus XT | 10 | 6 | 6 | 16
-0x046d | 0xc605 | CADman | 4 | 6 | 6 | 16
-0x046d | 0xc606 | Spacemouse Classic | 8 | 6 | 6 | 16
-0x046d | 0xc621 | Spaceball 5000 | 12 | 6 | 6 | 16
-0x046d | 0xc623 | Space Traveller 3D Mouse | 8 | 6 | 6 | 16
-0x046d | 0xc625 | Space Pilot 3D Mouse | 21 | 6 | 6 | 24
-0x046d | 0xc626 | Space Navigator 3D Mouse | 2 | 6 | 6 | 16
-0x046d | 0xc627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16
-0x046d | 0xc628 | Space Navigator for Notebooks | 2 | 6 | 6
-0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32
+0x046d | 0xc603 | Spacemouse Plus XT | 6 | 6 | 16 | 10
+0x046d | 0xc605 | CADman | 6 | 6 | 16 | 4
+0x046d | 0xc606 | Spacemouse Classic| 6 | 6 | 16 | 8 
+0x046d | 0xc621 | Spaceball 5000| 6 | 6 | 16 | 12 
+0x046d | 0xc623 | Space Traveller 3D Mouse | 6 | 6 | 16 | 8
+0x046d | 0xc625 | Space Pilot 3D Mouse | 6 | 6 | 24 | 21
+0x046d | 0xc626 | Space Navigator 3D Mouse | 6 | 6 | 16 | 2
+0x046d | 0xc627 | Space Explorer 3D Mouse | 6 | 6 | 16 | 15
+0x046d | 0xc628 | Space Navigator for Notebooks | 6 | 6 | 16 | 2
+0x046d | 0xc629 | SpacePilot Pro 3D Mouse | ? | ? | 32 | 31
 0x046d | 0xc62b | Space Mouse Pro (original) | 15+4 | 6 | 6 | 32
-0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 2 | ? | ? | ?
-0x256f | 0xc62f | SpaceMouse Wireless | 2 | ? | ? | ?
-0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 15+4 | ? | ? | 32
-0x256f | 0xc631 | SpaceMouse Pro Wireless | 15+4 | ? | ? | 32
-0x256f | 0xc633 | SpaceMouse Enterprise | 31+20 | 12 | n/a | 32
-0x256f | 0xc635 | SpaceMouse Compact | 2 | ? | ? | ?
+0x256f | 0xc62e | SpaceMouse Wireless (cabled) | ? | ? | ? | 2
+0x256f | 0xc62f | SpaceMouse Wireless | ? | ? | ? | 2
+0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | ? | ? | 32 | 15+4
+0x256f | 0xc631 | SpaceMouse Pro Wireless | ? | ? | 32 | 15+4
+0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 32 | 31+20
+0x256f | 0xc635 | SpaceMouse Compact | ? | ? | ? | 2
 
 There are 3 other device specific event types:
 - Space Mouse Pro and SpaceMouse Pro Wireless:
- - Event ID = 0x16 (long press for keys: 1, 2, 3, 4).
+  - Event ID = 0x16 (long press for keys: 1, 2, 3, 4).
 - SpaceMouse Enterprise:
- - Event ID = 0x1c (all keys, including non-bitwise keys).
- - Event ID = 0x1d (long press keys described below).
+  - Event ID = 0x1c (all keys, including some non-bitwise keys).
+  - Event ID = 0x1d (long press keys described below).
 
 ### NOT Spacemice:
 | VID | PID | Name |
