@@ -242,12 +242,14 @@ The BITWISE buttons event 0x03 include the current key state of ALL standard key
   - Press 3 keys and you get an alternating events every 1 sec. The first event has a pair of (int16) key values (low and high word). Then it is followed in the next second by an event with a single (3rd) key in the low word, (may not always be the low-word, more testing needed!) In general, the order appears to be related to key value, (not the order in which keys are pressed).
   - Press 4 keys and you get a pair of alternating dual events.
   - Press 5+ keys and same as 4 keys (the highest value key(s) will not show up).
-  - The BITWISE key event 0x03 doe NOT seem to have a limit on the number of keys.
-
-*There are two types of **Dual Function** keys for SpaceMouse Enterprise: 
-- ALWAYS Dual Function keys: TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE V1], V2[SAVE V2], V3[SAVE V3].
-- ONLY when 'On-Screen Display' is NOT disabled OR when 3DxWare is completely disabled (not installed or service is stopped) or when : 1, 2, 3, 4, 5, 6[], 7[], 8[], 9[], 10, 11, 12.
-Disable On-Screen Display
+  - Two types of **Dual Function** keys have been observed with the SpaceMouse Enterprise: 
+    - Keys that **ALWAYS** behave as Dual Function keys:
+      - TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE V1], V2[SAVE V2], V3[SAVE V3].
+    - Keys that **SOMETIMES** behave as Dual Function:
+      - 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12.
+    - They will NOT generate a Dual Function (event 0x1d) if you 
+      - Check '[X] Disable On-Screen Display' in the Buttons properties dialog.
+      - 3DxWare service is stopped (or not installed at all).
 
 *There is a bug where 3DxWare Properties 'Buttons' lose the ability to set the LCD buttons (1-12) to 'Application -> Cmd 1, 2, 3...).
 
