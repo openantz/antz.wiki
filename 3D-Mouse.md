@@ -160,26 +160,26 @@ ToDo:
 - **Logitech VID = 0x042d** (legacy 3Dconnexion).
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
-### Device List with Event Bytes and Button Count (physical + virtual).
-| VID | PID | Name | Buttons | 0x01 Bits | 0x02 Bits | 0x03 Bits| 
+### Device List with Button Count (physical + virtual) and Event ID (1+n):
+| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 Bytes| 
 | --- | ---- | ---- | ---- | ---- | ---- | :---- |
-0x046D | 0xC603 | Spacemouse Plus XT | 10 |  |  |
-0x046D | 0xC605 | CADman | 4 |
-0x046D | 0xC606 | Spacemouse Classic | 8 |
-0x046D | 0xC621 | Spaceball 5000 | 12
-0x046D | 0xC623 | Space Traveller 3D Mouse | 8 
-0x046D | 0xC625 | Space Pilot 3D Mouse | 21
-0x046D | 0xC626 | Space Navigator 3D Mouse | 2
-0x046D | 0xC627 | Space Explorer 3D Mouse | 15
-0x046D | 0xC628 | Space Navigator for Notebooks | 2 
-0x046D | 0xC629 | SpacePilot Pro 3D Mouse | 31
-0x046D | 0xC62B | Space Mouse Pro (original) | 15
-0x256F | 0xC62E | SpaceMouse Wireless (cabled) | 2 
-0x256F | 0xC62F | SpaceMouse Wireless Receiver | 2
-0x256F | 0xC631 | SpaceMouse Pro Wireless (cabled) | 15+
-0x256F | 0xC631 | SpaceMouse Pro Wireless | 15+
-0x256F | 0xC633 | SpaceMouse Enterprise | 31+20
-0x256F | 0xC635 | SpaceMouse Compact | 2 
+0x046D | 0xC603 | Spacemouse Plus XT | 10 | 1+6 | 1+6 | 1+2
+0x046D | 0xC605 | CADman | 4 | 1+6 | 1+6 | 1+2
+0x046D | 0xC606 | Spacemouse Classic | 8 | 1+6 | 1+6 | 1+2
+0x046D | 0xC621 | Spaceball 5000 | 12 | 1+6 | 1+6 | 1+2
+0x046D | 0xC623 | Space Traveller 3D Mouse | 8 | 1+6 | 1+6 | 1+2
+0x046D | 0xC625 | Space Pilot 3D Mouse | 21 | ? | ? | 1+?
+0x046D | 0xC626 | Space Navigator 3D Mouse | 2 | 1+6 | 1+6 | 1+2
+0x046D | 0xC627 | Space Explorer 3D Mouse | 15 | ? | ? | 1+?
+0x046D | 0xC628 | Space Navigator for Notebooks | 2 | 1+6 | 1+6 | 1+2
+0x046D | 0xC629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 1+?
+0x046D | 0xC62B | Space Mouse Pro (original) | 15 | ? | ? | 1+?
+0x256F | 0xC62E | SpaceMouse Wireless (cabled) | 2 | ? | ? | 1+?
+0x256F | 0xC62F | SpaceMouse Wireless Receiver | 2 | ? | ? | 1+?
+0x256F | 0xC631 | SpaceMouse Pro Wireless (cabled) | 15+ | ? | ? | 1+?
+0x256F | 0xC631 | SpaceMouse Pro Wireless | 15+ | ? | ? | 1+?
+0x256F | 0xC633 | SpaceMouse Enterprise | 31+20 | 1+12 | n/a | 1+4
+0x256F | 0xC635 | SpaceMouse Compact | 2 | ? | ? | 1+?
 
 ### NOT Spacemice:
 | VID | PID | Name |
