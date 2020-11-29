@@ -160,26 +160,26 @@ ToDo:
 - **Logitech VID = 0x042d** (legacy 3Dconnexion).
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
-### 3Dconexion Device List
-| VID | PID | Buttons | Name
-| --- | ---- | ---- | :---- |
-0x046D | 0xC603 | 10 | Spacemouse Plus XT
-0x046D | 0xC605 | 4 | CADman
-0x046D | 0xC606 | 8 | Spacemouse Classic
-0x046D | 0xC621 | 12 | Spaceball 5000
-0x046D | 0xC623 | 8 | Space Traveller 3D Mouse
-0x046D | 0xC625 | 21 | Space Pilot 3D Mouse
-0x046D | 0xC626 | 2 | Space Navigator 3D Mouse
-0x046D | 0xC627 | 15 | Space Explorer 3D Mouse
-0x046D | 0xC628 | 2 | Space Navigator for Notebooks
-0x046D | 0xC629 | 31 | SpacePilot Pro 3D Mouse
-0x046D | 0xC62B | 15 | Space Mouse Pro (original)
-0x256F | 0xC62E | 2 | SpaceMouse Wireless (cabled)
-0x256F | 0xC62F | 2 | SpaceMouse Wireless Receiver
-0x256F | 0xC631 | 15+ | SpaceMouse Pro Wireless (cabled)
-0x256F | 0xC631 | 15+ | SpaceMouse Pro Wireless
-0x256F | 0xC633 | 31+20 | SpaceMouse Enterprise
-0x256F | 0xC635 | 2 | SpaceMouse Compact
+### Device List with Event Bytes and Button Count (physical + virtual).
+| VID | PID | Name | Buttons | 0x01 Bits | 0x02 Bits | 0x03 Bits| 
+| --- | ---- | ---- | ---- | ---- | ---- | :---- |
+0x046D | 0xC603 | Spacemouse Plus XT | 10 |  |  |
+0x046D | 0xC605 | CADman | 4 |
+0x046D | 0xC606 | Spacemouse Classic | 8 |
+0x046D | 0xC621 | Spaceball 5000 | 12
+0x046D | 0xC623 | Space Traveller 3D Mouse | 8 
+0x046D | 0xC625 | Space Pilot 3D Mouse | 21
+0x046D | 0xC626 | Space Navigator 3D Mouse | 2
+0x046D | 0xC627 | Space Explorer 3D Mouse | 15
+0x046D | 0xC628 | Space Navigator for Notebooks | 2 
+0x046D | 0xC629 | SpacePilot Pro 3D Mouse | 31
+0x046D | 0xC62B | Space Mouse Pro (original) | 15
+0x256F | 0xC62E | SpaceMouse Wireless (cabled) | 2 
+0x256F | 0xC62F | SpaceMouse Wireless Receiver | 2
+0x256F | 0xC631 | SpaceMouse Pro Wireless (cabled) | 15+
+0x256F | 0xC631 | SpaceMouse Pro Wireless | 15+
+0x256F | 0xC633 | SpaceMouse Enterprise | 31+20
+0x256F | 0xC635 | SpaceMouse Compact | 2 
 
 ### NOT Spacemice:
 | VID | PID | Name |
