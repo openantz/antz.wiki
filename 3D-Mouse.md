@@ -161,7 +161,7 @@ ToDo:
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
 ### Device List with Buttons (physical + virtual) and Event ID's data size:
-| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | 0x16 | 0x1c | 0x1d
+| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | 0x16 Bytes | 0x1c Bytes | 0x1d Bytes
 | --- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | :---- |
 0x046d | 0xc603 | Spacemouse Plus XT | 10 | 6 | 6 | 16 | n/a | n/a | n/a
 0x046d | 0xc605 | CADman | 4 | 6 | 6 | 16 | n/a | n/a | n/a
@@ -172,12 +172,12 @@ ToDo:
 0x046d | 0xc626 | Space Navigator 3D Mouse | 2 | 6 | 6 | 16 | n/a | n/a | n/a
 0x046d | 0xc627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16 | n/a | n/a | n/a
 0x046d | 0xc628 | Space Navigator for Notebooks | 2 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32 | n/a | n/a? | n/a?
-0x046d | 0xc62b | Space Mouse Pro (original) | 15 | 6 | 6 | 32? | 2+2? | ? | n/a
+0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32 | n/a | ? | ?
+0x046d | 0xc62b | Space Mouse Pro (original) | 15 | 6 | 6 | 32? | 4 | ? | n/a
 0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 2 | ? | ? | 32? | n/a | ? | n/a
-0x256f | 0xc62f | SpaceMouse Wireless | 2 | ? | ? | 32? | n/a | ? | n/a
-0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 15+ | 12? | n/a ? | 32? | n/a | ? | ?
-0x256f | 0xc631 | SpaceMouse Pro Wireless | 15+ | 12? | n/a ? | 32? | n/a | ? | ?
+0x256f | 0xc62f | SpaceMouse Wireless | 2 | ? | ? | ? | n/a | ? | n/a
+0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 15+ | ? | ? | 32? | 4 | ? | ?
+0x256f | 0xc631 | SpaceMouse Pro Wireless | 15+ | ? | ? | 32? | 4 | ? | ?
 0x256f | 0xc633 | SpaceMouse Enterprise | 31+20 | 12 | n/a | 32 | n/a | 2+2 | 2+2
 0x256f | 0xc635 | SpaceMouse Compact | 2 | ? | ? | 32? | n/a | ? | ?
 
