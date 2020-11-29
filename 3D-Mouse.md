@@ -161,37 +161,36 @@ ToDo:
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
 ### Device List with Buttons (physical + virtual) and Event ID's data size:
-| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 BITWISE | 
+| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 BITS |
 | --- | ---- | ---- | ---- | ---- | ---- | :---- |
-0x046D | 0xC603 | Spacemouse Plus XT | 10 | 6 | 6 | 16
-0x046D | 0xC605 | CADman | 4 | 6 | 6 | 16
-0x046D | 0xC606 | Spacemouse Classic | 8 | 6 | 6 | 16
-0x046D | 0xC621 | Spaceball 5000 | 12 | 6 | 6 | 16
-0x046D | 0xC623 | Space Traveller 3D Mouse | 8 | 6 | 6 | 16
-0x046D | 0xC625 | Space Pilot 3D Mouse | 21 | 6 | 6 | 24
-0x046D | 0xC626 | Space Navigator 3D Mouse | 2 | 6 | 6 | 16
-0x046D | 0xC627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16
-0x046D | 0xC628 | Space Navigator for Notebooks | 2 | 6 | 6 | 16
-0x046D | 0xC629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32
-0x046D | 0xC62B | Space Mouse Pro (original) | 15 | 6 | 6 | 32?
-0x256F | 0xC62E | SpaceMouse Wireless (cabled) | 2 | ? | ? | ?
-0x256F | 0xC62F | SpaceMouse Wireless | 2 | ? | ? | ?
-0x256F | 0xC631 | SpaceMouse Pro Wireless (cabled) | 15+ | 12? | ? | 32?
-0x256F | 0xC631 | SpaceMouse Pro Wireless | 15+ | 12? | ? | 32?
-0x256F | 0xC633 | SpaceMouse Enterprise | 31+20 | 12 | n/a | 32
-0x256F | 0xC635 | SpaceMouse Compact | 2 | ? | ? | ?
+0x046d | 0xc603 | Spacemouse Plus XT | 10 | 6 | 6 | 16
+0x046d | 0xc605 | CADman | 4 | 6 | 6 | 16
+0x046d | 0xc606 | Spacemouse Classic | 8 | 6 | 6 | 16
+0x046d | 0xc621 | Spaceball 5000 | 12 | 6 | 6 | 16
+0x046d | 0xc623 | Space Traveller 3D Mouse | 8 | 6 | 6 | 16
+0x046d | 0xc625 | Space Pilot 3D Mouse | 21 | 6 | 6 | 24
+0x046d | 0xc626 | Space Navigator 3D Mouse | 2 | 6 | 6 | 16
+0x046d | 0xc627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16
+0x046d | 0xc628 | Space Navigator for Notebooks | 2 | 6 | 6 | 16
+0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32
+0x046d | 0xc62b | Space Mouse Pro (original) | 15 | 6 | 6 | 32?
+0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 2 | ? | ? | ?
+0x256f | 0xc62f | SpaceMouse Wireless | 2 | ? | ? | ?
+0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 15+ | 12? | n/a ? | 32?
+0x256f | 0xc631 | SpaceMouse Pro Wireless | 15+ | 12? | n/a ? | 32?
+0x256f | 0xc633 | SpaceMouse Enterprise | 31+20 | 12 | n/a | 32
+0x256f | 0xc635 | SpaceMouse Compact | 2 | ? | ? | ?
 
 *Event data size excludes the 1st byte of the data packet event ID, (packet size = 1 + data size).
 
 ### NOT Spacemice:
 | VID | PID | Name |
 | --- | ---- | :--- |
-0x256F | 0xC632 | SpaceMouse Pro Wireless Receiver
-0x256F | 0xC651 | CadMouse Wireless
-0x256F | 0xC652 | Universal Receiver
-0x256F | 0xC654 | CadMouse Pro Wireless
-0x256F | 0xC657 | CadMouse Pro Wireless Left
-
+0x256f | 0xc632 | SpaceMouse Pro Wireless Receiver
+0x256f | 0xc651 | CadMouse Wireless
+0x256f | 0xc652 | Universal Receiver
+0x256f | 0xc654 | CadMouse Pro Wireless
+0x256f | 0xc657 | CadMouse Pro Wireless Left
 
 ### Data Packet Structure
 The 1st byte of a data packet is the (ReportID) 'Event' number. This is followed by n parameter bytes, (total packet size = 1 + n, and can be: 3, 4, 5, 7 or 13 Bytes).
