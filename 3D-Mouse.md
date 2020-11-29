@@ -199,7 +199,7 @@ There are 3 other device specific event types:
 ### Data Packet Structure
 The 1st byte of a data packet is the (ReportID) 'Event' ID number. This is followed by n parameter bytes, (total packet size = 1 + n, and can be: 3, 4, 5, 7 or 13 Bytes).
 
-Note that regardless of the valid data size, the raw packet size (eg. hid.dwSizeHid) reports as 7 bytes for all devices with VID = 0x46d and 13 bytes for VID = 0x256f.
+Note that regardless of the actual (usable) packet data size, the reported packet size (eg. hid.dwSizeHid) will be 7 bytes for all devices with VID = 0x46d and 13 bytes for VID = 0x256f.
 
 ---
 **NEED TO VERIFY event for Space Pilot / Pro and Space Mouse Pro.**
