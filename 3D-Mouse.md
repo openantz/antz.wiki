@@ -197,7 +197,9 @@ There are 3 other device specific event types:
 0x256f | 0xc657 | CadMouse Pro Wireless Left
 
 ### Data Packet Structure
-The 1st byte of a data packet is the (ReportID) 'Event' number. This is followed by n parameter bytes, (total packet size = 1 + n, and can be: 3, 4, 5, 7 or 13 Bytes).
+The 1st byte of a data packet is the (ReportID) 'Event' ID number. This is followed by n parameter bytes, (total packet size = 1 + n, and can be: 3, 4, 5, 7 or 13 Bytes).
+
+Note that regardless of the valid data size, the raw packet size (eg. hid.dwSizeHid) reports as 7 bytes for all devices with VID = 0x46d and 13 bytes for VID = 0x256f.
 
 ---
 **NEED TO VERIFY event for Space Pilot / Pro and Space Mouse Pro.**
@@ -208,7 +210,7 @@ The 1st byte of a data packet is the (ReportID) 'Event' number. This is followed
 0x02 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate (Right Hand Rule).
 0x03 | 1+2/3/4 | BITWISE | 16, 24, 32bits | Each bit is 1 button (combos allowed).
 
-The number of (in use) valid bitwise button packet bits ranges from 2 to 31. The valid packet data is described in the [table above](3D-Mouse#device-list-with-buttons-physical--virtual-and-event-ids-size-excludes-1st-byte). 
+The number of (in use) valid bitwise button packet bits ranges from 2 to 31. The valid packet data size is described in the [table above](3D-Mouse#device-list-with-buttons-physical--virtual-and-event-ids-size-excludes-1st-byte). 
 
 ----
 *NEED TO VERIFY THIS!!***
