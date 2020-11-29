@@ -172,8 +172,8 @@ ToDo:
 0x046d | 0xc626 | Space Navigator 3D Mouse | 2 | 6 | 6 | 16 | n/a | n/a | n/a
 0x046d | 0xc627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16 | n/a | n/a | n/a
 0x046d | 0xc628 | Space Navigator for Notebooks | 2 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32 | n/a | ? | ?
-0x046d | 0xc62b | Space Mouse Pro (original) | 15 | 6 | 6 | 32? | 4 | ? | n/a
+0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32 | n/a | n/a | n/a
+0x046d | 0xc62b | Space Mouse Pro (original) | 15 | 6 | 6 | 32? | 4 | n/a | n/a
 0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 2 | ? | ? | 32? | n/a | ? | n/a
 0x256f | 0xc62f | SpaceMouse Wireless | 2 | ? | ? | ? | n/a | ? | n/a
 0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 15+ | ? | ? | 32? | 4 | ? | ?
