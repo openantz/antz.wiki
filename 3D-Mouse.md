@@ -177,7 +177,7 @@ ToDo:
 0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 6 | n/a | 16 | 2
 0x256f | 0xc62f | SpaceMouse Wireless | 6 | 6 | 16 | 2
 0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | ? | ? | 32 | 15+4
-0x256f | 0xc631 | SpaceMouse Pro Wireless | ? | ? | 32 | 15+4
+0x256f | 0xc632 | SpaceMouse Pro Wireless | ? | ? | 32 | 15+4
 0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 32 | 31+20
 0x256f | 0xc635 | SpaceMouse Compact | 6 | 6 | 16 | 2
 
@@ -191,7 +191,6 @@ There are 3 other device specific event types:
 ### NOT Spacemice:
 | VID | PID | Name |
 | --- | ---- | :--- |
-0x256f | 0xc632 | SpaceMouse Pro Wireless Receiver
 0x256f | 0xc651 | CadMouse Wireless
 0x256f | 0xc652 | Universal Receiver
 0x256f | 0xc654 | CadMouse Pro Wireless
@@ -209,11 +208,7 @@ The 1st byte of a data packet is the (ReportID) 'Event' number. This is followed
 0x02 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate (Right Hand Rule).
 0x03 | 1+2/3/4 | BITWISE | 16, 24, 32bits | Each bit is 1 button (combos allowed).
 
-The number of (in use) valid bitwise button bits ranges from 2 to 31, depending on the device:
-- 2 Button Models and Space Explorer = 16bit (2 bytes).
-- Space Pilot = 24bit (3 bytes).
-- Space Pilot Pro = 32bit (4 bytes).
-- Space Mouse Pro = 32bit (4 bytes).
+The number of (in use) valid bitwise button packet bits ranges from 2 to 31. The valid packet data is described in the [table above](3D-Mouse#device-list-with-buttons-physical--virtual-and-event-ids-size-excludes-1st-byte). 
 
 ----
 *NEED TO VERIFY THIS!!***
@@ -265,9 +260,9 @@ The BITWISE buttons event 0x03 include the current key state of ALL standard key
       - TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE V1], V2[SAVE V2], V3[SAVE V3].
     - Keys that **SOMETIMES** behave as Dual Function:
       - 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12.
-    - They will NOT generate a Dual Function (event 0x1d) if you 
-      - Check '[X] Disable On-Screen Display' in the Buttons properties dialog.
-      - 3DxWare service is stopped (or not installed at all).
+      - They will NOT generate a Dual Function (event 0x1d) if you 
+        - Check '[X] Disable On-Screen Display' in the Buttons properties dialog.
+        - 3DxWare service is stopped (or not installed at all).
 
 *There is a bug where 3DxWare Properties 'Buttons' lose the ability to set the LCD buttons (1-12) to 'Application -> Cmd 1, 2, 3...).
 
