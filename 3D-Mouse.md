@@ -173,13 +173,14 @@ ToDo:
 0x046D | 0xC627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16
 0x046D | 0xC628 | Space Navigator for Notebooks | 2 | 6 | 6 | 16
 0x046D | 0xC629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32
-0x046D | 0xC62B | Space Mouse Pro (original) | 15 | ? | ? | ?
+0x046D | 0xC62B | Space Mouse Pro (original) | 15 | 6 | 6 | 32?
 0x256F | 0xC62E | SpaceMouse Wireless (cabled) | 2 | ? | ? | ?
 0x256F | 0xC62F | SpaceMouse Wireless | 2 | ? | ? | ?
-0x256F | 0xC631 | SpaceMouse Pro Wireless (cabled) | 15+ | ? | ? | ?
-0x256F | 0xC631 | SpaceMouse Pro Wireless | 15+ | ? | ? | ?
-0x256F | 0xC633 | SpaceMouse Enterprise | 31+20 | 1+12 | n/a | 32
+0x256F | 0xC631 | SpaceMouse Pro Wireless (cabled) | 15+ | 12? | ? | 32?
+0x256F | 0xC631 | SpaceMouse Pro Wireless | 15+ | 12? | ? | 32?
+0x256F | 0xC633 | SpaceMouse Enterprise | 31+20 | 12 | n/a | 32
 0x256F | 0xC635 | SpaceMouse Compact | 2 | ? | ? | ?
+
 *Event data size excludes the 1st byte of the data packet event ID, (packet size = 1 + data size).
 
 ### NOT Spacemice:
