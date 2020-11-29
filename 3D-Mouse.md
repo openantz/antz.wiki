@@ -161,25 +161,25 @@ ToDo:
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
 ### Device List with Buttons (physical + virtual) and Event ID's size (excludes 1st byte):
-| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | 0x16 Bytes | 0x1c Bytes | 0x1d Bytes
-| --- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | :---- |
-0x046d | 0xc603 | Spacemouse Plus XT | 10 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc605 | CADman | 4 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc606 | Spacemouse Classic | 8 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc621 | Spaceball 5000 | 12 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc623 | Space Traveller 3D Mouse | 8 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc625 | Space Pilot 3D Mouse | 21 | 6 | 6 | 24 | n/a | n/a | n/a
-0x046d | 0xc626 | Space Navigator 3D Mouse | 2 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc628 | Space Navigator for Notebooks | 2 | 6 | 6 | 16 | n/a | n/a | n/a
-0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32 | n/a | n/a | n/a
-0x046d | 0xc62b | Space Mouse Pro (original) | 15+4 | 6 | 6 | 32 | 4 | n/a | n/a
-0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 2 | ? | ? | ? | n/a | n/a | n/a
-0x256f | 0xc62f | SpaceMouse Wireless | 2 | ? | ? | ? | n/a | n/a | n/a
-0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 15+4 | ? | ? | 32 | 4 | n/a | n/a
-0x256f | 0xc631 | SpaceMouse Pro Wireless | 15+4 | ? | ? | 32 | 4 | n/a | n/a
-0x256f | 0xc633 | SpaceMouse Enterprise | 31+20 | 12 | n/a | 32 | n/a | 2+2 | 2+2
-0x256f | 0xc635 | SpaceMouse Compact | 2 | ? | ? | ? | n/a | n/a | n/a
+| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 BITS |
+| --- | ---- | ---- | ---- | ---- | ---- | :---- |
+0x046d | 0xc603 | Spacemouse Plus XT | 10 | 6 | 6 | 16
+0x046d | 0xc605 | CADman | 4 | 6 | 6 | 16
+0x046d | 0xc606 | Spacemouse Classic | 8 | 6 | 6 | 16
+0x046d | 0xc621 | Spaceball 5000 | 12 | 6 | 6 | 16
+0x046d | 0xc623 | Space Traveller 3D Mouse | 8 | 6 | 6 | 16
+0x046d | 0xc625 | Space Pilot 3D Mouse | 21 | 6 | 6 | 24
+0x046d | 0xc626 | Space Navigator 3D Mouse | 2 | 6 | 6 | 16
+0x046d | 0xc627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16
+0x046d | 0xc628 | Space Navigator for Notebooks | 2 | 6 | 6
+0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32
+0x046d | 0xc62b | Space Mouse Pro (original) | 15+4 | 6 | 6 | 32
+0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 2 | ? | ? | ?
+0x256f | 0xc62f | SpaceMouse Wireless | 2 | ? | ? | ?
+0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 15+4 | ? | ? | 32
+0x256f | 0xc631 | SpaceMouse Pro Wireless | 15+4 | ? | ? | 32
+0x256f | 0xc633 | SpaceMouse Enterprise | 31+20 | 12 | n/a | 32
+0x256f | 0xc635 | SpaceMouse Compact | 2 | ? | ? | ?
 
 There are 3 other device specific event types:
 - Space Mouse Pro and SpaceMouse Pro Wireless:
