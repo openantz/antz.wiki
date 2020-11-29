@@ -161,27 +161,27 @@ ToDo:
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
 ### Device List with Buttons (physical + virtual) and Event ID's data size:
-| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 BITS |
-| --- | ---- | ---- | ---- | ---- | ---- | :---- |
-0x046d | 0xc603 | Spacemouse Plus XT | 10 | 6 | 6 | 16
-0x046d | 0xc605 | CADman | 4 | 6 | 6 | 16
-0x046d | 0xc606 | Spacemouse Classic | 8 | 6 | 6 | 16
-0x046d | 0xc621 | Spaceball 5000 | 12 | 6 | 6 | 16
-0x046d | 0xc623 | Space Traveller 3D Mouse | 8 | 6 | 6 | 16
-0x046d | 0xc625 | Space Pilot 3D Mouse | 21 | 6 | 6 | 24
-0x046d | 0xc626 | Space Navigator 3D Mouse | 2 | 6 | 6 | 16
-0x046d | 0xc627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16
-0x046d | 0xc628 | Space Navigator for Notebooks | 2 | 6 | 6 | 16
-0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32
-0x046d | 0xc62b | Space Mouse Pro (original) | 15 | 6 | 6 | 32?
-0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 2 | ? | ? | ?
-0x256f | 0xc62f | SpaceMouse Wireless | 2 | ? | ? | ?
-0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 15+ | 12? | n/a ? | 32?
-0x256f | 0xc631 | SpaceMouse Pro Wireless | 15+ | 12? | n/a ? | 32?
-0x256f | 0xc633 | SpaceMouse Enterprise | 31+20 | 12 | n/a | 32
-0x256f | 0xc635 | SpaceMouse Compact | 2 | ? | ? | ?
+| VID | PID | Name | Buttons | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | 0x16 | 0x1c | 0x1d
+| --- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | :---- |
+0x046d | 0xc603 | Spacemouse Plus XT | 10 | 6 | 6 | 16 | n/a | n/a | n/a
+0x046d | 0xc605 | CADman | 4 | 6 | 6 | 16 | n/a | n/a | n/a
+0x046d | 0xc606 | Spacemouse Classic | 8 | 6 | 6 | 16 | n/a | n/a | n/a
+0x046d | 0xc621 | Spaceball 5000 | 12 | 6 | 6 | 16 | n/a | n/a | n/a
+0x046d | 0xc623 | Space Traveller 3D Mouse | 8 | 6 | 6 | 16 | n/a | n/a | n/a
+0x046d | 0xc625 | Space Pilot 3D Mouse | 21 | 6 | 6 | 24 | n/a | n/a | n/a
+0x046d | 0xc626 | Space Navigator 3D Mouse | 2 | 6 | 6 | 16 | n/a | n/a | n/a
+0x046d | 0xc627 | Space Explorer 3D Mouse | 15 | 6 | 6 | 16 | n/a | n/a | n/a
+0x046d | 0xc628 | Space Navigator for Notebooks | 2 | 6 | 6 | 16 | n/a | n/a | n/a
+0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 31 | ? | ? | 32 | n/a | n/a? | n/a?
+0x046d | 0xc62b | Space Mouse Pro (original) | 15 | 6 | 6 | 32? | 2+2? | ? | n/a
+0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 2 | ? | ? | 32? | n/a | ? | n/a
+0x256f | 0xc62f | SpaceMouse Wireless | 2 | ? | ? | 32? | n/a | ? | n/a
+0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 15+ | 12? | n/a ? | 32? | n/a | ? | ?
+0x256f | 0xc631 | SpaceMouse Pro Wireless | 15+ | 12? | n/a ? | 32? | n/a | ? | ?
+0x256f | 0xc633 | SpaceMouse Enterprise | 31+20 | 12 | n/a | 32 | n/a | 2+2 | 2+2
+0x256f | 0xc635 | SpaceMouse Compact | 2 | ? | ? | 32? | n/a | ? | ?
 
-*Event data size excludes the 1st byte of the data packet event ID, (packet size = 1 + data size).
+*Event data size excludes the 1st byte of the data packet event ID, (packet size = 1 + data size). Also, the events 0x16, 0x1c and 0x1d are a pair of (UINT16) 2 byte words designated as 2+2.
 
 ### NOT Spacemice:
 | VID | PID | Name |
