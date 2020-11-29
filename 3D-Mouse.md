@@ -206,7 +206,7 @@ The number of (in use) valid bitwise button bits ranges from 2 to 31, depending 
 - Space Pilot Pro = 32bit (4 bytes)
 - Space Mouse Pro (wired) = 32 bit (4 bytes)
 
-**3Dconnexion VID=0x256f** devices one event type for motion (translate with rotate) and several types of button events as follows:
+**3Dconnexion VID=0x256f** devices have 5 event types: 6DOF Motion (translate+rotate) and 4 types of button events.
 | Event | Word(Bytes) | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | :--- |
 0x01 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate (Right Handed).
