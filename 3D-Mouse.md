@@ -232,6 +232,8 @@ There are 4 device specific button event types:
 0x03 | 4 | 1+3 | BITWISE | 0-19? | Space Pilot (*some docs says 21+ buttons)
 0x03 | 5 | 1+4 | BITWISE | 0-30 | SpacePilot Pro, SpaceMouse Pro's & Enterprise
 
+*Bit Range is defined as bit position (eg. 0-31), vs the corresponding button number 1-32 (offset by +1).
+
 The valid button packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) (table above). Note that the packet size (bytes) includes the 1st byte event ID, and hence is not the same as the valid button bits.
 
 The buttons are represented BITWISE, as follows:
