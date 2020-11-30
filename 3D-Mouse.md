@@ -163,7 +163,7 @@ ToDo:
 ### Device List with Buttons (physical + virtual) and Event ID's size (excludes 1st byte):
 | VID | PID | Name | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | Buttons 
 | --- | ---- | ---- | ---- | ---- | ---- | :---- |
-0x046d | 0xc603 | Spacemouse Plus XT | 6 | 6 | 16 | 10
+0x046d | 0xc603 | *Spacemouse Plus XT | ? | ? | ? | 10
 0x046d | 0xc605 | CADman | 6 | 6 | 16 | 4
 0x046d | 0xc606 | Spacemouse Classic| 6 | 6 | 16 | 8 
 0x046d | 0xc621 | Spaceball 5000| 6 | 6 | 16 | 12 
@@ -180,6 +180,8 @@ ToDo:
 0x256f | 0xc632 | SpaceMouse Pro Wireless | 12 | n/a | 32 | 15+4
 0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 32 | 31+20
 0x256f | 0xc635 | SpaceMouse Compact | 12 | n/a | 16 | 2
+
+*We are missing information on the Spacemouse Plus XT, (the HID schema is likely completely different).
 
 There are 3 other device specific event types:
 - Space Mouse Pro and SpaceMouse Pro Wireless:
@@ -199,11 +201,10 @@ There are 3 other device specific event types:
 ### Data Packet Structure
 The 1st byte of a data packet is the (ReportID) 'Event' ID number. This is followed by n parameter bytes, (total packet size = 1 + n, and can be: 3, 4, 5, 7 or 13 Bytes).
 
-Note that (MSW) GetRawInputData() doesn't return correct data size, (eg. hid.dwSizeHid) will always show 7 bytes for all devices with VID = 0x46d and 13 bytes for VID = 0x256f. The actual data packet size depends on the device and event type as described below.
+Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not the valid data size: eg. Space Navigator event 0x03 will report 7 byte size, but is only a 3 byte packet and the extra bytes will contain garbage, (leftover bits from the motion data).
 
 ---
-**NEED TO VERIFY event type 0x01 and/or 0x02 for SpaceMous Pro Wireless.**
-
+**NEED TO VERIFY event for Space Pilot / Pro and Space Mouse Pro.**
 **Logitech VID=0x046d** devices have 3 events types: Translate, Rotate, Buttons. 
 | Event | Word(Bytes) | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | :--- |
