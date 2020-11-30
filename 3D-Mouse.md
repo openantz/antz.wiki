@@ -199,27 +199,27 @@ Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not
 
 ---
 **Logitech VID=0x046d** devices use two events for 6DOF motion: 
-| Event | Size | Words (Bytes) | Type | Valid Range | Description |
+| Event | Size | Words (Bytes) | Type | In-use Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 7 | 1+2+2+2 | INT16 | -512 to 511 | XYZ Translate
-0x02 | 7 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate.
+0x02 | 7 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate
 
 All devices use 'Right Handed Coordinates' (Translate) and the 'Right Hand Rule' (Rotate).
 
 ----
 **3Dconnexion VID=0x256f** devices use a single 6DOF motion event:
-| Event | Size | Words (Bytes) | Type | Valid Range | Description |
+| Event | Size | Words (Bytes) | Type | In-use Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 13 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate
 
 ----
 **ALL devices** have the bitwise button Event ID 0x03: 
-| Event | Size | Words (Bytes) | Type | In-use Range | Description |
+| Event | Size | Words (Bytes) | Type | In-use Range | Devices |
 | ---- | ---- | ---- | ---- | ---- | :--- |
-0x03 | 3 | 1+2 | BITWISE | 2 - 15 bits | See [Device List] for 16bit models.
-0x03 | 4 | 1+3 | BITWISE | 2 - 21? bits | Space Pilot.
-0x03 | 5 | 1+4 | BITWISE | 2 - 31 bits | SpacePilot Pro (only).
-0x03 | 5 | 1+4 | BITWISE | 2 - 27 bits | SpaceMouse Pro's & Enterprise (with gaps).
+0x03 | 3 | 1+2 | BITWISE | 2 - 15 bits | See [Device List](3D-Mouse#device-list) for 16bit models
+0x03 | 4 | 1+3 | BITWISE | 2 - 21 bits | Space Pilot
+0x03 | 5 | 1+4 | BITWISE | 2 - 31 bits | SpacePilot Pro
+0x03 | 5 | 1+4 | BITWISE | 2 - 27 bits | SpaceMouse Pro's & SM Enterprise (with gaps)
 
 The buttons are represented BITWISE, as follows:
 - Each bit represents one button.
