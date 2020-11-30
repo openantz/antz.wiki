@@ -226,23 +226,23 @@ There are 4 device specific button event types:
 
 ----
 **ALL devices** have the BITWISE button Event ID 0x03: 
-| Event | Size | Words (Bytes) | Type | Range | Devices |
+| Event | Size | Words (Bytes) | Type | Bit Range | Devices |
 | ---- | ---- | ---- | ---- | ---- | :--- |
-0x03 | 3 | 1+2 | BITWISE | 2-15 bits | See [Device List](3D-Mouse#device-list) for 16bit models
-0x03 | 4 | 1+3 | BITWISE | 20? bits | Space Pilot (*marketing docs says 21+)
-0x03 | 5 | 1+4 | BITWISE | 31 bits | SpacePilot Pro, SpaceMouse Pro's & Enterprise
+0x03 | 3 | 1+2 | BITWISE | 0-15 | See [Device List](3D-Mouse#device-list) for 16bit models
+0x03 | 4 | 1+3 | BITWISE | 0-19? | Space Pilot (*some docs says 21+ buttons)
+0x03 | 5 | 1+4 | BITWISE | 0-30 | SpacePilot Pro, SpaceMouse Pro's & Enterprise
 
 The valid button packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) (table above). Note that the packet size (bytes) includes the 1st byte event ID, and hence is not the same as the valid button bits.
 
 The buttons are represented BITWISE, as follows:
 - Each bit represents one button, UP = 0 and DOWN = 1.
 - Key-combos are allowed, therefore you must mask each bit to determine the button states.
-- SpaceMouse Enterprise have special 'Dual Function' key event (0x1d) that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
+- SpaceMouse Enterprise has a special 'Dual Function' key event (0x1d) that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
   - Space Mouse Pro and SpaceMouse Pro Wireless (2nd gen) also have a 'Dual Function' key event (0x16) that may behave similary, TESTING NEEDED.
 - Some devices have gaps in the button bits used:
   - SpaceMouse Pro's: 0-9, 12-15 and 22-26.
   - SpaceMouse Enterprise: 0-2, 4-5, 8, 10 and 12-26.
-  - Space Pilot: all bits 0-31.
+  - Space Pilot: 0-30 (no gaps).
 - No known device uses the last bit (0x80000000).
 
 ----
