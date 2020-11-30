@@ -160,7 +160,7 @@ ToDo:
 - **Logitech VID = 0x042d** (legacy 3Dconnexion).
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
-### Device List with Buttons (physical + virtual) and Event ID's size (excludes 1st byte):
+### Device List with data size by Event ID (0x01..) and Buttons (physical + virtual):
 | VID | PID | Name | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | Buttons 
 | --- | ---- | ---- | ---- | ---- | ---- | :---- |
 0x046d | 0xc603 | *Spacemouse Plus XT | ? | ? | ? | 10
@@ -181,14 +181,14 @@ ToDo:
 0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 32 | 31+20
 0x256f | 0xc635 | SpaceMouse Compact | 12 | n/a | 16 | 2
 
-*We are missing information on the Spacemouse Plus XT, (the HID schema is likely completely different).
+*Spacemouse Plus XT may have a completely different HID schema.
 
 There are 3 other device specific event types:
 - Space Mouse Pro and SpaceMouse Pro Wireless:
-  - Event ID = 0x16 (long press for keys: 1, 2, 3, 4).
+  - Event ID = 0x16 (Dual Function keys: 1, 2, 3, 4).
 - SpaceMouse Enterprise:
   - Event ID = 0x1c (all keys, including some non-bitwise keys).
-  - Event ID = 0x1d (long press keys described below).
+  - Event ID = 0x1d (Dual Function keys described below).
 
 ### NOT Spacemice:
 | VID | PID | Name |
