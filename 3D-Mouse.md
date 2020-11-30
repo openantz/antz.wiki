@@ -214,6 +214,10 @@ All devices use 'Right Handed Coordinates' (Translate) and the 'Right Hand Rule'
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 13 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate
 
+Avoid mixing up VID families:
+- Space Mouse Pro (original) VID = 0x46d and therefore uses the 2 separate motion events.
+- SpaceMouse Pro Wireless (2nd gen) VID = 0x256f and has a combined 6DOF motion event.
+
 ----
 ### Button Events
 
