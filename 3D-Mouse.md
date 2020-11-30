@@ -275,24 +275,32 @@ The 3 separate button events (0x03, 0x1c and 0x1d) are related:
   - Press 3 keys and you get an alternating events every 1 sec. The first event has a pair of (int16) key values (low and high word). Then it is followed in the next second by an event with a single (3rd) key in the low word, (may not always be the low-word, more testing needed!) In general, the order appears to be related to key value, (not the order in which keys are pressed).
   - Press 4 keys and you get a pair of alternating dual events.
   - Press 5+ keys and same as 4 keys (the highest value key(s) will not show up).
-  - Two types of **Dual Function** keys have been observed with the SpaceMouse Enterprise: 
+  - There appears to be two types of **Dual Function** keys for the SM Enterprise: 
     - Keys that **ALWAYS** behave as Dual Function keys:
       - TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE V1], V2[SAVE V2], V3[SAVE V3].
     - Keys that **SOMETIMES** behave as Dual Function:
       - 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12.
       - They will NOT generate a Dual Function (event 0x1d) if you 
         - Check '[X] Disable On-Screen Display' in the Buttons properties dialog.
-        - 3DxWare service is stopped (or not installed at all).
+        - VERIFY!!! 3DxWare service is stopped (or not installed at all)?
+        - You WILL get this HID event if the 3DxWare driver is NOT installed.
 
 *There is a bug where 3DxWare Properties 'Buttons' lose the ability to set the LCD buttons (1-12) to 'Application -> Cmd 1, 2, 3...).
 
 ----
-We plan to add device specific lists for all active buttons, but meanwhile:
-A set of device specific key events are defined in the 'Base.xml' file found within the 3DX Windows driver folder at '../Program Files/3Dconnexion/3DxWare/3DxWinCore64/Base.xml'. These are device subsets of the complete key list defined in the 'virtualkeys.hpp' SDK header file. This information is a from a (helpful) discussion here:
+### Useful Resources
+We plan to add device specific key lists with each event type, but meanwhile:
+
+- A set of (current) device specific key HID event ID types and key values are defined in the 'Base.xml' file found within the 3DX Windows driver folder at '../Program Files/3Dconnexion/3DxWare/3DxWinCore64/Base.xml'
+  - Note that Base.xml does NOT include all devices, nor the event 0x03 bitmask values for the SpaceMouse Enterprise. However, you can interpret the integer value (event 0x1c) as the bitmask bit position. Also, the 'SpacePilot Pro' schema (same file) lists the key 'Mask' values for event 0x03, and they are the same values as the (subset of) keys used by SM Enterprise.
+  - Also, the Base.xml file contains reference to a 'V3DK_VIRTUALLCD' key ID (V3DKID) that does NOT appear in any enumerated lists in any of the header files (eg. virutalkeys.hpp). Also, that if you hold such keys (eg. SM Pro or SM Enterprise 1, 2, 4...), that you will get the same behavior as other Dual Function keys (eg. SM Pro event 0x16 or SM Enterprise event 0x1d) with the same key value as a short press event (0x03 and/or 0x1c). Further there is no clear.
+
+- A complete list of all keys per device is defined in the 'virtualkeys.hpp' header file, provided with 3Dconnexion SDK (..\sdk\Inc\vurtualkeys.hpp'
+  - This includes the (different) key ordering used by older devices (eg. Space Explorer).
+
+- Ther is also a (helpful) discussion here:
 
 https://forum.3dconnexion.com/viewtopic.php?f=19&t=39870
-
-Note that the Base.xml file contains reference to a key 'VIRTUALLCD' that does NOT appear in the enumerated list of key constants. Also, that if you hold such keys (eg. SM Enterprise 6, 7, 8, 9), that you will get the same behavior as other Dual Function keys (eg. Event 0x1d with the same key value as a short press 0x1c event.)
 
 ----
 #### HW BUG in SpaceMouse Enterprise:
