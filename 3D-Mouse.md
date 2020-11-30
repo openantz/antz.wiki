@@ -213,38 +213,37 @@ All devices use 'Right Handed Coordinates' (Translate) and the 'Right Hand Rule'
 0x01 | 13 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate
 
 ----
+### Button Events
+
+There are 4 device specific button event types:
+- All devices:
+  - Event ID = 0x03 Bitwise buttons.
+- Space Mouse Pro and SpaceMouse Pro Wireless:
+  - Event ID = 0x16 Bitwise 'Dual Function' keys: 1, 2, 3, 4.
+- SpaceMouse Enterprise:
+  - Event ID = 0x1c Integer key code for All keys, including non-bitwise keys.
+  - Event ID = 0x1d Integer key code 'Dual Function' keys (described below).
+
+----
 **ALL devices** have the BITWISE button Event ID 0x03: 
 | Event | Size | Words (Bytes) | Type | Range | Devices |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x03 | 3 | 1+2 | BITWISE | 2-15 bits | See [Device List](3D-Mouse#device-list) for 16bit models
-0x03 | 4 | 1+3 | BITWISE | 20 bits | Space Pilot (*marketing docs says 21+)
-0x03 | 5 | 1+4 | BITWISE | 31 bits | SpacePilot Pro
-0x03 | 5 | 1+4 | BITWISE | 27 bits | SpaceMouse Pro's & SM Enterprise
+0x03 | 4 | 1+3 | BITWISE | 20? bits | Space Pilot (*marketing docs says 21+)
+0x03 | 5 | 1+4 | BITWISE | 31 bits | SpacePilot Pro, SpaceMouse Pro's & Enterprise
+
+The valid button packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) (table above). Note that the packet size (bytes) includes the 1st byte event ID, and hence is not the same as the valid button bits.
 
 The buttons are represented BITWISE, as follows:
-- Each bit represents one button.
-- Key-combos are allowed, so you need to mask each bit to determine a particular button.
-- UP is 0 and DOWN is 1.
-- Some devices, (eg. SM Enterprise...) have special 'Dual Function' keys that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
-
-The valid button packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) (table above). Note that the packet size (bytes) includes the 1st byte event ID, and hence is not the same as the valid button bits
-
- of 'in use' button bits (ranging from 2-31),
-  and is not always contiguous, (the bits in use can have gaps).
-
-- There are up to 31 BITWISE keys, as follows:
-  - Each BIT represents 1 key and supports key combos (up to 4 keys, more has undefined behaviour).
-  - No known device uses the last bit (0x80000000).
-  - You get an 'all clear' key up event when a Dual Function key is activated (the bitfield is all zero's).
-  - Buttons are not contiguous: eg. SpaceMouse Pro Wireless (gen 2) has gaps in the numbering sequence.
-  - Key combo's with the special 'Dual Function' keys can generate odd results (see BUG below).
-
-There are 3 other device specific button event types:
-- Space Mouse Pro and SpaceMouse Pro Wireless:
-  - Event ID = 0x16 (Dual Function keys: 1, 2, 3, 4).
-- SpaceMouse Enterprise:
-  - Event ID = 0x1c (all keys, including some non-bitwise keys).
-  - Event ID = 0x1d (Dual Function keys described below).21
+- Each bit represents one button, UP = 0 and DOWN = 1.
+- Key-combos are allowed, therefore you must mask each bit to determine the button states.
+- There are gaps in the in-use buttons for some devices:
+  - SpaceMouse Pro's use bits 0-9, 12-15 and 22-26.
+  - SpaceMouse Enterprise use bits 0-2, 4-5, 8, 10 and 12-26.
+  - Space Pilot use all bits 0-31.
+- SpaceMouse Enterprise have special 'Dual Function' key event (0x1d) that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
+  - Space Mouse Pro and SpaceMouse Pro Wireless (2nd gen) also have a 'Dual Function' key event (0x16) that may behave similary, TESTING NEEDED.
+- No known device uses the last bit (0x80000000).
 
 ----
 **Space Mouse Pro and SpaceMouse Pro Wireless** have an additional event for 'Dual Function' keys:
@@ -277,6 +276,7 @@ The 3 separate button events (0x03, 0x1c and 0x1d) are related:
   - For short key presses you get the same INTEGER value(s) from event 0x1c. The first 31 key codes match the bit position of event 0x03 bitfield.
   - Key combos up to 2 keys, will use both the low (default) and high word, (3+ keys can cause undefined behaviour).
   - An 'all clear' key up event occurs with the special 'Dual Function' keys as outlined below.
+- Key combo's with BITWISE key(s) and 'Dual Function' key(s) can generate odd results, (similar to below).
 - Event 0x1d Dual Function keys will alternate up to 4 different key codes:
   - This event ONLY happens after holding one of the dual function keys for 1+ seconds.
   - A hold down key event (0x1d) is immediately followed by a pair of 'clear all' key events (0x03 and 0x1c) which have all zero's.
@@ -328,6 +328,9 @@ SpaceMouse Enterprise HW BUG:
   - We observed that with 3DxWare64_v10-6-5_r3156 the ability to load saved Property settings did not work. This appears to be fixed with 3DxWare64_v10-7-0_r3248.
 - Functionality Request:
   - It would be very useful if you could load the Property settings to a different app. A common use case is that every time you compile you have to manually setup all the settings for the new binary. Another thing, is that it would be helpful if you could provide the end-user with a settings file that would work on deployment (perhaps this is already possible?)
+
+SDK:
+  - The 'Space Pilot' key list in 'virtualkeys.hpp' only has 20 keys, but the marketing literature states 21+. We suspect this maybe related to the 'CONFIG' and/or 'PANEL' key, perhaps someone can confirm if the list is complete.
 
 ----
 #### 3Dconnexion (SDK) attribution:
