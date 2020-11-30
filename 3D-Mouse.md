@@ -180,7 +180,7 @@ Table with the event (0x01...03) data content sizes (excluding the 1st packet by
 0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 12 | n/a | 32 | 15+4
 0x256f | 0xc632 | SpaceMouse Pro Wireless | 12 | n/a | 32 | 15+4
 0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 32 | 31+20
-0x256f | 0xc635 | SpaceMouse Compact | 12 | n/a | 32 | 2
+0x256f | 0xc635 | SpaceMouse Compact | 12 | n/a | 16 | 2
 
 *Spacemouse Plus XT likely uses a different schema, (need to verify).
 
@@ -193,32 +193,44 @@ Table with the event (0x01...03) data content sizes (excluding the 1st packet by
 0x256f | 0xc657 | CadMouse Pro Wireless Left
 
 ### Data Packet Structure
-The 1st byte of a data packet is the (ReportID) 'Event' ID number. This is followed by n parameter bytes, (total packet size = 1 + n, and can be: 3, 4, 5, 7 or 13 Bytes).
+The 1st byte of a data packet is the 'Event' ID number (ReportID). This is followed by 'n' bytes of the data contents (parameter values). The total button data packet size = 1+n, and can be: 3, 4, 5, 7 or 13 Bytes.
 
-Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not the valid data size: eg. Space Navigator event 0x03 will report a size of 7 bytes, but it is only a 3 byte packet and the extra bytes will contain garbage, (leftover bits from the motion data).
+Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not the correct data packet size: eg. Space Navigator event 0x03 will report a size of 7 bytes, but it is only a 3 byte packet and the extra bytes will contain garbage, (leftover bits from the motion data).
 
 ---
 **Logitech VID=0x046d** devices use two events for 6DOF motion: 
-| Event | Word(Bytes) | Type | Valid Range | Description |
-| ---- | ---- | ---- | ---- | :--- |
-0x01 | 1+2+2+2 | INT16 | -512 to 511 | XYZ Translate (Right Handed Coordinates).
-0x02 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate (Right Hand Rule).
+| Event | Size | Words (Bytes) | Type | Valid Range | Description |
+| ---- | ---- | ---- | ---- | ---- | :--- |
+0x01 | 7 | 1+2+2+2 | INT16 | -512 to 511 | XYZ Translate
+0x02 | 7 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate.
 
+All devices use 'Right Handed Coordinates' (Translate) and the 'Right Hand Rule' (Rotate).
+
+----
 **3Dconnexion VID=0x256f** devices use a single 6DOF motion event:
-| Event | Word(Bytes) | Type | Valid Range | Description |
-| ---- | ---- | ---- | ---- | :--- |
-0x01 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate (Right Handed).
+| Event | Size | Words (Bytes) | Type | Valid Range | Description |
+| ---- | ---- | ---- | ---- | ---- | :--- |
+0x01 | 13 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate
 
 ----
 **ALL devices** have the bitwise button Event ID 0x03: 
-| Event | Word(Bytes) | Type | Valid Range | Description |
-| ---- | ---- | ---- | ---- | :--- |
-0x03 | 1+2/3/4 | BITWISE | 16, 24, 32bits | Each bit is 1 button (combos allowed).
+| Event | Size | Words (Bytes) | Type | In-use Range | Description |
+| ---- | ---- | ---- | ---- | ---- | :--- |
+0x03 | 3 | 1+2 | BITWISE | 2 - 15 bits | See [Device List] for 16bit models.
+0x03 | 4 | 1+3 | BITWISE | 2 - 21? bits | Space Pilot.
+0x03 | 5 | 1+4 | BITWISE | 2 - 31 bits | SpacePilot Pro (only).
+0x03 | 5 | 1+4 | BITWISE | 2 - 27 bits | SpaceMouse Pro's & Enterprise (with gaps).
 
-Each bit in the (BITWISE) button data packet represents one button, (excluding the 1st byte which is the event ID).
-The valid button packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) (table above).
+The buttons are represented BITWISE, as follows:
+- Each bit represents one button.
+- Key-combos are allowed, so you need to mask each bit to determine a particular button.
+- UP is 0 and DOWN is 1.
+- Some devices, (eg. SM Enterprise...) have special 'Dual Function' keys that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
 
-Note that the number of 'in use' button bits is not the same as the valid packet size, (ranging from 2-31), and is not always contiguous, (the bits in use can have gaps).
+The valid button packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) (table above). Note that the packet size (bytes) includes the 1st byte event ID, and hence is not the same as the valid button bits
+
+ of 'in use' button bits (ranging from 2-31),
+  and is not always contiguous, (the bits in use can have gaps).
 
 - There are up to 31 BITWISE keys, as follows:
   - Each BIT represents 1 key and supports key combos (up to 4 keys, more has undefined behaviour).
@@ -283,7 +295,7 @@ The 3 separate button events (0x03, 0x1c and 0x1d) are related:
       - They will NOT generate a Dual Function (event 0x1d) if you 
         - Check '[X] Disable On-Screen Display' in the Buttons properties dialog.
         - VERIFY!!! 3DxWare service is stopped (or not installed at all)?
-        - You WILL get this HID event if the 3DxWare driver is NOT installed.
+        - You WILL get this HID event if the 3DxWare driver is NOT installed, (LCD and LED's will be off).
 
 *There is a bug where 3DxWare Properties 'Buttons' lose the ability to set the LCD buttons (1-12) to 'Application -> Cmd 1, 2, 3...).
 
