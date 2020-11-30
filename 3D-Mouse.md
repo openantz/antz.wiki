@@ -161,7 +161,7 @@ ToDo:
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
 ### Supported Devices List:
-Table with the event (0x01-03) data content sizes (in Bytes) and Buttons (physical + virtual).
+Table with the event (0x01...03) data content sizes (in Bytes) and Buttons (physical + virtual).
 | VID | PID | Name | 0x01 | 0x02 | 0x03 | Buttons 
 | --- | ---- | ---- | ---- | ---- | ---- | :---- |
 0x046d | 0xc603 | *Spacemouse Plus XT | ? | ? | ? | 10
