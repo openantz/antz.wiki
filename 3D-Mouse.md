@@ -160,7 +160,7 @@ ToDo:
 - **Logitech VID = 0x042d** (legacy 3Dconnexion).
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
-### Supported Devices List:
+### Device List:
 Table with the event (0x01...03) data content sizes (excluding the 1st packet byte) and Buttons (physical + virtual).
 | VID | PID | Name | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | Buttons 
 | --- | ---- | ---- | ---- | ---- | ---- | :---- |
@@ -182,14 +182,7 @@ Table with the event (0x01...03) data content sizes (excluding the 1st packet by
 0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 32 | 31+20
 0x256f | 0xc635 | SpaceMouse Compact | 12 | n/a | 32 | 2
 
-*The 1st byte of the data packet is the event ID, and is excluded from the 'content size' in this table.
-
-There are 3 other device specific event types:
-- Space Mouse Pro and SpaceMouse Pro Wireless:
-  - Event ID = 0x16 (Dual Function keys: 1, 2, 3, 4).
-- SpaceMouse Enterprise:
-  - Event ID = 0x1c (all keys, including some non-bitwise keys).
-  - Event ID = 0x1d (Dual Function keys described below).
+*Spacemouse Plus XT likely uses a different schema, (need to verify).
 
 ### NOT Spacemice:
 | VID | PID | Name |
@@ -202,37 +195,51 @@ There are 3 other device specific event types:
 ### Data Packet Structure
 The 1st byte of a data packet is the (ReportID) 'Event' ID number. This is followed by n parameter bytes, (total packet size = 1 + n, and can be: 3, 4, 5, 7 or 13 Bytes).
 
-Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not the valid data size: eg. Space Navigator event 0x03 will report 7 byte size, but is only a 3 byte packet and the extra bytes will contain garbage, (leftover bits from the motion data).
+Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not the valid data size: eg. Space Navigator event 0x03 will report a size of 7 bytes, but it is only a 3 byte packet and the extra bytes will contain garbage, (leftover bits from the motion data).
 
 ---
-**NEED TO VERIFY event for Space Pilot / Pro and Space Mouse Pro.**
-**Logitech VID=0x046d** devices have 3 events types: Translate, Rotate, Buttons. 
+**Logitech VID=0x046d** devices use two events for 6DOF motion: 
 | Event | Word(Bytes) | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | :--- |
 0x01 | 1+2+2+2 | INT16 | -512 to 511 | XYZ Translate (Right Handed Coordinates).
 0x02 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate (Right Hand Rule).
+
+**3Dconnexion VID=0x256f** devices use a single 6DOF motion event:
+| Event | Word(Bytes) | Type | Valid Range | Description |
+| ---- | ---- | ---- | ---- | :--- |
+0x01 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate (Right Handed).
+
+----
+**ALL devices** have the bitwise button event: 
+| Event | Word(Bytes) | Type | Valid Range | Description |
+| ---- | ---- | ---- | ---- | :--- |
 0x03 | 1+2/3/4 | BITWISE | 16, 24, 32bits | Each bit is 1 button (combos allowed).
 
-The number of (in use) valid bitwise button packet bits ranges from 2 to 31. The valid packet data size is described in the [table above](3D-Mouse#device-list-with-buttons-physical--virtual-and-event-ids-size-excludes-1st-byte). 
+The number of (in use) valid bitwise button packet bits ranges from 2 to 31. The valid packet data size is described in the [table above](3D-Mouse#device-list). Note that NOT all valid bits are actually used, and varies depending on the device.
+
+There are 3 other device specific event types (not listed in the above table):
+- Space Mouse Pro and SpaceMouse Pro Wireless:
+  - Event ID = 0x16 (Dual Function keys: 1, 2, 3, 4).
+- SpaceMouse Enterprise:
+  - Event ID = 0x1c (all keys, including some non-bitwise keys).
+  - Event ID = 0x1d (Dual Function keys described below).
 
 ----
-*NEED TO VERIFY THIS!!***
-**SpaceMouse Pro Wireless (2nd gen.)** has 4 event types: 6DOF Motion (translate+rotate) and 2 types of button events.
+**Space Mouse Pro and SpaceMouse Pro Wireless** have an additional event for 'Dual Function' keys:
 | Event | Word(Bytes) | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | :--- |
-0x01 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate (Right Handed).
-0x03 | 1+4 | BITWISE | 32bits | Each bit is 1 button (combos allowed).
-0x16 | 1+2+2 | UINT16 | 0, 18-21 | Long press (HOLD) Integer key code for buttons: 1, 2, 3, 4.
+0x16 | 1+4 | BITWISE | 0, 18-21 | For HELD keys 1, 2, 3 and 4.
+
+Note that the Space Mouse Pro has a VID = 0x046d and thus uses 2 separate motion events.  Where as the SpaceMouse Pro Wireless (2nd gen) has a VID = 0x256f and uses a single motion event.
 
 ----
-**SpaceMouse Enterprise** has 4 event types: 6DOF Motion (translate+rotate) and 3 types of button events.
+**SpaceMouse Enterprise** has two unique key events a 'Dual Function' key event (0x1d) and an event (0x1c) which is generated for ALL of the keys, (includes both the event 0x03 bitwise keys and some others):
 | Event | Word(Bytes) | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | :--- |
-0x01 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate (Right Handed).
-0x03 | 1+4 | BITWISE | 32bits | Each bit is 1 button (combos allowed).
-0x16 | 1+2+2 | UINT16 | 0, 18-21 | SpaceMouse Pro Wireless (ONLY)?
-0x1c | 1+2+2 | UINT16 | 0-192 | Key constants (combos use both the LOW and HIGH words).
-0x1d | 1+2+2 | UINT16 | 0-192 | **Dual Function** key HELD down, (combo words).
+0x1c | 1+2+2 | UINT16 | 0-176 | Key constants (combos use both the LOW and HIGH words).
+0x1d | 1+2+2 | UINT16 | 0-176 | **Dual Function** key HELD down, (combo words).
+
+----
 
 #### Button Event Behavior for VID=0x256f devices:
 The BITWISE buttons event 0x03 include the current key state of ALL standard keys (except if holding down a 'Dual Function' key). For single key presses (or if you mask them) you get the same INTEGER value(s) as event 0x1c (from the defined key constants). However There are the following notable exceptions:
