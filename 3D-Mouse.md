@@ -197,11 +197,9 @@ The 1st byte of a data packet is the 'Event' ID number (ReportID). This is follo
 
 Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not the correct data packet size: eg. Space Navigator event 0x03 will report a size of 7 bytes, but it is only a 3 byte packet and the extra bytes will contain garbage, (leftover bits from the motion data).
 
----
-### Events
-
-**Logitech VID=0x046d** devices use two events for 6DOF motion: 
-| Event | Size | Words (Bytes) | Type | In-use Range | Description |
+----
+**Logitech VID=0x046d** devices use two separate events for 6DOF motion: 
+| Event | Size | Words (Bytes) | Type | Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 7 | 1+2+2+2 | INT16 | -512 to 511 | XYZ Translate
 0x02 | 7 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate
@@ -246,7 +244,7 @@ There are 3 other device specific button event types:
   - Event ID = 0x16 (Dual Function keys: 1, 2, 3, 4).
 - SpaceMouse Enterprise:
   - Event ID = 0x1c (all keys, including some non-bitwise keys).
-  - Event ID = 0x1d (Dual Function keys described below).
+  - Event ID = 0x1d (Dual Function keys described below).21
 
 ----
 **Space Mouse Pro and SpaceMouse Pro Wireless** have an additional event for 'Dual Function' keys:
@@ -311,14 +309,25 @@ We plan to add device specific key lists with each event type, but meanwhile:
 
 - A complete list of all keys per device is defined in the 'virtualkeys.hpp' header file, provided with 3Dconnexion SDK (..\sdk\Inc\vurtualkeys.hpp'
   - This includes the (different) key ordering used by older devices (eg. Space Explorer).
+  - Space Pilot button list only has 20 buttons, but the marketing docs says 21+. Perhaps someone can (or has) test this device and provide information, (perhaps is related to the 'CONFIG' and/or 'PANEL' buttons).
 
-- Ther is also a (helpful) discussion here:
+- There is also a related discussion here:
 
 https://forum.3dconnexion.com/viewtopic.php?f=19&t=39870
 
 ----
-#### HW BUG in SpaceMouse Enterprise:
-There appears to be a HW bug with the SpaceMouse Enterprise, where if you press and hold 3 (or 4) of the dual function keys (eg. ROTATE + T + F), you get the event = 0x03 and 0x1c with (partial = some, but not all related) key values. The usual behavior (with 1 or 2 keys held) is that a key-down (HOLD) event = 0x1d is followed by a pair of 'clear-all' key-up events 0x03 and 0x1d (with value = all zero's). Note that this is a corner case, but the app developer should know to ignore any event = 0x03 values during event = 0x1d, (until the all clear-all key-up event 0x1d with all zero's).
+### 3Dconnexion ISSUES 
+
+SpaceMouse Enterprise HW BUG:
+- There appears to be a HW bug with the SpaceMouse Enterprise, where if you press and hold 3 (or 4) of the dual function keys (eg. ROTATE + T + F), you get the event = 0x03 and 0x1c with (partial = some, but not all related) key values. The usual behavior (with 1 or 2 keys held) is that a key-down (HOLD) event = 0x1d is followed by a pair of 'clear-all' key-up events 0x03 and 0x1d (with value = all zero's). Note that this is a corner case, but the app developer should know to ignore any event = 0x03 values during event = 0x1d, (until the all clear-all key-up event 0x1d with all zero's).
+
+3DxWare:
+- Lost functionality, missing config button 'App Cmd 1...':
+  - Using W10 Pro 64bit, we observed with 3DxWare64_v10-6-5_r3156 that in the Properties 'Buttons' dialog, you could set the keys to a type 'Application -> App Cmd 1, 2... '. However, this option disappeared and did not come back (tried 'Reset all settings' and rebooting.)
+- Load previously saved Settings (FIXED):
+  - We observed that with 3DxWare64_v10-6-5_r3156 the ability to load saved Property settings did not work. This appears to be fixed with 3DxWare64_v10-7-0_r3248.
+- Functionality Request:
+  - It would be very useful if you could load the Property settings to a different app. A common use case is that every time you compile you have to manually setup all the settings for the new binary. Another thing, is that it would be helpful if you could provide the end-user with a settings file that would work on deployment (perhaps this is already possible?)
 
 ----
 #### 3Dconnexion (SDK) attribution:
