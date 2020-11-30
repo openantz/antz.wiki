@@ -200,23 +200,23 @@ Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not
 ----
 ### 6DOF Motion Events
 
-**Logitech VID=0x046d** devices use 2 separate motion events: 
+**Logitech VID 0x046d** devices use 2 separate motion events: 
 | Event | Size | Words (Bytes) | Type | Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 7 | 1+2+2+2 | INT16 | -512 to 511 | XYZ Translate
 0x02 | 7 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate
 
-All devices use 'Right Handed Coordinates' (Translate) and the 'Right Hand Rule' (Rotate).
+Avoid mixing up VID families, eg:
+- Space Mouse Pro (original) VID = 0x46d and therefore has separate motion events (above).
+- SpaceMouse Pro Wireless (2nd gen) VID = 0x256f has a combined 6DOF motion event (below).
 
 ----
-**3Dconnexion VID=0x256f** devices combine the 6DOF motion event:
+**3Dconnexion VID 0x256f** devices combine the 6DOF motion event:
 | Event | Size | Words (Bytes) | Type | Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 13 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate
 
-Avoid mixing up VID families:
-- Space Mouse Pro (original) VID = 0x46d and therefore uses the 2 separate motion events.
-- SpaceMouse Pro Wireless (2nd gen) VID = 0x256f and has a combined 6DOF motion event.
+All devices use 'Right Handed Coordinates' (Translate) and the 'Right Hand Rule' (Rotate).
 
 ----
 ### Button Events
