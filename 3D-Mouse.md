@@ -161,26 +161,26 @@ ToDo:
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
 ### Supported Devices List:
-Table with the event (0x01...03) data content sizes (in Bytes) and Buttons (physical + virtual).
-| VID | PID | Name | 0x01 | 0x02 | 0x03 | Buttons 
+Table with the event (0x01...03) data content sizes (excluding the 1st packet byte) and Buttons (physical + virtual).
+| VID | PID | Name | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | Buttons 
 | --- | ---- | ---- | ---- | ---- | ---- | :---- |
 0x046d | 0xc603 | *Spacemouse Plus XT | ? | ? | ? | 10
-0x046d | 0xc605 | CADman | 6 | 6 | 2 | 4
-0x046d | 0xc606 | Spacemouse Classic| 6 | 6 | 2 | 8 
-0x046d | 0xc621 | Spaceball 5000| 6 | 6 | 2 | 12 
-0x046d | 0xc623 | Space Traveller 3D Mouse | 6 | 6 | 2 | 8
-0x046d | 0xc625 | Space Pilot 3D Mouse | 6 | 6 | 3 | 21
-0x046d | 0xc626 | Space Navigator 3D Mouse | 6 | 6 | 2 | 2
-0x046d | 0xc627 | Space Explorer 3D Mouse | 6 | 6 | 2 | 15
-0x046d | 0xc628 | Space Navigator for Notebooks | 6 | 6 | 2 | 2
-0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 6 | 6 | 4 | 31
-0x046d | 0xc62b | Space Mouse Pro (original) | 6 | 6 | 4 | 15+4
-0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 12 | n/a | 2 | 2
-0x256f | 0xc62f | SpaceMouse Wireless | 12 | n/a | 2 | 2
-0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 12 | n/a | 4 | 15+4
-0x256f | 0xc632 | SpaceMouse Pro Wireless | 12 | n/a | 4 | 15+4
-0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 4 | 31+20
-0x256f | 0xc635 | SpaceMouse Compact | 12 | n/a | 2 | 2
+0x046d | 0xc605 | CADman | 6 | 6 | 16 | 4
+0x046d | 0xc606 | Spacemouse Classic| 6 | 6 | 16 | 8 
+0x046d | 0xc621 | Spaceball 5000| 6 | 6 | 16 | 12 
+0x046d | 0xc623 | Space Traveller 3D Mouse | 6 | 6 | 16 | 8
+0x046d | 0xc625 | Space Pilot 3D Mouse | 6 | 6 | 24 | 21
+0x046d | 0xc626 | Space Navigator 3D Mouse | 6 | 6 | 16 | 2
+0x046d | 0xc627 | Space Explorer 3D Mouse | 6 | 6 | 16 | 15
+0x046d | 0xc628 | Space Navigator for Notebooks | 6 | 6 | 16 | 2
+0x046d | 0xc629 | SpacePilot Pro 3D Mouse | 6 | 6 | 32 | 31
+0x046d | 0xc62b | Space Mouse Pro (original) | 6 | 6 | 32 | 15+4
+0x256f | 0xc62e | SpaceMouse Wireless (cabled) | 12 | n/a | 16 | 2
+0x256f | 0xc62f | SpaceMouse Wireless | 12 | n/a | 16 | 2
+0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 12 | n/a | 32 | 15+4
+0x256f | 0xc632 | SpaceMouse Pro Wireless | 12 | n/a | 32 | 15+4
+0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 32 | 31+20
+0x256f | 0xc635 | SpaceMouse Compact | 12 | n/a | 32 | 2
 
 *The 1st byte of the data packet is the event ID, and is excluded from the 'content size' in this table.
 
