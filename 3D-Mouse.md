@@ -210,14 +210,15 @@ Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not
 0x01 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate (Right Handed).
 
 ----
-**ALL devices** have the bitwise button event: 
+**ALL devices** have the bitwise button Event ID 0x03: 
 | Event | Word(Bytes) | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | :--- |
 0x03 | 1+2/3/4 | BITWISE | 16, 24, 32bits | Each bit is 1 button (combos allowed).
 
-The number of (in use) valid bitwise button packet bits ranges from 2 to 31. The valid packet data size is described in the [table above](3D-Mouse#device-list). Note that NOT all valid bits are actually used, and varies depending on the device.
+Each bit in the (BITWISE) button data packet represents one button, (excluding the 1st byte which is the event ID).
+The valid button packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) table above. Note that the number of 'in use' button bits is not the same as the valid packet size, (ranging from 2-31), and is not always contiguous, (the bits in use can have gaps).
 
-There are 3 other device specific event types (not listed in the above table):
+There are 3 other device specific button event types:
 - Space Mouse Pro and SpaceMouse Pro Wireless:
   - Event ID = 0x16 (Dual Function keys: 1, 2, 3, 4).
 - SpaceMouse Enterprise:
