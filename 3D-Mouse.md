@@ -198,7 +198,9 @@ The 1st byte of a data packet is the 'Event' ID number (ReportID). This is follo
 Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not the correct data packet size: eg. Space Navigator event 0x03 will report a size of 7 bytes, but it is only a 3 byte packet and the extra bytes will contain garbage, (leftover bits from the motion data).
 
 ----
-**Logitech VID=0x046d** devices use two separate events for 6DOF motion: 
+### 6DOF Motion Events
+
+**Logitech VID=0x046d** devices use 2 separate motion events: 
 | Event | Size | Words (Bytes) | Type | Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 7 | 1+2+2+2 | INT16 | -512 to 511 | XYZ Translate
@@ -207,7 +209,7 @@ Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not
 All devices use 'Right Handed Coordinates' (Translate) and the 'Right Hand Rule' (Rotate).
 
 ----
-**3Dconnexion VID=0x256f** devices use a single 6DOF motion event:
+**3Dconnexion VID=0x256f** devices combine the 6DOF motion event:
 | Event | Size | Words (Bytes) | Type | Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 13 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate
