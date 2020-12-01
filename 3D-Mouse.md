@@ -232,7 +232,7 @@ There are 4 device specific button event types:
 
 ----
 **ALL devices** have the BITWISE button Event ID 0x03: 
-| Event | Size | Word Bits | Type | Bit Range | Description |
+| Event | Size | Word Bits | Type | Bit Range | Devices |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x03 | 3 | 8+16 | BITWISE | 0-15 | See [Device List](3D-Mouse#device-list) for 16bit models
 0x03 | 4 | 8+24 | BITWISE | 0-20 | Space Pilot
@@ -255,7 +255,7 @@ The buttons are represented BITWISE, as follows:
 
 ----
 **Space Mouse Pro and SpaceMouse Pro Wireless** have an additional event for 'Dual Function' keys:
-| Event | Size | Word Bits | Type | Bit Range | Devices |
+| Event | Size | Word Bits | Type | Bit Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x16 | 5 | 8+32 | BITWISE | 18-21 | For HELD keys 1, 2, 3 and 4.
 
