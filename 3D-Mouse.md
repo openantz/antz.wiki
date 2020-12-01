@@ -201,18 +201,18 @@ Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not
 ### 6DOF Motion Events
 
 **Logitech VID 0x046d** devices use 2 separate motion events: 
-| Event | Size | Words (Bytes) | Type | Range | Description |
+| Event | Size | Word Bytes | Type | Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 7 | 1+2+2+2 | INT16 | -512 to 511 | XYZ Translate
 0x02 | 7 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate
 
 Avoid mixing up VID families, eg:
-- Space Mouse Pro (original) VID = 0x46d and therefore has separate motion events (above).
+- Space Mouse Pro (original) VID = 0x46d and therefore has 2 separate motion events (above).
 - SpaceMouse Pro Wireless (2nd gen) VID = 0x256f has a combined 6DOF motion event (below).
 
 ----
 **3Dconnexion VID 0x256f** devices combine the 6DOF motion event:
-| Event | Size | Words (Bytes) | Type | Range | Description |
+| Event | Size | Word Bytes | Type | Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 13 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate
 
@@ -232,11 +232,11 @@ There are 4 device specific button event types:
 
 ----
 **ALL devices** have the BITWISE button Event ID 0x03: 
-| Event | Size | Words (Bytes) | Type | Bit Range | Devices |
+| Event | Size | Word Bits | Type | Bit Range | Devices |
 | ---- | ---- | ---- | ---- | ---- | :--- |
-0x03 | 3 | 1+2 | BITWISE | 0-15 | See [Device List](3D-Mouse#device-list) for 16bit models
-0x03 | 4 | 1+3 | BITWISE | 0-19? | Space Pilot (*some docs says 21+ buttons)
-0x03 | 5 | 1+4 | BITWISE | 0-30 | SpacePilot Pro, SpaceMouse Pro's & Enterprise
+0x03 | 3 | 8+16 | BITWISE | 0-15 | See [Device List](3D-Mouse#device-list) for 16bit models
+0x03 | 4 | 8+24 | BITWISE | 0-20 | Space Pilot
+0x03 | 5 | 8+32 | BITWISE | 0-30 | SpacePilot Pro, SpaceMouse Pro's & Enterprise
 
 *Bit Range is defined as bit position (eg. 0-31), vs the corresponding button number 1-32 (offset by +1).
 
@@ -245,46 +245,50 @@ The valid button packet size can be 3, 4 or 5 bytes and depends on the device. T
 The buttons are represented BITWISE, as follows:
 - Each bit represents one button, UP = 0 and DOWN = 1.
 - Key-combos are allowed, therefore you must mask each bit to determine the button states.
-- SpaceMouse Enterprise has a special 'Dual Function' key event (0x1d) that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
-  - Space Mouse Pro and SpaceMouse Pro Wireless (2nd gen) also have a 'Dual Function' key event (0x16) that may behave similary, TESTING NEEDED.
 - Some devices have gaps in the button bits used:
   - SpaceMouse Pro's: 0-9, 12-15 and 22-26.
   - SpaceMouse Enterprise: 0-2, 4-5, 8, 10 and 12-26.
   - Space Pilot: 0-30 (no gaps).
-- No known device uses the last bit (0x80000000).
+- SpaceMouse Enterprise has a special 'Dual Function' key event (0x1d) that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
+  - Space Mouse Pro and SpaceMouse Pro Wireless (2nd gen) also have a 'Dual Function' key event (0x16) that may behave similary, TESTING NEEDED.
+- No known device uses bit 31, the last bit position (0x80000000).
 
 ----
 **Space Mouse Pro and SpaceMouse Pro Wireless** have an additional event for 'Dual Function' keys:
-| Event | Word(Bytes) | Type | Valid Range | Description |
-| ---- | ---- | ---- | ---- | :--- |
-0x16 | 1+4 | BITWISE | 0, 18-21 | For HELD keys 1, 2, 3 and 4.
+| Event | Size | Word Bits | Type | Bit Range | Devices |
+| ---- | ---- | ---- | ---- | ---- | :--- |
+0x16 | 5 | 8+32 | BITWISE | 18-21 | For HELD keys 1, 2, 3 and 4.
 
-Event 0x16 occurs when you HOLD down a number key (1-4) and it generates the exact SAME key value as the short key press (BITWISE event 0x03).
+Event 0x16 occurs when you HOLD down a number key (1-4) and it generates the same bitwise key value as the short key press (event 0x03).
 
 Note that the Space Mouse Pro is part of the (original) Logitech family with VID = 0x046d and thus uses 2 separate motion events (0x01 and 0x02).  Where as the SpaceMouse Pro Wireless (2nd gen) is part of the new 3Dconnexion SpaceMouse family with VID = 0x256f and therefore uses a single 6DOF motion event (0x01).
 
 ----
-**SpaceMouse Enterprise** has two unique key events a 'Dual Function' key event (0x1d) and an event (0x1c) which is generated for ALL of the keys, (includes both the event 0x03 bitwise keys and some others):
-| Event | Word(Bytes) | Type | Valid Range | Description |
+**SpaceMouse Enterprise** has two additional INTEGER key events:
+| Event | Size | Word Bytes | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | :--- |
-0x1c | 1+2+2 | UINT16 | 0-176 | Key constants (combos use both the LOW and HIGH words).
-0x1d | 1+2+2 | UINT16 | 0-176 | **Dual Function** key HELD down, (combo words).
+0x1c | 5 | 1+2+2 | UINT16 | 0-176 | Key constants (combos use both the LOW and HIGH words).
+0x1d | 5 | 1+2+2 | UINT16 | 0-176 | **Dual Function** key HELD down, (combo words).
 
-SpaceMouse Enterprise has 31 physical keys, which include 20 Dual Function keys, for a total of 51 distinguishable keys, (sort of).
-
-### BELOW IS UNDER CONSTRUCTION ###
+There are a total of 31 physical keys, which include 20 Dual Function (long-press) keys, for a total of 51 keys, (sort of). Event 0x1d is ONLY generated for these long-press keys.
 
 The 3 separate button events (0x03, 0x1c and 0x1d) are related:
-- Not all keys are represented as BITWISE keys (event 0x03).
-- For short key presses you get the same INTEGER value(s) from event 0x1c.
+- All key presses ALWAYS generate both a 0x03 and 0x1c event.
+- Integer based events (0x1c and 0x1d) have values that match the bitwise bit position:
+  - eg. An event 0x1c key value 15 = 0x00004000 (15th bit position mask).
+  - eg. ENTER = 36 = 0x000000000 (is outside the 32bit range).
+- The first Dual Function key DOWN event (0x1d) is immediately followed by an 'all buttons UP' event 0x03 and 0x01c (both have all zero's).
+  - The the Dual Function key UP event does not (usually) generate the secondary events 0x03 and 0x1c.
+
+--- BELOW IS UNDER CONSTRUCTION ---
 - Buttons are not contiguous there are gaps in the numbering sequence.
-- Key combo's with the special 'Dual Function' keys can generate odd results (see BUG below).
 - Event 0x1c occurs for ALL keys as follows:
   - A key code integer value that ranges from 1 to at least 176 (possibly 192).
   - For short key presses you get the same INTEGER value(s) from event 0x1c. The first 31 key codes match the bit position of event 0x03 bitfield.
   - Key combos up to 2 keys, will use both the low (default) and high word, (3+ keys can cause undefined behaviour).
   - An 'all clear' key up event occurs with the special 'Dual Function' keys as outlined below.
 - Key combo's with BITWISE key(s) and 'Dual Function' key(s) can generate odd results, (similar to below).
+
 - Event 0x1d Dual Function keys will alternate up to 4 different key codes:
   - This event ONLY happens after holding one of the dual function keys for 1+ seconds.
   - A hold down key event (0x1d) is immediately followed by a pair of 'clear all' key events (0x03 and 0x1c) which have all zero's.
