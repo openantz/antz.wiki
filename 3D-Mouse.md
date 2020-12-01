@@ -9,7 +9,7 @@ We support the current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMou
 - Download and install device driver from: https://www.3dconnexion.com
 - Run **ANTz** and if needed [configure 3Dconnexion Properties](3D-Mouse#3dconnexion-properties).
 
-For older devices and general info you may want to see:
+For general info on all devices you may want to see:
 - http://spacemice.org
 
 *Tested with [antz-xr_2020-11-20.zip](https://openantz.com/download/msw/proto/antz-xr_2020-11-20.zip) which has a custom patched freeglut.dll (v3.2.0x) which adds support for the 2nd generation of 3Dconnexion devices, which now use VID=0x256F (ie: SpaceMouse Wireless & Enterprise). We expect that this patch will be rolled into future versions of FreeGLUT.
@@ -169,7 +169,7 @@ Table with the event (0x01...03) data content sizes (excluding the 1st packet by
 0x046d | 0xc606 | Spacemouse Classic| 6 | 6 | 16 | 8 
 0x046d | 0xc621 | Spaceball 5000| 6 | 6 | 16 | 12 
 0x046d | 0xc623 | Space Traveller 3D Mouse | 6 | 6 | 16 | 8
-0x046d | 0xc625 | Space Pilot 3D Mouse | 6 | 6 | 24 | 21+ ?
+0x046d | 0xc625 | Space Pilot 3D Mouse | 6 | 6 | 24 | 21
 0x046d | 0xc626 | Space Navigator 3D Mouse | 6 | 6 | 16 | 2
 0x046d | 0xc627 | Space Explorer 3D Mouse | 6 | 6 | 16 | 15
 0x046d | 0xc628 | Space Navigator for Notebooks | 6 | 6 | 16 | 2
@@ -340,9 +340,10 @@ SpaceMouse Enterprise HW BUG:
   - We observed that with 3DxWare64_v10-6-5_r3156 the ability to load saved Property settings did not work. This appears to be fixed with 3DxWare64_v10-7-0_r3248.
 - Functionality Request:
   - It would be very useful if you could load the Property settings to a different app. A common use case is that every time you compile you have to manually setup all the settings for the new binary. Another thing, is that it would be helpful if you could provide the end-user with a settings file that would work on deployment (perhaps this is already possible?)
+- The 'Base.xml' file does not specify that the SM Enterprise also generates the BITWISE key event (0x03) for all keys presses, (note that the data will be all zero's for the out-of-range keys values > 32).
 
 SDK:
-  - The 'Space Pilot' key list in 'virtualkeys.hpp' only has 20 keys, but the marketing literature states 21+. We suspect this maybe related to the 'CONFIG' and/or 'PANEL' key, perhaps someone can confirm if the list is complete.
+  - The 'Space Pilot' key list in 'virtualkeys.hpp' only defines 20 keys (bits 0-19), but there are 21 keys. The last (missing) key is the 'CONFIG' button (bit 20).
 
 ----
 #### 3Dconnexion (SDK) attribution:
