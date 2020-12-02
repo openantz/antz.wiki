@@ -208,7 +208,7 @@ Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not
 
 Avoid mixing up VID families, eg:
 - Space Mouse Pro (original) VID = 0x46d and therefore has 2 separate motion events (above).
-- SpaceMouse Pro Wireless (2nd gen) VID = 0x256f has a combined 6DOF motion event (below).
+- SpaceMouse Pro Wireless (2nd Gen) VID = 0x256f has a combined 6DOF motion event (below).
 
 ----
 **3Dconnexion VID 0x256f** devices combine the 6DOF motion event:
@@ -227,8 +227,8 @@ There are 4 device specific button event types:
 - Space Mouse Pro and SpaceMouse Pro Wireless:
   - Event ID = 0x16 - Bitwise 'Dual Function' keys: 1, 2, 3, 4.
 - SpaceMouse Enterprise:
-  - Event ID = 0x1c - Integer key code for All keys, including non-bitwise keys.
-  - Event ID = 0x1d - Integer key code 'Dual Function' keys (described below).
+  - Event ID = 0x1c - Integer key code for all keys, including non-bitwise keys.
+  - Event ID = 0x1d - Integer key code for 'Dual Function' keys (described below).
 
 ----
 **ALL devices** have the BITWISE button Event ID 0x03: 
