@@ -179,10 +179,24 @@ Table with the event (0x01...03) data content sizes (excluding the 1st packet by
 0x256f | 0xc62f | SpaceMouse Wireless | 12 | n/a | 16 | 2
 0x256f | 0xc631 | SpaceMouse Pro Wireless (cabled) | 12 | n/a | 32 | 15+4
 0x256f | 0xc632 | SpaceMouse Pro Wireless | 12 | n/a | 32 | 15+4
-0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 32 | 31+20
+0x256f | 0xc633 | SpaceMouse Enterprise | 12 | n/a | 32 | 31+12+8
 0x256f | 0xc635 | SpaceMouse Compact | 12 | n/a | 16 | 2
 
 *Spacemouse Plus XT likely uses a different schema, (need to verify).
+
+#### Physical + Virtual
+- SM Pro's have 4 virtual (Dual Function) keys 1-4 that are used for VIRTUALLCD.
+- SM Enterprise has two categories of virtual keys:
+  - Virtual keys 1-12 are akin to the SM Pro's and are also used for VIRTUALLCD.
+  - There are 8 keys mapped by the (vendor) button ID key codes:
+    - RIGHT -> LEFT
+    - TOP -> BOTTOM
+    - FRONT -> BACK
+    - ROLL_CW -> ROLL_CCW
+    - ISO1 -> ISO2
+    - VIEW_1 -> SAVE_VIEW_1
+    - VIEW_2 -> SAVE_VIEW_2
+    - VIEW_3 -> SAVE_VIEW_3
 
 ### NOT Spacemice:
 | VID | PID | Name |
