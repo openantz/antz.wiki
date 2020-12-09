@@ -252,8 +252,7 @@ There are 4 device specific button event types:
 0x03 | 4 | 24 | BITWISE | 0-20 | Space Pilot
 0x03 | 5 | 32 | BITWISE | 0-30 | SpacePilot Pro, SpaceMouse Pro's & Enterprise
 
-*Button Bits do not include the 1st byte of the packet (event report ID).
-**Bit Range is defined as bit position (eg. 0-31), vs the corresponding (key code) button number 1-32 (offset by +1).
+***Button Bits** do not include the 1st byte of the packet (event report ID). **Bit Range** is defined as bit position (eg. 0-31), vs the corresponding (key code) button number 1-32 (offset by +1).
 
 The valid button data packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) (table above). 
 
@@ -261,9 +260,9 @@ The buttons are represented BITWISE, as follows:
 - Each bit represents one button, UP = 0 and DOWN = 1.
 - Key-combos are allowed, therefore you must mask each bit to determine the button states.
   - Devices are NOT '**N-key Rollover**' capable, meaning that there is a limited range of key combo's that generate valid events. eg. On SME if you press **T+F+FIT** you will get an erroneous button event, (value = 105, the 'V3' button). In general, we have found that 2 keys are always safe, 3-4 works for most cases, and up to 8 keys for a few cases.
-- Devices have gaps in the buttons, in use buttons include:
-  - SpaceMouse Pro's: 0-9, 12-15 and 22-26.
-  - SpaceMouse Enterprise: 0-2, 4-5, 8, 10 and 12-26.
+- Some devices have gaps in the buttons, in use buttons include:
+  - SpaceMouse Pro's: 0-9, 12-15, 22-26.
+  - SpaceMouse Enterprise: 0-2, 4-5, 8, 10, 12-26 (and non-bitwise keys up to 176).
   - Space Pilot: 0-30 (no gaps).
 - SpaceMouse Enterprise has a special 'Dual Function' key event (0x1d) that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
   - Space Mouse Pro and SpaceMouse Pro Wireless (2nd gen) also have a 'Dual Function' key event (0x16) that may behave similary, TESTING NEEDED.
