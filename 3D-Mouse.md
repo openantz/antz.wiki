@@ -271,8 +271,8 @@ Event 0x1c occurs for ALL keys as follows:
 
 Event 0x1d **Dual Function** key behavior:
 - This event ONLY happens after holding down an assigned Dual Function key for 700ms.
-- The keys have the same integer value as a short press of the same key (event 0x1c).
-- The DOWN key event (0x1d) is immediately followed by a pair of 'keys UP' events 0x03 and 0x1c, (with all zero's).
+- The keys have the same integer value as a short press of the same key, (event 0x1c).
+- The DOWN key event (0x1d) is immediately followed by a pair of 'ALL keys UP' events 0x03 and 0x1c, (all zero's).
 - Pressing a combo of 2 or more DF keys will start generating a pair of alternating events, toggling every 700ms.
   - Up to 6 key codes (words) can be in each event, (we have seen a valid event pair with up to 8 keys).
 - The 3DxWare driver configures the HW for **Dual Function** keys:
