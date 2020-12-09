@@ -2,12 +2,12 @@
 
 **Spacemice** are a type of 3D Mouse (6DOF) device that we use to operate the camera and modify glyphs. We support the current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family and many legacy devices too.
 
-- When a a supported device is detected the **[3Dmouse: Orbit ]** indicator will appear in the ANTz GUI. 
+- When a supported device is detected the **[3Dmouse: Orbit ]** indicator will appear in the ANTz GUI. 
 
 ----
 ### Quick Setup
 - Run **ANTz** and if needed [configure 3Dconnexion Properties](3D-Mouse#3dconnexion-properties).
-  - Note that the [3Dconnexion device driver]( https://www.3dconnexion.com) is optional.
+  - The [3Dconnexion device driver]( https://www.3dconnexion.com) is **optional**.
 
 For general info on all devices you may want to see:
 - http://spacemice.org
@@ -46,7 +46,7 @@ For general info on all devices you may want to see:
 ----
 ### Controls
 
-- **[3Dmouse: (mode) ]** GUI indicator is (**ONLY**) visible when a 3D mouse device driver is installed.
+- The **[3Dmouse: Orbit ]** indicator appears in the GUI menu when a 3D mouse device is detected.
 
 The indicator is either BLUE in camera mode or RED in glyph edit mode. Edit mode will apply to all glyphs selected by the keyboard, system mouse/trackpad/touchscreen or zSpace Stylus.
 - **LEFT button** - toggles between **Camera** (**blue**) and glyph **Edit** (**red**).
@@ -61,7 +61,7 @@ The indicator is either BLUE in camera mode or RED in glyph edit mode. Edit mode
     - **[3Dmouse: Size  ]** - uniform scale (**Up/Down**), non-uniform (**Left/Right**) & (**Forward/Back**).
     - **[3Dmouse: Color ]** - **alpha** (**Up/Down**) or **RGB** color (**Twist/Tilt/Roll**).
 
-Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or zSpace Stylus.
+Hint: can also **L/R-click** on the GUI indicator to change modes with (2D) mouse or zSpace Stylus.
 
 For how multiple devices (keyboard, mouse, 6DOF, etc) interact together, you may want to see:
 - [**User Commands**](User-Commands)
@@ -77,9 +77,9 @@ You may observe strange behaviour like the SpaceMouse acting as a scrollwheel or
 - Property settings are **APPLICATION SPECIFIC**, (not global). That is, the properties have to be individually configured for each application.
   - Run **ANTz** and make sure it is the **CURRENTLY** active window.
   - Open the **3Dconnexion Properties** (or '**Settings**' from the **3Dconnexion Home** utility).
-  - Ascert that the '**ANTz**' app name is displayed within the 3DX properties window, (see picture below). If not, you can click on the ANTz window and then click on the 3DX window (and ANTz should now appear in the 3DX dialog).
-  - Disable menu actions associated with the LEFT and RIGHT buttons used by ANTz. To set to '**Disabled**' you will need to:
-    - From the 3DX Properties/Settings window, click on 'Buttons' to get a list of all avialable buttons.
+  - Ascert that the '**antz**' app name is displayed within the 3DX properties window, (see picture below). If not, you can click on the ANTz window and then click on the 3DX window (and '**antz**' should now appear in the 3DX dialog).
+  - Disable menu actions associated with the LEFT and RIGHT buttons (eg. MENU and FIT) used by ANTz. To set to '**Disabled**' you will need to:
+    - From the 3DX Properties/Settings window, click on 'Buttons' to get a list of all available buttons.
     - For each button (needed by ANTz), click its rollout, then select '**3Dconnexion**' (sub-rollout) and select the option '**Disabled**'. See below for some device specific examples.
 
 #### Example Device Configurations:
@@ -117,9 +117,9 @@ We updated the FreeGLUT (MSW) glutSpaceball functions to support the HID schema'
 
 For X11 platforms you will want to checkout the [Spacenav project](https://spacenav.sourceforge.net).
 
-The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. However, it does contain useful information for understanding the HID events for various (new'ish) devices.
-
 You may also want to look at the methods implemented in the Blender code here: [GHOST_NDOFManager.cpp](https://github.com/blender/blender/blob/2d1cce8331f3ecdfb8cb0c651e111ffac5dc7153/intern/ghost/intern/GHOST_NDOFManager.cpp)
+
+The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. However, it does contain useful information for understanding the HID events for various (new'ish) devices.
 
 ----
 ## 3Dconnexion HID Data Packets
@@ -129,7 +129,7 @@ You may also want to look at the methods implemented in the Blender code here: [
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
 ### Device List:
-Table with the event (0x01...03) data content sizes (excluding the 1st packet byte) and Buttons (physical + virtual).
+Table of event Report ID's (0x01...03) with content sizes (excludes the ID in the 1st byte) and Buttons (physical + virtual).
 | VID | PID | Name | 0x01 Bytes | 0x02 Bytes | 0x03 BITS | Buttons 
 | --- | ---- | ---- | ---- | ---- | ---- | :---- |
 0x046d | 0xc603 | *Spacemouse Plus XT | ? | ? | ? | 10
@@ -175,7 +175,7 @@ Table with the event (0x01...03) data content sizes (excluding the 1st packet by
 0x256f | 0xc657 | CadMouse Pro Wireless Left
 
 ### Data Packet Structure
-The 1st byte of a data packet is the 'Event' ID number (ReportID). This is followed by 'n' bytes of the data contents (parameter values). The valid button data packet size = 1+n, and can be: 3, 4, 5, 7 or 13 Bytes.
+The 1st byte of a data packet is the Event 'Report ID'. This is followed by 'n' bytes of the data contents (parameter values). The valid button data packet size = 1+n, and can be: 3, 4, 5, 7 or 13 Bytes.
 
 Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not the valid data packet size: eg. Space Navigator event 0x03 will report a size of 7 bytes, but it is only has 3 bytes of valid data and the extra bytes will contain garbage, (leftover bits from the motion data).
 
@@ -183,7 +183,7 @@ Note that the reported (button) data packet size with (MSW hid.dwSizeHid) is not
 ### 6DOF Motion Events
 
 **Logitech VID 0x046d** devices use 2 separate motion events: 
-| Event | Packet Bytes | Word Bytes | Type | Range | Description |
+| Event ID | Packet Bytes | Word Bytes | Type | Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 7 | 1+2+2+2 | INT16 | -512 to 511 | XYZ Translate
 0x02 | 7 | 1+2+2+2 | INT16 | -512 to 511 | rXrYrZ Rotate
@@ -194,7 +194,7 @@ Avoid mixing up VID families, eg:
 
 ----
 **3Dconnexion VID 0x256f** devices combine the 6DOF motion event:
-| Event | Packet Bytes | Word Bytes | Type | Range | Description |
+| Event ID | Packet Bytes | Word Bytes | Type | Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x01 | 13 | 1+2+2+2+2+2+2 | INT16 | -512 to 511 | XYZrXrYrZ Translate & Rotate
 
@@ -203,18 +203,17 @@ All devices use 'Right Handed Coordinates' (Translate) and the 'Right Hand Rule'
 ----
 ### Button Events
 
-There are 4 device specific button event **Report ID** types:
-- All devices:
-  - Event ID = 0x03 - Bitwise buttons.
-- Space Mouse Pro and SpaceMouse Pro Wireless:
-  - Event ID = 0x16 - Bitwise 'Dual Function' keys: 1, 2, 3, 4.
-- SpaceMouse Enterprise:
-  - Event ID = 0x1c - Integer key code for all keys, including non-bitwise keys.
-  - Event ID = 0x1d - Integer key code for 'Dual Function' keys (described below).
+There are 4 device specific button Event **Report ID** types:
+| Event ID | Description | Devices |
+| ---- | ---- | :--- |
+0x03 | Bitwise buttons | All devices
+0x16 | Bitwise 'Dual Function' | Space Mouse Pro and SpaceMouse Pro Wireless
+0x1c | Integer key code | SpaceMouse Enterprise
+0x1d | Integer 'Dual Function' |  SpaceMouse Enterprise
 
 ----
 **ALL devices** have the BITWISE button Event ID 0x03: 
-| Event | Packet Bytes | Button Bits | Type | Bit Range | Devices |
+| Event ID | Packet Bytes | Button Bits | Type | Bit Range | Devices |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x03 | 3 | 16 | BITWISE | 0-14 | See [Device List](3D-Mouse#device-list) for 16bit models
 0x03 | 4 | 24 | BITWISE | 0-20 | Space Pilot
@@ -238,7 +237,7 @@ BITWISE button event characteristics:
 
 ----
 **Space Mouse Pro and SpaceMouse Pro Wireless** have a unique event for 'Dual Function' keys:
-| Event | Packet Bytes | Word Bits | Type | Bit Range | Description |
+| Event ID | Packet Bytes | Word Bits | Type | Bit Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x16 | 5 | 8+32 | BITWISE | 12-15 | For HELD keys 1, 2, 3 and 4.
 
@@ -246,7 +245,7 @@ Event 0x16 occurs when you HOLD down a number key (1-4) and it generates the sam
 
 ----
 **SpaceMouse Enterprise** has two additional INTEGER key events:
-| Event | Packet Bytes | Word Bytes | Type | Valid Range | Description |
+| Event ID | Packet Bytes | Word Bytes | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x1c | 13 | 1+2+2+2+2+2+2 | UINT16 | 1-176 | Key codes (up to 6 keys in a packet).
 0x1d | 13 | 1+2+2+2+2+2+2 | UINT16 | 1-176 | **Dual Function** key HELD down.
