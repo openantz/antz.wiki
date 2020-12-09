@@ -326,11 +326,6 @@ SDK:
  - https://forum.3dconnexion.com/viewtopic.php?f=20&t=488&p=69509&hilit=packets#p69509
 
 ----
-#### 3Dconnexion (SDK) attribution:
-"3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2018. All rights reserved."
-
-
-----
 ### ANTz Issues
 
 - Continual drift occurs if the scope of the current object(s) change while manipulating them.  This is due to the velocity rates (move/rotate/scale) not being reset to zero when another object is selected.  This can also be used as a feature, such as setting a continual rotation rate.
@@ -341,3 +336,7 @@ Related Issue:
 ToDo:
 - 6dof camera plane object movement for sub-nodes (non-root glyph).
 - 6dof HLS color control, (custom user pallete?)
+
+----
+#### 3Dconnexion (SDK) attribution:
+"3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2018. All rights reserved."
