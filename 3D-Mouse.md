@@ -275,9 +275,10 @@ Event 0x1d **Dual Function** key behavior:
 - The DOWN key event (0x1d) is immediately followed by a pair of 'keys UP' events 0x03 and 0x1c, (with all zero's).
 - Pressing a combo of 2 or more DF keys will start generating a pair of alternating events, toggling every 700ms.
   - Up to 6 key codes (words) can be in each event, (we have seen a valid event pair with up to 8 keys).
-- The 3DxWare driver re-configures the HW for **Dual Function** keys:
-  - The default power-on state is without any DF keys, (no 0x1d event). All keys will generate (an immediate) key DOWN and UP event (0x03 and 0x1c only).
-  - The driver configures the HW to generate (event 0x1d) for the Dual Function keys: 1-12, TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE V1], V2[SAVE V2], V3[SAVE V3].
+- The 3DxWare driver configures the HW for **Dual Function** keys:
+  - The default power-on state is for all keys to generate (an immediate) key DOWN and UP event (using 0x03 and 0x1c).
+  - The driver re-configures the HW to generate event 0x1d, for the 'Dual Function' keys:
+    - 1-12, TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE_V1], V2[SAVE_V2], V3[SAVE_V3].
     - You can **Disable** the DF behavior for keys 1-12 by checking '[X] Disable On-Screen Display' in the Properties->Buttons dialog.
   - If you '**Stop 3DxWare**' service, then the HW will stay in whatever state it is in (until rebooted).
     - If you unplug the device and plug it back in, it will revert to the default behavior, (no DF keys).
