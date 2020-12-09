@@ -279,48 +279,45 @@ Event 0x16 occurs when you HOLD down a number key (1-4) and it generates the sam
 ----
 **SpaceMouse Enterprise** has two additional INTEGER key events:
 | Event | Size | Word Bytes | Type | Valid Range | Description |
-| ---- | ---- | ---- | ---- | :--- |
-0x1c | 13 | 1+2+2+2+2+2+2 | UINT16 | 1-176 | Key constants (up to 6 key values in a packet).
+| ---- | ---- | ---- | ---- | ---- | :--- |
+0x1c | 13 | 1+2+2+2+2+2+2 | UINT16 | 1-176 | Key codes (up to 6 keys in a packet).
 0x1d | 13 | 1+2+2+2+2+2+2 | UINT16 | 1-176 | **Dual Function** key HELD down.
 
 There are a total of 31 physical keys, which include 20 Dual Function (long-press) keys, for a total of 51 keys, (sort of). Event 0x1d is ONLY generated for these long-press keys.
 
 The 3 separate button events (0x03, 0x1c and 0x1d) are related:
-- Short key presses generate both a 0x03 and 0x1c button DOWN event and a button UP event (with the current state of all keys UP or DOWN).
+- Short key presses generate both a 0x03 and 0x1c button DOWN event and a button UP event (with the current state of combo keys UP or DOWN).
 - Integer based events (0x1c and 0x1d) have values that match the bitwise bit position (offset by +1), but not all keys codes are within range:
   - eg. An integer key value of 15  = bit position 14 (mask 0x00004000).
   - eg. ENTER = 36 = 0x000000000 (is outside the 32bit range).
-- The first Dual Function key DOWN event (0x1d) is immediately followed by an 'all buttons UP' 0x03 and 0x01c event (with all zero's regardless of current key states).
+- The first Dual Function (DF) key DOWN event (0x1d) is immediately followed by an 'all buttons UP' 0x03 and 0x01c event (with all zero's regardless of current key states).
   - The the Dual Function key UP event does not (usually) generate the secondary events 0x03 and 0x1c.
 
 --- BELOW IS UNDER CONSTRUCTION ---
-- Buttons are not contiguous there are gaps in the numbering sequence.
 - Event 0x1c occurs for ALL keys as follows:
-  - A key code integer value that ranges from 1 to at least 176 (possibly 192).
-  - For short key presses you get the same INTEGER value(s) from event 0x1c. The first 31 key codes match the bit position of event 0x03 bitfield.
+  - A key code integer value that ranges from 1 to at least 176 (possibly more).
+  - For short key presses you get the same INTEGER value(s) from event 0x1c. The first 31 key codes match the bit position of event 0x03 bitfield (offset by +1).
   - Key combos up to 2 keys, will use both the low (default) and high word, (3+ keys can cause undefined behaviour).
   - An 'all clear' key up event occurs with the special 'Dual Function' keys as outlined below.
 - Key combo's with BITWISE key(s) and 'Dual Function' key(s) can generate odd results, (similar to below).
 
-- Event 0x1d Dual Function keys will alternate up to 4 different key codes:
-  - This event ONLY happens after holding one of the dual function keys for 1+ seconds.
+- Event 0x1d Dual Function keys will alternate up to 12 different key codes:
+  - This event ONLY happens after holding one of the dual function keys for 700ms (HW default).
   - A hold down key event (0x1d) is immediately followed by a pair of 'clear all' key events (0x03 and 0x1c) which have all zero's.
-  - The event is repeated once a second while the key is held down.
-  - The keys codes can occupy either the low and/or high word.
   - The keys have the same integer value as a short press of the same key (event 0x1c).
-  - Press 2 keys and you get alternating values every 1 sec with a value in the lower (int16) word.
-  - Press 3 keys and you get an alternating events every 1 sec. The first event has a pair of (int16) key values (low and high word). Then it is followed in the next second by an event with a single (3rd) key in the low word, (may not always be the low-word, more testing needed!) In general, the order appears to be related to key value, (not the order in which keys are pressed).
-  - Press 4 keys and you get a pair of alternating dual events.
-  - Press 5+ keys and same as 4 keys (the highest value key(s) will not show up).
-  - There appears to be two types of **Dual Function** keys for the SM Enterprise: 
-    - Keys that **ALWAYS** behave as Dual Function keys:
+  - Press 2 or more DF keys will start generating a pair of alternating events every 700ms.
+    - Up to 6 key code words can be in each event, (we have seen a valid event pair with up to 8 keys).
+  - The 3DxWare driver re-configures the HW for **Dual Function** keys:
+    - With NO driver all keys respond instantly with event 0x03 and 0x1c, (no 0x1d events).
+    - With the driver, you get two categories of DF keys:
+      - Keys that **ALWAYS** behave as Dual Function keys:
       - TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE V1], V2[SAVE V2], V3[SAVE V3].
     - Keys that **SOMETIMES** behave as Dual Function:
-      - 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12.
-      - They will NOT generate a Dual Function (event 0x1d) if you 
-        - Check '[X] Disable On-Screen Display' in the Buttons properties dialog.
-        - VERIFY!!! 3DxWare service is stopped (or not installed at all)?
-        - You WILL get this HID event if the 3DxWare driver is NOT installed, (LCD and LED's will be off).
+      - SME will NOT generate a Dual Function (event 0x1d) if you:
+        - Disable the DF behavior for keys 1-12 by checking:
+          - '[X] Disable On-Screen Display' in the Buttons properties dialog.
+      - If you '**Stop 3DxWare**' service, then the HW will stay in whatever state it is in.
+        - Unless you unplug it and plug it back in, then you will the HW default behavior (no DF keys).
 
 *There is a bug where 3DxWare Properties 'Buttons' lose the ability to set the LCD buttons (1-12) to 'Application -> Cmd 1, 2, 3...).
 
