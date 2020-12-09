@@ -2,7 +2,7 @@
 
 **Spacemice** are a type of 3D Mouse (6DOF) device that we use to operate the camera and modify glyphs. We support the current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** family and many legacy ones too.
 
-- When a a supported device is detected the **[3Dmouse: (mode) ]** indicator will appear in the ANTz GUI. 
+- When a a supported device is detected the **[3Dmouse: Orbit ]** indicator will appear in the ANTz GUI. 
 
 ----
 ### Quick Setup
