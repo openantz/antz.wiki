@@ -1,13 +1,13 @@
-## 6DOF Spacemice - Spaceball to SpaceMouse (1988-2020)
+## 6DOF Spacemice - Spaceball to SpaceMouse
 
-The **Spacemice** (family) are a type of 3D Mouse (6DOF) device that we use to operate the camera and modify glyphs. When a Spacemice device (driver) is detected the **[3Dmouse: (mode) ]** indicator will appear in the ANTz GUI. 
+The **Spacemice** family are a type of 3D Mouse (6DOF) device that we use to operate the camera and modify glyphs. We support the current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** devices and many legacy ones too.
 
-We support the current [**3Dconnexion**](https://www.3dconnexion.com) **SpaceMouse** devices and some legacy ones too.
+- When a a supported device is detected the **[3Dmouse: (mode) ]** indicator will appear in the ANTz GUI. 
 
 ----
 ### Quick Setup
-- Download and install device driver from: https://www.3dconnexion.com
 - Run **ANTz** and if needed [configure 3Dconnexion Properties](3D-Mouse#3dconnexion-properties).
+  - Note that the [3Dconnexion device driver]( https://www.3dconnexion.com) is optional.
 
 For general info on all devices you may want to see:
 - http://spacemice.org
@@ -17,30 +17,31 @@ For general info on all devices you may want to see:
 ----
 ### Tested (working) 3Dconnexion Spacemice:
 
-Tested **working** models:
-- 2nd Generation
+- 2nd Generation:
   - **SpaceMouse Wireless**
   - **SpaceMouse Enterprise**
-- 1st Generation
+- 1st Generation:
   - **SpaceMouse Pro**
   - **Space Navigator 3D Mouse**
 
-----
-### Un-tested (may work):
-- 2nd generation devices with (new) **3Dconnexion VID = 0x256f**
+### Un-tested (likely works):
+
+- 2nd Generation - (new) **3Dconnexion VID = 0x256f:**
   - SpaceMouse Pro Wireless
   - SpaceMouse Compact
-- 1st generation 3Dconnexion devices with (original) **Logitech VID = 0x046d**
-  - Spacemouse Plus XT
+- 1st Generation - (original) **Logitech VID = 0x046d:**
   - Spacemouse Classic
+  - CADman
   - Spaceball 5000
   - Space Traveller 3D Mouse
   - Space Pilot 3D Mouse
   - Space Explorer 3D Mouse 
   - Space Navigator for Notebooks
   - SpacePilot Pro 3D Mouse
-- Vintage Spacemice may work, perhaps as far back as the first **Spaceball 1003** in 1988.
-  - Find '**Spacemice**' info at: http://spacemice.org
+
+### Unlikely to work (but maybe):
+  - Spacemouse Plus XT (we suspect a different HID schema is used).
+  - Other 'vintage' Spacemice, you can find here: http://spacemice.org
 
 ----
 ### Controls
