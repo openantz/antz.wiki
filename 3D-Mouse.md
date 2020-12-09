@@ -219,20 +219,22 @@ There are 4 device specific button Event **Report ID** types:
 0x03 | 4 | 24 | BITWISE | 0-20 | Space Pilot
 0x03 | 5 | 32 | BITWISE | 0-30 | SpacePilot Pro, SpaceMouse Pro's & Enterprise
 
-***Button Bits** do not include the 1st byte of the packet (event report ID). **Bit Range** is defined as bit position (eg. 0-31), vs the corresponding (key code) button number 1-32 (offset by +1).
+***Button Bits** do not include the 1st byte of the packet (event Report ID). **Bit Range** is defined as bit position (eg. 0-31), versus the corresponding (key code) button number 1-32 (offset by +1).
 
 The valid button data packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) (table above). 
 
 BITWISE button event characteristics:
 - Each bit represents one button, UP = 0 and DOWN = 1.
 - Key-combos are allowed, therefore you must mask each bit to determine the button states.
-  - Devices are NOT '**N-key Rollover**' capable, meaning that there is a limited range of key combo's that generate valid events. eg. On SME if you press **T+F+FIT** you will get an erroneous button event, (value = 105, the 'V3' button). In general, we have found that 2 keys are always safe, 3-4 works for most cases, and up to 8 keys for a few cases.
+  - Devices are NOT '**N-key Rollover**' capable, meaning that there is a limited range of key combo's that generate valid events:
+    - eg. On SME if you press **T+F+FIT** you will get an erroneous button event, (value = 105, the 'V3' button).
+    - In general, we have found that 2 keys are always safe, 3-4 works for most cases, and up to 8 keys for a few cases.
 - Some devices have gaps in the buttons, in use buttons include:
   - SpaceMouse Pro's: 0-9, 12-15, 22-26.
   - SpaceMouse Enterprise: 0-2, 4-5, 8, 10, 12-26 (and non-bitwise keys up to 176).
   - The Space Pilot Pro (and all earlier devices) have no gaps.
 - SpaceMouse Enterprise has a special 'Dual Function' key event (0x1d) that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
-  - Space Mouse Pro and SpaceMouse Pro Wireless (2nd gen) also have a 'Dual Function' key event (0x16) that may behave similary, TESTING NEEDED.
+- Space Mouse Pro and SpaceMouse Pro Wireless (2nd gen) also have a 'Dual Function' key event (0x16) that may behave similary, TESTING NEEDED.
 - No known device uses bit 31, the last bit position (0x80000000).
 
 ----
@@ -245,12 +247,12 @@ Event 0x16 occurs when you HOLD down a number key (1-4) and it generates the sam
 
 ----
 **SpaceMouse Enterprise** has two additional INTEGER key events:
-| Event ID | Packet Bytes | Word Bytes | Type | Valid Range | Description |
+| Event ID | Packet Bytes | Word Bytes | Type | In-use Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x1c | 13 | 1+2+2+2+2+2+2 | UINT16 | 1-176 | Key codes (up to 6 keys in a packet).
 0x1d | 13 | 1+2+2+2+2+2+2 | UINT16 | 1-176 | **Dual Function** key HELD down.
 
-There are a total of 31 physical keys, which include 20 Dual Function (long-press) keys, for a total of 51 keys, (sort of). Event 0x1d is ONLY generated for these long-press keys.
+There are a total of 31 physical keys, which include 20 'Dual Function' (long-press) keys, for a total of 51 keys, (sort of).
 
 Events 0x03, 0x1c and 0x1d are related:
 - Short key presses generate both a 0x03 and 0x1c button DOWN event and a button UP event (with the current state of combo keys UP or DOWN).
@@ -265,13 +267,13 @@ Event 0x1c occurs for ALL keys as follows:
   - Up to 6 key codes (words) in a packet with current state of pressed key(s).
   - Valid key combo's range from 2 to 6, (not an 'N-key Rollover' device). 
 - The first 31 key codes match the bit position of event 0x03 bitfield (offset by +1).
-- An 'all clear' key up event occurs with the special 'Dual Function' keys as outlined below.
+- An 'all clear' key up event occurs with the 'Dual Function' keys as outlined below.
 
-Event 0x1d Dual Function key behavior:
-- This event ONLY happens after holding one of the dual function keys for 700ms (HW default).
+Event 0x1d **Dual Function** key behavior:
+- This event ONLY happens after holding one of the Dual Function keys for 700ms (HW default).
 - A hold down key event (0x1d) is immediately followed by a pair of 'clear all' key events (0x03 and 0x1c) which have all zero's.
 - The keys have the same integer value as a short press of the same key (event 0x1c).
-- Press 2 or more DF keys will start generating a pair of alternating events every 700ms.
+- Pressing a combo of 2 or more DF keys will start generating a pair of alternating events every 700ms.
   - Up to 6 key code words can be in each event, (we have seen a valid event pair with up to 8 keys).
 - The 3DxWare driver re-configures the HW for **Dual Function** keys:
   - With NO driver all keys respond instantly with event 0x03 and 0x1c, (no 0x1d events).
@@ -282,6 +284,13 @@ Event 0x1d Dual Function key behavior:
     - You can **Disable** the DF behavior for keys 1-12 by checking '[X] Disable On-Screen Display' in the Buttons Properties dialog. Then the device will revert to the HW default and generate the instant event 0x03 and 0x1c for keys 1-12.
     - If you '**Stop 3DxWare**' service, then the HW will stay in whatever state it is in.
       - Unless you unplug it and plug it back in, this will revert the device to the default HW behavior, (no DF keys).
+  - There are two packets that control the Dual Function keys (LongPressButtons):
+    - RPTID_LONGPRESS_MASK = 0x14
+      - Data: 4 bytes. Defines which buttons produce long press events. Can be read and set.
+      - Default 0x00000000 (all off). E.g., 0x0000f000 turns on long press on buttons 1-4.
+    - RPTID_LONGPRESS_TIME = 0x15
+      - Data: 1 byte [0,255]. Time (in 4 ms units) before long press is triggered.
+      - Default 175 (700 ms). Send 0 to reset to firmware default.
 
 ----
 ### Useful Resources
@@ -290,10 +299,11 @@ We plan to add device specific key lists with each event type, but meanwhile:
 - A set of (current) device specific key HID event ID types and key values are defined in the 'Base.xml' file found within the 3DX Windows driver folder at '../Program Files/3Dconnexion/3DxWare/3DxWinCore64/Base.xml'
   - Note that Base.xml does NOT include all devices, nor the event 0x03 bitmask values for the SpaceMouse Enterprise. However, you can interpret the integer value (event 0x1c) as the bitmask bit position. Also, the 'SpacePilot Pro' schema (same file) lists the key 'Mask' values for event 0x03, and they are the same values as the (subset of) keys used by SM Enterprise.
   - Also, the Base.xml file contains reference to a 'V3DK_VIRTUALLCD' key ID (V3DKID) that does NOT appear in any enumerated lists in any of the header files (eg. virutalkeys.hpp). Also, that if you hold such keys (eg. SM Pro or SM Enterprise 1, 2, 4...), that you will get the same behavior as other Dual Function keys (eg. SM Pro event 0x16 or SM Enterprise event 0x1d) with the same key value as a short press event (0x03 and/or 0x1c). Further there is no clear.
-
+- The app specific (user customized) XML file is at:
+  - 'C:\Users\(user name)\AppData\Roaming\#Dconnexion\3DxWare\Cfg\'
 - A complete list of all keys per device is defined in the 'virtualkeys.hpp' header file, provided with 3Dconnexion SDK (..\sdk\Inc\vurtualkeys.hpp'
   - This includes the (different) key ordering used by older devices (eg. Space Explorer).
-  - Space Pilot button list only has 20 buttons, but the marketing docs says 21+. Perhaps someone can (or has) test this device and provide information, (perhaps is related to the 'CONFIG' and/or 'PANEL' buttons).
+  - The Space Pilot button list only has 20 buttons (bits 0-19), the 21st button is the 'CONFIG' key (bit 20).
 
 - There is also a related discussion here:
 
