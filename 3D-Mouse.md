@@ -280,8 +280,8 @@ Event 0x1d **Dual Function** key behavior:
   - The driver re-configures the HW to generate event 0x1d, for the 'Dual Function' keys:
     - 1-12, TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE_V1], V2[SAVE_V2], V3[SAVE_V3].
     - You can **Disable** the DF behavior for keys 1-12 by checking '[X] Disable On-Screen Display' in the Properties->Buttons dialog.
-  - If you '**Stop 3DxWare**' service, then the HW will stay in whatever state it is in (until rebooted).
-    - If you unplug the device and plug it back in, it will revert to the default behavior, (no DF keys).
+  - If you '**Stop 3DxWare**' service, then the HW will stay in the current state, (unless rebooted).
+    - While the driver is stopped, if you unplug the device and plug it back in, it will revert to the power-on default state with no DF keys, (and no lights, but it generates events).
   - There are two packets that control the Dual Function keys (LongPressButtons):
     - RPTID_LONGPRESS_MASK = 0x14
       - Data: 4 bytes. Defines which buttons produce long press events. Can be read and set.
