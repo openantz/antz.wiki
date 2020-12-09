@@ -113,8 +113,6 @@ You may observe strange behaviour like the SpaceMouse acting as a scrollwheel or
 -----
 # Developers
 
-***Developers**: 
-
 We updated the FreeGLUT (MSW) event handling to support the new HID schema's for all current 3Dconnexion devices (and enhanced legacy support too). The methods do NOT require a proprietary SDK, nor a driver (on Windows). The docs below are to help guide other open source developers in their quest to support Spacemice!!!
 
 For X11 platforms you will want to checkout [Spacenav project](https://spacenav.sourceforge.net).
