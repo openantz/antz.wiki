@@ -113,14 +113,16 @@ You may observe strange behaviour like the SpaceMouse acting as a scrollwheel or
 -----
 # Developers
 
-We updated the FreeGLUT (MSW) event handling to support the new HID schema's for all current 3Dconnexion devices (and enhanced legacy support too). The methods do NOT require a proprietary SDK, nor a driver (on Windows). The docs below are to help guide other open source developers in their quest to support Spacemice!!!
+We updated the FreeGLUT (MSW) glutSpaceball functions to support the HID schema's for all current 3Dconnexion devices (and enhanced the legacy support too). The methods do NOT require a proprietary SDK, nor a driver (on Windows). The docs below are to help guide other open source developers in their quest to support Spacemice!!!
 
-For X11 platforms you will want to checkout [Spacenav project](https://spacenav.sourceforge.net).
+For X11 platforms you will want to checkout the [Spacenav project](https://spacenav.sourceforge.net).
 
-The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. However, it does contain useful information for understanding the HID events for various (new'ish) devices/
+The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. However, it does contain useful information for understanding the HID events for various (new'ish) devices.
+
+You may also want to look at the methods implemented in the Blender code here: [GHOST_NDOFManager.cpp](https://github.com/blender/blender/blob/2d1cce8331f3ecdfb8cb0c651e111ffac5dc7153/intern/ghost/intern/GHOST_NDOFManager.cpp)
 
 ----
-# 3Dconnexion HID Data Packets
+## 3Dconnexion HID Data Packets
 
 ### Two Vendor ID's:
 - **Logitech VID = 0x042d** (legacy 3Dconnexion).
@@ -201,7 +203,7 @@ All devices use 'Right Handed Coordinates' (Translate) and the 'Right Hand Rule'
 ----
 ### Button Events
 
-There are 4 device specific button event types:
+There are 4 device specific button event **Report ID** types:
 - All devices:
   - Event ID = 0x03 - Bitwise buttons.
 - Space Mouse Pro and SpaceMouse Pro Wireless:
