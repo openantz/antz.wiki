@@ -263,7 +263,7 @@ The buttons are represented BITWISE, as follows:
 - Some devices have gaps in the buttons, in use buttons include:
   - SpaceMouse Pro's: 0-9, 12-15, 22-26.
   - SpaceMouse Enterprise: 0-2, 4-5, 8, 10, 12-26 (and non-bitwise keys up to 176).
-  - Space Pilot: 0-30 (no gaps).
+  - The Space Pilot Pro (and all earlier devices) have no gaps.
 - SpaceMouse Enterprise has a special 'Dual Function' key event (0x1d) that when held down will generate an 'all buttons UP' event 0x03 (all bits = 0), regardless of the actual button state(s).
   - Space Mouse Pro and SpaceMouse Pro Wireless (2nd gen) also have a 'Dual Function' key event (0x16) that may behave similary, TESTING NEEDED.
 - No known device uses bit 31, the last bit position (0x80000000).
@@ -285,7 +285,7 @@ Event 0x16 occurs when you HOLD down a number key (1-4) and it generates the sam
 
 There are a total of 31 physical keys, which include 20 Dual Function (long-press) keys, for a total of 51 keys, (sort of). Event 0x1d is ONLY generated for these long-press keys.
 
-The 3 separate button events (0x03, 0x1c and 0x1d) are related:
+Events 0x03, 0x1c and 0x1d are related:
 - Short key presses generate both a 0x03 and 0x1c button DOWN event and a button UP event (with the current state of combo keys UP or DOWN).
 - Integer based events (0x1c and 0x1d) have values that match the bitwise bit position (offset by +1), but not all keys codes are within range:
   - eg. An integer key value of 15  = bit position 14 (mask 0x00004000).
@@ -293,33 +293,27 @@ The 3 separate button events (0x03, 0x1c and 0x1d) are related:
 - The first Dual Function (DF) key DOWN event (0x1d) is immediately followed by an 'all buttons UP' 0x03 and 0x01c event (with all zero's regardless of current key states).
   - The the Dual Function key UP event does not (usually) generate the secondary events 0x03 and 0x1c.
 
---- BELOW IS UNDER CONSTRUCTION ---
-- Event 0x1c occurs for ALL keys as follows:
-  - A key code integer value that ranges from 1 to at least 176 (possibly more).
-  - For short key presses you get the same INTEGER value(s) from event 0x1c. The first 31 key codes match the bit position of event 0x03 bitfield (offset by +1).
-  - Key combos up to 2 keys, will use both the low (default) and high word, (3+ keys can cause undefined behaviour).
-  - An 'all clear' key up event occurs with the special 'Dual Function' keys as outlined below.
-- Key combo's with BITWISE key(s) and 'Dual Function' key(s) can generate odd results, (similar to below).
+Event 0x1c occurs for ALL keys as follows:
+- A key code integer value that ranges from 1 to at least 176 (possibly more).
+- For short key presses you get the same INTEGER value(s) from event 0x1c. The first 31 key codes match the bit position of event 0x03 bitfield (offset by +1).
+- Key combos up to 2 keys, will use both the low (default) and high word, (3+ keys can cause undefined behaviour).
+- An 'all clear' key up event occurs with the special 'Dual Function' keys as outlined below.
 
-- Event 0x1d Dual Function keys will alternate up to 12 different key codes:
-  - This event ONLY happens after holding one of the dual function keys for 700ms (HW default).
-  - A hold down key event (0x1d) is immediately followed by a pair of 'clear all' key events (0x03 and 0x1c) which have all zero's.
-  - The keys have the same integer value as a short press of the same key (event 0x1c).
-  - Press 2 or more DF keys will start generating a pair of alternating events every 700ms.
-    - Up to 6 key code words can be in each event, (we have seen a valid event pair with up to 8 keys).
-  - The 3DxWare driver re-configures the HW for **Dual Function** keys:
-    - With NO driver all keys respond instantly with event 0x03 and 0x1c, (no 0x1d events).
-    - With the driver, you get two categories of DF keys:
-      - Keys that **ALWAYS** behave as Dual Function keys:
+Event 0x1d Dual Function key behavior:
+- This event ONLY happens after holding one of the dual function keys for 700ms (HW default).
+- A hold down key event (0x1d) is immediately followed by a pair of 'clear all' key events (0x03 and 0x1c) which have all zero's.
+- The keys have the same integer value as a short press of the same key (event 0x1c).
+- Press 2 or more DF keys will start generating a pair of alternating events every 700ms.
+  - Up to 6 key code words can be in each event, (we have seen a valid event pair with up to 8 keys).
+- The 3DxWare driver re-configures the HW for **Dual Function** keys:
+  - With NO driver all keys respond instantly with event 0x03 and 0x1c, (no 0x1d events).
+  - With the driver, you get two categories of DF keys:
+    - Keys that **ALWAYS** behave as Dual Function keys:
       - TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE V1], V2[SAVE V2], V3[SAVE V3].
-    - Keys that **SOMETIMES** behave as Dual Function:
-      - SME will NOT generate a Dual Function (event 0x1d) if you:
-        - Disable the DF behavior for keys 1-12 by checking:
-          - '[X] Disable On-Screen Display' in the Buttons properties dialog.
-      - If you '**Stop 3DxWare**' service, then the HW will stay in whatever state it is in.
-        - Unless you unplug it and plug it back in, then you will the HW default behavior (no DF keys).
-
-*There is a bug where 3DxWare Properties 'Buttons' lose the ability to set the LCD buttons (1-12) to 'Application -> Cmd 1, 2, 3...).
+  - Keys that **SOMETIMES** behave as DF keys:
+    - You can **Disable** the DF behavior for keys 1-12 by checking '[X] Disable On-Screen Display' in the Buttons Properties dialog. Then the device will revert to the HW default and generate the instant event 0x03 and 0x1c for keys 1-12.
+    - If you '**Stop 3DxWare**' service, then the HW will stay in whatever state it is in.
+      - Unless you unplug it and plug it back in, this will revert the device to the default HW behavior, (no DF keys).
 
 ----
 ### Useful Resources
@@ -338,19 +332,14 @@ We plan to add device specific key lists with each event type, but meanwhile:
 https://forum.3dconnexion.com/viewtopic.php?f=19&t=39870
 
 ----
-### 3Dconnexion ISSUES 
+### 3DxWare ISSUES 
 
-SpaceMouse Enterprise HW BUG:
-- There appears to be a HW bug with the SpaceMouse Enterprise, where if you press and hold 3 (or 4) of the dual function keys (eg. ROTATE + T + F), you get the event = 0x03 and 0x1c with (partial = some, but not all related) key values. The usual behavior (with 1 or 2 keys held) is that a key-down (HOLD) event = 0x1d is followed by a pair of 'clear-all' key-up events 0x03 and 0x1d (with value = all zero's). Note that this is a corner case, but the app developer should know to ignore any event = 0x03 values during event = 0x1d, (until the all clear-all key-up event 0x1d with all zero's).
-
-3DxWare:
 - Lost functionality, missing config button 'App Cmd 1...':
   - Using W10 Pro 64bit, we observed with 3DxWare64_v10-6-5_r3156 that in the Properties 'Buttons' dialog, you could set the keys to a type 'Application -> App Cmd 1, 2... '. However, this option disappeared and did not come back (tried 'Reset all settings' and rebooting.)
 - Load previously saved Settings (FIXED):
   - We observed that with 3DxWare64_v10-6-5_r3156 the ability to load saved Property settings did not work. This appears to be fixed with 3DxWare64_v10-7-0_r3248.
 - Functionality Request:
   - It would be very useful if you could load the Property settings to a different app. A common use case is that every time you compile you have to manually setup all the settings for the new binary. Another thing, is that it would be helpful if you could provide the end-user with a settings file that would work on deployment (perhaps this is already possible?)
-- The 'Base.xml' file does not specify that the SM Enterprise also generates the BITWISE key event (0x03) for all keys presses, (note that the data will be all zero's for the out-of-range keys values > 32).
 
 SDK:
   - The 'Space Pilot' key list in 'virtualkeys.hpp' only defines 20 keys (bits 0-19), but there are 21 keys. The last (missing) key is the 'CONFIG' button (bit 20).
