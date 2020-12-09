@@ -270,7 +270,7 @@ BITWISE button event characteristics:
 
 ----
 **Space Mouse Pro and SpaceMouse Pro Wireless** have a unique event for 'Dual Function' keys:
-| Event | Size | Word Bits | Type | Bit Range | Description |
+| Event | Packet Bytes | Word Bits | Type | Bit Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x16 | 5 | 8+32 | BITWISE | 12-15 | For HELD keys 1, 2, 3 and 4.
 
@@ -278,7 +278,7 @@ Event 0x16 occurs when you HOLD down a number key (1-4) and it generates the sam
 
 ----
 **SpaceMouse Enterprise** has two additional INTEGER key events:
-| Event | Size | Word Bytes | Type | Valid Range | Description |
+| Event | Packet Bytes | Word Bytes | Type | Valid Range | Description |
 | ---- | ---- | ---- | ---- | ---- | :--- |
 0x1c | 13 | 1+2+2+2+2+2+2 | UINT16 | 1-176 | Key codes (up to 6 keys in a packet).
 0x1d | 13 | 1+2+2+2+2+2+2 | UINT16 | 1-176 | **Dual Function** key HELD down.
