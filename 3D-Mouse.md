@@ -22,7 +22,7 @@ For general info on all devices we suggest:
   - **SpaceMouse Enterprise**
   - **SpaceMouse Wireless**
 - 1st Generation:
-  - **SpaceMouse Pro**
+  - **Space Mouse Pro**
   - **Space Navigator 3D Mouse**
 
 ### Un-tested (likely works):
