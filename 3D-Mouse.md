@@ -294,9 +294,10 @@ Events 0x03, 0x1c and 0x1d are related:
   - The the Dual Function key UP event does not (usually) generate the secondary events 0x03 and 0x1c.
 
 Event 0x1c occurs for ALL keys as follows:
-- A key code integer value that ranges from 1 to at least 176 (possibly more).
-- For short key presses you get the same INTEGER value(s) from event 0x1c. The first 31 key codes match the bit position of event 0x03 bitfield (offset by +1).
-- Key combos up to 2 keys, will use both the low (default) and high word, (3+ keys can cause undefined behaviour).
+- For short key presses you get a DOWN and UP event data packet:
+  - Up to 6 key codes (words) in a packet with current state of pressed key(s).
+  - Valid key combo's range from 2 to 6, (not an 'N-key Rollover' device). 
+- The first 31 key codes match the bit position of event 0x03 bitfield (offset by +1).
 - An 'all clear' key up event occurs with the special 'Dual Function' keys as outlined below.
 
 Event 0x1d Dual Function key behavior:
