@@ -10,7 +10,7 @@
   - The 3Dconnexion [3DxWare driver](https://3dconnexion.com/us/drivers/) is **optional** (but handy!)
 
 For general info on all devices you may want to see:
-- Our [Developer](3D-Mouse#developers) notes on HID data packets
+- Our [Developers](3D-Mouse#developers) notes on HID data packets
 - http://spacemice.org
 
 *Tested with [antz-xr_2020-11-20.zip](https://openantz.com/download/msw/proto/antz-xr_2020-11-20.zip) which has a custom patched freeglut.dll (v3.2.0x) which adds support for the 2nd generation of 3Dconnexion devices, which now use VID=0x256F (ie: SpaceMouse Wireless & Enterprise). We expect that this patch will be rolled into future versions of FreeGLUT.
