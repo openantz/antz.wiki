@@ -256,7 +256,7 @@ There are 4 device specific button event types:
 
 The valid button data packet size can be 3, 4 or 5 bytes and depends on the device. The number of valid bits is described in the [Device List](3D-Mouse#device-list) (table above). 
 
-The buttons are represented BITWISE, as follows:
+BITWISE button event characteristics:
 - Each bit represents one button, UP = 0 and DOWN = 1.
 - Key-combos are allowed, therefore you must mask each bit to determine the button states.
   - Devices are NOT '**N-key Rollover**' capable, meaning that there is a limited range of key combo's that generate valid events. eg. On SME if you press **T+F+FIT** you will get an erroneous button event, (value = 105, the 'V3' button). In general, we have found that 2 keys are always safe, 3-4 works for most cases, and up to 8 keys for a few cases.
