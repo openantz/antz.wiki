@@ -7,7 +7,7 @@
 ----
 ### Quick Setup
 - Run **ANTz** and if needed [configure 3Dconnexion Properties](3D-Mouse#3dconnexion-properties).
-  - The [3Dconnexion device driver]( https://www.3dconnexion.com) is **optional**.
+  - The 3Dconnexion [3DxWare driver](https://3dconnexion.com/us/drivers/) is **optional** (but handy!)
 
 For general info on all devices you may want to see:
 - http://spacemice.org
@@ -270,20 +270,17 @@ Event 0x1c occurs for ALL keys as follows:
 - An 'all clear' key up event occurs with the 'Dual Function' keys as outlined below.
 
 Event 0x1d **Dual Function** key behavior:
-- This event ONLY happens after holding one of the Dual Function keys for 700ms (HW default).
-- A hold down key event (0x1d) is immediately followed by a pair of 'clear all' key events (0x03 and 0x1c) which have all zero's.
+- This event ONLY happens after holding down an assigned Dual Function key for 700ms.
 - The keys have the same integer value as a short press of the same key (event 0x1c).
-- Pressing a combo of 2 or more DF keys will start generating a pair of alternating events every 700ms.
-  - Up to 6 key code words can be in each event, (we have seen a valid event pair with up to 8 keys).
+- The DOWN key event (0x1d) is immediately followed by a pair of 'keys UP' events 0x03 and 0x1c, (with all zero's).
+- Pressing a combo of 2 or more DF keys will start generating a pair of alternating events, toggling every 700ms.
+  - Up to 6 key codes (words) can be in each event, (we have seen a valid event pair with up to 8 keys).
 - The 3DxWare driver re-configures the HW for **Dual Function** keys:
-  - With NO driver all keys respond instantly with event 0x03 and 0x1c, (no 0x1d events).
-  - With the driver, you get two categories of DF keys:
-    - Keys that **ALWAYS** behave as Dual Function keys:
-      - TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE V1], V2[SAVE V2], V3[SAVE V3].
-  - Keys that **SOMETIMES** behave as DF keys:
-    - You can **Disable** the DF behavior for keys 1-12 by checking '[X] Disable On-Screen Display' in the Buttons Properties dialog. Then the device will revert to the HW default and generate the instant event 0x03 and 0x1c for keys 1-12.
-    - If you '**Stop 3DxWare**' service, then the HW will stay in whatever state it is in.
-      - Unless you unplug it and plug it back in, this will revert the device to the default HW behavior, (no DF keys).
+  - The default power-on state is without any DF keys, (no 0x1d event). All keys will generate (an immediate) key DOWN and UP event (0x03 and 0x1c only).
+  - The driver configures the HW to generate (event 0x1d) for the Dual Function keys: 1-12, TOP[BOTTOM], RIGHT[LEFT], FRONT[BACK], ROLL_CW[CCW], ISO1[ISO2], V1[SAVE V1], V2[SAVE V2], V3[SAVE V3].
+    - You can **Disable** the DF behavior for keys 1-12 by checking '[X] Disable On-Screen Display' in the Properties->Buttons dialog.
+  - If you '**Stop 3DxWare**' service, then the HW will stay in whatever state it is in (until rebooted).
+    - If you unplug the device and plug it back in, it will revert to the default behavior, (no DF keys).
   - There are two packets that control the Dual Function keys (LongPressButtons):
     - RPTID_LONGPRESS_MASK = 0x14
       - Data: 4 bytes. Defines which buttons produce long press events. Can be read and set.
