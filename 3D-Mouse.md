@@ -18,8 +18,8 @@ For general info on all devices you may want to see:
 ### Tested (working) 3Dconnexion Spacemice:
 
 - 2nd Generation:
-  - **SpaceMouse Wireless**
   - **SpaceMouse Enterprise**
+  - **SpaceMouse Wireless**
 - 1st Generation:
   - **SpaceMouse Pro**
   - **Space Navigator 3D Mouse**
@@ -113,46 +113,13 @@ You may observe strange behaviour like the SpaceMouse acting as a scrollwheel or
 -----
 # Developers
 
-***Developers**: The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. So feel free to [contact us](http://openantz.com/contact.html) for the relevant ANTz (np3dx.c file) source code in order to compile the app with 3DX support.  Also, we are happy to assist folks (ie: freeglut community, etc) with creating an open source solution that works with current devices (and on Windows too).
+***Developers**: 
 
-You can activate the 3Dconnexion lib by:
-- Comment back-in: #define NP_ADDON_3DX' located in 'nptypes.h'
-- Configuring your (OS specific) build environment.
+We updated the FreeGLUT (MSW) event handling to support the new HID schema's for all current 3Dconnexion devices (and enhanced legacy support too). The methods do NOT require a proprietary SDK, nor a driver (on Windows). The docs below are to help guide other open source developers in their quest to support Spacemice!!!
 
-MSW Visual Studio (2013) project settings:
-- vcproj...->C/C++->General->Additional Include Directories
-   '../../libs/3dx/Inc'
-- vcproj...->Linker->General->additional library directories
-   '../../libs/3dx/Lib/x86'
-- vcproj...->Linker->Input->Additional Dependecies
-   'siapp.lib'
-- vcproj...->Linker->General->Output File
-   'inherent...'
+For X11 platforms you will want to checkout [Spacenav project](https://spacenav.sourceforge.net).
 
-Linux:
-- See the 3Dconnexion SDK docs to configure your makefile.
-
-OSX:
-- See the 3Dconnexion SDK docs on adding the framework to Xcode.
-
-*3Dconnexion SDK can be found at https://www.3dconnexion.com/
-
-----
-Bugs:
-- Continual drift occurs if the scope of the current object(s) change while manipulating them.  This is due to the velocity rates (move/rotate/scale) not being reset to zero when another object is selected.  This can also be used as a feature, such as setting a continual rotation rate.
-
-Related Issue:
-- [#165 - VR support for 6DoF interaction](../issues/165)
-
-ToDo:
-- 6dof camera plane object movement for sub-nodes (non-root glyph).
-- 6dof HLS color control, (custom user pallete?)
-- 6dof remove proprietary lib, (solve 3dconnexion scrollwheel issue).
-- SpaceMouse doesn't work when connected via a USB hub in ANTz (works in 3DX viewer).
-- Figure how to handle the various data packet sizes for different Spacemice:
- - https://forum.3dconnexion.com/viewtopic.php?t=3721
- - https://forum.3dconnexion.com/viewtopic.php?f=19&t=10653&p=39060&hilit=packets#p39060
- - https://forum.3dconnexion.com/viewtopic.php?f=20&t=488&p=69509&hilit=packets#p69509
+The 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. However, it does contain useful information for understanding the HID events for various (new'ish) devices/
 
 ----
 # 3Dconnexion HID Data Packets
@@ -334,7 +301,7 @@ We plan to add device specific key lists with each event type, but meanwhile:
 https://forum.3dconnexion.com/viewtopic.php?f=19&t=39870
 
 ----
-### 3DxWare ISSUES 
+### 3DxWare Issues 
 
 - Lost functionality, missing config button 'App Cmd 1...':
   - Using W10 Pro 64bit, we observed with 3DxWare64_v10-6-5_r3156 that in the Properties 'Buttons' dialog, you could set the keys to a type 'Application -> App Cmd 1, 2... '. However, this option disappeared and did not come back (tried 'Reset all settings' and rebooting.)
@@ -346,6 +313,24 @@ https://forum.3dconnexion.com/viewtopic.php?f=19&t=39870
 SDK:
   - The 'Space Pilot' key list in 'virtualkeys.hpp' only defines 20 keys (bits 0-19), but there are 21 keys. The last (missing) key is the 'CONFIG' button (bit 20).
 
+- 3DX forum topics related to HID data packet sizes:
+ - https://forum.3dconnexion.com/viewtopic.php?t=3721
+ - https://forum.3dconnexion.com/viewtopic.php?f=19&t=10653&p=39060&hilit=packets#p39060
+ - https://forum.3dconnexion.com/viewtopic.php?f=20&t=488&p=69509&hilit=packets#p69509
+
 ----
 #### 3Dconnexion (SDK) attribution:
 "3D input device development tools and related technology are provided under license from 3Dconnexion. © 3Dconnexion 1992 - 2018. All rights reserved."
+
+
+----
+### ANTz Issues
+
+- Continual drift occurs if the scope of the current object(s) change while manipulating them.  This is due to the velocity rates (move/rotate/scale) not being reset to zero when another object is selected.  This can also be used as a feature, such as setting a continual rotation rate.
+
+Related Issue:
+- [#165 - VR support for 6DoF interaction](../issues/165)
+
+ToDo:
+- 6dof camera plane object movement for sub-nodes (non-root glyph).
+- 6dof HLS color control, (custom user pallete?)
