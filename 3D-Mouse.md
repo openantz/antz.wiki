@@ -114,17 +114,17 @@ You may observe strange behaviour like the SpaceMouse acting as a scrollwheel or
 -----
 # Developers
 
-We created a FreeGLUT patch for the glutSpaceball...() methods to support all current 3Dconnexion devices and enhanced the legacy support too, you can view the code here:
+You can find links to source code here and docs (below) that can help guide open source developers in their quest to support [Spacemice](http://spacemice.org)!
+
+We created a FreeGLUT patch for the glutSpaceball...() methods with robust support for all current 3Dconnexion device specific events and enhanced the legacy support too, see the code here:
 
 - https://github.com/dcnieho/FreeGLUT/pull/88/files
 
-The source code (linked above) and the docs below can help guide open source developers in their quest to support [Spacemice](http://spacemice.org)!
-
-Also, helpful info on device specific buttons can be found in the Blender code here: [GHOST_NDOFManager.cpp](https://github.com/blender/blender/blob/2d1cce8331f3ecdfb8cb0c651e111ffac5dc7153/intern/ghost/intern/GHOST_NDOFManager.cpp)
+Also useful is the device button ID mapping found in the Blender code here: [GHOST_NDOFManager.cpp](https://github.com/blender/blender/blob/2d1cce8331f3ecdfb8cb0c651e111ffac5dc7153/intern/ghost/intern/GHOST_NDOFManager.cpp)
 
 For X11 platforms you will want to checkout the [Spacenav project](https://spacenav.sourceforge.net).
 
-Note that the 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-sdk-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. However, it does contain useful information for understanding the HID events for various (new'ish) devices.
+Note that the 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-sdk-attribution) and allows for distribution of (compiled) 'object code' **ONLY**. However, it does contain useful information for understanding the HID events for various (newer) devices.
 
 ----
 ## 3Dconnexion HID Data Packets
