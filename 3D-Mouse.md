@@ -130,7 +130,7 @@ Note that the 3DX SDK license requires [attribution](3D-Mouse#3dconnexion-sdk-at
 ## 3Dconnexion HID Data Packets
 
 ### Two Vendor ID's:
-- **Logitech VID = 0x042d** (legacy 3Dconnexion).
+- **Logitech VID = 0x046d** (legacy 3Dconnexion).
 - **3Dconnexion VID = 0x256f** (new SpaceMouse family).
 
 ### Device List:
