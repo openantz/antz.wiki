@@ -30,6 +30,33 @@ Texture Loading File Search Order:
 
 Note there are millions of paid and free models available on the web.
 
+https://cgtrader.com 
+(which does have some good free models, though can not be publicly re-distributed).
+
+assimp lib has a few (which can be distributed) located in the folders:
+ 'assimp.../test/models/' 
+ 'assimp.../test/models-nonbsd'
+
+you can download the assimp library here: 
+Download ZIP
+also, try searching "cc0 3D model download" and the links here:
+
+https://devga.me/free/3d-models-and-textures/
+
+----
+My personal favorite is 3DS MAX, which you can get the (full version) education license here:
+
+https://www.autodesk.com/education/edu-software/overview?sorting=featured&page=1
+
+Also Blender is now pretty good, as it has become relatively stable:
+
+https://www.blender.org/download/
+
+I recommend exporting in one of the more common formats, like:  .3DS, .OBJ, .STL, .DXF, COLLADA, etc.  The .blend format is really complex and only well handled by blender, though assimp will try.
+
+currently, GLTF does not work well at all, but this will likely change when I update the assimp library (requires getting a newer copy of VS installed to compile the current version of the lib/dll ).  Though I plan to do this anyways to start using the CGLM library (to implement our custom matrix stack = no branch level limit, and moving towards GLSL and maybe even WebGL.)
+
+
 ----
 ### Texture Maps
 
