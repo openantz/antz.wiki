@@ -52,7 +52,7 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 
 ### Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
-  - **K** - Save (Keep) writes a time-stamped (YrMoDaHrMnSe) dataset to '/usr/csv' folder, and a screenshot from that camera angle to '**usr/images/screenshots**' folder. 
+  - **K** - Save (Keep) writes a time-stamped (antzYrMoDaHrMnSe) dataset to '/usr' folder, and a screenshot from that camera angle to the folder. If you want to make a saved viz into a preset (1, 2, or 3), a (Feb 2021) temporary fix is just to rename the 'K' key generated dataset base folder to a preset to more easily load it, eg. '../usr/antz210125114231/..' -> '../antz0001/..'.
   - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
     - Note that branches will be saved as root objects with their local coordinates.
   - **[Save Selected]** - Toolbar button will save selected items to a node table.
@@ -289,6 +289,8 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **J** - Next 'topo' type, **Shift+J** for previous topo.
   - **ALT+J** will change which parent facet (on a cube...).
 - **O** - Object geometry, does not change the 'topo' type.
+  - **ALT-O** if using an imported 3D object file, use this command to keep this imported geometry and rotate through topologies.
+    Coming in next release later in Feb 2021.
 - **ALT+G** - Set current glyph node to be a grid (topo and geometry).
 - **Y** - (Grid Mode) 'segments' added in X/Y (2D plane) and Z (3D) layers.
   - Actions ONLY apply to the active **axes** (**X** key) component(s).
