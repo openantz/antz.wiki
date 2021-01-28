@@ -203,6 +203,14 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 
 **The 3D Mouse (ie: SpaceMouse) and zSpace Stylus have operation modes that are completely independent of the (2D) mouse mode.
 
+### Camera Mode
+- **C** - Switches to 'Camera Mode'. Continued selection of **C** rotates between different camera node objects.
+- There are four camera objects in the default scene for antz. 
+- **N** creates a new camera object while in Camera mode. 
+- **Del** removes a camera object while in this mode.
+
+*Note that creating new camera objects can be used to pre-set a journey through specific viewing angles of an antz viz.
+
 ### Grid Mode
 - **G** - Switches to 'Grid Mode' and iterates active grid selection.
 - **ALT-G** - toggles an object between **Glyph** and **Grid** types. 
