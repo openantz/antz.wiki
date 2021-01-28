@@ -230,7 +230,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **N** - New node, creates nodes.
   - Use **Shift+N** when creating a Level 2 child node off the Level 1 root node.
   - Glyphs are type = 5.
-  - In order to add glyphs to grids, go to Grid Mode, make sure the grid on which you want to add the node is **selected ON**, go back to Glyph Mode and then hit **N**.
+  - In order to add glyphs to grids, go to Grid Mode, make sure the grid on which you want to add the node is **selected ON**, go back to Glyph Mode and then hit **N**. Alternatively, while still in Glyph Mode, you can use the arrow keys to move down branch levels, getting to branch level 0, the primary grid, and then paste the branches and children there.
   - A glyph with **parent_id=0** will be attached to the main grid.
 - **Del** - Delete node, deletes active node and all its child branches
 - **Ctrl+X** - To cut (prune) and store the glyph tree or branch on the clipboard.
