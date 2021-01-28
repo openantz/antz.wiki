@@ -16,13 +16,16 @@ The models are IMPORTED using the ASSIMP library:
 http://assimp.sourceforge.net/main_features_formats.html
 
 Note: Currently, GLTF does not work well at all, but this will likely change when I update the assimp library (requires getting a newer copy of VS installed to compile the current version of the lib/dll ).  Though I plan to do this anyways to start using the CGLM library (to implement our custom matrix stack = no branch level limit, and moving towards GLSL and maybe even WebGL.)
+----
 
+#### File Location
 Models placed in the '**usr/global/models**' folder are added to the **geometry_id** ('O' key) list at startup. You can also use the File Dialog ('L' key) to load models and auto-assign to the current node(s). At this time we support basic geometry mesh hierarchies and a single texture map per models file.
 
 - [**np_models**](Native-Tables#np_models) table stores the metadata: file path, orientation, scale, center, etc.
 - [**np_texture**](Native-Tables#np_models) table stores texture map info (file path, dimensions, offset, cropping, etc.)
 
-Texture Loading File Search Order:
+
+####Texture Loading File Search Order:
 - First it tries the path specified in the 3D models file.
 - Then it checks if the texture is in the same folder as the models file.
 - Lastly, it searches the default '**usr/global/images**' texture folder.
