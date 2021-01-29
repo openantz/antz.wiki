@@ -1,6 +1,6 @@
 We support [**zSpace Inc**](https://zspace.com) AR/VR Desktop & Laptop systems.
 
-Download the (compiled) app here:
+Download the latest compiled 'antz-xr_[date]_app.zip' here:
 - http://openantz.com/download/msw/
 
 zSpace usage instructions:
