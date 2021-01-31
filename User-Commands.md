@@ -1,5 +1,5 @@
 ## Key Features
-- [**Hyperglyph**](Hyperglyph) datascapes facilitate deeper levels of **insight**.
+- [**Hyperglyph**](Hyperglyphs) based datascapes for a deeper **insight**!
 - Store [**nD Scene Graphs**](Scene-Graph) in basic tables using a [**MySQL DB**](MySQL) or [**CSV files**](Native-Tables).
 - Navigate and **transform** the scene with the mouse, keyboard or **AR/VR** devices.
 - Open **glyph URL records** in your browser or **launch** local files and apps.
@@ -26,12 +26,12 @@
   - [Load & Save Files](User-Commands#load--save-files)
   - [Built-In Visualizations](User-Commands#built-in-visualizations) - FileViz, GitViz, Tests...
   - [Animation - Channels & Tracks](/User-Commands#animation---channels--tracks)
-- [**GUI Console**](User-Commands#gui-console)
+- [**GUI Consoles**](User-Commands#gui-consoles)
   - [**Command Console**](User-Commands#gui-command-console) - Select glyphs by branch, color, topo...
   - [**Text Tags Console**](User-Commands#text-tags-console) - Glyph tags, web URL records and local files
-  - [**DB Menu**](User-Commands#db-menu) - Load, Save, Select and Update a DB
-- [**(OS)System Console**](https://github.com/openantz/antz/wiki/User-Commands#system-console) - Startup command line arguments
-- [**OSC (Open Sound Control)**](https://github.com/openantz/antz/wiki/User-Commands#osc--open-sound-control) - Remote control of ANTz Scene Graph and commands.
+  - [**DB Cconsole**](User-Commands#db-console) - Load, Save, Select and Update a DB
+- [**(OS)Command Line Flags**](User-Commands#os-command-line-console) - Startup command line arguments
+- [**OSC (Open Sound Control)**](User-Commands#osc-open-sound-control) - Remote control of ANTz Scene Graph and commands.
 
 ----
 ## Overview
@@ -352,8 +352,24 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **,** (comma) - Channel Up for selected nodes.
 - **.** (period) - Channel Down for selected nodes.
 
+### Browser URL & record_id Retrieval
+- **U** - Opens Tag title URL in the system browser, supports HTML href="...".
+  - If no URL in title, then uses default URL with record_id appended.
+  - Can also open applications and files based on OS default mime type.
+  - ALSO... launches URL as tag title ie: http://example.com or app.exe
+
 ----
 ## GUI Consoles
+
+###(Keyboard - Game Mode](https://github.com/openantz/antz/wiki/User-Commands#keyboard---game-mode) Console
+- Outputs user actions and system messages (status, warn, err...)
+  - **M** - key will switch the number of lines shown (or hide completely).
+  - [Keyboard Game Mode](User-Commands#keyboard---game-mode) actions are described above.
+
+### [(GUI) Command Console](GUI-Console)
+- **Enter** key - Enters Command Console (from Game Mode).
+- Type '**?**' and press **Enter** for command usage '**help**'.
+- **Esc** key - leave Command Console and return keyboard to **Game Mode**.
 
 ### [Text Tags Console](Text-Tags)
 - Select 'Text Tags' tool from the menubar to enter the Tag Console.
@@ -365,25 +381,15 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
       - **Alt+I** - To hide all text tags
   - **Enter** or pick a node to re-enter the Text Tag Console.
 
-### Browser URL & record_id Retrieval
-- **U** - Opens Tag title URL in the system browser, supports HTML href="...".
-  - If no URL in title, then uses default URL with record_id appended.
-  - Can also open applications and files based on OS default mime type.
-  - ALSO... launches URL as tag title ie: http://example.com or app.exe
-
-### [(GUI) Command Console](GUI-Console)
-- **Enter** (Return) - Exits keyboard **Game Mode** and enters Command Console for text entry.
-- Type '**?**' (or 'help') and press **Enter** to display command usage examples.
-- **Esc** (Escape) - leave text Console and return to keyboard **Game Mode**.
-
 ### [DB Console](MySQL)
-- **/** (forward slash) - Open (MySQL) DB Menu (exits Keyboard **Game Mode**).
-  - Type a DB **item #** and press **Enter** to load.
+- **/** (forward slash or '**?**' key) - Will open the (MySQL) DB Console (from **Game Mode**).
+  - A menu is displayed on entry:
+    - Type a DB **item #** and press **Enter** to load.
   - Use **SELECT** command to select nodes in the scene.
      - Use **SET** command to change the node parameters.
   - Type '**?**' (or 'help') and press **Enter** to display command usage examples.
      - Can DROP (delete), LOAD, UPDATE, etc...
-- **Esc** returns to Keyboard **Game Mode** where:
+- **Esc** leaves the DB console and returns keyboard to game **Game Mode**:
   - **Shift+/** (slash) - Save a time-stamped DB.
   - **Shift+:** (colon) - Save an update to the active DB.
   - **;** (semicolon) - Load DB update.
