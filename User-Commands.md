@@ -60,9 +60,9 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
         - Next searches the same folder as the 3D models file.
         - Last searches in (a possible) sibling '../images' folder, (parallel folder to the models file.)
       - Texture **images** can be a variety of formats (JPG, PNG, TIFF with alpha, etc...).
-        - Note the auto-load folder is `../usr/global/images/`
+        - Note startup auto-load folder is `../usr/global/images/`
   - Load assets at launch using [**(OS) Command Line Flags**](User-Commands#os-command-line-flags):
-    - For usage help: `C:\>data\antz.exe -?`
+    - Multiple command line arguments can be mixed, for usage help enter: `C:\>data\antz.exe -?`
       - `-d` [path] [file filter] to load entire dataset:
         - `C:\>data\antz -d usr\antz0003\ *.*`
       - `-f` to load specific file(s):
@@ -77,7 +77,16 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 
 ### Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
-  - **K** - Save (Keep) writes a time-stamped (antzYrMoDaHrMnSe) dataset to '/usr' folder, and a screenshot from that camera angle to the folder. If you want to make a saved viz into a preset (1, 2, or 3), a (Feb 2021) temporary fix is just to rename the 'K' key generated dataset base folder to a preset to more easily load it, eg. '../usr/antz210125114231/..' -> '../antz0001/..'.
+  - **K** - Save (Keep) creates a time-stamped dataset within a new folder:
+    - eg. `./usr/[dataset]/` folder, with dataset name format: antz[YYMMDDHHMMSS]
+      - An antz[timestamp].bat file is also put in the base folder.
+      - A screenshot of the current camera view is placed in the base folder.
+      - Subfolders are created for other assets:
+        - eg. `./usr/[dataset]/csv/antz[dataset]node.csv`
+      - Shared assets (across datasets) default location is `.usr\global\...`
+        - But assets can be placed elsewhere and shared.
+          - Relative/absolute paths are specified in the (*future feature) asset tables.
+    - If you want to make a saved viz into a preset (1, 2, or 3), a (Feb 2021) temporary fix is just to rename the 'K' key generated dataset base folder to a preset to more easily load it, eg. '../usr/antz210125114231/..' -> '../antz0001/..'.
   - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
     - Note that branches will be saved as root objects with their local coordinates.
   - **[Save Selected]** - Toolbar button will save selected items to a node table.
