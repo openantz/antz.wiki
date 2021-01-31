@@ -62,18 +62,7 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
       - Texture **images** can be a variety of formats (JPG, PNG, TIFF with alpha, etc...).
         - Note startup auto-load folder is `../usr/global/images/`
   - Load assets at launch using [**(OS) Command Line Flags**](User-Commands#os-command-line-flags):
-    - Multiple command line arguments can be mixed, for usage help enter: `C:\>data\antz.exe -?`
-      - `-d [path] [file filter]` to load entire dataset:
         - `C:\>data\antz -d usr\antz0003\ *.*`
-      - `-f` to load specific file(s):
-        - `C:\>data\antz -f usr\dataset1\csv\antz0001node.csv -f "usr\other image.jpg"`
-          - Note that double quotes are needed (only) for file paths that have spaces.
-    - Launch antz dataset using the auto-generated .BAT file:
-      - `C:\>data\antz0001\antz0001.bat`
-      - You can of course create your own .BAT files:
-        - The specificed data path is relative to the location of the batch file.
-        - MSW batch files require the path only use the backslash (vs POSIX forward slash).
-          - Note that as of W7, a forward or backslash works for almost everything (else).
 
 ### Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
@@ -377,7 +366,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 ----
 ## GUI Consoles
 
-### (Keyboard - Game Mode](User-Commands#keyboard---game-mode) Console
+### [Keyboard - Game Mode](User-Commands#keyboard---game-mode) Console
 - Outputs user actions and system messages (status, warn, err...)
   - **M** - key will switch the number of lines shown (or hide completely).
   - [Keyboard Game Mode](User-Commands#keyboard---game-mode) actions are described above.
@@ -412,10 +401,21 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 
 ----
 ## [(OS) Command Line Flags](System-Console)
-The app excepts command line arguments at startup to load with specific settings and/or files. At the system console (terminal) command prompt:
-- Type `C:\apps\antz-msw>antz ?` **[Enter]** for help on startup command line arguments.
-- You can set global parameters or launch with a specific dataset, etc.
-  - ie: `antz -f usr/csv/antz0001node.csv` will start the app and load the specified file.
+The app excepts command line arguments at startup to load assets and set global settings
+- Multiple command line arguments can be mixed, for usage help enter: `C:\>data\antz.exe -?`
+  - `-d [path] [file filter]` to load entire dataset:
+    - `C:\>data\antz -d usr\antz0003\ *.*`
+  - `-f` to load specific file(s):
+    - `C:\>data\antz -f usr\dataset1\csv\antz0001node.csv -f "usr\other image.jpg"`
+      - Note that double quotes are needed (only) for file paths that have spaces.
+- Launch antz dataset using the auto-generated .BAT file:
+  - `C:\>data\antz0001\antz0001.bat`
+  - You can of course create your own .BAT files:
+    - The specificed data path is relative to the location of the batch file.
+    - MSW batch files require the path only use the backslash (vs POSIX forward slash).
+      - Note that as of W7, a forward or backslash works for almost everything (else).
+
+*KNOWN BUG (issue #298) prevents loading node CSV tables.
 
 ----
 ## [OSC (Open Sound Control)](OSC)
