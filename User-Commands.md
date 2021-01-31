@@ -230,7 +230,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **N** creates a new camera object while in Camera mode. 
 - **Del** removes a camera object while in this mode.
 
-*Note that creating new camera objects can be used to pre-set a journey through specific viewing angles of an antz viz.
+*Hint: Creating new camera objects can be used to pre-set a journey through specific viewing angles of your viz.
 
 ### Grid Mode
 - **G** - Switches to 'Grid Mode' and iterates active grid selection.
