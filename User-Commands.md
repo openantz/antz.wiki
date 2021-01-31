@@ -92,8 +92,9 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - **[Save Selected]** - Toolbar button will save selected items to a node table.
     - **L-click** to save ONLY selected nodes (with relative local coordinates).
     - **R-click** to save selected nodes with all sub-branches.
-  - **F4** - Screenshot saved to usr/images/antz(timestamp).jpg
+  - **F4** - Save Screenshot to the currently active (last used) dataset base folder.
     - **Shift+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
+    - Default (startup) file path is `.usr/global/antz[timestamp].jpg`
 
 *Note that media assets (3D models, images, etc.) are not re-saved, but are referenced by the scene table sets (np_models, etc.)
 
