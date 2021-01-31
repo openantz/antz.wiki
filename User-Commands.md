@@ -11,7 +11,7 @@
 
 ----
 ## Topics
-- [**Import, Load & Save Files**](User-Commands#import-load--save-files)
+- [**Load & Save**](User-Commands#load--save)
 - [**Mouse, Trackball, Trackpad & Touchscreen**](User-Commands#mouse-trackball-trackpad--touchscreen)
   - [Mouse Tools](ser-Commands#mouse-tools)
 - [**SpaceMouse**](User-Commands#spacemouse) - 6DOF device to navigate and modify
@@ -26,11 +26,12 @@
   - [Load & Save Files](User-Commands#load--save-files)
   - [Built-In Visualizations](User-Commands#built-in-visualizations) - FileViz, GitViz, Tests...
   - [Animation - Channels & Tracks](/User-Commands#animation---channels--tracks)
-- [**Text Tags & Console**](User-Commands#text-tags--console) - Glyph tags, web URL records and local files
-- [**(GUI) Command Console**](User-Commands#gui-command-console) - Select glyphs by branch, color, topo...
-- [**DB Menu**](User-Commands#db-menu) - Load, Save, Select and Update
-- [**System Console**](https://github.com/openantz/antz/wiki/User-Commands#system-console) - Startup command line arguments
-- [**OSC Setup**](https://github.com/openantz/antz/wiki/User-Commands#osc-setup) - Local network control of entire Scene Graph and commands.
+- [**GUI Console**](User-Commands#gui-console)
+  - [**Command Console**](User-Commands#gui-command-console) - Select glyphs by branch, color, topo...
+  - [**Text Tags Console**](User-Commands#text-tags-console) - Glyph tags, web URL records and local files
+  - [**DB Menu**](User-Commands#db-menu) - Load, Save, Select and Update a DB
+- [**(OS)System Console**](https://github.com/openantz/antz/wiki/User-Commands#system-console) - Startup command line arguments
+- [**OSC (Open Sound Control)**](https://github.com/openantz/antz/wiki/User-Commands#osc--open-sound-control) - Remote control of ANTz Scene Graph and commands.
 
 ----
 ## Overview
@@ -41,14 +42,33 @@ The GUI is organized into 3 regions, the 3D scene, toolbar and console. There ar
 Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
 ----
-## [Import, Load & Save Files](File-Types)
-### Load scene data:
-  - **1, 2 or 3** key loads a preset scene from the '**usr/csv**' folder.
-  - **L** key to load texture **images**, 3D **models** or (CSV) tables (node, tags, etc.) using the file dialog to select the file location.
-  - **Alt+L** or **Alt+(1, 2 or 3)** - Load entire scene as a child of the currently selected glyph (ie: load onto a sub-grid in the scene).
-  - Load using [**System Console**](User-Commands#system-console), type `C:\apps\antz-msw>antz ?` **[Enter]** for help on startup command line arguments.
-  - Can load multiple files this way: ie: 'antz -f antz0001node.csv -f antz0001tag.csv'
-    - To make it easy to reuse... create a .BAT file, a plain ASCII text file 'example.bat' with the command line string in it... then at the command line you just type 'example' (or can double click the .bat file from file manager/explorer).
+## [Load & Save](File-Types)
+### Load datasets and assets:
+  - All assets in the `..\usr\global\*.*` (sub)folders are loaded at startup.
+  - **1, 2 or 3** - key loads a preset dataset scene from the `**usr/antz[preset#]/` folder.
+    - *Note that legacy support for (all) presets takes precedence, eg. `**usr/csv/antz[preset#]node.csv'
+      - If you load and save a legacy preset, the original is deleted and the new folder preset is created.
+  - **L** - key file dialog allows loading a dataset or an individual asset:
+    - **Alt+L** - will load onto the assets (entire dataset scene, 3D models, texture) onto the currently selected glyph(s).
+    - A complete dataset (node, tags, etc.) is loaded by selecting the `antz[dataset].bat` file in the dataset folder.
+    - Any (supported) asset can be loaded by selecting the specific file:
+      - Native CSV tables, eg. a time-stamped node table: `..usr\antz210131114213\antz210131114213node.csv'
+      - 3D Models will also load their specified texture, if needed:
+        - First checks if the texture is already loaded (by filename).
+          - Note the (default) startup auto-load folder is `..\usr\global\modals\'
+        - Next searches the same folder as the 3D models file.
+        - Last searches in (a possible) sibling '../images' folder, (parallel folder to the models file.)
+      - Texture **images** can be a variety of formats (JPG, PNG, TIFF with alpha, etc...).
+        - Note the auto-load folder is `..\usr\global\images\'
+  - Load assets at launch using [**(OS) Command Line Flags**](User-Commands#os--command-line-flags):
+    - For usage help: `C:\>data\antz.exe -?`
+      - `-d` to load entire dataset:
+        - `C:\>data\antz -d "usr\antz0003\" *.*`
+      - `-f` to load specific file(s):
+        - `C:\>data\antz -f usr\dataset1\csv\antz0001node.csv -f "usr\otherdata\pics\quote files with spaces.jpg"`
+    - Launch antz dataset using the auto-generated .BAT file:
+      - `C:\>data\antz0001\antz0001.bat`
+      - You can of course create your own .BAT files, the data path is relative to the location of the batch file.
 
 ### Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
@@ -61,18 +81,14 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - **F4** - Screenshot saved to usr/images/antz(timestamp).jpg
     - **Shift+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
 
-### Dataset Preset Files:
-  - **1** - Load ANTZ0001....CSV file set (**Shift+1** to Save)
-  - **2** - Load ANTZ0002....CSV
-  - **3** - Load ANTZ0003....CSV
+*Note that media assets (3D models, images, etc.) are not re-saved, but are referenced by the scene table sets (np_models, etc.)
 
 ### Built-In Visualizations
 - **4** - Reserved for future CoderViz (formally Select ALL, now '~' tilda).
 - **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz').
 - **6** - GitViz issues from a github repo (specified in npglobals.csv).
 - **7** -  Color palettes with a node for each index color.
-  - **Alt+7** - Test Scene (generates 252K varied nodes).
-*Note that media assets (3D models, images, etc.) are not (currently) saved, but are referenced by the scene table set.
+- **Alt+7** - Test Scene (generates 250K+ varied nodes).
 
 ----
 ## [Mouse, Trackball, Trackpad & Touchscreen](Mouse)
@@ -337,9 +353,17 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **.** (period) - Channel Down for selected nodes.
 
 ----
-## [Text Tags & Console](Text-Tags)
-- **I** - Toggles the nodes Text Tag display mode for selected node.
-- **Alt+I** - To hide all text tags
+## GUI Consoles
+
+### [Text Tags Console](Text-Tags)
+- Select 'Text Tags' tool from the menubar to enter the Tag Console.
+  - Can (mouse) pick nodes to edit their tag.
+  - Clicking another node, pressing enter will or exiting the console will set the tag.
+  - **Esc** will exit the console, but the Text Tag tool mode is still active.
+    - In **Game Mode** (default keyboard mode with Text Tag tool active):
+      - **I** - Toggles the nodes Text Tag display mode for selected node.
+      - **Alt+I** - To hide all text tags
+  - **Enter** or pick a node to re-enter the Text Tag Console.
 
 ### Browser URL & record_id Retrieval
 - **U** - Opens Tag title URL in the system browser, supports HTML href="...".
@@ -347,14 +371,12 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
   - Can also open applications and files based on OS default mime type.
   - ALSO... launches URL as tag title ie: http://example.com or app.exe
 
-----
-## [(GUI) Command Console](GUI-Console)
+### [(GUI) Command Console](GUI-Console)
 - **Enter** (Return) - Exits keyboard **Game Mode** and enters Command Console for text entry.
 - Type '**?**' (or 'help') and press **Enter** to display command usage examples.
 - **Esc** (Escape) - leave text Console and return to keyboard **Game Mode**.
 
-----
-## [DB Menu](MySQL)
+### [DB Console](MySQL)
 - **/** (forward slash) - Open (MySQL) DB Menu (exits Keyboard **Game Mode**).
   - Type a DB **item #** and press **Enter** to load.
   - Use **SELECT** command to select nodes in the scene.
@@ -367,12 +389,12 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
   - **;** (semicolon) - Load DB update.
 
 ----
-## [System Console](System-Console)
+## [(OS) Command Line Flags](System-Console)
 The app excepts command line arguments at startup to load with specific settings and/or files. At the system console (terminal) command prompt:
 - Type `C:\apps\antz-msw>antz ?` **[Enter]** for help on startup command line arguments.
 - You can set global parameters or launch with a specific dataset, etc.
   - ie: `antz -f usr/csv/antz0001node.csv` will start the app and load the specified file.
 
 ----
-## [OSC Setup](OSC)
+## [OSC (Open Sound Control)](OSC)
 - OSC port and IP config is stored in the globals table ('usr/csv/antzglobals.csv')
