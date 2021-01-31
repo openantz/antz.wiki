@@ -30,7 +30,7 @@
   - [**Command Console**](User-Commands#gui-command-console) - Select glyphs by branch, color, topo...
   - [**Text Tags Console**](User-Commands#text-tags-console) - Glyph tags, web URL records and local files
   - [**DB Cconsole**](User-Commands#db-console) - Load, Save, Select and Update a DB
-- [**(OS)Command Line Flags**](User-Commands#os-command-line-console) - Startup command line arguments
+- [**(OS) Command Line Flags**](User-Commands#os-command-line-console) - Startup command line arguments
 - [**OSC (Open Sound Control)**](User-Commands#osc-open-sound-control) - Remote control of ANTz Scene Graph and commands.
 
 ----
@@ -44,31 +44,36 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 ----
 ## [Load & Save](File-Types)
 ### Load datasets and assets:
-  - All assets in the `..\usr\global\*.*` (sub)folders are loaded at startup.
-  - **1, 2 or 3** - key loads a preset dataset scene from the `**usr/antz[preset#]/` folder.
-    - *Note that legacy support for (all) presets takes precedence, eg. `**usr/csv/antz[preset#]node.csv'
+  - All assets in the `./usr/global/*.*` (sub)folders are loaded at startup.
+  - **1, 2 or 3** - key loads a preset dataset scene from:
+    - dataset `./usr/antz[preset#]/` folder.
+    - OR legacy support for presets takes precedence, eg. `**usr/csv/antz[preset#]node.csv'
       - If you load and save a legacy preset, the original is deleted and the new folder preset is created.
   - **L** - key file dialog allows loading a dataset or an individual asset:
     - **Alt+L** - will load onto the assets (entire dataset scene, 3D models, texture) onto the currently selected glyph(s).
     - A complete dataset (node, tags, etc.) is loaded by selecting the `antz[dataset].bat` file in the dataset folder.
     - Any (supported) asset can be loaded by selecting the specific file:
-      - Native CSV tables, eg. a time-stamped node table: `..usr\antz210131114213\antz210131114213node.csv'
+      - Native CSV tables, eg. a time-stamped node table: `..usr\antz210131114213\antz210131114213node.csv`
       - 3D Models will also load their specified texture, if needed:
         - First checks if the texture is already loaded (by filename).
-          - Note the (default) startup auto-load folder is `..\usr\global\modals\'
+          - Note the (default) startup auto-load folder is `..\usr\global\models\`
         - Next searches the same folder as the 3D models file.
         - Last searches in (a possible) sibling '../images' folder, (parallel folder to the models file.)
       - Texture **images** can be a variety of formats (JPG, PNG, TIFF with alpha, etc...).
-        - Note the auto-load folder is `..\usr\global\images\'
-  - Load assets at launch using [**(OS) Command Line Flags**](User-Commands#os--command-line-flags):
+        - Note the auto-load folder is `../usr/global/images/`
+  - Load assets at launch using [**(OS) Command Line Flags**](User-Commands#os-command-line-flags):
     - For usage help: `C:\>data\antz.exe -?`
-      - `-d` to load entire dataset:
-        - `C:\>data\antz -d "usr\antz0003\" *.*`
+      - `-d` [path] [file filter] to load entire dataset:
+        - `C:\>data\antz -d usr\antz0003\ *.*`
       - `-f` to load specific file(s):
-        - `C:\>data\antz -f usr\dataset1\csv\antz0001node.csv -f "usr\otherdata\pics\quote files with spaces.jpg"`
+        - `C:\>data\antz -f usr\dataset1\csv\antz0001node.csv -f "usr\other image.jpg"`
+          - Note that double quotes are needed (only) for file paths that have spaces.
     - Launch antz dataset using the auto-generated .BAT file:
       - `C:\>data\antz0001\antz0001.bat`
-      - You can of course create your own .BAT files, the data path is relative to the location of the batch file.
+      - You can of course create your own .BAT files:
+        - The specificed data path is relative to the location of the batch file.
+        - MSW batch files require the path only use the backslash (vs POSIX forward slash).
+          - Note that as of W7, a forward or backslash works for almost everything (else).
 
 ### Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
@@ -361,7 +366,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 ----
 ## GUI Consoles
 
-###(Keyboard - Game Mode](https://github.com/openantz/antz/wiki/User-Commands#keyboard---game-mode) Console
+### (Keyboard - Game Mode](User-Commands#keyboard---game-mode) Console
 - Outputs user actions and system messages (status, warn, err...)
   - **M** - key will switch the number of lines shown (or hide completely).
   - [Keyboard Game Mode](User-Commands#keyboard---game-mode) actions are described above.
