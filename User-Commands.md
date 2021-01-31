@@ -138,7 +138,7 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
   - **L-Hold** rotates objects on X & Y axes (Heading, Tilt).
   - **R-Hold** rotates objects on Z axes (Roll)
 - **[Size]**
-  - **L-Click*** to increase/decrease scale.
+  - **L-Click** to increase/decrease scale.
   - **R-Click** to increase/decrease ratio.
 - **[Topo], [Geometry], [Color], [Texture]**
   - **L-Click** for next (topo type, index color, texture map, etc...).
