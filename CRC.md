@@ -1,6 +1,6 @@
 # Community Resilience Center
 
-### [CRC.earth](http://crc.earth) website
+### CRC
 - Coordinate open citizen labs and centers to support actionable leadership.
 - Build relationships between private organizations, civilians and government.
 - Fortify our future society by designing infrastructure for extreme events.
