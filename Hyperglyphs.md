@@ -24,3 +24,26 @@ Use of ANTz may trigger greater insights into your data, please consult with you
 The core concept is based on how your brain interacts with the real-world. The only way to comprehend the power of this approach is to directly interact yourself:
 
 [DOWNLOAD - ANTz for Windows, OSX or Linux](http://openantz.com/software.html)
+
+----
+Page UNDER CONSTRUCTION!!!
+
+Insert links to PEARC/XSEDE presentation as well as pics and description
+
+We represent data as individual objects, each with it's own geometry and topology, which we call a 'glyph', when we form a tree of glyphs (using assigned topo's to each glyph) we call it a Hyperglyph.  I believe Jeff Sale coined the term (need to verify).
+
+Terms:
+- Hyperglyph - An nD topological hierarchy of objects.... 
+- Tree - Refers specifically to one Hyperglyph (tree) with topology based (kinematic/bone) constraints. Note that our trees can have 'Links' which effectively break the rules of a [traditional (graph theory) 'Tree'](https://en.wikipedia.org/wiki/Tree_(graph_theory)).
+- Link - Breaks the tree hierarchy and connects any two glyphs in the scene.
+- Node - An item in the scene graph (can be a glyph, grid, camera, light, IO device, etc.)
+- Forest - A collection of hyperglyphs (all the glyphs attached to a specific grid are a forest).
+- Branch - Any glyph in the hyperglyph (tree) that has child glyphs attached.
+- Root - A glyph that is attached directly to a grid (has branch level=1).
+- Leaf - A glyph that has a parent and no children (a tree leaf).
+- Sibling - Glyphs that share a common parent.
+- Solo - Glyph that is not part of a hyperglyph (tree) nor linked to any other glyphs (also, by default is a root glyph).
+- Prune - Cut a branch off a Hyperglyph tree.
+- Graft - Paste a branch onto a Hyperglyph tree.
+- Clone - Copy a Hyperglyph branch or tree.
+- Instance - A copy of a branch or tree that shares the same base attributes. That is if you change the original (master) or any of its instances, all of the instances (including original) change too.
