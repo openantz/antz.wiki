@@ -10,14 +10,14 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
     - [Engine - Computer Engineering]()
       - [Latency, Bandwidth & Processing]()
   - [Neuralphysics.org Community]()
-- [ANTz implementation of the NPE](NPE#antz-current-methods-for-npe)
-  - [Hyperglyphs with IO channels]()
-    - [Software]()
-      - [IO Channels  - Internal & External]()
+- [ANTz Hyperglyphs implementation of the NPE](NPE#antz-current-methods-for-npe)
+    - [Hyperglyphs Code]()
+      - [Universal Translator - IO wiring]()
+        - [IO Channels - Internal & External]()
+        - [Hyperglyphs Data Exchange]()
       - [nD Physics]()
         - [Classical to QED]()
         - [Hyperglyphs - Kinematic Topo's]()
-      - [Universal Translator - Data and IO]()
     - [Hardware]()
       - [User IO]()
       - [Heterogenous Computing]()
@@ -29,79 +29,6 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
   - [Subspace Neural Physics]()
   - [Another project called NPE]()
 
-
-NPE
- - Engineering
-   - HW principles (latency, bandwidth, processing)
-     - Universal Translator (IO data transcoding)
-     - User environment (XR, video, haptic, audio, bio-eeg...)
-     - Processing & IO
-     - Algorithms
- - Theory
-   - Hyperglyphs & Neurocosmology (dave)
-   - Digital Arts
-   - Math - fractals, matrices for nD basis (eigen)
- - Experiments
-   Laser Tweezer
-   Bio-Viz
-   Hyperglyphs data visualization
-   - Proposed:
-    - hard science
-    - Fusion
-    - CERN
-    - Quantum (optical trap, afm..)
-    - Astrophysics (Solar Flares, Galaxy simulation..)
-    - Scale Relativity.
-    - soft science (fringe or not)
-      - Bio-feedback (individual and group)
-      - Telekinetics and Pre-cognition
-gaiaviz (bucky -> tomorrow)
-galaxy class computing
-  - heterogenous computing
-   - mobile -> desktop -> cluster -> HPC -> net
-   - scaling
-   - fault tolerance
-   - redundacy (think fail over with parity)
-   - graceful degradation (eg. J2K)
-
-Neuralphasics.org
-  - Key areas of science (bio, neuro, phys, cs, em, qu...)
-  - Human perception (spatial reasoning, noise filtering, perceptual assumptions, light, sound, haptic, em, qu
-
-Light
-  - screens - crt (4k radar to HD), lcd, dlp
-  - color frequency visible (humans differ)
-    RGB CMYK, RGBA, YUVA, XYZ, HDR
-     laser vs black body (discrete Hz vz led/xenon/halogen..)
-  - camera's mono, ir, rgb+, depth (TOF)
-  - projection mapping
-  - video formats
-
-Audio
-  - spatial modeling
-  - interference (calit2 directional R&D)
-  - data streams (XLR, AES, analog)
-
-Haptics
-  - robots, piezo, acoustic
-
-#### Latency & Sync
-  - video
-  - audio
-  - haptic
-  - data (net, osc, numa, cluster, ram, cache)
-  - Sync - audio, video, gps, heterogenous computing (NUMA -> PIC)
-
-#### Bandwidth
-  - Networking
-    - LAN/WAN/NET
-
-#### Processing
-
-
-nodes - nuerons glyphs xcoders g/cpu/tpu/fpga/ann system cluster
-channels - tracks audio video position eeg synapse osc
-  feedback loops (internal external-IO bio hybrid/whole system is one npe
 ### Origins of the Neural Physics Engine
 The term '**Neural Physics Engine** and **NPE**' was first publicly used by Shane Saxon in 2009 when creating a community site **NeuralPhysics.org** to decribe his methods for implementing [Cyberspace](https://en.wikipedia.org/wiki/Cyberspace). His approach began in 1993 to solve extreme technical challenges for creating the [Billy Idol Cyberpunk](https://en.wikipedia.org/wiki/Cyberpunk_(album)) experience. It is fundamental that you cannot experience cyberspace by watching a video. Cyberspace is a realtime world, part synthesized (algorithms) and part physical (people and device HW). By definintion, to experience cyberspace one must directly interact as a neural component of the live system!
 
@@ -112,7 +39,7 @@ The realtime visual FX are live jammed with the band, which helps create a key i
 In 1994 the group (unsucessfully) predicted that cyberspace would be ubiquitous in 10 years. In 2004, Shane Saxon realized the HW was now capable, but the software simply didn't exist. So he started to code the first implementation of the NPE concepts as the core engine for a Bio-Physics instrument ('[Laser Tweezers]()') used for DNA experiments. Effectively a combination of live video, 3D graphics, photonic force (lasers), and real-time physics feedback loop (at 5kHz with custom PIC firmware).
  - _"The miniTweezers is a compact and cost-effective analytical optical trap capable of picoNewton, sub-nanometer, millisecond resolution."_ - [TweezersLAB](http://tweezerslab.unipr.it/cgi-bin/mt/home.pl)
 
-The project was forkted to a Bio-Visual Feedback (FX) system in 2005 and used for several group immersion experiments (in USA, Mexico and France). In 2008, a funding proposal titled "Bio-Visual Feedback" was written with the help of [William Gough](https://fusiontorch.com/team-1). Co-inventor of the [Fusion Torch](https://fusiontorch.com/technology) concept, DOE site manager for high-energy physics at the [Stanford Linear Accelerator Center (SLAC)](https://www.slac.stanford.edu/vault/pubvault/bln19801989/bln1983may.pdf), founder of [Foundation for Mind Being Research](https://fmbr.org/fmbr-history-bill-gough/) and Shane's primary research mentor since he was a kid. NPE has been architected to enable human interactive machine control, such as Laser Tweezers and Fusion Torch systems.
+The project was forkted to a Bio-Visual Feedback (FX) system in 2005 and used for several group immersion experiments (in USA, Mexico and France). In 2008, a funding proposal titled "Bio-Visual Feedback" was written with the help of [William Gough](https://fusiontorch.com/team-1). Co-inventor of the [Fusion Torch](https://fusiontorch.com/technology) concept, DOE site manager for high-energy physics at the [Stanford Linear Accelerator Center (SLAC)](https://www.slac.stanford.edu/vault/pubvault/bln19801989/bln1983may.pdf), founder of [Foundation for Mind Being Research](https://fmbr.org/fmbr-history-bill-gough/) and Shane's primary research mentor since he was a kid. NPE has been architected to enable human interactive machine control, such as the Laser Tweezers instrument and potential Fusion Torch systems.
 
  In 2010, ANTz became the 2nd implementation of these concepts and publicly using the **NPE** term.
 
