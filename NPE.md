@@ -1,16 +1,27 @@
 # Neural Physics Engine (NPE)
 
-### UNDER CONSTRUCTION!!!
-### Neural Physics Engine (disambiguation)
+### Neural Physics Engine (NPE) - (disambiguation)
+----
 
-- ANTz
-  - _"ANTz - 3D data visualization software for the mind. Architected to enhance spatial reasoning of complex datasets combined with realtime IO. Based on the **Neural Physics Engine (NPE)**, antz is aimed at improving the human-computer cognitive loop. ANTz software and source code is free to the world!"_ - [TemporalZone.com](https://temporalzone.com/) (2010)
+A **Neural Physics Engine** or **NPE** is a real-time immersive system designed to close the human-computer cognitive loop based on the principles of Neuralphysics. A multi-disciplanary approach that combines the fields of physics, biology and computer science.
 
-- A Compositional Object-Based Approach to Learning Physical Dynamics (2016)
+The term '**Neural Physics Engine** and **NPE**' was first publicly used by Shane Saxon in 2019 when creating the site NeuralPhysics.org to decribe his approach to cyberspace.
+
+**Neural Physics Engine** or **NPE**s may also refer to:
+
+----
+
+- ANTz first released on December 14th, 2010.
+  - _"ANTz - 3D data visualization software for the mind. Architected to enhance spatial reasoning of complex datasets combined with realtime IO. Based on the **Neural Physics Engine (NPE)**, antz is aimed at improving the human-computer cognitive loop. ANTz software and source code is free to the world!"_ - [TemporalZone.com](https://temporalzone.com/) (2010-12-14)
+
+Note that ANTz current license is Apache-2, but it was originally published by Shane Saxon as dedicated to the Public Domain with a Creative Commons Zero (CC0) license. This means that **anyone can use** the term '**Neural Physics Engine**', worldwide without restriction (by the author, some countries require attribution, eg. Germany.) 
+
+----
+- A Compositional Object-Based Approach to Learning Physical Dynamics (04 Nov 2016)
+  - _"We present the **Neural Physics Engine (NPE)**, a framework for learning simulators of intuitive physics that naturally generalize across variable object count and different scene configurations. ...physical scene into composable object-based representations and a neural network architecture.... Like a symbolic physics engine, the NPE is endowed with generic notions of objects and their interactions; realized as a neural network, it can be trained.. to adapt to... dynamics of different worlds._" - [OpenReview.net](https://openreview.net/forum?id=Bkab5dqxe)
   - https://github.com/mbchang/dynamics
-  - https://www.scienceopen.com/document?vid=19039c73-f318-4bd2-873c-e9057ee6a4b5
+  - http://mbchang.github.io/npe/
 
-Note that ANTz was originally published by Shane Saxon as Public Domain with a Creative Commons Zero (CC0) license. This means that anyone can use the term '**Neural Physics Engine**' worldwide without restriction (by the author, some countries require attribution, eg. Germany.)
 
 ### History of the Neural Physics Engine (NPE) and Neuralphysics.
 The earliest (known) reference to Neuralphysics is in the book '' published in 1981.
