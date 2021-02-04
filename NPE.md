@@ -12,7 +12,9 @@ The realtime visual FX are live jammed with the band, which helps create a key i
 In 1994 the group (unsucessfully) predicted that cyberspace would be ubiquitous in 10 years. In 2004, Shane Saxon realized the HW was now capable, but the software simply didn't exist. So he started to code the first implementation of the NPE concepts as the core engine for a Bio-Physics instrument ('[Laser Tweezers]()') used for DNA experiments. Effectively a combination of live video, 3D graphics, photonic force (lasers), and real-time physics feedback loop (at 5kHz with custom PIC firmware).
  - _"The miniTweezers is a compact and cost-effective analytical optical trap capable of picoNewton, sub-nanometer, millisecond resolution."_ - [TweezersLAB](http://tweezerslab.unipr.it/cgi-bin/mt/home.pl)
 
-The project was forkted to a Bio-Visual Feedback (FX) system in 2015 and used for several group immersion experiments (in USA, Mexico and France). In 2010, ANTz became the 2nd implementation of these concepts and publicly using the **NPE** term.
+The project was forkted to a Bio-Visual Feedback (FX) system in 2005 and used for several group immersion experiments (in USA, Mexico and France). In 2008, a funding proposal titled "Bio-Visual Feedback" was written with the help of [William Gough](https://fusiontorch.com/team-1). Co-inventor of the [Fusion Torch](https://fusiontorch.com/technology) concept, DOE site manager for high-energy physics at the [Stanford Linear Accelerator Center (SLAC)](https://www.slac.stanford.edu/vault/pubvault/bln19801989/bln1983may.pdf), founder of [Foundation for Mind Being Research](https://fmbr.org/fmbr-history-bill-gough/) and Shane's primary research mentor since he was a kid. NPE has been architected to enable human interactive machine control, such as Laser Tweezers and Fusion Torch systems.
+
+ In 2010, ANTz became the 2nd implementation of these concepts and publicly using the **NPE** term.
 
 **Neural Physics Engine** or **NPE**s may also refer to:
 
