@@ -5,7 +5,7 @@
 
 A **Neural Physics Engine** or **NPE** is a real-time immersive system designed to close the human-computer cognitive loop based on the principles of Neuralphysics. A multi-disciplanary approach that combines the fields of physics, biology and computer science.
 
-The term '**Neural Physics Engine** and **NPE**' was first publicly used by Shane Saxon in 2019 when creating the site NeuralPhysics.org to decribe his approach to implementing cyberspace.
+The term '**Neural Physics Engine** and **NPE**' was first publicly used by Shane Saxon in 2019 when creating the site NeuralPhysics.org to decribe his methods for implementing cyberspace.
 
 **Neural Physics Engine** or **NPE**s may also refer to:
 
