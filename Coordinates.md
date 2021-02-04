@@ -7,12 +7,21 @@ Our World Space position coordinates (Translate XYZ) are based on a Right-Handed
   - KML coordinates can be converted
     - Altitude (Z) is normalized with longitude, eg: Translate Z = 1.0 is 111.320km from the surface.
   - https://en.wikipedia.org/wiki/Longitude
-  - The main root grid scal the position of child objects (eg. glyphs).
+  - The main root grid scale will affect the (visually drawn) world position of child objects (eg. glyphs). But their relative coordinates will 
     - This means that objects coordinates
   - 
-- Rotate XYZ
-- Scale
-
+- Rotate XYZ orientation follows the (Google) KML object standard:
+  - X = Heading (yaw) in CW degrees range is 0 to 360
+    - North = 0.0 or 360.0, West = 
+  - Y = Tilt (pitch).
+- Scale is independent for each axis (`scale_x ..y ..z`)
+  - Scaling a affects the world position of child nodes:
+    - Local node coordinates remain the same, regardless of scale (at any level in the tree).
+    - Note that scaling a grid affects world position but not the shape of the grids children.
+- Topology (`np_topo_id`)
+  - Plane, Sphere, Cylinder, Cube, Torus and more.
+    - Cube has 6 facets each facet is a `subspace` topology :
+      - https://en.wikipedia.org/wiki/Subspace_topology
 
 Orientation is designed to be in accordance with (Google) KML standard for objects relative to the surface.
 Rotate X =
