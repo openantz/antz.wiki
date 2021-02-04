@@ -1,11 +1,20 @@
 # Neural Physics Engine (NPE)
 
-### Neural Physics Engine (NPE) - (disambiguation)
-----
-
 A **Neural Physics Engine** or **NPE** is a real-time immersive system designed to close the human-computer cognitive loop based on the principles of Neuralphysics. A multi-disciplanary approach that combines the fields of physics, biology and computer science.
 
-The term '**Neural Physics Engine** and **NPE**' was first publicly used by Shane Saxon in 2019 when creating the site NeuralPhysics.org to decribe his methods for implementing cyberspace.
+### Origins of the Neural Physics Engine
+The term '**Neural Physics Engine** and **NPE**' was first publicly used by Shane Saxon in 2009 when creating a community site **NeuralPhysics.org** to decribe his methods for implementing cyberspace. His approach began in 1993 to solve extreme technical challenges for creating the [Billy Idol Cyberpunk](https://en.wikipedia.org/wiki/Cyberpunk_(album)) experience, which you can watch here:
+
+https://vimeo.com/27068469
+
+It is critical to know that you cannot experience cyberspace by watching a video. Cyberspace is a real world, part synthesized (algorithms) and part physical (people and device HW). By definintion, to experience cyberspace one must directly interact as part of the system!
+
+The realtime visual FX are live jammed with the band, which helps create a key ingredient for cyberspace: spontaneous group synergy. A few interesting facts about this event: first, it was planned in less then 48 hours, the team was at Siggraph 93' when they got the invitation to bring their gear over to the studio for show the next day. Brett Leonard (Billy's director and creator of '[Lawnmower Man](https://www.imdb.com/video/vi2360607257?playlistId=tt0104692&ref_=tt_ov_vi)') had the wisdom to grab a video wall and they opened up part of the studio for the gear to be setup, (video switchers, Amiga Video Toasters and SGI machines). On stage are quite a few key people from the cybertribe, Allan & Sun Lundell (orignators of the 'blendo' concept being used), Marc Buchanan (ANTz contributor amongst other things). Note that Shane Saxon architected the system on-stage, but was not present (it was short notice and he was literally in the middle of desert about 3 days from the nearest communications).
+
+In 1994 the group (unsucessfully) predicted that cyberspace would be ubiquitous in 10 years. In 2004, Shane Saxon realized the HW was now capable, but the software simply didn't exist. So he started to code the first implementation of the NPE concepts as the core engine for a Bio-Physics instrument ('[Laser Tweezers]()') used for DNA experiments. Effectively a combination of live video, 3D graphics, photonic force (lasers), and real-time physics feedback loop (at 5kHz with custom PIC firmware).
+ - _"The miniTweezers is a compact and cost-effective analytical optical trap capable of picoNewton, sub-nanometer, millisecond resolution."_ - [TweezersLAB](http://tweezerslab.unipr.it/cgi-bin/mt/home.pl)
+
+The project was forkted to a Bio-Visual Feedback (FX) system in 2015 and used for several group immersion experiments (in USA, Mexico and France). In 2010, ANTz became the 2nd implementation of these concepts and publicly using the **NPE** term.
 
 **Neural Physics Engine** or **NPE**s may also refer to:
 
