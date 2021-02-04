@@ -2,6 +2,11 @@
 
 A **Neural Physics Engine** or **NPE** is a realtime immersive system designed to close the human-computer cognitive loop based on the principles of Neuralphysics. A multi-disciplanary approach that combines the fields of physics, biology and computer science.
 
+- [Origins of the Neural Physics Engine](NPE#origins-of-the-neural-physics-engine)
+- [ANTz roadmap to the next NPE](NPE#antz-roadmap-to-the-next-npe)
+- [ANTz current methods for NPE](https://github.com/openantz/antz/wiki/NPE/_edit#antz-current-methods-for-npe)
+- [Other NPE like projects (disambiguation)](NPE#other-npe-like-projects-disambiguation)
+
 ### Origins of the Neural Physics Engine
 The term '**Neural Physics Engine** and **NPE**' was first publicly used by Shane Saxon in 2009 when creating a community site **NeuralPhysics.org** to decribe his methods for implementing [Cyberspace](https://en.wikipedia.org/wiki/Cyberspace). His approach began in 1993 to solve extreme technical challenges for creating the [Billy Idol Cyberpunk](https://en.wikipedia.org/wiki/Cyberpunk_(album)) experience. It is fundamental that you cannot experience cyberspace by watching a video. Cyberspace is a realtime world, part synthesized (algorithms) and part physical (people and device HW). By definintion, to experience cyberspace one must directly interact as a neural component of the live system!
 
@@ -19,6 +24,13 @@ The project was forkted to a Bio-Visual Feedback (FX) system in 2005 and used fo
 **Neural Physics Engine** or **NPE**s may also refer to:
 
 ----
+### ANTz roadmap to the next NPE
+
+----
+### ANTz current methods for NPE
+
+----
+### Other NPE like projects (disambiguation)
 
 - ANTz first released on December 14th, 2010.
   - _"ANTz - 3D data visualization software for the mind. Architected to enhance spatial reasoning of complex datasets combined with realtime IO. Based on the **Neural Physics Engine (NPE)**, antz is aimed at improving the human-computer cognitive loop. ANTz software and source code is free to the world!"_ - [TemporalZone.com](https://temporalzone.com/) (2010-12-14)
