@@ -3,10 +3,105 @@
 A **Neural Physics Engine** or **NPE** is a realtime immersive system designed to close the human-computer cognitive loop based on the principles of Neuralphysics. A multi-disciplanary approach that combines the fields of physics, biology and computer science.
 
 - [Origins of the Neural Physics Engine](NPE#origins-of-the-neural-physics-engine)
-- [ANTz roadmap to the next NPE](NPE#antz-roadmap-to-the-next-npe)
-- [ANTz current methods for NPE](https://github.com/openantz/antz/wiki/NPE/_edit#antz-current-methods-for-npe)
+- [NPE Principles]()
+  - [NPE System = user+IO+compute]()
+    - [Neural - Hybrid (A)NN = bio+compute]()
+    - [Physics - nD Topologies, Fractals, Kinematics]()
+    - [Engine - Computer Engineering]()
+      - [Latency, Bandwidth & Processing]()
+  - [Neuralphysics.org Community]()
+- [ANTz implementation of the NPE](NPE#antz-current-methods-for-npe)
+  - [Hyperglyphs with IO channels]()
+    - [Software]()
+      - [IO Channels  - Internal & External]()
+      - [nD Physics]()
+        - [Classical to QED]()
+        - [Hyperglyphs - Kinematic Topo's]()
+      - [Universal Translator - Data and IO]()
+    - [Hardware]()
+      - [User IO]()
+      - [Heterogenous Computing]()
+        - [CPU, GPU, FPGA, DSP, ANN, PIC]()
+        - [NUMA, Cluster, Desktop, Embedded]()
+      - [Network - local and remote]()
+  - [Roadmap to the next NPE](NPE#antz-roadmap-to-the-next-npe)
 - [Other NPE like projects (disambiguation)](NPE#other-npe-like-projects-disambiguation)
+  - [Subspace Neural Physics]()
+  - [Another project called NPE]()
 
+
+NPE
+ - Engineering
+   - HW principles (latency, bandwidth, processing)
+     - Universal Translator (IO data transcoding)
+     - User environment (XR, video, haptic, audio, bio-eeg...)
+     - Processing & IO
+     - Algorithms
+ - Theory
+   - Hyperglyphs & Neurocosmology (dave)
+   - Digital Arts
+   - Math - fractals, matrices for nD basis (eigen)
+ - Experiments
+   Laser Tweezer
+   Bio-Viz
+   Hyperglyphs data visualization
+   - Proposed:
+    - hard science
+    - Fusion
+    - CERN
+    - Quantum (optical trap, afm..)
+    - Astrophysics (Solar Flares, Galaxy simulation..)
+    - Scale Relativity.
+    - soft science (fringe or not)
+      - Bio-feedback (individual and group)
+      - Telekinetics and Pre-cognition
+gaiaviz (bucky -> tomorrow)
+galaxy class computing
+  - heterogenous computing
+   - mobile -> desktop -> cluster -> HPC -> net
+   - scaling
+   - fault tolerance
+   - redundacy (think fail over with parity)
+   - graceful degradation (eg. J2K)
+
+Neuralphasics.org
+  - Key areas of science (bio, neuro, phys, cs, em, qu...)
+  - Human perception (spatial reasoning, noise filtering, perceptual assumptions, light, sound, haptic, em, qu
+
+Light
+  - screens - crt (4k radar to HD), lcd, dlp
+  - color frequency visible (humans differ)
+    RGB CMYK, RGBA, YUVA, XYZ, HDR
+     laser vs black body (discrete Hz vz led/xenon/halogen..)
+  - camera's mono, ir, rgb+, depth (TOF)
+  - projection mapping
+  - video formats
+
+Audio
+  - spatial modeling
+  - interference (calit2 directional R&D)
+  - data streams (XLR, AES, analog)
+
+Haptics
+  - robots, piezo, acoustic
+
+#### Latency & Sync
+  - video
+  - audio
+  - haptic
+  - data (net, osc, numa, cluster, ram, cache)
+  - Sync - audio, video, gps, heterogenous computing (NUMA -> PIC)
+
+#### Bandwidth
+  - Networking
+    - LAN/WAN/NET
+
+#### Processing
+
+
+nodes - nuerons glyphs xcoders g/cpu/tpu/fpga/ann system cluster
+channels - tracks audio video position eeg synapse osc
+  feedback loops (internal external-IO bio hybrid/whole system is one npe
 ### Origins of the Neural Physics Engine
 The term '**Neural Physics Engine** and **NPE**' was first publicly used by Shane Saxon in 2009 when creating a community site **NeuralPhysics.org** to decribe his methods for implementing [Cyberspace](https://en.wikipedia.org/wiki/Cyberspace). His approach began in 1993 to solve extreme technical challenges for creating the [Billy Idol Cyberpunk](https://en.wikipedia.org/wiki/Cyberpunk_(album)) experience. It is fundamental that you cannot experience cyberspace by watching a video. Cyberspace is a realtime world, part synthesized (algorithms) and part physical (people and device HW). By definintion, to experience cyberspace one must directly interact as a neural component of the live system!
 
