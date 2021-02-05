@@ -1,11 +1,17 @@
 # Neural Physics Engine (NPE)
 
-A **Neural Physics Engine** or **NPE** is a realtime immersive system designed to close the human-computer cognitive loop, it is based on the principles of Neuralphysics. A multi-disciplanary approach that combines the fields of physics, biology and computer engineering.
+A **Neural Physics Engine** or **NPE** is a realtime immersive system designed to close the human-computer cognitive loop, it is based on the principles of Neuralphysics. A transdisciplanary approach that combines fields related to biology, physics and computer engineering.
 
--Under Consruction (Outline)-
+-(DRAFT) Outline in progress...-
 
-- [Origins of the Neural Physics Engine](NPE#origins-of-the-neural-physics-engine)
-- [Neuralphysics.org - NPE science community]()
+- [Neuralphysics.org - Transdisciplinary Research for NPE]()
+  - [Origins of the Neural Physics Engine (NPE)](NPE#origins-of-the-neural-physics-engine)
+  - [Other "Neural Physics" (disambiguation)](NPE#other-neural-physics-projects)
+- [NPE Architecture - System - Kernal - Plugins]()
+- [ANTz Hyperglyphs with NPE - Neurocosmology - Biocybernetics]()
+- [Case Studies - Deep Data - Visual FX - Physics]()
+
+----
 - [NPE Architecture]()
   - [NPE System = user+IO+compute]()
     - [Neural - Hybrid (A)NN = bio-IO + Compute]()
@@ -31,7 +37,7 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
       - [Algorithms - Physics, Analytics...]()
       - [Devices - IO and Compute]()
       - [Meta - Framework, User Management...]()
-- [ANTz Hyperglyphs on NPE (E-term)](NPE#antz-hyperglyphs-npe-roadmap)
+- [ANTz Hyperglyphs with NPE (E-term)](NPE#antz-hyperglyphs-npe-roadmap)
     - [Code for Neurocosmology (C-term)]()
       - [Hyperglyphs]()
         - [Topological Hierarchies]()
@@ -58,10 +64,11 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
         - [Head & Hands - 6DOF]()
         - [Cameras - 2D & 3D]()
 - [Case Studies]()
-  - [Deep Data]()
+  - [ANTz Deep Data]()
     - [GaiaViz]()
     - [Twitter Bots]()
-    - [ANTz Medical Infoscope]()
+    - [nD Medical Info-Scope]()
+    - [Redbull 
   - [ANTz-FX]()
     - [Bio-Visual Feedback]()
     - [Broadcast Video FX]()
@@ -69,12 +76,12 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
     - [Laser Tweezers Instrument - Biophysics]()
     - [Relativistic Flight Simulator - Spacetime]()
     - [nBody Simulation - Newton & Thermodynamics]()
-- [Other Neural Physics Usage](NPE#other-neural-physics-projects)
-  - [Code Projects - Subspace Neural Physics]()
-  - [Fiction - Halo Community Neural Physics]()
-  - [Univeristy Research Dept]()
-- [Oops - another NPE project? (disambiguation)](NPE#other-npe-disambiguation)
-  - [A Compositional Object-Based... _"We present the... (NPE),"_]()
+- [Other "Neural Physics" (disambiguation)](NPE#other-neural-physics-projects)
+  - [Fiction - Halo Community]()
+  - [Research - University Dept]()
+  - [Code - Subspace Neural Physics]()
+  - [Oops - NPE terms been repurposed?](NPE#other-npe-disambiguation)
+    - [A Compositional Object-Based... _"We present the... (NPE),"_]()
 
 ### Origins of the Neural Physics Engine
 The term '**Neural Physics Engine (NPE)**' was coined by Shane Saxon in 2009 when creating a community website ([**NeuralPhysics.org**]()) to organize his methods for implementing [Cyberspace](https://en.wikipedia.org/wiki/Cyberspace). Techniques orginating in 1993 that he and his team developed in order to solve the extreme visionary challenges in creating the [Billy Idol Cyberpunk](https://en.wikipedia.org/wiki/Cyberpunk_(album)) experience.
