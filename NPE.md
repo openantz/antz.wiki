@@ -12,34 +12,37 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
     - [Engine - Computer Engineering]()
       - [Latency, Bandwidth & Processing]()
   - [Neuralphysics.org - NPE science resources]()
-- [ANTz Hyperglyphs - NPE Roadmap](NPE#antz-hyperglyphs-npe-roadmap)
-    - [Software for Cyberspace]()
+- [ANTz Hyperglyphs built on the NPE](NPE#antz-hyperglyphs-npe-roadmap)
+    - [Code for Neurocosmology]()
       - [Hyperglyphs]()
-        - [Kinematic Topologies]()
-        - [nD Data Flow]()
-      - [Universal Translator - IO wiring]()
-        - [IO Channel Tracks]()
-        - [Data Exchange]()
-      - [nD Physics]()
-        - [Classical to QED]()
-        - [Hyperglyphs - Kinematic Topo's]()
-    - [Hardware for Mixed Reality]()
+        - [Topological Hierarchies]()
+        - [nD Data Delineation]()
+      - [Universal Translator - IO flow]()
+        - [nD Channel Track Routing]()
+        - [Asynchronous IO Pipelines]()
+      - [nD Physics - Pseudo-State Machine]()
+          - [nBody Systems]()
+          - [Kinematic Topo's]()
+          - [Classical to QED]()
+    - [Hardware for Biocybernetics]()
       - [IO Channels]()
-        - [ANTz-FX - Pro Brodcast]()
-          - [Video IO + SYNC]()
-        - [OSC (Open Sound Control)]()
+        - [Video IO + SYNC]()
+        - [Audio, MIDI, Sensors]()
+          - [OSC (Open Sound Control)]()
+        - [Cluster - NUMA]()
       - [Hetergenous Computing]()
         - [CPU, GPU, FPGA, DSP, ANN, PIC]()
         - [NUMA, Cluster, Desktop, Embedded]()
-      - [VR Devices]()
-        - [6DOF Controllers - Head & Hands]()
-        - [3D Stereo Screens - LCD & DLP]()
+      - [AR/VR Devices]()
+        - [Stereo 3D Screens - LCD & DLP]()
+        - [Head & Hands - 6DOF]()
+        - [Cameras - 2D & 3D]()
 - [Other Neural Physics Usage](NPE#other-neural-physics-projects)
   - [Code Projects - Subspace Neural Physics]()
   - [Fiction - Halo Community Neural Physics]()
   - [Univeristy Research Dept]()
 - [Oops - another NPE project? (disambiguation)](NPE#other-npe-disambiguation)
-  - [A Compositional Object-Based... _"We present the... (NPE),"_]() - (Dec 2016)
+  - [A Compositional Object-Based... _"We present the... (NPE),"_]()
 
 ### Origins of the Neural Physics Engine
 The term '**Neural Physics Engine (NPE)**' was coined by Shane Saxon in 2009 when creating a community website ([**NeuralPhysics.org**]()) to organize his methods for implementing [Cyberspace](https://en.wikipedia.org/wiki/Cyberspace). Techniques orginating in 1993 that he and his team developed in order to solve the extreme visionary challenges in creating the [Billy Idol Cyberpunk](https://en.wikipedia.org/wiki/Cyberpunk_(album)) experience.
@@ -99,8 +102,8 @@ The term, **Neural Physics Engine (NPE)** has recently been repurposed by:
 http://theorangeduck.com/page/subspace-neural-physics-fast-data-driven-interactive-simulation
 
 ----
-Please pardon the dust...
+(Add References) - Please pardon the dust...
 
-In the meantime, if you like you can listen to Shane rambling about NPE core concepts here:
+- Warner DJ. [First Principles of Physio-Informatic Systems: Neurocosmology](http://projects.mindtel.com/vader/users/davew/nc-01/webphd-nc/phdavew.htm) 2000.
 
-http://openantz.com/docs/audio/20120316%20134822_NPE.m4a
+- Saxon S. [NPE core concepts](http://openantz.com/docs/audio/20120316%20134822_NPE.m4a) (audio notes) 2012.
