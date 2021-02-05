@@ -1,15 +1,15 @@
 # Neural Physics Engine (NPE)
 
-A **Neural Physics Engine** or **NPE** is a realtime immersive system designed to close the human-computer cognitive loop, it is based on the principles of Neuralphysics. A transdisciplanary approach that combines fields related to biology, physics and computer engineering.
+A **Neural Physics Engine** or **NPE** is a realtime immersive system designed to close the human-computer cognitive loop. It is based on the principles of Neuralphysics, a transdisciplanary approach that hybridizes the techniques relating to biology, physics and computer engineering.
 
 -(DRAFT) Outline in progress...-
 
-- [Neuralphysics.org - Transdisciplinary Research for NPE]()
-  - [Origins of the Neural Physics Engine (NPE)](NPE#origins-of-the-neural-physics-engine)
-  - [Other "Neural Physics" (disambiguation)](NPE#other-neural-physics-projects)
 - [NPE Architecture - System - Kernal - Plugins]()
 - [ANTz Hyperglyphs with NPE - Neurocosmology - Biocybernetics]()
 - [Case Studies - Deep Data - Visual FX - Physics]()
+- [Neuralphysics.org - Transdisciplinary Research for NPE]()
+  - [Origins of the Neural Physics Engine (NPE)](NPE#origins-of-the-neural-physics-engine)
+  - [Other "Neural Physics" (disambiguation)](NPE#other-neural-physics-projects)
 
 ----
 - [NPE Architecture]()
