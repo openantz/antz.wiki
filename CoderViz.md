@@ -1,8 +1,8 @@
-*Currently (as of 2021-02-05) it is not yet implemented.
+*Currently (as of 2021-02-05) is not publicaly released.
 
-- '**4**' key is planned to be the antz preset for CoderViz.
+- '**4**' key is currently reserved for CoderViz.
 
-CoderViz lets you visually navigate, edit, compile and watch your code run.
+CoderViz lets you visually navigate, edit, compile and watch your code run. It is a stand-alone application that is built upon ANTz core and made available as free open source under the Apache 2 license.
 
 Implement **CoderViz** companion tools for code editing, compiling and runtime analysis.
 - **CoderViz** builds a visual representation of the code with heuristics as node attributes (eg. memory = size, cpu-time = rotate_rate, pagefault-rate = color, etc.)
