@@ -87,7 +87,7 @@ Best to our knowledge, Shane Saxon coined the phrase '**Neural Physics Engine**'
 
 - **NPE** acronym by itself is indistinct, (there are dozens of usages).
 
-The term, **Neural Physics Engine (NPE)** has recently been used by:
+The term, **Neural Physics Engine (NPE)** has recently been repurposed by:
 
 - A Compositional Object-Based Approach to Learning Physical Dynamics
   - _"We present the **Neural Physics Engine (NPE)**, a framework for learning simulators of intuitive physics that naturally generalize across variable object count and different scene configurations. ...physical scene into composable object-based representations and a neural network architecture.... Like a symbolic physics engine, the NPE is endowed with generic notions of objects and their interactions; realized as a neural network, it can be trained.. to adapt to... dynamics of different worlds._" - [OpenReview.net](https://openreview.net/forum?id=Bkab5dqxe) (04 Nov 2016)
