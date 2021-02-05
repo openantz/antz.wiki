@@ -1,8 +1,8 @@
 # Neural Physics Engine (NPE)
 
--Under Consruction-
-
 A **Neural Physics Engine** or **NPE** is a realtime immersive system designed to close the human-computer cognitive loop, it is based on the principles of Neuralphysics. A multi-disciplanary approach that combines the fields of physics, biology and computer engineering.
+
+-Under Consruction (Outline)-
 
 - [NPE Core Concepts]()
   - [Origins of the Neural Physics Engine](NPE#origins-of-the-neural-physics-engine)
@@ -12,8 +12,8 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
     - [Engine - Computer Engineering]()
       - [Latency, Bandwidth & Processing]()
   - [Neuralphysics.org - NPE science resources]()
-- [ANTz Hyperglyphs implementation of the NPE](NPE#antz-current-methods-for-npe)
-    - [Software]()
+- [ANTz Hyperglyphs - NPE Roadmap](NPE#antz-hyperglyphs-npe-roadmap)
+    - [Software for Cyberspace]()
       - [Hyperglyphs]()
         - [Kinematic Topologies]()
         - [nD Data Flow]()
@@ -23,15 +23,21 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
       - [nD Physics]()
         - [Classical to QED]()
         - [Hyperglyphs - Kinematic Topo's]()
-    - [Hardware]()
-      - [User IO]()
+    - [Hardware for Mixed Reality]()
+      - [IO Channels]()
+        - [ANTz-FX - Pro Brodcast]()
+          - [Video IO + SYNC]()
+        - [OSC (Open Sound Control)]()
       - [Hetergenous Computing]()
         - [CPU, GPU, FPGA, DSP, ANN, PIC]()
         - [NUMA, Cluster, Desktop, Embedded]()
-      - [Network - local and remote]()
-  - [Roadmap to the next NPE](NPE#antz-roadmap-to-the-next-npe)
-- [Other Neural Physics Projects](NPE#other-neural-physics-projects)
-  - [Subspace Neural Physics]()
+      - [VR Devices]()
+        - [6DOF Controllers - Head & Hands]()
+        - [3D Stereo Screens - LCD & DLP]()
+- [Other Neural Physics Usage](NPE#other-neural-physics-projects)
+  - [Code Projects - Subspace Neural Physics]()
+  - [Fiction - Halo Community Neural Physics]()
+  - [Univeristy Research Dept]()
 - [Oops - another NPE project? (disambiguation)](NPE#other-npe-disambiguation)
   - [A Compositional Object-Based... _"We present the... (NPE),"_]() - (Dec 2016)
 
@@ -63,21 +69,26 @@ Note that ANTz current license is Apache-2, but it was originally published by S
 ### ANTz current methods for NPE
 
 ----
-### History of the Neural Physics Engine (NPE) and Neuralphysics.
-The earliest (known) reference to Neuralphysics is in the book '' published in 1981.
+### Neuralphysics.org - NPE Science Resources
 
-The next (and first known) usage was by Shane Saxon, when he registered the domain neuralphysics.org in 2009. The site (originally) contained information on the related fields of science and the term 'Neural Physics Engine' (NPE) to describe the implementation of Neuralphysics theory.
+The earliest (known) definition of Neuralphysics is by Shane Saxon in 2009. He coined the phrase with the intent of defining a new type of multi-disciplanary science and chose the term for a couple of reasons:
+
+1) The prefix 'Neural' is associated with both Artificial Neural Networks (ANN) and biological Neural Networks (NN). This helped describe the core concepts of the Cyberspace Engine he had been actively working on, which had methods derived from both the Artificial and biological Neural Network theories, so 'neural' made sense.
+2) The postfix 'physics' was obvious, the engine was already being used for realtime physics force feedback and was intentionally built as what he describes as a psuedo-state-machine. But perhaps more importantly, his underlying concepts in Cyberspace had led him to believe that the only way to create a computer that is entirely natural to a human and capable of working directly with both abstract and finite logic, is to base the computers internal simulation on both real world physics algorithms and biological theory (ANN). So essentially, a type of Artificial Neural Network whose interactions are governed by the laws of physics.
+3) Neuralphysics could be clearly differentiated from Neuro Physics, (which is primarily focused on biological neural networks).
+4) It was not in use.
+
+He registered the domain neuralphysics.org in 2009. The site (originally) contained information on the related fields of science and resources useful for building a 'Neural Physics Engine' (NPE) and to describe the potential new field of Neuralphysics science, aimed at closing the human-computer cognitive loop. In a more pragmatic way, he simply thought it was a good place to collect relevant research and discern it, (distill the core concepts that could help a coder learn and implement it). He also thought of it as a place he could collaborate with others on the subject, as well as point co-developers to it for a crash course on key coding algorithms and scientific theory. Think of it as a set of cliff notes for coders that need to work with dozens of fields of science. Unfortunately the original site was taken offline due to security issues, and he's been too busy implementing the NPE to bother telling anyone about it. However, the content was archived and he promises a new site is on its way!
 
 Best to our knowledge, Shane Saxon coined the phrase '**Neural Physics Engine**' (NPE) in 2009 and registered the domain neuralphysics.org t in order to promote the concept of a new type of multi-disciplanary science that combines several fields of research. The name is derived from two of the core fields, Physics and Artificial Neural Networks (ANN). The primary purpose of this proposed branch of science is to close the human to computer cognitive loop. The Neural Physics Engine is a synthesized environment based on physics, biology and computer engineering. It is important to consider that the underlying concepts of ANN systems are derived from concepts of Neuroscience, but differ substantially in terms of practical implementations. Keep in mind that the NPE is aimed at building a practical implementation, and hence draws primarily upon traditional greek logic (Turing machine HW) and modern methodologies (C libraries). However as technolgy and science evolves, so will the methods. Progress in ANN (aka AI) code and chips will likely help:
 
 ----
 ### Other NPE like projects (disambiguation)
 
-- **NPE** acronym by itself is indistinct (there are dozens of usages).
+- **NPE** acronym by itself is indistinct, (there are dozens of usages).
 
 **Neural Physics Engine (NPE)** has also been used by:
 
-----
 - A Compositional Object-Based Approach to Learning Physical Dynamics
   - _"We present the **Neural Physics Engine (NPE)**, a framework for learning simulators of intuitive physics that naturally generalize across variable object count and different scene configurations. ...physical scene into composable object-based representations and a neural network architecture.... Like a symbolic physics engine, the NPE is endowed with generic notions of objects and their interactions; realized as a neural network, it can be trained.. to adapt to... dynamics of different worlds._" - [OpenReview.net](https://openreview.net/forum?id=Bkab5dqxe) (04 Nov 2016)
   - https://github.com/mbchang/dynamics
@@ -88,6 +99,8 @@ Best to our knowledge, Shane Saxon coined the phrase '**Neural Physics Engine**'
 http://theorangeduck.com/page/subspace-neural-physics-fast-data-driven-interactive-simulation
 
 ----
-Please pardon the dust... if you like you can listen to Shane rambling about NPE here:
+Please pardon the dust...
+
+In the meantime, if you like you can listen to Shane rambling about NPE core concepts here:
 
 http://openantz.com/docs/audio/20120316%20134822_NPE.m4a
