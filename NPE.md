@@ -82,7 +82,7 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
   - [Fiction - Halo Community]()
   - [Research - University Dept]()
   - [Code - Subspace Neural Physics]()
-  - [Oops - NPE terms been repurposed?](NPE#other-npe-disambiguation)
+  - [Oops - NPE term is being repurposed?](NPE#other-npe-disambiguation)
     - [A Compositional Object-Based... _"We present the... (NPE),"_]()
 
 ### Origins of the Neural Physics Engine
