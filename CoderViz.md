@@ -1,17 +1,32 @@
-Press '4' key to start CoderViz.
+*Currently (as of 2021-02-05) it is not yet implemented.
 
-*Currently (as of 2019-03-28) it is not yet implemented.
+- '**4**' key is planned to be the antz preset for CoderViz.
 
-CoderViz lets you navigate, edit and watch your code run.
+CoderViz lets you visually navigate, edit, compile and watch your code run.
+
+Implement **CoderViz** companion tools for code editing, compiling and runtime analysis.
+- **CoderViz** builds a visual representation of the code with heuristics as node attributes (eg. memory = size, cpu-time = rotate_rate, pagefault-rate = color, etc.)
+- **Csync** directly edits the CoderViz source files through scene modifications (and vice versa).
+- **lazyC** enables compiling all or parts of the code scene (hyeprglyphs) into encapsulated binary modules that can be runtime loaded and executed within the scene.
+
+Considerations:
+- OOP vs non-OOP (Java vs C)
+- C subsets (OpenCL, PIC, etc.)
+  - Recursion
+  - Memory allocation
+  - Special Functions (math, IO, etc.)
 
 - [JetBrains IntelliJ IDEA](https://www.jetbrains.com/idea/) - ANTz Socket API with Java
 - ANTz interspection
 
 ---
 Related Issues:
+- [#304 CoderViz with Csync and lazyC compile](../issues/304)
 - [#255 JGIR library to bind our Java API using GObjects](../issues/255)
 - [#244 CoderViz using FileViz, GitViz, Graphviz .DOT and Java Sockets](../issues/244)
 - [#239 Socket API with Java applet example for coderviz support](../issues/239)
 - [#182 Graphviz .dot support](../issues/182)
 - [#179 Python scripting support for plugins and runtime functions](../issues/179)
 - [#169 ANTz GitViz](../issues/169)
+
+*Note that CoderViz, Csync and lazyC are (TM) trademarked by Saxon Digital.
