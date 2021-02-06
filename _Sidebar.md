@@ -50,7 +50,7 @@
   <summary>Built-in Viz</summary>
 
   * [GaiaViz](GaiaViz)
-  * [ANTz WebViz](ANTz-WebViz)
+  * [WebViz](ANTz-WebViz)
   * [CoderViz](CoderViz)
   * [FileViz](FileViz)
   * [ANTz GitViz](GitViz)
