@@ -377,6 +377,8 @@ Note that the **branch_level** is automatically set during the import process. W
 ----
 ### Coordinates
 
+#### Also see [Topo Coordinates](Topo-Coordinates) for detailed description!
+
 The following table describes the coordinate system for a KML based Sphere in comparison to a Torus. The range for the two are the same, except for translate_y where the Torus has a range of -180 to 180 latitude vs KML -90 to +90 deg. Cube and Grid topo coordinates are the same as a Torus. Latitude values greater then +/- 90 degrees are wrapped onto the Sphere, (causes upside down object.) For detail see 'Topologies & Coordinates' section.
 
 <table width="720" border="1" cellspacing="0" cellpadding="0">
