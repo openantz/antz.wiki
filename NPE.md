@@ -4,7 +4,7 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
 
 -(DRAFT) Outline in progress...-
 
-- [NPE Core Concepts](NPE#core-concepts)
+- [NPE Core Concepts](NPE#npe-core-concepts)
   - [Philosophy - Bio Friendly Arts & Science]()
   - [NPE System - Bio + IO + Compute]()
 - [Architecture - Kernal - Addon]()
@@ -15,7 +15,7 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
   - [Other "Neural Physics" (disambiguation)](NPE#other-neural-physics-projects)
 
 ----
-- [NPE Core Concepts]()
+- [NPE Core Concepts](NPE#npe-core-concepts)
   - [Principles]()
     - [Bio Friendly - "_Mind in the Loop_"]()
     - [Arts & Science - Abstract & Empirical]()
