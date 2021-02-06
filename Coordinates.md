@@ -1,5 +1,7 @@
 --- DRAFT IN PROGRESS ---
-## Main Grid World Space
+
+## World Space - Main Grid
+
 Our native 3D World [Cartesian coordinates](https://en.wikipedia.org/wiki/Cartesian_coordinate_system#Orientation_and_handedness) are derived from the [(GIS) KML standard](), with a notable exception, our coordinates are a [normalized orthagonal basis]() (versus KML which uses degrees of Latitude, Longitude and Altitude in meters). Our **Y-axis** (Latitude) and **Z-axis** (Altitude) are **normalized with Longitude** at the equator. Hence, our units differ from the KML standard, but can be converted. Earth's circumference around the poles is 40007.863km and around the equator is 40075.017km. 
 - All coordinates (position & orientation) follow the [Right-hand rule](https://en.wikipedia.org/wiki/Right-hand_rule).
   - `translate_x ...y ..z` position units:
@@ -10,25 +12,36 @@ Our native 3D World [Cartesian coordinates](https://en.wikipedia.org/wiki/Cartes
 
 http://www.csgnetwork.com/degreelenllavcalc.html
 
-## Hyperglyphs Forest of Embedded Spaces
-Firs of all, before you can mad!
+## Hyperglyphs Tree of Topologies
+
+[Topological space](https://en.wikipedia.org/wiki/Topological_space) is the most general notion of a [mathematical space](https://en.wikipedia.org/wiki/Space_(mathematics)).
+
 Each **glyph** in a **hyperglyph tree** defines a child **Embedded Space** basis which is akin to a subspace. But is NOT a [subspace]() in the strict definition of the term, as the Embedded Space is not necessarily a subset (subspace) of the parents basis. That is to say the embedded space can be defined as any other type of space. Topo-Topo offsets and child to parent scaling relationships.
 
-## Hyperglyphs Inherited Space
+### Hyperglyphs Inherit a Compound of Spaces
+
+Each glyph in a hyperglyph tree has a local space (basis) that is a compound basis of all its ancestors, as well as its own topology.
 A glyph becomes a hyperglyph when it has a family, either an attached parent glyph or any number of children (of any type). Each glyph has it's own space (basis), which is a combination of their own topo type and their parents (ancestrial) compound basis (tree of topos) and this determines the attributes of their space.  In compute terms this is model space matrix stack. That is each node transforms the model matrix to position, orient and scale (non-uniform XYZ)
 *OpenGL uses a modelview matrix which is the model matrix multiplied by a (virtual camera) view matrix.
 
-based on their parents topology and their own topology, (sound familiar).
+### Subspace Topology - Cube
+
+Our cube '`np_topo_id = 1`' has an independent '`subspace`' topology for each the six facets. Where each `subspace` is a Cartesian coordinate system whose origin projects orthogonally from the center of the facet (+Z is up from the surface), the face of the facet maps to KML coordinates, which means that while it appears square, it has +/- 90 on the Y-axis and +/- 180 on the Z-axis (note that it does not squish it's children, ie. the subspace children are given a uniform scale (if the cube scale is uniform). So a worldmap will appear square and so will its children!
+
+Subspace orientation is as follows: The sides of the cube all have their North edge touching the top of the cube with subspace = 1 on the East (+X), 2 facing West(-X), 3 facing North(+Y), 4 facing South(-Y), 5 is the top(+Z) and 6 is the bottom(-Z). Note that the top and bottom are both oriented such that their North(+Y) edge touches the North facet (subspace 3), this keeps them oriented in the same direction as the cubes parent glyph.
 
 ## Link Space
+
 **Links** are **NOT** a "child **Embedded Space**", but they are an "Embedded Space". They are positioned in **World Space** such that they link (connect) any two glyphs and they have their own space. The default **Link Space** is a kind of cylindrical space whose Z-axis is scaled to fit between its two endpoint glyphs and has the additional property of '`ratio`' which sets the XY scale, (the topologies radius in World Space). Link end-A is its parent and link end-B is its first child, so links are directional graphs, (but may be traversed bi-directionaly).
 
 ## Spacetime Topology and Scope
+
 The Universe is misunderstood, suffice 
 https://en.wikipedia.org/wiki/Spacetime_topology
 
 ## Eigenbasis for Any Space
-[_"Showing that eigenbasis makes for good coordinate systems"_](https://www.khanacademy.org/math/linear-algebra/alternate-bases/eigen-everything/v/linear-algebra-showing-that-an-eigenbasis-makes-for-good-coordinate-systems)
+
+[_"Showing that eigenbasis makes for good coordinate systems"_](https://www.khanacademy.org/math/linear-algebra/alternate-bases/eigen-everything/v/linear-algebra-showing-that-an-eigenbasis-makes-for-good-coordinate-systems) - video by Sal Khan
 
 Eigenvectors with eigenvalues and matrix operations can (and are) used to transform the basis (space) of any n-Dimensional space to any other basis, eg. your screen is (typically) a 2D plane, the illusion of 3D is (in part) a projection of 3D model space (basis) onto a 2D basis (screen space) space is a projection This rather convient for computing (especially GPU's) which are rather good at matrices.
 Scale Relativity
