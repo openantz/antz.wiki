@@ -24,7 +24,7 @@ Each glyph in a hyperglyph tree has a local space (basis) that is a compound bas
 A glyph becomes a hyperglyph when it has a family, either an attached parent glyph or any number of children (of any type). Each glyph has it's own space (basis), which is a combination of their own topo type and their parents (ancestrial) compound basis (tree of topos) and this determines the attributes of their space.  In compute terms this is model space matrix stack. That is each node transforms the model matrix to position, orient and scale (non-uniform XYZ)
 *OpenGL uses a modelview matrix which is the model matrix multiplied by a (virtual camera) view matrix.
 
-### Subspace Topology - Cube
+### Cube with Subspace Topologies
 
 Our cube '`np_topo_id = 1`' has an independent '`subspace`' topology for each of the six facets. Each `subspace` has a Cartesian coordinate system whose origin projects orthogonally from the center of its facet, (+Z away from the surface),
 
