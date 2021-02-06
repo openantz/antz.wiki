@@ -31,10 +31,10 @@ The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](N
   * [Transparency](Transparency) - It's not what you think, it's just an illusion!
   * [Texture Mapping](Texture-Mapping) - Formats, alpha tricks and memory constraints.
 
-* AutoViz
+* ANTz Viz Presets
   - [Help Docs](Help) - press '1' key
   * [GaiaViz](GaiaViz) - press '2'
-  * [WikiViz](WikiViz) - 3 key
+  * [WebViz](WebViz) - 3 key
   * [CoderViz](CoderViz) - 4
   * [FileViz](FileViz) - 5
   * [GitViz](GitViz) - 6
