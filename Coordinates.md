@@ -26,9 +26,11 @@ A glyph becomes a hyperglyph when it has a family, either an attached parent gly
 
 ### Subspace Topology - Cube
 
-Our cube '`np_topo_id = 1`' has an independent '`subspace`' topology for each the six facets. Where each `subspace` is a Cartesian coordinate system whose origin projects orthogonally from the center of the facet (+Z is up from the surface), the face of the facet maps to KML coordinates, which means that while it appears square, it has +/- 90 on the Y-axis and +/- 180 on the Z-axis (note that it does not squish it's children, ie. the subspace children are given a uniform scale (if the cube scale is uniform). So a worldmap will appear square and so will its children!
+Our cube '`np_topo_id = 1`' has an independent '`subspace`' topology for each of the six facets. Each `subspace` has a Cartesian coordinate system whose origin projects orthogonally from the center of its facet, (+Z away from the surface),
 
-Subspace orientation is as follows: The sides of the cube all have their North edge touching the top of the cube with subspace = 1 on the East (+X), 2 facing West(-X), 3 facing North(+Y), 4 facing South(-Y), 5 is the top(+Z) and 6 is the bottom(-Z). Note that the top and bottom are both oriented such that their North(+Y) edge touches the North facet (subspace 3), this keeps them oriented in the same direction as the cubes parent glyph.
+Cube facet subspace orientations are as follows: The sides of the cube all have their North edge touching the top of the cube with subspace = 1 on the East (+X), 2 facing West(-X), 3 facing North(+Y), 4 facing South(-Y), 5 is the top(+Z) and 6 is the bottom(-Z). Note that the top and bottom are both oriented such that their North(+Y) edge touches the North facet (subspace 3), this keeps them oriented in the same direction as the cubes parent glyph.
+
+The face of the facet is bound to KML coordinates, which means that while it appears square, it has +/- 180 on the X-axis (longitude) and +/- 90 on the Y-axis (latitude) (note that it does not squish it's children, ie. the subspace children are given a uniform scale (if the cube scale is uniform). So a worldmap will appear square and so will its children!
 
 ## Link Space
 
