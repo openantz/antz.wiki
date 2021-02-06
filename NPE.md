@@ -4,10 +4,10 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
 
 -(DRAFT) Outline in progress...-
 
-- [NPE Core Concepts]()
+- [NPE Core Concepts](NPE#core-concepts)
   - [Philosophy - Bio Friendly Arts & Science]()
   - [NPE System - Bio + IO + Compute]()
-- [Architecture - Kernal - ]()
+- [Architecture - Kernal - Addon]()
 - [ANTz Hyperglyphs with NPE - Neurocosmology - Biocybernetics]()
 - [Case Studies - Deep Data - Visual FX - Physics]()
 - [Neuralphysics.org - Transdisciplinary Research for NPE]()
@@ -23,7 +23,7 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
       - [Neural - Hybrid (A)NN = bio-IO + Compute]()
       - [Physics - nD Space x Algorithms]()
       - [Engine - Heterogenous Computing]()
-  - [NPE Architecture - Kernal - Addon]()
+  - [NPE Architecture]()
     - [Kernal]()
       - [Sync]()
         - [Relative Time Quantization]()
@@ -93,7 +93,16 @@ A **Neural Physics Engine** or **NPE** is a realtime immersive system designed t
     - [A Compositional Object-Based... _"We present the... (NPE),"_]()
 
 ----
-### NPE Core Concept
+### NPE Core Concepts
+
+Please pardon the dust...
+
+#### References
+
+- Warner DJ. [First Principles of Physio-Informatic Systems: Neurocosmology](http://projects.mindtel.com/vader/users/davew/nc-01/webphd-nc/phdavew.htm) 2000.
+
+- Saxon S. [NPE core concepts](http://openantz.com/docs/audio/20120316%20134822_NPE.m4a) (audio notes) 2012.
+- Saxon S. [ANTz-bio Vision]() 2018
 
 ----
 ### Origins of the Neural Physics Engine
@@ -153,9 +162,3 @@ The term, **Neural Physics Engine (NPE)** has recently been repurposed by:
 
 http://theorangeduck.com/page/subspace-neural-physics-fast-data-driven-interactive-simulation
 
-----
-(Add References) - Please pardon the dust...
-
-- Warner DJ. [First Principles of Physio-Informatic Systems: Neurocosmology](http://projects.mindtel.com/vader/users/davew/nc-01/webphd-nc/phdavew.htm) 2000.
-
-- Saxon S. [NPE core concepts](http://openantz.com/docs/audio/20120316%20134822_NPE.m4a) (audio notes) 2012.
