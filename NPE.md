@@ -99,10 +99,14 @@ Please pardon the dust...
 
 #### References
 
+- Saxon S. [ANTz-BioViz](ANTz-BioViz) 2018
+- Saxon S. [NPE core concepts](http://openantz.com/docs/audio/20120316%20134822_NPE.m4a) (audio notes) 2012.
+
 - Warner DJ. [First Principles of Physio-Informatic Systems: Neurocosmology](http://projects.mindtel.com/vader/users/davew/nc-01/webphd-nc/phdavew.htm) 2000.
 
-- Saxon S. [NPE core concepts](http://openantz.com/docs/audio/20120316%20134822_NPE.m4a) (audio notes) 2012.
-- Saxon S. [ANTz-BioViz](ANTz-BioViz) 2018
+- Warner DJ. [Bio-Cybernetics: a biologically responsive interactive interface](https://www.researchgate.net/publication/229007446_Bio-Cybernetics_a_biologically_responsive_interactive_interface)
+
+- Journal. [Biocybernetics and Biomedical Engineering](https://www.journals.elsevier.com/biocybernetics-and-biomedical-engineering/) 1981-present.
 
 ----
 ### Origins of the Neural Physics Engine
