@@ -29,4 +29,4 @@ Related Issues:
 - [#179 Python scripting support for plugins and runtime functions](../issues/179)
 - [#169 ANTz GitViz](../issues/169)
 
-*Note that CoderViz, Csync and lazyC are (TM) trademarked by Saxon Digital.
+*Note that **CoderViz**:tm:, **Csync**:tm: and **lazyC**:tm: are trademarked by Saxon Digital.
