@@ -1,3 +1,61 @@
+--- DRAFT IN PROGRESS ---
+## Main Grid World Space
+Our native 3D World [Cartesian coordinates](https://en.wikipedia.org/wiki/Cartesian_coordinate_system#Orientation_and_handedness) are derived from the [(GIS) KML standard](), with a notable exception, our coordinates are a [normalized orthagonal basis]() (versus KML which uses degrees of Latitude, Longitude and Altitude in meters). Our **Y-axis** (Latitude) and **Z-axis** (Altitude) are **normalized with Longitude** at the equator. Hence, our units differ from the KML standard, but can be converted. Earth's circumference around the poles is 40007.863km and around the equator is 40075.017km. 
+- All coordinates (position & orientation) follow the [Right-hand rule](https://en.wikipedia.org/wiki/Right-hand_rule).
+  - `translate_x ...y ..z` position units:
+    - X-axis = 1.0 = a degree of Longitude = 111319.49m (ONLY) at the equator.
+    - Y-axis = 1.0 = a degree of Latitude = 111329.53m on average. 
+    - 1 unit on the Z-axis is normalized with Longitude, eg. `translate_z = 1.0 = 111319.46m altitude (KML)`
+      - Earth is approximately an oblate spheroid, hence the length of a degree of Latitude varies.
+
+http://www.csgnetwork.com/degreelenllavcalc.html
+
+## Hyperglyphs Forest of Embedded Spaces
+Firs of all, before you can mad!
+Each **glyph** in a **hyperglyph tree** defines a child **Embedded Space** basis which is akin to a subspace. But is NOT a [subspace]() in the strict definition of the term, as the Embedded Space is not necessarily a subset (subspace) of the parents basis. That is to say the embedded space can be defined as any other type of space. Topo-Topo offsets and child to parent scaling relationships.
+
+## Hyperglyphs Inherited Space
+A glyph becomes a hyperglyph when it has a family, either an attached parent glyph or any number of children (of any type). Each glyph has it's own space (basis), which is a combination of their own topo type and their parents (ancestrial) compound basis (tree of topos) and this determines the attributes of their space.  In compute terms this is model space matrix stack. That is each node transforms the model matrix to position, orient and scale (non-uniform XYZ)
+*OpenGL uses a modelview matrix which is the model matrix multiplied by a (virtual camera) view matrix.
+
+based on their parents topology and their own topology, (sound familiar).
+
+## Link Space
+**Links** are **NOT** a "child **Embedded Space**", but they are an "Embedded Space". They are positioned in **World Space** such that they link (connect) any two glyphs and they have their own space. The default **Link Space** is a kind of cylindrical space whose Z-axis is scaled to fit between its two endpoint glyphs and has the additional property of '`ratio`' which sets the XY scale, (the topologies radius in World Space). Link end-A is its parent and link end-B is its first child, so links are directional graphs, (but may be traversed bi-directionaly).
+
+## Spacetime Topology and Scope
+The Universe is misunderstood, suffice 
+https://en.wikipedia.org/wiki/Spacetime_topology
+
+## Eigenbasis for Any Space
+[_"Showing that eigenbasis makes for good coordinate systems"_](https://www.khanacademy.org/math/linear-algebra/alternate-bases/eigen-everything/v/linear-algebra-showing-that-an-eigenbasis-makes-for-good-coordinate-systems)
+
+Eigenvectors with eigenvalues and matrix operations can (and are) used to transform the basis (space) of any n-Dimensional space to any other basis, eg. your screen is (typically) a 2D plane, the illusion of 3D is (in part) a projection of 3D model space (basis) onto a 2D basis (screen space) space is a projection This rather convient for computing (especially GPU's) which are rather good at matrices.
+Scale Relativity
+
+Showing that an eigenbasis makes for good coordinate systems
+
+###
+
+- [Topological space](https://en.wikipedia.org/wiki/Topological_space) and coordinates:
+  - Model coordinates vs camera view.
+    - Default model coordinates are an 
+  - Local vs World coordinates for nodes
+
+  - Non-3D Euclidean spaces
+  - Our default main `grid` topology is a 
+
+[Euclidean Space](https://en.wikipedia.org/wiki/Euclidean_space)
+[Eigenspaces & Egienbasis](https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors#Eigenspaces,_geometric_multiplicity,_and_the_eigenbasis)
+
+*Note that the **Right-hand rule** is also the international standard for a laws of physics and math.
+
+as (32bit) decimal floats 
+
+Further details about KML coordinates can be found here:
+- [Google KML coordinates - World Position]()
+- [
+
 Our World Space position coordinates (Translate XYZ) are based on a Right-Handed Coordinates, with Z-axis up. Orientation (Rotate XYZ) is defined using (yaw, pitch and roll) in degrees. Neither is restricted in the range (+/- infinity), but our topologies can wrap the coordinates within the topo's unique range (eg. A cube facet has a translate X range of -90 to +90, but a toroid has an X range of -180 to +180 with > 90 corresponding to the inner side of the tube.
 - Precision is limited to the 32bit float (native to the GPU).
   - At the equator 1 deg longitude = 111.320km and a 32bit float is going to give you roughly +/- 3m, for details see:
