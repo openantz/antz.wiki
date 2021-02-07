@@ -18,4 +18,4 @@ _"I believe Dave that has the right strategy. That while he won't win today, he 
 
 At the time, maybe, hopefully, but in hindsight, certainly:
 
-_"I believe Lois and Dave are right, and the numbers back it up. I heard for the last decade, from folks in-the-know, how we've lost in Afghanistan. But the numbers don't agree, jobs and GDP have doubled, infant mortality has dropped down so much, it makes you cry.... And the numbers point to one thing leading the charge: Woman have access to better healthcare, education and jobs!"_ - Shane Saxon
+_"I believe Lois and Dave are right, and the numbers back it up. I've heard for the last decade, from folks in-the-know, how we've lost in Afghanistan. But the numbers don't agree, jobs and GDP have doubled, infant mortality has dropped down so much, it makes you cry.... And the numbers point to one thing leading the charge: Woman have access to better healthcare, education and jobs!"_ - Shane Saxon
