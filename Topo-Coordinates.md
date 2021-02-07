@@ -7,7 +7,7 @@ The following table describes the coordinate system for a KML based Sphere in co
 <table width="720" border="1" cellspacing="0" cellpadding="0">
   <tr>
     <td><div align="center"><span class="style1">order</span></div></td>
-    <td><div align="center"><span class="style1">field_name</span></div></td>
+    <td><div align="center"><span class="style1">np_name</span></div></td>
     <td><div align="center"><span class="style1">kml_name</span></div></td>
     <td><div align="center"><span class="style1">kml_lo</span></div></td>
     <td><div align="center"><span class="style1">kml_hi</span></div></td>
@@ -168,6 +168,12 @@ We provide two types of bio-friendly coordinates:
 ## Local Space Coordinates
 
 ### _"Hyperglyphs encode n-Dimensional data into Topological Hierarchies."_ - so where are we?
+
+- Asynchronous Quantized SpaceTime
+  - Adaptive Time Slicing, Sync, Tolerance
+- Hopping and Sliding Between Subspace Timelines
+  - Multispace Scope & Time Slippage
+  - eg. Earth - D.C. - S.D. (both animated, but at different times and rate).
 
 Short answer, it depends on your [reference frame](https://en.wikipedia.org/wiki/Frame_of_reference) and how you choose to [project the (dimensional) basis](https://en.wikipedia.org/wiki/Projection_(linear_algebra)) from one space to another. But hey, maybe your not an Einstein type, nor do you enjoy [GL matrix math](https://www.glprogramming.com/red/chapter03.html) and just want to know where the thing is. Well, for that we suggest you just look at the [(GUI) Compass](), which displays the World position of the current node, also in the [np_node table: `world_x ...y ..z`]() fields (which are runtime calculated).
 
