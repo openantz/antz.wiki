@@ -11,6 +11,7 @@
 
 ----
 ## Topics
+- [Overview - GUI Layout & Keyboard](User-Commands#overview-gui-layout--keyboard)
 - [**Load & Save**](User-Commands#load--save)
 - [**Mouse, Trackball, Trackpad & Touchscreen**](User-Commands#mouse-trackball-trackpad--touchscreen)
   - [Mouse Tools](ser-Commands#mouse-tools)
@@ -34,8 +35,11 @@
 - [**OSC (Open Sound Control)**](User-Commands#osc-open-sound-control) - Remote control of ANTz Scene Graph and commands.
 
 ----
-## Overview
-This page is an overview of all User Commands (tools, modes, console(s), etc.)  You may also want to see the **detailed usage** pages on [**Tools**](Tools) or [**Text Consoles**](Text-Consoles).
+## Overview - GUI Layout & Keyboard
+
+This page is an overview of all User Commands (tools, modes, console(s), etc.)
+
+- Additional **detailed usage** is here: [**Tools**](Tools) or [**Text Consoles**](Text-Consoles).
 
 The GUI is organized into 3 regions, the 3D scene, toolbar and console. There are several ways to interact via the standard keyboard and mouse, as well as optional hardware like the SpaceMouse & zSpace Stylus.  The left toolbar displays **mode** and **tool** indicators which you can click (or change mode with **scroll-wheel** or keyboard).  It is worth noting that the devices operate **simultaneously**, ie: **Fly** the camera with the [**SpaceMouse**](User-Commands#SpaceMouse) while modifying glyphs with the system [**mouse**](User-Commands#mouse-trackball-trackpad--touchscreen) **AND** use the Keyboard ([**Game Mode**](User-Commands#keyboard---game-mode) or [**Console**](User-Commands#text-tags--console)).
 
