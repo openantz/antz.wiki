@@ -47,7 +47,7 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - All assets in the `./usr/global/*.*` (sub)folders are loaded at startup.
   - **1, 2 or 3** - key loads a preset dataset scene from:
     - dataset `./usr/antz[preset#]/` folder.
-    - OR legacy support for presets takes precedence, eg. `**usr/csv/antz[preset#]node.csv'
+    - OR legacy support for presets takes precedence, eg. **`usr/csv/antz[preset#]node.csv'**
       - If you load and save a legacy preset, the original is deleted and the new folder preset is created.
   - **L** - key file dialog allows loading a dataset or an individual asset:
     - **Alt+L** - will load onto the assets (entire dataset scene, 3D models, texture) onto the currently selected glyph(s).
@@ -236,16 +236,14 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **G** - Switches to 'Grid Mode' and iterates active grid selection.
 - **ALT-G** - toggles an object between **Glyph** and **Grid** types. 
 - **N** - Will create a new sub-grid (when 'mouse: grid' mode is active) attached to the currently selectd node (can be a glyph or grid). 
-- All grids have branch level = 0, regardless of their parent's branch level. Meaning that any glyphs that are directly attached will be a root (trunk) level = 1.
-- Grids are node type = 6.
-- The default topo type = 8 (plane) with geometry = 21 (rectangle).
-- XY size of the rectangle is determined by the grid spacing times the segment count.
-- Scaling the grid changes the translation (spacing) of attatched (root/trunk) nodes but not their size, and is axis specific, ie: you can scale the Z-axis of the grid to compact or expand stacks of glyphs.
+- **`branch_level`** = 0 for ALL grids, regardless of their parent's **`branch_level`**. Hence, any (root) glyphs that are directly attached will restart at level = 1.
+- Grids are node **`type = 6, np_topo_id = 8`** (plane) with **`np_geometry_id = 21`** (square).
+- Scaling the grid compacts the spacing (translation) of attached (root) nodes but does NOT affect their size, and is axis specific.
+  - eg. Scale the Z-axis of the grid to compact or expand a vertical stack of (root level) glyphs.
 - To move grids, see [Move, Rotate or Scale Objects](User-Commands#move-rotate-or-scale-objects).
 - To change color, texture, or transparency, see [Texture, Color & Transparency](User-Commands#texture-color--transparency).
-- **V** and **Shift-V** Rotates through files in the **Images** folder (within **usr** folder).
-  - **Remove Grid Lines** - If you don't want to see the grid lines, when accompanied with a texture image file, you will need to expand the segment size (using aux_a_x,yz, attributes), and have only one segment per axis. 
- 
+- To change grid unit size and segment count see [Toplogy & Geometry](User-Commands#topology--geometry)
+  - Hint: Segments = 1 is an empty rectangle, (no grid lines).
 
 ### Create, Delete, Copy, Prune & Graft Glyphs
 - **N** - New node, creates nodes.
@@ -315,17 +313,19 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
   - **]** (R bracket) - High set point, set points are specific to active (**X*** key) axes.
 
 ### Topology & Geometry
-- **J** - Next 'topo' type, **Shift+J** for previous topo.
+- **J** - Next '**topo**' type, **Shift+J** for previous topo.
   - **ALT+J** will change which parent facet (on a cube...).
 - **O** - Object geometry, does not change the 'topo' type.
   - **ALT-O** if using an imported 3D object file, use this command to keep this imported geometry and rotate through topologies.
     Coming in next release later in Feb 2021.
 - **ALT+G** - Set current glyph node to be a grid (topo and geometry).
-- **Y** - (Grid Mode) 'segments' added in X/Y (2D plane) and Z (3D) layers.
+- **Y** - Increases the (Grid) **`segment_x y z`** count (**Shift+Y** - decreases the count)
+    - Z is stacks of 3D layers).
+    - Hint: If X & Y segments = 1, the grid is an empty rectangle.
   - Actions ONLY apply to the active **axes** (**X** key) component(s).
-  - **Shift+Y** to subtract 'segments'.
-  - **ALT+Y** - (Grid) 'spacing' increase (or **Shift+Alt+Y** to decrease).
-    - '**node**' table stores (grid) spacing as '**auxa_x/y/z**'.
+  - **ALT+Y** - increase unit size spacing (**Shift+Alt+Y** to decrease).
+    - **`np_node`** table stores (grid) spacing (`**auxa_x y z**` in **`np_node`** table).
+  - Total grid dimensions are determined by the grid **spacing** X segments = length** (per axis).
 
 ### Texture, Color & Transparency
 - **Texture Settings** 
