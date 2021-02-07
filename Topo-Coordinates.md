@@ -169,11 +169,11 @@ We provide two types of bio-friendly coordinates:
 ----
 ## Local Space Coordinates
 
-### _"Hyperglyphs encode n-Dimensional data into Topological Hierarchies."_ - so where are we?
+### _"Hyperglyphs encode n-Dimensional data into Topological Hierarchies."_ - so where is it, where am I, when am I?
 
 - Asynchronous Quantized SpaceTime
   - Adaptive Time Slicing, Sync, Tolerance
-- Hopping and Sliding Between Subspace Timelines
+- Superposition - Hopping and Sliding Between Subspace Timelines
   - Multispace Scope & Time Slippage
   - eg. Earth - D.C. - S.D. (both animated, but at different times and rate).
 
