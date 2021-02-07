@@ -9,7 +9,7 @@ The **Neural Physics Engine** is a realtime immersive system designed to close t
   - [NPE System - Bio + IO + Compute]()
 - [Architecture - Kernal - Addon]()
 - [ANTz Hyperglyphs with NPE - Neurocosmology - Biocybernetics]()
-- [Case Studies - Deep Data - Visual FX - Physics]()
+- [Case Studies - Deep Data - Visual FX - Physics](NPE#case-studies)
 - [Neuralphysics.org - Transdisciplinary Research for NPE]()
   - [Origins of the Neural Physics Engine (NPE)](NPE#origins-of-the-neural-physics-engine)
   - [Other "Neural Physics" (disambiguation)](NPE#other-neural-physics-projects)
