@@ -1,6 +1,8 @@
+## ANTz Origins with Purpose
+
 If ANTz had a matriarch, it was [Lois Clark McCoy](), founder of the National Institute for Urban Search and Rescue (NIUSR).
 
-Lois had her disciples, she would gather them from diverse backgrounds and put them together for deep-thought think-tank sessions and set them about enacting radically ambitious change to the system. Around 2000, Douglas Gillies brought his son Shane Saxon to participate at a NIUSR event occuring at the [AFCEA]() conference. In a room full of brass and public servants were gathered an ecletic group who saw a systemic problem and knew they could do something about it. America was not ready for disaster and we need to become prepared.
+Lois had her 'disciples' (or adopted children as she would sometimes call them), she would gather them from diverse backgrounds and put them together for deep-thought think-tank sessions and set them about enacting radically ambitious change to the system. Around 2000, Douglas Gillies brought his son Shane Saxon to participate at a NIUSR event occuring at the [AFCEA]() conference. In a room full of brass and public servants were gathered an ecletic group who saw a systemic problem and knew they could do something about it. America was not ready for disaster and we need to become prepared.
 
 On stage was Dr. Dave Warner giving a whirlwind tour of hyper-visuals, showing all sorts of data examples. It was one of the most interesting things Shane had seen, and that says a lot if you know [his background]. Later that day, his father suggested he visit the [San Diego VizCenter]() to meet Dave. Which he did, sort-of, the encounter lasted about a minute, at which point Dave introduced Shane to [John Graham]() and was off to save the world (somewhere else!)
 
@@ -19,3 +21,16 @@ _"I believe Dave that has the right strategy. That while he won't win today, he 
 At the time, maybe, hopefully, but in hindsight, certainly:
 
 _"I believe Lois and Dave are right, and the numbers back it up. I've heard for the last decade, from folks in-the-know, how we've lost in Afghanistan. But the numbers don't agree, jobs and GDP have doubled, infant mortality has dropped down so much, it makes you cry.... And the numbers point to one thing leading the charge: Woman have access to better healthcare, education and jobs!"_ - Shane Saxon
+
+----
+For greater insight on ANTz, you may like to see:
+
+- [How the Merry Pranksters Hacked Afghanistan]()
+- [ICCM]()
+- [NPE]()
+- [Hyperglyphs]()
+- [XSEDE Symposium]()
+
+Audio:
+- [Lois describing need for Disaster Management tools]()
+- [Shane personal log about NPE]()
