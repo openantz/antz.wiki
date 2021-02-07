@@ -8,18 +8,26 @@
 
 * [User Manual](User-Manual)
   * [User Commands](User-Commands)
+    * GUI Tools
+      * [HUD Layout](HUD)
+      * [Game Mode](Game-Mode)
+      * [Command Console](Command-Console)
+      * [Text Tag Console](Tag-Console)
+      * [DB Menu](MySQL)
   * [Scene Graph](Scene-Graph)
-  * [Native Tables](Native-Tables)
-  * [Hyperglyphs](Hyperglyphs)
-  * [Topo Coordinates](Topo-Coordinates)
-  * [DB Menu](MySQL)
-  * [GUI Console](GUI-Console)
-  * [Startup Config](Startup)
-  * [Animation](Animation)
-  * [Color](Color)
-  * [Transparency](Transparency)
-  * [Texture Mapping](Texture-Mapping)
+    * [Hyperglyphs](Hyperglyphs)
+    * [Topo Coordinates](Topo-Coordinates)
+    * [Color & Texture Maps](Texture-Maping)
+      * [Transparency](Transparency)
+    * [3D Models](3D-Models)
+    * [Animation](Animation)
+  * [Import Export](Import-Export)
+    * [Load & Save Scene Graph](Load-Scene)
+    * [Media Assets](Media-Cache)
+    * [External IO](External-IO)
+
 * Hardware
+  * [Startup Config](Startup)
   * [CPU+GPU](CPU+GPU)
   * [Video IO & SYNC](Video)
   * [3D Mouse (6DOF)](3D-Mouse)
@@ -44,17 +52,16 @@
 * [Media Assets](Data-Exchange)
   - [3D Models](Data-Exchange#3d-models)
   - [Texture Maps](Data-Exchange#texture-maps)
+  - [Video IO](Video IO)
 
 </details>
 
 <details>
   <summary>Built-in Viz</summary>
-
   * [GaiaViz](GaiaViz)
-  * [WebViz](ANTz-WebViz)
   * [CoderViz](CoderViz)
   * [FileViz](FileViz)
-  * [ANTz GitViz](GitViz)
+  * [WebViz with GitViz](ANTz-WebViz)
   * [7viz](http://7viz.com)
 </details>
 
