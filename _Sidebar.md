@@ -10,6 +10,7 @@
   * [User Commands](User-Commands)
   * [Scene Graph](Scene-Graph)
   * [Native Tables](Native-Tables)
+  * [Hyperglyphs](Hyperglyphs)
   * [Topo Coordinates](Topo-Coordinates)
   * [DB Menu](MySQL)
   * [GUI Console](GUI-Console)
