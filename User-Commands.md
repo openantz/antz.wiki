@@ -5,7 +5,7 @@
 - [**Neural Physics Engine (NPE)**](NPE) to **animate** your table data or **live IO** with [**channel tracks**](Native-Tables).
 - **Remote** control the entire scene using an [**OSC network bridge**](API-OSC) to map **any device**.
 - Navigate and **transform** the scene with the mouse, keyboard or **AR/VR/XR** devices.
-- Open [**glyph URL records]()** in your browser or **launch** local files and apps.
+- Open [**glyph URL records**]() in your browser or **launch** local files and apps.
 - [**Texture map**](Texture-Mapping) images or [**live video**](Video) onto any geometry (import [**3D models**](3D-Models)).
 - **Command Console** to help select by attribute: color, level, leafs, etc...
 - [**FileViz**](FileViz) your local directory trees or [**WebViz**](WebViz) sites online (**REST API**).
