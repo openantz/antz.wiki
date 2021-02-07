@@ -8,12 +8,11 @@
 
 * [User Manual](User-Manual)
   * [User Commands](User-Commands)
-    * GUI Tools
-      * [HUD Layout](HUD)
-      * [Game Mode](Game-Mode)
-      * [Command Console](Command-Console)
-      * [Text Tag Console](Tag-Console)
-      * [DB Menu](MySQL)
+    * [HUD GUI](HUD)
+    * [Game Mode](Game-Mode)
+    * [Command Console](Command-Console)
+    * [Text Tag Console](Tag-Console)
+    * [DB Menu](MySQL)
   * [Scene Graph](Scene-Graph)
     * [Hyperglyphs](Hyperglyphs)
     * [Topo Coordinates](Topo-Coordinates)
