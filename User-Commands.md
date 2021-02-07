@@ -1,22 +1,23 @@
 ## Key Features
-- [**Hyperglyph**](Hyperglyphs) based datascapes for a deeper **insight**!
-- Store [**nD Scene Graphs**](Scene-Graph) in basic tables using a [**MySQL DB**](MySQL) or [**CSV files**](Native-Tables).
-- Navigate and **transform** the scene with the mouse, keyboard or **AR/VR** devices.
-- Open **glyph URL records** in your browser or **launch** local files and apps.
+
+- [**Hyperglyphs**](Hyperglyphs) as **datascapes** for deeper **insight**!
+- Store [**nD Scene Graphs**](Scene-Graph) in basic tables using [**JSON (REST)**](), [**MySQL DB**](MySQL) or [**CSV files**](Native-Tables).
+- [**Neural Physics Engine (NPE)**](NPE) to **animate** your table data or **live IO** with [**channel tracks**](Native-Tables).
+- **Remote** control the entire scene using an [**OSC network bridge**](API-OSC) to map **any device**.
+- Navigate and **transform** the scene with the mouse, keyboard or **AR/VR/XR** devices.
+- Open [**glyph URL records]()** in your browser or **launch** local files and apps.
 - [**Texture map**](Texture-Mapping) images or [**live video**](Video) onto any geometry (import [**3D models**](3D-Models)).
 - **Command Console** to help select by attribute: color, level, leafs, etc...
-- [**FileViz**](FileViz) your local directory trees or [**GitViz**](GitViz) online github issues (**REST API**).
-- **Remote** control the entire scene using [**OSC networking**](API-OSC) for **live IO**.
-- **Animate** using **physics** or your own tables of [**channel track**](Native-Tables) data.
+- [**FileViz**](FileViz) your local directory trees or [**WebViz**](WebViz) sites online (**REST API**).
 
 ----
 ## Topics
-- [**Overview - GUI Layout & Keyboard**](User-Commands#overview-gui-layout--keyboard)
-- [**Load & Save - Scene Datascape, 3D Models and Textures**](User-Commands#load--save)
-- [**Mouse, Trackball, Trackpad & Touchscreen**](User-Commands#mouse-trackball-trackpad--touchscreen)
+- [**Overview**](User-Commands#overview-gui-layout--keyboard) **- GUI Layout & Keyboard**
+- [**Load & Save**](User-Commands#load--save) **- Scene Datascape, 3D Models & Textures**
+- [**Mouse**](User-Commands#mouse-trackball-trackpad--touchscreen) **- Trackball, Trackpad & Touchscreen**
   - [Mouse Tools](ser-Commands#mouse-tools)
-- [**SpaceMouse**](User-Commands#spacemouse) - 6DOF device to navigate and modify
-- [**zSpace Stylus**](User-Commands#zspace-stylus) - 6DOF device to pick, nav and modify
+- [**SpaceMouse**](User-Commands#spacemouse)** - 6DOF device to navigate and modify**
+- [**zSpace Stylus**](User-Commands#zspace-stylus)** - 6DOF device to pick, nav and modify**
 - [**Keyboard - Game Mode**](User-Commands#keyboard---game-mode)
   - [Create, Delete, Copy, Prune & Graft Glyphs](create-delete-copy-prune--graft-glyphs)
   - [Traverse Forest & Trees](User-Commands#traverse-forest--trees)
@@ -26,7 +27,7 @@
   - [Texture, Color & Transparency](User-Commands#texture-color--transparency)
   - [Load & Save Files](User-Commands#load--save-files)
   - [Built-In Visualizations](User-Commands#built-in-visualizations) - FileViz, GitViz, Tests...
-  - [Animation - Channels & Tracks](/User-Commands#animation---channels--tracks)
+  - [Animation](/User-Commands#animation---channels--tracks) - Channels & Tracks
 - [**GUI Consoles**](User-Commands#gui-consoles)
   - [**Command Console**](User-Commands#gui-command-console) - Select glyphs by branch, color, topo...
   - [**Text Tags Console**](User-Commands#text-tags-console) - Glyph tags, web URL records and local files
