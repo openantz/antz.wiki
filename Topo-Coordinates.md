@@ -2,6 +2,8 @@
 
 **Hyperglyphs** encode **n-Dimensional** data into **Topological Hierarchies**, so where am I?
 
+_"In [mathematics](https://en.wikipedia.org/wiki/Mathematics), a **base** or **basis** for the [topology](https://en.wikipedia.org/wiki/Topology_(structure)) τ of a [topological space](https://en.wikipedia.org/wiki/Topological_space) (X, τ) is a family B of open subsets of X such that... (this sub-family is allowed to be infinite, finite, or even empty)."_ - Wikipedia: [Base (topology)](https://en.wikipedia.org/wiki/Base_(topology))
+
 Short answer, it depends on your [reference frame]() and how you choose to [project the dimensional basis]() from one space to another. But hey, maybe your not an Einstein type, nor do you enjoy [GL matrix math](redbook) and just want to know where the thing is. Well, for that we suggest you just look at the [(GUI) Compass](), which displays the World position of the current node, also in the [np_node table: `world_x ...y ..z`]() fields (which are runtime calculated).
 
 Each node (glyph, grid, etc.) in a Hyperglyph Tree defines its position relative to its parents Topological Space. Relative **Local** coordinates are visible in the GUI, and stored in the [np_node table: `translate_x ...y ..z, rotate_x..., scale_x..`]()
