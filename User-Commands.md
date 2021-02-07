@@ -320,12 +320,12 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
     Coming in next release later in Feb 2021.
 - **ALT+G** - Set current glyph node to be a grid (topo and geometry).
 - **Y** - Increases the (Grid) **`segment_x y z`** count (**Shift+Y** - decreases the count)
-    - Z is stacks of 3D layers).
+    - Z (**`segment_z`**) is stacks of grids as 3D layers.
     - Hint: If X & Y segments = 1, the grid is an empty rectangle.
-  - Actions ONLY apply to the active **axes** (**X** key) component(s).
+  - Actions ONLY apply to the **active axes** (**X** key) component(s).
   - **ALT+Y** - increase unit size spacing (**Shift+Alt+Y** to decrease).
-    - **`np_node`** table stores (grid) spacing (`**auxa_x y z**` in **`np_node`** table).
-  - Total grid dimensions are determined by the grid **spacing** X segments = length** (per axis).
+    - **`np_node`** table stores (grid) spacing (`**np_node**` table: **`auxa_x y z`**).
+  - Total grid dimensions are determined by the grid **spacing X segments = length** (per axis).
 
 ### Texture, Color & Transparency
 - **Texture Settings** 
