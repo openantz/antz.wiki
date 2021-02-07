@@ -16,7 +16,7 @@
   * [Scene Graph](Scene-Graph)
     * [Hyperglyphs](Hyperglyphs)
     * [Topo Coordinates](Topo-Coordinates)
-    * [Color & Texture Maps](Texture-Maping)
+    * [Color & Texture](Texture-Maping)
       * [Transparency](Transparency)
     * [3D Models](3D-Models)
     * [Animation](Animation)
@@ -51,12 +51,13 @@
 * [Media Assets](Data-Exchange)
   - [3D Models](Data-Exchange#3d-models)
   - [Texture Maps](Data-Exchange#texture-maps)
-  - [Video IO](Video IO)
+  - [Video IO](Video-IO)
 
 </details>
 
 <details>
-  <summary>Built-in Viz</summary>
+  <summary>EZ Viz</summary>
+
   * [GaiaViz](GaiaViz)
   * [CoderViz](CoderViz)
   * [FileViz](FileViz)
