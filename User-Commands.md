@@ -1,6 +1,6 @@
 ## Key Features
 
-- [**Hyperglyphs**](Hyperglyphs) with NPE lets you interact with **nD** datascapes for **deeper** insight!
+- [**Hyperglyphs**](Hyperglyphs) with the **NPE** let's you journey into deep data with **nD datascapes**!
 - Native [**Scene Graph**](Scene-Graph) is stored in basic tables with [**MySQL DB**](MySQL) or [**CSV files**](Native-Tables).
 - [**Neural Physics Engine (NPE)**](NPE) to **animate** your table data or **live IO** with [**channel tracks**](Native-Tables).
 - **Remote** control the entire scene using an [**OSC network bridge**](API-OSC) to map **any device**.
