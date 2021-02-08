@@ -1,6 +1,6 @@
 ## What ANTz will do for you!
 
-- The [**Neural Physics Engine (NPE)**](NPE) bridges the gap of life & data in a [**cognitive-friendly**]() space!
+- The [**Neural Physics Engine (NPE)**](NPE) connects real life to your data in a [**cognitive-friendly**]() space!
 - Our [**Hyperglyphs**](Hyperglyphs) are NPE enabled to let you navigate any **dimensional depth** of deep data.
 - Fly with a [**3D Mouse**]() and **transform your data** using keyboard [**Game Mode**]() & an [**XR stylus**]().
 - [**Texture map**](Texture-Mapping) images and [**live video streams**](Video) onto any geometry with imported [**3D models**](3D-Models).
