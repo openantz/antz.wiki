@@ -171,6 +171,16 @@ We provide two types of bio-friendly coordinates:
 
 ### _"Hyperglyphs encode n-Dimensional data into Topological Hierarchies."_ - so where is it, where am I, when am I?
 
+Scope of time and space is key to determining coordinates. From 13.6 Billion years ago to now or in the future, there are multiple possible realities, based on theory, and data. The range of time and space scope is extraordinary! On the ridicously tiny side, todays instruments can resolve time in femtoseconds (one quadrillionth of a second) and measure less than an Angstrom (roughly the diameter of a carbon atom). On the grand scale, CMBR let's us glimpse 13.7 billion years ago when the Universe was only  Computer data has errors just like human memory, so it is important to consider the precision and error in context to scope (eg. 32bit float vs a 64bit double).
+
+_"Our best estimates put the observable universe at about 93 billion light-years across 8.8×1023 kilometers. The real size, however, is probably much greater."_ - [ZME SCIENCE](https://www.zmescience.com/other/feature-post/how-big-is-the-universe/)
+
+In Quantum Theory, superposition is used to describe the possibility of things being in more than one place at the same time, and perhaps in more than one time as well. And is time linear, or does it have a mininum quantum step size. These concepts have parallels for GIS data as well. GPS data is calculated using atomic clocks that help account for relativistic spacetime, otherwise we'd be lost. And people like to make things confusing by adding timezones with aribtrary boundaries, not to mention daylight savings time, (which is soon to be abolished in the E.U. and Western U.S.) This is because time and space are actually linked, and not only is spacetime curved, it is moving, flowing like the eddies of a river. And so are our [tectonic plates](https://www.reddit.com/r/gif/comments/le2hhn/animation_by_merdith_et_al_2021_earthscience/), in Colorado the USGS has survey crews year round (even on sub-zero days) to keep track of the movement of the mountains. Whith time, things change, the Ocean errodes the coast, rivers wind around the valley and people makeup arbtrirary boundaries (which they rarely seem to agree upon).
+
+So think about how you want to compare your data, what is your frame of reference and scope. Perhaps you want to look for patterns by comparing circular stacks of tori over seconds, hours, days, weeks, months and years. Or maybe you want a map of the World with enlarged subgrids that include San Diego, D.C. and London. How do you compare the coordinates, how do you know what time it is, and what about animation of tracks, etc.
+
+Comparing scope
+
 - Asynchronous Quantized SpaceTime
   - Adaptive Time Slicing, Sync, Tolerance
 - Superposition - Hopping and Sliding Between Subspace Timelines
