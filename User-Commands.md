@@ -1,4 +1,4 @@
-## What ANTz will do for you!
+## What ANTz will do today!
 
 - The [**Neural Physics Engine (NPE)**](NPE) connects real life to your data in a [**cognitive-friendly**]() space!
 - Our [**Hyperglyphs**](Hyperglyphs) are NPE enabled to help you navigate any **dimensional depth** of deep data.
