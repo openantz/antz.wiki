@@ -1,7 +1,7 @@
 ## What ANTz will do for you!
 
 - The [**Neural Physics Engine (NPE)**](NPE) brings life to your data with a [**cognitive-friendly**]() experience!
-- [**Hyperglyphs**](Hyperglyphs) with NPE powered topo trees help you to see any **dimensional depth** of deep data.
+- [**Hyperglyphs**](Hyperglyphs) with NPE powered topologies help you to see any **dimensional depth** of deep data.
 - Fly with a [**3D Mouse**]() while **transforming your data** with keyboard [**Game Mode**]() and [**AR stylus**]().
 - Realtime [**IO channel mapping**](Native-Tables) bridges the gap between the **virtual & physical World**.
 - [**Glyphs with hyperlinks**]() will open **records in your browser** or launch **files in other apps**.
