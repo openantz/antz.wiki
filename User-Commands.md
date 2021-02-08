@@ -2,14 +2,14 @@
 
 - The [**Neural Physics Engine (NPE)**](NPE) brings life to your data with a [**bio-friendly experience**!]()
 - [**Hyperglyphs**](Hyperglyphs) powered by **NPE** let you journey deep into data through [**nD datascapes**!]()
-- Our [**Scene Graph**](Scene-Graph) keeps it easy with [**Native Tables**](Native-Tables) stored in a [**MySQL DB**](MySQL) or [**CSV files**](Native-Tables).
 - Realtime [**IO channel mapping**](Native-Tables) bridges the gap between the **virtual & physical World**.
+- Fly a [**3D Mouse**]() while **transforming your data** with keyboard [**Game Mode**]() and [**AR stylus**]().
+- [**Glyphs with hyperlinks**]() will open **records in your browser** or launch **files in other apps**.
 - **Remote control** the entire scene using an [**OSC network bridge**](API-OSC) to map **any device**.
-- Fly with a [**3D Mouse**]() and **transform your datascape** using keyboard [**Game Mode**]() & [**AR stylus**]().
-- Add [**Hyperlinks to glyphs**]() to open **records in your browser** or launch apps with **local files**.
-- [**Texture map**](Texture-Mapping) images or [**live video**](Video) onto any geometry with imported [**3D models**](3D-Models).
-- **Command Console** to help select and edit attributes: color, level, topo, leafs, etc...
+- [**Live video**](Video) and images are [**texture mapped**](Texture-Mapping) onto any geometry with imported [**3D models**](3D-Models).
+- (**GUI**) [**Command Console**]() helps select and edit attributes: color, level, topo, leafs, etc...
 - [**FileViz**](FileViz) your local **directory trees** or crawl online with [**WebViz**](WebViz) and the [**REST API**]().
+- Our [**Scene Graph**](Scene-Graph) keeps it easy with [**Native Tables**](Native-Tables) stored in a [**MySQL DB**](MySQL) or [**CSV files**](Native-Tables).
 
 ----
 ## Topics
