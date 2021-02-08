@@ -70,8 +70,18 @@ The **Neural Physics Engine** is a realtime immersive system designed to close t
           - [Head & Hands - 6DOF]()
           - [Cameras - 2D & 3D]()
 
-### Case Studies
-  - [Afghani ANTz](ANTz-Origins) - ANTz Origins with Purpose
+### Use Cases
+- #### [ANTz Origins](ANTz-Origins) - Vision with Purpose
+    - [Biocybernetics & Neurocosmology]() - kids in US to AFG
+    - [Cyberlab 7 to Biophysics]() - Billy - Newton - Einstein - Smith
+      - [Tom & Bucky]() - Inspire GaiaViz
+    - [Robet Muller & Gorbachev] - U.N. & State of the World
+      - [Sagan vs H. Smith]() - On the Edge
+    - [Conflict Resolution]() - From WY to AFG with love
+    - [CoderViz + FileViz + WebViz]()
+- [Science - SOS - Tectonic Drift]()
+- [Art]()
+- #### Case Studies
   - [Deep Data]()
     - [Student Retention]()
     - [Saving a Life+]()
@@ -88,7 +98,9 @@ The **Neural Physics Engine** is a realtime immersive system designed to close t
     - [Laser Tweezers Instrument - Biophysics]()
     - [Relativistic Flight Simulator - Spacetime]()
     - [nBody Simulation - Newton & Thermodynamics]()
-- [Other "Neural Physics" (disambiguation)](NPE#other-neural-physics-projects)
+
+----
+### [Other "Neural Physics" (disambiguation)](NPE#other-neural-physics-projects)
   - [Fiction - Halo Community]()
   - [Research - University Dept]()
   - [Code - Subspace Neural Physics]()
