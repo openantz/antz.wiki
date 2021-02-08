@@ -1,13 +1,13 @@
 ## What ANTz will do for you!
 
 - The [**Neural Physics Engine (NPE)**](NPE) brings life to your data with a [**cognitive-friendly**]() experience!
-- [**Hyperglyphs**](Hyperglyphs) with NPE powered topologies help you to see any **dimensional depth** of deep data.
-- Fly with a [**3D Mouse**]() while **transforming your data** with keyboard [**Game Mode**]() and [**AR stylus**]().
-- Realtime [**IO channel mapping**](Native-Tables) bridges the gap between the **virtual & physical World**.
-- [**Glyphs with hyperlinks**]() will open **records in your browser** or launch **files in other apps**.
-- **Remote control** the entire scene using an [**OSC network bridge**](API-OSC) to just about **any device**.
+- [**Hyperglyphs**](Hyperglyphs) with NPE powered topologies help you to see any **dimensional depth** in deep data.
+- Fly with a [**3D Mouse**]() while **transforming your data** with keyboard [**Game Mode**]() and an [**AR stylus**]().
 - [**Live video**](Video) and images are [**texture mapped**](Texture-Mapping) onto any geometry with imported [**3D models**](3D-Models).
+- **Remote control** the entire scene using an [**OSC network bridge**](API-OSC) to just about **any device**.
+- Realtime [**IO channel mapping**](Native-Tables) bridges the gap between the **virtual & physical World**.
 - (**GUI**) [**Command Console**]() helps select and edit attributes: color, level, topo, leafs, etc...
+- [**Glyphs with hyperlinks**]() will open **records in your browser** or launch **files in other apps**.
 - [**FileViz**](FileViz) your local **directory trees** or crawl online with [**WebViz**](WebViz) and the [**REST API**]().
 - Our [**Scene Graph**](Scene-Graph) keeps it easy with [**Native Tables**](Native-Tables) stored in a [**MySQL DB**](MySQL) or [**CSV files**](Native-Tables).
 
