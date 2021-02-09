@@ -1,8 +1,8 @@
 ## What does ANTz do?
 
-- **ANTz** [**Hyperglyphs**](Hyperglyphs) facilitate a [**cognitive-friendly experience**](NPE#neurocosmology) into **n-Dimensions** of data.
-- The [**Neural Physics Engine (NPE)**](NPE) activates a [**bio-friendly interface**](NPE#biocybernetics) to a [**Analytical Engine**](https://en.wikipedia.org/wiki/Analytical_Engine).
-- Realtime [**IO channel mapping**](IO-Channels) wires the **virtual synapses** to **flow information** anywhere.
+- **ANTz** [**Hyperglyphs**](Hyperglyphs) transform any type of information into a [**cognitive-friendly datascape**](NPE#neurocosmology).
+- The [**Neural Physics Engine (NPE)**](NPE) provides a [**bio-friendly interface**](NPE#biocybernetics) to the [**Analytical Engine**](https://en.wikipedia.org/wiki/Analytical_Engine).
+- Realtime [**IO channel mapping**](IO-Channels) wires the **virtual synapses** and **flows data** between worlds.
 - **GUI** [**Command Console**](GUI-Console#command-console) helps to select and **edit attributes**: color, level, topo, leafs, etc...
 - **Remote control** the entire scene with an [**OSC network bridge**](API-OSC) from just about **any device**.
 - Fly with a [**3D mouse**](3D-Mouse) and **transform your data** using an [**XR stylus**](zSpace) or keyboard [**Game Mode**](GUI-Console#keyboard-game-mode).
@@ -27,8 +27,8 @@
   - [Topology & Geometry](User-Commands#topology--geometry)
   - [Texture, Color & Transparency](User-Commands#texture-color--transparency)
   - [Load & Save Files](User-Commands#load--save-files)
-  - [Built-In Visualizations](User-Commands#built-in-visualizations) - FileViz, GitViz, Tests...
-  - [Animation](/User-Commands#animation---channels--tracks) - Channels & Tracks
+  - [EZ Viz - FileViz, WebViz, and more...](User-Commands#built-in-visualizations)
+  - [Animation](User-Commands#animation---channels--tracks)
 - [**GUI Consoles**](User-Commands#gui-consoles)
   - [**Command Console**](User-Commands#gui-command-console) **- Select glyphs by branch, color, topo...**
   - [**Text Tags Console**](User-Commands#text-tags-console) **- Glyph tags, web URL records and local files**
