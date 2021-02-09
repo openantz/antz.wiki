@@ -9,7 +9,7 @@
 - [**Texture map**](Texture-Mapping) images and [**live video streams**](Video) onto any geometry with imported [**3D models**](3D-Models).
 - Add [**Glyph URL hyperlinks**](Text-Tags) to open **website based records** or launch **local files & apps**.
 - [**FileViz**](FileViz) your local **directory trees** or **crawl online** with [**WebViz**](WebViz) using a [**REST API**](API-REST) with [**JSON**](API-REST#json).
-- Our [**Scene Graph**](Scene-Graph) keeps it easy with [**Native Tables**](Native-Tables) stored in a [**SQL DB**](MySQL) or [**CSV files**](Native-Tables).
+- Our [**Scene Graph**](Scene-Graph) keeps it easy with [**Native Tables**](Native-Tables) stored as regular [**CSV files**](Native-Tables) or a [**SQL DB**](MySQL).
 
 ----
 ## Topics
