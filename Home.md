@@ -33,11 +33,10 @@ The [Architecture](Architecture) is based on the [Neural Physics Engine (NPE)](N
 
 * ANTz Viz Presets
   - [Help Docs](Help) - press '1' key
-  * [GaiaViz](GaiaViz) - press '2'
-  * [WebViz](WebViz) - 3 key
-  * [CoderViz](CoderViz) - 4
+  * [GaiaViz](GaiaViz) -
+  * [CoderViz](CoderViz) -
   * [FileViz](FileViz) - 5
-  * [GitViz](GitViz) - 6
+  * [WebViz-GitViz](GitViz) - 6
   - [7viz](http://7viz.com) - 7
 * Hardware
   * [CPU+GPU](CPU+GPU) - Faster CPU clock = faster viz, big GPU's are good!
