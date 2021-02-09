@@ -1,11 +1,11 @@
 ## What does ANTz do?
 
 - **ANTz** [**Hyperglyphs**](Hyperglyphs) facilitate a [**cognitive-friendly experience**](NPE#neurocosmology) into **n-Dimensions** of data.
-- The [**Neural Physics Engine (NPE)**](NPE) activates a [**bio-friendly interface**](NPE#biocybernetics) wth the **logic engine**.
+- The [**Neural Physics Engine (NPE)**](NPE) activates a [**bio-friendly interface**](NPE#biocybernetics) to a [**Analytical Engine**](https://en.wikipedia.org/wiki/Analytical_Engine).
 - Realtime [**IO channel mapping**](IO-Channels) wires the **virtual synapses** to **flow information** anywhere.
 - **GUI** [**Command Console**](GUI-Console#command-console) helps to select and **edit attributes**: color, level, topo, leafs, etc...
 - **Remote control** the entire scene with an [**OSC network bridge**](API-OSC) from just about **any device**.
-- Fly with a [**3D Mouse**](3D-Mouse) and **transform your data** using an [**XR stylus**](zSpace) or keyboard [**Game Mode**](GUI-Console#keyboard-game-mode).
+- Fly with a [**3D mouse**](3D-Mouse) and **transform your data** using an [**XR stylus**](zSpace) or keyboard [**Game Mode**](GUI-Console#keyboard-game-mode).
 - [**Texture map**](Texture-Mapping) images and [**live video streams**](Video) onto any geometry with imported [**3D models**](3D-Models).
 - Add [**Glyph URL hyperlinks**](Text-Tags) to open **website based records** or launch **local files & apps**.
 - [**FileViz**](FileViz) your local **directory trees** or **crawl online** with [**WebViz**](WebViz) using a [**REST API**](API-REST) with [**JSON**](API-REST#json).
@@ -17,8 +17,8 @@
 - [**Load & Save**](User-Commands#load--save) **- Scene Datascape, 3D Models & Textures**
 - [**Mouse**](User-Commands#mouse-trackball-trackpad--touchscreen) **- Trackball, Trackpad & Touchscreen**
   - [Mouse Tools](ser-Commands#mouse-tools)
-- [**SpaceMouse**](User-Commands#spacemouse)** - 6DOF device to navigate and modify**
-- [**zSpace Stylus**](User-Commands#zspace-stylus)** - 6DOF device to pick, nav and modify**
+- [**SpaceMouse**](User-Commands#spacemouse) **- 6DOF device to navigate and modify**
+- [**zSpace Stylus**](User-Commands#zspace-stylus) **- 6DOF device to pick, nav and modify**
 - [**Keyboard - Game Mode**](User-Commands#keyboard---game-mode)
   - [Create, Delete, Copy, Prune & Graft Glyphs](create-delete-copy-prune--graft-glyphs)
   - [Traverse Forest & Trees](User-Commands#traverse-forest--trees)
@@ -30,11 +30,11 @@
   - [Built-In Visualizations](User-Commands#built-in-visualizations) - FileViz, GitViz, Tests...
   - [Animation](/User-Commands#animation---channels--tracks) - Channels & Tracks
 - [**GUI Consoles**](User-Commands#gui-consoles)
-  - [**Command Console**](User-Commands#gui-command-console) - Select glyphs by branch, color, topo...
-  - [**Text Tags Console**](User-Commands#text-tags-console) - Glyph tags, web URL records and local files
-  - [**DB Cconsole**](User-Commands#db-console) - Load, Save, Select and Update a DB
-- [**(OS) Command Line Flags**](User-Commands#os-command-line-console) - Startup command line arguments
-- [**OSC (Open Sound Control)**](User-Commands#osc-open-sound-control) - Remote control of ANTz Scene Graph and commands.
+  - [**Command Console**](User-Commands#gui-command-console) **- Select glyphs by branch, color, topo...**
+  - [**Text Tags Console**](User-Commands#text-tags-console) **- Glyph tags, web URL records and local files**
+  - [**DB Cconsole**](User-Commands#db-console) **- Load, Save, Select and Update a DB**
+- [**(OS) Command Line Flags**](User-Commands#os-command-line-console) **- Startup command line arguments**
+- [**OSC (Open Sound Control)**](User-Commands#osc-open-sound-control) **- Remote control of ANTz Scene Graph and commands.**
 
 ----
 ## Overview - GUI Layout & Keyboard
@@ -50,9 +50,9 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 ----
 ## [Load & Save](File-Types)
 ### Load datasets and assets:
-  - All assets in the `./usr/global/*.*` (sub)folders are loaded at startup.
+  - All assets in the `/usr/global/*.*` (sub)folders are loaded at startup.
   - **1, 2 or 3** - key loads a preset dataset scene from:
-    - dataset `./usr/antz[preset#]/` folder.
+    - dataset `/usr/antz[preset#]/` folder.
     - OR legacy support for presets takes precedence, eg. **`usr/csv/antz[preset#]node.csv'**
       - If you load and save a legacy preset, the original is deleted and the new folder preset is created.
   - **L** - key file dialog allows loading a dataset or an individual asset:
@@ -66,23 +66,23 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
         - Next searches the same folder as the 3D models file.
         - Last searches in (a possible) sibling `../images` folder, (parallel folder to the models file.)
       - Texture **images** can be a variety of formats (JPG, PNG, TIFF with alpha, etc...).
-        - Note startup auto-load folder is `../usr/global/images/`
+        - Note startup auto-load folder is `/usr/global/images/`
   - Load assets at launch using [**(OS) Command Line Flags**](User-Commands#os-command-line-flags):
         - `C:\>data\antz -d usr\antz0003\ *.*`
 
 ### Save (part or all of) a scene:
   - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
   - **K** - Save (Keep) creates a time-stamped dataset within a new folder:
-    - eg. `./usr/[dataset]/` folder, with dataset name format: `antz[YYMMDDHHMMSS]`
+    - eg. `/usr/[dataset]/` folder, with dataset name format: `antz[YrMoDaHrMnSe]`
       - An antz[timestamp].bat file is also put in the base folder.
       - A screenshot of the current camera view is placed in the base folder.
       - Subfolders are created for other assets:
-        - eg. `./usr/[dataset]/csv/antz[dataset]node.csv`
+        - eg. `/usr/[dataset]/csv/antz[dataset]node.csv`
       - Shared assets (across datasets) default location is `.usr\global\...`
         - But assets can be placed elsewhere and shared.
           - Relative/absolute paths are specified in the (*future feature) asset tables.
-    - If you want to make a saved viz into a quickload preset (1, 2, 3), just rename the base folder to match the preset folder pattern, (the rest of the contents can remain the same).
-    - `./usr/antz210125114231/` --> `./usr/antz0001/`
+    - Hint: You can quickload a dataset by renaming the base folder to a preset (1, 2 or 3).
+      - `/usr/antz210125114231/` --> `/usr/antz0001/`
   - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
     - Note that branches will be saved as root objects with their local coordinates.
   - **[Save Selected]** - Toolbar button will save selected items to a node table.
@@ -231,18 +231,18 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 **The 3D Mouse (ie: SpaceMouse) and zSpace Stylus have operation modes that are completely independent of the (2D) mouse mode.
 
 ### Camera Mode
-- **C** - Switches to 'Camera Mode'. Continued selection of **C** rotates between different camera node objects.
-- There are four camera objects in the default scene for antz. 
+- **C** - Switches to 'Camera Mode' and iterates through all cameras.
+  - By default, the scene starts out with multiple cameras. 
 - **N** creates a new camera object while in Camera mode. 
 - **Del** removes a camera object while in this mode.
 
 *Hint: Creating new camera objects can be used to pre-set a journey through specific viewing angles of your viz.
 
 ### Grid Mode
-- **G** - Switches to 'Grid Mode' and iterates active grid selection.
+- **G** - Switches to 'Grid Mode' and iterates through all grids.
 - **ALT-G** - toggles an object between **Glyph** and **Grid** types. 
-- **N** - Will create a new sub-grid (when 'mouse: grid' mode is active) attached to the currently selectd node (can be a glyph or grid). 
-- **`branch_level`** = 0 for ALL grids, regardless of their parent's **`branch_level`**. Hence, any (root) glyphs that are directly attached will restart at level = 1.
+- **N** - Will create a new grid (when 'mouse: grid' mode is active) as a child of the current node (glyph or grid). 
+- **`branch_level`** = 0 for ALL grids, Hence, any (root) glyphs directly attached will start at level = 1.
 - Grids are node **`type = 6, np_topo_id = 8`** (plane) with **`np_geometry_id = 21`** (square).
 - Scaling the grid compacts the spacing (translation) of attached (root) nodes but does NOT affect their size, and is axis specific.
   - eg. Scale the Z-axis of the grid to compact or expand a vertical stack of (root level) glyphs.
@@ -252,7 +252,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
   - Hint: Segments = 1 is an empty rectangle, (no grid lines).
 
 ### Create, Delete, Copy, Prune & Graft Glyphs
-- **N** - New node, creates nodes.
+- **N** - Creates a new node (based on the mode: Camera, Glyph, Grid...)
   - Use **Shift+N** when creating a Level 2 child node off the Level 1 root node.
   - Glyphs are type = 5.
   - In order to add glyphs to grids, go to Grid Mode, make sure the grid on which you want to add the node is **selected ON**, go back to Glyph Mode and then hit **N**. Alternatively, while still in Glyph Mode, you can use the arrow keys to move down branch levels, getting to branch level 0, the primary grid, and then paste the branches and children there.
