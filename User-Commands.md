@@ -1,15 +1,15 @@
-## What ANTz does for us:
+## What does ANTz provide?
 
-- The [**Neural Physics Engine (NPE)**](NPE) connects real life to your data in a [**cognitive-friendly**]() space!
-- Our [**Hyperglyphs**](Hyperglyphs) are NPE enabled to help you navigate any **dimensional depth** of deep data.
-- Fly with a [**3D Mouse**]() and **transform your data** using keyboard [**Game Mode**]() & an [**XR stylus**]().
+- **ANTz** [**Hyperglyphs**](Hyperglyphs) facilitate a [**cognitive-friendly experience**](NPE#neurocosmology) into **n-Dimensions** of data.
+- The [**Neural Physics Engine (NPE)**](NPE) activates a [**bio-friendly interface**](NPE#biocybernetics) wth the **logic engine**.
+- Realtime [**IO channel mapping**](IO-Channels) wires the **virtual synapses** to **flow information** anywhere.
+- **GUI** [**Command Console**](GUI-Console#command-console) helps to select and **edit attributes**: color, level, topo, leafs, etc...
+- **Remote control** the entire scene with an [**OSC network bridge**](API-OSC) from just about **any device**.
+- Fly with a [**3D Mouse**](3D-Mouse) and **transform your data** using an [**XR stylus**](zSpace) or keyboard [**Game Mode**](GUI-Console#keyboard-game-mode).
 - [**Texture map**](Texture-Mapping) images and [**live video streams**](Video) onto any geometry with imported [**3D models**](3D-Models).
-- **Remote control** the entire scene with an [**OSC network bridge**](API-OSC) to just about **any device**.
-- Realtime [**IO channel mapping**](Native-Tables) lets data flow between the **virtual & physical** worlds.
-- (**GUI**) [**Command Console**]() helps select and edit attributes: color, level, topo, leafs, etc...
-- [**Glyphs with hyperlinks**]() will open **records in your browser** or launch **files in other apps**.
-- [**FileViz**](FileViz) your local **directory trees** or crawl online with [**WebViz**](WebViz) and the [**REST API**]().
-- Our [**Scene Graph**](Scene-Graph) keeps it easy with [**Native Tables**](Native-Tables) stored in a [**MySQL DB**](MySQL) or [**CSV files**](Native-Tables).
+- Add [**Glyph URL hyperlinks**](Text-Tags) to open **website based records** or launch **local files & apps**.
+- [**FileViz**](FileViz) your local **directory trees** or **crawl online** with [**WebViz**](WebViz) using a [**REST API**](API-REST) with [**JSON**](API-REST#json).
+- Our [**Scene Graph**](Scene-Graph) keeps it easy with [**Native Tables**](Native-Tables) stored in a [**SQL DB**](MySQL) or [**CSV files**](Native-Tables).
 
 ----
 ## Topics
