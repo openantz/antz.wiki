@@ -1,9 +1,10 @@
 # Under Construction!!!
 
-A JSON RESTful interface for exchanging data.
+REST API + JSON for exchanging data.
 
-------
-## <a href="https://stackoverflow.com/questions/5469835/what-is-json-rest-interface">What is JSON REST interface - stackoverflow</a>
+
+-----
+### <a href="https://stackoverflow.com/questions/5469835/what-is-json-rest-interface">What is JSON REST interface - stackoverflow</a>
 
 <p><a href="http://www.json.org/" rel="noreferrer">JSON</a> is a light-weight data serialization format based on a subset of JavaScript.</p>
 
