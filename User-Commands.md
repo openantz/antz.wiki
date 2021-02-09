@@ -1,4 +1,4 @@
-## What does ANTz provide?
+## What does ANTz do?
 
 - **ANTz** [**Hyperglyphs**](Hyperglyphs) facilitate a [**cognitive-friendly experience**](NPE#neurocosmology) into **n-Dimensions** of data.
 - The [**Neural Physics Engine (NPE)**](NPE) activates a [**bio-friendly interface**](NPE#biocybernetics) wth the **logic engine**.
