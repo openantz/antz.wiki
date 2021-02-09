@@ -19,7 +19,7 @@
       * [3D Models](3D-Models)
       * [Texture Maps](Texture-Maps)
     * [Networking](External-IO)
-      * [REST+JSON](REST+JSON)
+      * [REST API + JSON](REST-API)
       * [OSC](OSC)
       * [URL record_id](Text-Tags)
   * [Scene Graph](Scene-Graph)
