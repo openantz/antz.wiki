@@ -1,11 +1,11 @@
-# ANTz + xReality™ (addons)
+# ANTz + Xreality™ (addons)
 
-## "ANTz+xR™ _pre-beta software is being released to the public for free!_"
+## "ANTz+Xr™ _pre-beta software is being released to the public for free!_"
 Saxon Digital, 11 Feb. 2021.
 
-**ANTz+xR** is **ANTz** with **xReality** addons by [Saxon Digital](https://saxondigital.com) that support AR, VR and Mixed Reality. It includes the use of code that is not feasible for open source ANTz core, (eg. **3rd Party Vendors** with **closed-source SDK's**). The **pre-beta** is now **publicly available** (in binary form) to provide access to **source restricted technology** in the form of the **free ANTz-xR app!**
+**ANTz+Xr** is **ANTz** plus **Xreality** addons by [Saxon Digital](https://saxondigital.com) that support AR, VR and Mixed Reality. It will be distributed as a companion to ANTz core app, but includes features that are not feasible to provide as open source code, (ie. features using a **3rd party closed-source SDK**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters for feedback. So, if you have a **SpaceMouse** or **zSpace**, then you may like to try the **free ANTz-Xr app!**
 
-### ANTz+xR supported HW (families):
+### ANTz+Xr supported HW (families):
   - **AR/VR devices:**
     - [**3Dconnexion SpaceMouse**](3D-Mouse)
     - [**zSpace AR/VR Desktop and Laptop**](zSpace)
@@ -19,8 +19,6 @@ Saxon Digital, 11 Feb. 2021.
 ### Khronos Group leads our charge to open source!
 
 But, first let's not forget everyone else, see our complete list of [ANTz 3rd party library dependencies](ANTz-libs) .
-
-There is a **closed-source** fork of **ANTz** called **ANTz-XR** that extends hardware support to devices with license restrictions, this includes:
 
 - [**zSpace AR/VR systems**](zSpace) - Stated they will support OpenXR, (but is not yet available). 
 - [3Dconnexion SpaceMouse](3D-Mouse) now works using our [**custom freeglut.dll patch**]().
@@ -60,3 +58,5 @@ The following linked images (https://www.khronos.org/OpenXR/) show OpenXR concep
 
 ### Companies Publicly Supporting OpenXR - (including zSpace)
 ![Khronos 2019-openxr-logo-field_1_7.jpg](https://www.khronos.org/assets/uploads/apis/2019-openxr-logo-field_1_7.jpg)
+
+ANTz+™, ANTz+Xr™, and Xreality™ are trademarks of [Saxon Digital™](https://saxondigital.com). All other product names, trademarks, and/or company names are used solely for identification and belong to their respective owners.
