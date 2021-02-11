@@ -1,13 +1,13 @@
 *Currently (as of 2021-02-05) is not publicaly released.
 
-- '**4**' key is currently reserved for CoderViz.
+**CoderViz™** lets you visually navigate, edit, compile and watch your code run. It is a stand-alone application that is built upon ANTz core.
 
-**CoderViz** lets you visually navigate, edit, compile and watch your code run. It is a stand-alone application that is built upon ANTz core and made available as free open source under the Apache 2 license.
+- '**4**' key is currently reserved for CoderViz.
 
 Implement **CoderViz** companion tools for code editing, compiling and runtime analysis.
 - **CoderViz** builds a visual representation of the code with heuristics as node attributes (eg. memory = size, cpu-time = rotate_rate, pagefault-rate = color, etc.)
-- **Csync** directly edits the CoderViz source files through scene modifications (and vice versa).
-- **lazyC** enables compiling all or parts of the code scene (hyeprglyphs) into encapsulated binary modules that can be runtime loaded and executed within the scene.
+- **Csync™** directly edits the CoderViz source files through scene modifications (and vice versa).
+- **lazyC™** enables compiling all or parts of the code scene (hyeprglyphs) into encapsulated binary modules that can be runtime loaded and executed within the scene.
 
 Considerations:
 - OOP vs non-OOP (Java vs C)
