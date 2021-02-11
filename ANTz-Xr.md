@@ -1,6 +1,6 @@
 # ANTz + Xreality™ (extension)
 
-## "ANTz+Xr™ _pre-beta software officially released for free!_"
+### "ANTz+Xr™ _pre-beta software officially released for free!_"
 Saxon Digital, 11 Feb. 2021.
 
 **ANTz+Xr** is **ANTz** plus **Xreality** (extension) by [Saxon Digital](https://saxondigital.com). It is a derivative of ANTz that supports AR, VR and Mixed Reality. It is a companion to the ANTz core app, to provide enhanced features that are not feasible for open source code, (ie. utilizes **3rd party closed-source SDKs**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters and developer feedback. So, if you have a **SpaceMouse** or **zSpace**, or want some ultra-low-latency video IO, then you may like to try the **free ANTz-Xr app!**
@@ -10,11 +10,11 @@ Saxon Digital, 11 Feb. 2021.
     - [**3Dconnexion SpaceMouse**](3D-Mouse)
     - [**zSpace AR/VR Desktop and Laptop**](zSpace)
 
-  - **Video IO with Ultra-low-latency:**
+  - **Ultra-low-latency Video IO:**
     - [**AJA Video Systems - Kona and Corvid**](Video)
     - [**Blackmagic Design - Intensity and DeckLink**](Video)
     - [**IntoPIX - JPEG2000 IP-cores for FPGA**](Video)
-    - [**NVIDIA Quadro + Sync + GPUdirect**](Video)
+    - [**NVIDIA Quadro + Sync + GPUDirect**](Video)
 ----
 ### Khronos Group leads our charge to open source!
 
@@ -58,5 +58,3 @@ The following linked images (https://www.khronos.org/OpenXR/) show OpenXR concep
 
 ### Companies Publicly Supporting OpenXR - (including zSpace)
 ![Khronos 2019-openxr-logo-field_1_7.jpg](https://www.khronos.org/assets/uploads/apis/2019-openxr-logo-field_1_7.jpg)
-
-ANTz+™, ANTz+Xr™, and Xreality™ are trademarks of [Saxon Digital™](https://saxondigital.com). All other product names, trademarks, and/or company names are used solely for identification and belong to their respective owners.
