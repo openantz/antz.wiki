@@ -1,9 +1,9 @@
-# ANTz + Xreality™ (addons)
+# ANTz + Xreality™ (extension)
 
-## "ANTz+Xr™ _pre-beta software is being released to the public for free!_"
+## "ANTz+Xr™ _pre-beta software officially released for free!_"
 Saxon Digital, 11 Feb. 2021.
 
-**ANTz+Xr** is **ANTz** plus **Xreality** addons by [Saxon Digital](https://saxondigital.com) that support AR, VR and Mixed Reality. It will be distributed as a companion to ANTz core app, but includes features that are not feasible to provide as open source code, (ie. features using a **3rd party closed-source SDK**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters for feedback. So, if you have a **SpaceMouse** or **zSpace**, then you may like to try the **free ANTz-Xr app!**
+**ANTz+Xr** is **ANTz** plus **Xreality** extension by [Saxon Digital](https://saxondigital.com) that support AR, VR and Mixed Reality. It will be distributed as a companion to the ANTz core app, to provide enhanced features that are not feasible for open source code, (ie. utilizes **3rd party closed-source SDKs**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters and developer feedback. So, if you have a **SpaceMouse** or **zSpace**, then you may like to try the **free ANTz-Xr app!**
 
 ### ANTz+Xr supported HW (families):
   - **AR/VR devices:**
