@@ -3,18 +3,18 @@
 ## "ANTz+Xr™ _pre-beta software officially released for free!_"
 Saxon Digital, 11 Feb. 2021.
 
-**ANTz+Xr** is **ANTz** plus **Xreality** extension by [Saxon Digital](https://saxondigital.com) that support AR, VR and Mixed Reality. It will be distributed as a companion to the ANTz core app, to provide enhanced features that are not feasible for open source code, (ie. utilizes **3rd party closed-source SDKs**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters and developer feedback. So, if you have a **SpaceMouse** or **zSpace**, then you may like to try the **free ANTz-Xr app!**
+**ANTz+Xr** is **ANTz** plus **Xreality** (extension) by [Saxon Digital](https://saxondigital.com). It is a derivative of ANTz that supports AR, VR and Mixed Reality. It is a companion to the ANTz core app, to provide enhanced features that are not feasible for open source code, (ie. utilizes **3rd party closed-source SDKs**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters and developer feedback. So, if you have a **SpaceMouse** or **zSpace**, or want some ultra-low-latency video IO, then you may like to try the **free ANTz-Xr app!**
 
 ### ANTz+Xr supported HW (families):
   - **AR/VR devices:**
     - [**3Dconnexion SpaceMouse**](3D-Mouse)
     - [**zSpace AR/VR Desktop and Laptop**](zSpace)
 
-  - **Video IO with Ultra-low-latency (GPUDirect):**
-    - [**NVIDIA Quadro + Sync**](Video)
+  - **Video IO with Ultra-low-latency:**
     - [**AJA Video Systems - Kona and Corvid**](Video)
     - [**Blackmagic Design - Intensity and DeckLink**](Video)
-
+    - [**IntoPIX - JPEG2000 IP-cores for FPGA**](Video)
+    - [**NVIDIA Quadro + Sync + GPUdirect**](Video)
 ----
 ### Khronos Group leads our charge to open source!
 
