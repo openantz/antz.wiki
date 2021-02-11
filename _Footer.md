@@ -1,5 +1,5 @@
+<p align="center">Copyright 2021 Shane Saxon. All rights reserved.</p>
 <p align="center">
-Copyright 2020 Shane Saxon. Licensed under <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>.<br>
-<a>All trademarks are owned by their respective owners.</a><br>
-<a href="http://openantz.com">openANTz.com</a>
-</p>
+Saxon Digital™, Neural Physics Engine™, 7viz™, FileViz™, GaiaViz™, CoderViz™, Csync™, lazyC™, OpenANTz™, ANTz+™, ANTz+Xr™, and Xreality™ are trademarks of <a href="https://saxondigital.com/contact.html">Saxon Digital</a>. All other product names, trademarks, and/or company names are used solely for identification and belong to their respective owners.
+
+<p align="center">wiki maintained by: <a href="https://openantz.com">OpenANTz.com</a></p>
