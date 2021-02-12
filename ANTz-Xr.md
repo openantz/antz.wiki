@@ -35,10 +35,10 @@ If you need xReality customization (eg. new devices), or require access to the s
 
 ### Our (current) migration strategy from closed to open source:
 - [**3Dconnexion SpaceMouse**](3D-Mouse) now works using our [**custom freeglut.dll patch**](3D-Mouse#freeglut-patch) with HID.
-  - Supports all models with all button event types, (eg. SpaceMouse Enterprise with dual-function keys).
-  - Does not (directly) support the LCD icons.
-    - Their is a (Linux) project to control the LCD, (so we could port to MSW).
-    - You can separately customize the 3Dx XML config file to set icons and menu(s).
+  - **ANTz core** can support most buttons with **our direct HID implementation**.
+    - But not **Dual-Function** keys nor the **LCD menu**.
+  - **ANTz+Xr** supports all models with all button event types and the **LCD menu**.
+    - eg. **SpaceMouse Enterprise** (with **Dual-Function** keys).
 - [**zSpace AR/VR systems**](zSpace) - Are working to support OpenXR, (hopefully very soon!).
 - [**AJA Video Systems**](Video) - Has expressed that we may be able to get permission to open source our code that calls parts of their SDK, (not the full SDK, but enough for us to get the job done).
 - [**Blackmagic Design**](Video) - SDK can be redistributed, but only in full, (BMD SDK is 427MB vs 25MB for ANTz), but perhaps we can find a workaround to the file size problem, (imagine if every library was this big, ANTz would be 4GB+.)
