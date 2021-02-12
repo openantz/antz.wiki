@@ -16,10 +16,25 @@ Saxon Digital, 11 Feb. 2021.
     - [**IntoPIX - JPEG2000 IP-cores for FPGA**](Video)
     - [**NVIDIA Quadro + Sync + GPUDirect**](Video)
 
-Our strategy is to continually migrate xReality methods into the open source! In general, their will be an ongoing desire and real world need to deploy closed source technologies. So, xReality will continue to serve as the bridge from closed to open source support and mostly choose to implement technologies that at least have some possibility of being compatible with open source projects.
+Our strategy is to steadily migrate xReality methods into the open source! In general, their will be an ongoing desire and real world need to deploy closed source technologies. xReality will continue to serve ANTz as a bridge to closed domains and focus on tech that shows potential of becoming open source compatible.
+
+If you need xReality customization (eg. new devices), or require access to the source, then feel free to contact the xReality team at: https://saxondigital.com/contact.html
+
+### ANTz+Xr devices under consideration:
+  - **AR/VR devices:**
+    - [Looking Glass Factory - Holographic Display](https://lookingglassfactory.com/)
+    - [Microsoft Halolens II](https://www.microsoft.com/en-us/hololens)
+    - [Microsoft kinect 2](https://developer.microsoft.com/en-us/windows/kinect/)
+    - [Sony Spacial Reality Display](https://www.sony.com/electronics/spatial-reality-display/)
+    - [Tactical Haptics - Reactive Grip](https://tacticalhaptics.com/)
+  - **Ultra-low-latency Video IO:**
+    - [Matrox Imaging and Video](https://www.matrox.com/en)
+    - [Bluefish444](https://bluefish444.com/)
+    - [AMD Radeon Pro + S400 Sync + DirectGMA](https://www.amd.com/system/files/documents/ati-firepro-s400-data-sheet.pdf)
+ 
 
 ### Our (current) migration strategy from closed to open source:
-- [3Dconnexion SpaceMouse](3D-Mouse) now works using our [**custom freeglut.dll patch**](3D-Mouse#freeglut-patch) with HID.
+- [**3Dconnexion SpaceMouse**](3D-Mouse) now works using our [**custom freeglut.dll patch**](3D-Mouse#freeglut-patch) with HID.
   - Supports all models with all button event types, (eg. SpaceMouse Enterprise with dual-function keys).
   - Does not (directly) support the LCD icons.
     - Their is a (Linux) project to control the LCD, (so we could port to MSW).
@@ -31,7 +46,9 @@ Our strategy is to continually migrate xReality methods into the open source! In
 - [**NVIDIA (GPUDirect**](Video) - While NVIDIA GPUDirect is open source compatible, the example source code and (required) support is contingent on a 3rd party (eg. BMD or AJA).
 
 ----
-### The Khronos Group leads our charge to open source!
+### Khronos Group - Strategic Libraries
+
+#### _The Khronos Group leads our charge to open source!_
 
 Khronos helps guide us to our future ecosystem of open source xReality tools, a path that is practical today!
 
@@ -41,29 +58,18 @@ Their newer standards include OpenVX (vision processing), glTF (supercedes COLLA
 
 But, first let's not forget everyone else, see our complete list of [ANTz 3rd party library dependencies](ANTz-libs) .
 
-----
-### Khronos Group - Strategic Libraries
-### [OpenVX] - ](https://www.khronos.org/openvx/)
-Portable, Power-efficient Vision Processing
-
-### [OpenCL - Open Compute Language](https://www.khronos.org/opencl/)
-Open Standard for Parallel Programming of Heterogeneous Systems
-
-### [ANARI - Analytic Rendering Interface for Data Visualization](https://www.khronos.org/anari)
-- [ANARI Press Release](https://www.khronos.org/news/press/khronos-to-develop-anari-analytic-rendering-interface-api-standard) - (2020-03-03)
-
-### [NNEF - Neural Network Exchange Format](https://www.khronos.org/nnef)
-- [OpenVX Neural Network Extension](https://www.khronos.org/registry/OpenVX/extensions/vx_khr_nn/1.2.1/vx_khr_nn_1_2_1.html)
-
-### [OpenXR - UNIFYING REALITY](https://www.khronos.org/OpenXR/)
+#### Khronos Libraries to Implement:
+- [OpenVX - Vision Processing](https://www.khronos.org/openvx/)
+- [OpenCL - Open Compute Language](https://www.khronos.org/opencl/)
+  Parallel Programming of Heterogeneous Systems
+- [ANARI - Analytic Rendering Interface for Data Visualization](https://www.khronos.org/anari)
+  - [ANARI Press Release](https://www.khronos.org/news/press/khronos-to-develop-anari-analytic-rendering-interface-api-standard) - (2020-03-03)
+- [NNEF - Neural Network Exchange Format](https://www.khronos.org/nnef)
+  - [OpenVX Neural Network Extension](https://www.khronos.org/registry/OpenVX/extensions/vx_khr_nn/1.2.1/vx_khr_nn_1_2_1.html)
+- [OpenXR - UNIFYING REALITY](https://www.khronos.org/OpenXR/)
+  - [Khronos OpenXR Concept Image](https://www.khronos.org/assets/uploads/apis/OpenXR-After_2.png)
+  - [Companies Publicly Supporting OpenXR - (including zSpace)](https://www.khronos.org/assets/uploads/apis/2019-openxr-logo-field_1_7.jpg)
 
 _"OpenXR is a royalty-free, open standard that provides high-performance access to Augmented Reality (AR) and Virtual Reality (VR)—collectively known as XR—platforms and devices."_ - [The Khronos Group](https://www.khronos.org/OpenXR/)
 
 We support OpenXR and encourage others to follow this path! OpenXR allows us to reach an ever growing range of 'Mixed Reality' (AR/VR/+) hardware, in a cross-platform an open source friendly manner.
-
-- **zSpace plans to support OpenXR!**
-
-----
-The following linked images show OpenXR concept and adoption:
-- [Khronos OpenXR Concept Image](https://www.khronos.org/assets/uploads/apis/OpenXR-After_2.png)
-- [Companies Publicly Supporting OpenXR - (including zSpace)](https://www.khronos.org/assets/uploads/apis/2019-openxr-logo-field_1_7.jpg)
