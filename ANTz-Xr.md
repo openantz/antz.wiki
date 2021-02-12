@@ -53,8 +53,6 @@ We support OpenXR and encourage others to follow this path! OpenXR allows us to 
 - **zSpace plans to support OpenXR!**
 
 ----
-The following linked images (https://www.khronos.org/OpenXR/) show OpenXR concept and adoption:
-![Khronos OpenXR-After_2.png](https://www.khronos.org/assets/uploads/apis/OpenXR-After_2.png)
-
-### Companies Publicly Supporting OpenXR - (including zSpace)
-![Khronos 2019-openxr-logo-field_1_7.jpg](https://www.khronos.org/assets/uploads/apis/2019-openxr-logo-field_1_7.jpg)
+The following linked images show OpenXR concept and adoption:
+- [Khronos OpenXR Concept Image](https://www.khronos.org/assets/uploads/apis/OpenXR-After_2.png)
+- [Companies Publicly Supporting OpenXR - (including zSpace)](https://www.khronos.org/assets/uploads/apis/2019-openxr-logo-field_1_7.jpg)
