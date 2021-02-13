@@ -58,7 +58,7 @@ Their newer standards include OpenVX (vision processing), glTF (supercedes COLLA
 
 But, first let's not forget everyone else, see our complete list of [ANTz 3rd party library dependencies](ANTz-libs) .
 
-#### Khronos Libraries to Implement:
+#### Khronos Libraries of Interest:
 - [OpenVX](https://www.khronos.org/openvx/) - Vision Processing
 - [OpenCL](https://www.khronos.org/opencl/) - Open Compute Language
   - Parallel Programming of Heterogeneous Systems.
