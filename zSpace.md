@@ -3,6 +3,6 @@
 zSpace usage instructions:
 - [User Commands - zSpace Stylus](User-Commands#zspace-stylus)
 
-For further details and support, see the [**ANTz+Xr™**](ANTz+Xr) Wiki page.
+For further details and support, see the [**ANTz+Xr**](ANTz+Xr) Wiki page.
 
 Future plan is to support **zSpace** using [OpenXR](https://khronos.org/openxr/).
