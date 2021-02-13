@@ -112,7 +112,9 @@ _"OpenXR is a royalty-free, open standard that provides high-performance access 
 We support OpenXR and encourage others to follow this path! OpenXR allows us to reach an ever growing range of 'Mixed Reality' (AR/VR/+) hardware, in a cross-platform an open source friendly manner.
 
 ----
-### Useful Diagrams:
+### Useful References:
+
+["Nvidia Offers A Turnkey Supercomputer -- The DGX SuperPod."](https://www.forbes.com/sites/tiriasresearch/2019/06/19/nvidia-offers-a-turnkey-supercomputer-the-dgx-superpod/?sh=2ade97dc3ee5) _Forbes_, 19 Jun. 2019. Press release.
 
 ### Aurora Programming Models:
 ![Aurora Programming Models](https://www.alcf.anl.gov/sites/default/files/styles/965_wide/public/2020-06/Aurora%20programming%20models.png)
