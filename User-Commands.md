@@ -1,7 +1,7 @@
 ## What does ANTz do?
 
 - **ANTz** [**Hyperglyphs**](Hyperglyphs) transform any type of information into a [**cognitive-friendly datascape**](NPE#neurocosmology).
-- The [**Neural Physics Engine (NPE)**](NPE) provides a [**bio-friendly interface**](NPE#biocybernetics) to the [**Analytical Engine**](https://en.wikipedia.org/wiki/Analytical_Engine).
+- The [**Neural Physics Engine™**](NPE) provides a [**bio-friendly interface**](NPE#biocybernetics) to the [**Analytical Engine**](https://en.wikipedia.org/wiki/Analytical_Engine).
 - Realtime [**IO channel mapping**](IO-Channels) wires the **virtual synapses** and **flows data** between worlds.
 - **GUI** [**Command Console**](GUI-Console#command-console) helps to select and **edit attributes**: color, level, topo, leafs, etc...
 - **Remote control** the entire scene with an [**OSC network bridge**](API-OSC) from just about **any device**.
@@ -191,13 +191,15 @@ Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or
 
 ----
 ## [zSpace Stylus](zSpace)
-The **zSpace System** (desktop/laptop) is an AR/VR device with a **6DOF** stylus (aka: zStylus).
+**zSpace system** AR/VR computers are **XR devices** that include a **6DOF stylus** (aka: **zStylus**).
+- [**ANTz+Xr™**](ANTz+Xr) provides the support for the **zSpace System.**
 - The "**[zStylus: (tool) ]** GUI indicator is visible **ONLY** when a [zSpace System](zSpace) is used.
-- The **zStylus** tool operates independently of other input devices (keyboard, mouse...).
-- The tools are similar to standard mouse tools described above.
-  - **Center Button** - is equivalent to mouse **L-Click**.
-  - **Right Button** - is equivalent to **R-Click**.
-  - **Left Button** - changes tool type.
+- **zStylus** tool operates independently of other input devices (keyboard, mouse...).
+  - Most tools are similar to standard mouse tools described above.
+    - **Center Button** - is equivalent to mouse **L-Click**.
+    - **Right Button** - is equivalent to **R-Click**.
+    - **Left Button** - changes tool type.
+
 ----
 ## [Keyboard - Game Mode](Tools#keyboard-game-mode)
 
