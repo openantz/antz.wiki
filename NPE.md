@@ -3,7 +3,7 @@
 
 ## (EXTRA ROUGH DRAFT) in progress...
 
-The **Neural Physics Engine** is a realtime immersive system designed to close the human-computer cognitive loop. It is based on the principles of Neuralphysics, a transdisciplanary approach that hybridizes the techniques relating to biology, physics and computer engineering.
+The **Neural Physics Engine**™ or **NPE**™ is a realtime immersive system designed to close the human-computer cognitive loop. It is based on the principles of Neuralphysics, a transdisciplanary approach that hybridizes the techniques relating to biology, physics and computer engineering.
 
 - [NPE Core Concepts](NPE#npe-core-concepts)
   - [Philosophy - Bio Friendly Arts & Science]()
