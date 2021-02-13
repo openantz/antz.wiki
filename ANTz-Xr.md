@@ -50,9 +50,9 @@ _- Saxon Digital_, 11 Feb. 2021.
             - [**Quadro Sync**](Video) (series) provides GPU **genlock**.
           - [**Mellanox Ethernet and InfiniBand**](https://www.mellanox.com/products) End-to-End HPC (40/56/100/200 Gb/s).
 
-Our strategy is to steadily migrate xReality methods into the open source! In general, their will be an ongoing desire and real world need to deploy closed source technologies. xReality will continue to serve ANTz as a bridge to closed domains and focus on tech that shows potential of becoming open source compatible.
+Our strategy is to steadily migrate Xreality methods into the open source! In general, their will be an ongoing desire and real world need to deploy closed source technologies. Xreality will continue to serve ANTz as a bridge to closed domains and focus on tech that shows potential of becoming open source compatible.
 
-If you need xReality customization (eg. new devices), or require access to the source, then feel free to contact the xReality team at: https://saxondigital.com/contact.html
+If you need Xreality customization (eg. new devices), or require access to the source, then feel free to contact the Xreality team at: https://saxondigital.com/contact.html
 
 ### ANTz+Xr under consideration:
   - **AR/VR/XR devices:**
@@ -85,7 +85,7 @@ If you need xReality customization (eg. new devices), or require access to the s
 
 #### _The Khronos Group leads our XR charge to open source!_
 
-Khronos helps guide us to our future ecosystem of open source xReality tools, a path that is practical today!
+Khronos helps guide us to our future ecosystem of open source Xreality tools, a path that is practical today!
 
 Historically, they have brought us excellent graphics standards (OpenGL, GLSL, GLES, COLLADA and Vulkan), in addition to OpenCL for heterogenous computing on the CPU, GPU and FPGA.
 
