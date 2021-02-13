@@ -6,7 +6,7 @@ Saxon Digital, 11 Feb. 2021.
 **ANTz+Xr** is **ANTz** plus **Xreality** (extension) by [Saxon Digital](https://saxondigital.com). It is a derivative of ANTz that supports AR, VR and Mixed Reality. A companion app to ANTz core that provides enhanced features which are not (yet) feasible for open source inclusion, (ie. utilizes **3rd party closed-source SDKs**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters and get developer feedback. So, if you have a **SpaceMouse** or **zSpace**, or want some ultra-low-latency video IO, then you may like to try the **free ANTz-Xr app!**
 
 ### ANTz+Xr supported HW (families):
-  - **AR/VR devices:**
+  - **AR/VR/XR devices:**
     - [**3Dconnexion SpaceMouse**](3D-Mouse)
     - [**zSpace AR/VR Desktop and Laptop**](zSpace)
 
