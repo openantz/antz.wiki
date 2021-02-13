@@ -5,10 +5,14 @@ Saxon Digital, 11 Feb. 2021.
 
 **ANTz+Xr** is **ANTz** plus **Xreality** (extension) by [Saxon Digital](https://saxondigital.com), a derivative of ANTz that supports AR, VR and Mixed Reality. A companion app to ANTz core that provides enhanced features which are not (yet) feasible for open source inclusion, (ie. utilizes **3rd party closed-source SDKs**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters and get developer feedback. So, if you have a **SpaceMouse** or **zSpace**, or want some ultra-low-latency video IO, then you may like to try the **free ANTz-Xr app!**
 
-### Where were headed!
-- **ANTz +** [**PODmind**™](https://podmind.com) environments to unify civilization.
-  - **[Aurora](https://www.alcf.anl.gov/aurora) + PODmind** for science.
-  - **[DGX SuperPOD](https://www.nvidia.com/en-us/data-center/dgx-superpod/) + PODmind** for everyone.
+### Where were headed next:
+- **ANTz +** [**PODmind**™](https://podmind.com) environments for [**GaiaViz**™](https://gaiaviz.com) back-end system:
+  - [**DGX SuperPOD**](https://www.nvidia.com/en-us/data-center/dgx-superpod/) for Enterprise.
+    - [IBM Reference Architecture](https://images.nvidia.com/content/data-center/resources/IBM-ESS-3000-DGX-POD-RA-v13.pdf)
+  - **[Aurora](https://www.alcf.anl.gov/aurora)** - Exascale Science for Everyone!
+    - [Porting to Aurora](https://www.alcf.anl.gov/support-center/aurora/porting-aurora)
+    - [Node Level Overview](https://www.alcf.anl.gov/support-center/aurora/node-level-overview)
+    - [Cray Interconnect](https://www.alcf.anl.gov/support-center/aurora/interconnect)
 
 ### ANTz+Xr Hardware Support:
   - **AR/VR/XR devices:**
@@ -106,3 +110,13 @@ But, first let's not forget everyone else, see our complete list of [ANTz 3rd pa
 _"OpenXR is a royalty-free, open standard that provides high-performance access to Augmented Reality (AR) and Virtual Reality (VR)—collectively known as XR—platforms and devices."_ - [The Khronos Group](https://www.khronos.org/OpenXR/)
 
 We support OpenXR and encourage others to follow this path! OpenXR allows us to reach an ever growing range of 'Mixed Reality' (AR/VR/+) hardware, in a cross-platform an open source friendly manner.
+
+----
+### Useful Diagrams:
+
+### Aurora Programming Models:
+![Aurora Programming Models](https://www.alcf.anl.gov/sites/default/files/styles/965_wide/public/2020-06/Aurora%20programming%20models.png)
+
+----
+### OpenXR API Concept:
+![OpenXR API Concept](https://www.khronos.org/assets/uploads/apis/OpenXR-After_2.png)
