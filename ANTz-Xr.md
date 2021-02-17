@@ -3,7 +3,7 @@
 ### "ANTz+Xr™ _pre-beta software officially released for free!_"
 _- Saxon Digital_, 11 Feb. 2021.
 
-**ANTz+Xr** is **ANTz** plus **Xreality** (extension) by [Saxon Digital](https://saxondigital.com), a derivative of ANTz that supports AR, VR and Mixed Reality. A companion app to ANTz core that provides enhanced features which are not (yet) feasible for open source inclusion, (ie. utilizes **3rd party closed-source SDKs**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters and get developer feedback. So, if you have a **SpaceMouse** or **zSpace**, or want some ultra-low-latency video IO, then you may like to try the **free ANTz-Xr app!**
+**ANTz+Xr** is **ANTz** plus **Xreality** (extension) by [Saxon Digital](https://saxondigital.com), a derivative of ANTz that supports AR, VR and Mixed Reality. A companion app to ANTz core that provides enhanced features which are not (yet) feasible for open source inclusion, (ie. utilizes **3rd party closed-source SDKs**). The **pre-beta** version is now **publicly available** (in object form) to provide access to early adopters and get developer feedback. So, if you have a **SpaceMouse** or **zSpace**, or want some **ultra-low-latency video IO**, then you may like to try the **free ANTz-Xr app!**
 
 ### ANTz+Xr Hardware Support:
   - **AR/VR/XR devices:**
@@ -27,20 +27,22 @@ _- Saxon Digital_, 11 Feb. 2021.
         - **16K Unified Video IO** (all video streams available to each node).
     - **Vendor Support:**
         - [**AJA Video Systems - Kona and Corvid**](Video)
-          - 2 frames of latency with Sync (ingest to playout).
+          - 2 frames of latency when used with **NVIDIA Sync** (ingest to playout).
             - eg. Low-latency = **33.3ms** (@59.94Hz).
         - [**Blackmagic Design - Intensity and DeckLink**](Video)
-          - 2 frames of latency with Sync (ingest to playout).
+          - 2 frames of latency when used with **NVIDIA Sync** (ingest to playout).
             - eg. Low-latency = **33.3ms** (@59.94Hz).
         - [**NVIDIA**](https://nvidia.com)
-          - [GPUDirect + TPU + GPU + Sync**](Video)
-            - [**Tesla and Quadro 4000+**](Video) (series) Keplar, Maxwell, Pascal and Turing (RTX).
+          - [**GPUDirect + TPU + GPU + Sync**](Video)
+            - [**Tesla and Quadro 4000+**](Video) (series: Keplar, Maxwell, Pascal and Turing RTX).
             - [**Quadro Sync**](Video) (series) provides GPU **genlock**.
-          - [**Mellanox Ethernet and InfiniBand**](https://www.mellanox.com/products) End-to-End HPC (40/56/100/200 Gb/s).
+          - [**Mellanox Ethernet and InfiniBand**](https://www.mellanox.com/products) End-to-End HPC at 40/56/100/200 Gb/s.
 
 Our strategy is to steadily migrate Xreality methods into the open source! Xreality will continue to serve ANTz as a bridge to closed domains and focus on tech that shows potential of becoming open source compatible.
 
-If you need support or customization (eg. new devices), you can find us at: https://openantz.com/contact.html
+For **support and customization** (eg. new devices), you can find us at: [OpenANTz.com](https://openantz.com/contact.html)
+
+ANTz+Xr™ Copyright 2021, Shane Saxon. Licensed under [CC BY-ND 4.0.](https://creativecommons.org/licenses/by-nd/4.0/)
 
 ----
 ### OpenXR API Concept:
