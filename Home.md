@@ -102,7 +102,6 @@ Note that MySQL requires a license agreement with the vendor for commercial use.
 ### [ANTz-Xr™ Supported Hardware](ANTz-Xr)
 - <a href="http://aja.com">AJA</a> - reliable video IO with <a href="https://developer.nvidia.com/gpudirect">GPUdirect</a>
 - <a href="http://blackmagicdesign.com">Blackmagic Design<a> - affordable video IO
-- <a href="http://intopix.com">intoPIX<a> - ultra low latency JPEG2000 FPGA core
 - <a href="http://nvidia.com">NVIDIA</a> - low latency [GPUdirect](https://developer.nvidia.com/gpudirect) with Quadro, Tesla and [AGX](https://www.nvidia.com/en-us/self-driving-cars/drive-platform/hardware/) family.
 - [3Dconnexion SpaceMouse](3D-Mouse)
 - [zSpace](zSpace) AR/VR Laptop and Desktop
