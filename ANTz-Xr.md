@@ -23,7 +23,7 @@ _- Saxon Digital_, 11 Feb. 2021.
       - Formats: J2K, ProRes, DnX, MPEG2/4, H.264/7...
       - Standards: SMPTE, DCI (option for DCP encryption).
       - **GPUDirect** DMA transfer between **GPU-GPU and Video IO**.
-      - **Display Wall** with **NUMA cluster**.
+      - **Display Wall** with **HPC cluster**.
         - **6K, 8K, 12K, 16K and Dual 16K** Unified Video IO.
     - **Vendor Support:**
         - [**AJA Video Systems - Kona and Corvid**](Video)
