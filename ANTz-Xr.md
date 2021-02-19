@@ -24,13 +24,13 @@ _- Saxon Digital_, 11 Feb. 2021.
       - Standards: SMPTE, DCI (option for DCP encryption).
       - **GPUDirect** DMA transfer between **GPU-GPU and Video IO**.
       - **Display Wall** with **HPC cluster**.
-        - **6K, 8K, 12K, 16K and Dual 16K** Unified Video IO.
+        - **6K, 8K, 12K, 16K and Dual 16K** (max) Unified Video IO.
     - **Vendor Support:**
         - [**AJA Video Systems - Kona and Corvid**](Video)
-          - 2 frames of latency when used with **NVIDIA Sync** (ingest to playout).
+          - 2 frames of latency when used with **NVIDIA Sync**.
             - eg. Low-latency = **33.3ms** (@59.94Hz).
         - [**Blackmagic Design - Intensity and DeckLink**](Video)
-          - 2 frames of latency when used with **NVIDIA Sync** (ingest to playout).
+          - 2 frames of latency when used with **NVIDIA Sync**..
             - eg. Low-latency = **33.3ms** (@59.94Hz).
         - [**NVIDIA**](https://nvidia.com)
           - [**GPUDirect + TPU + GPU + Sync**](Video)
