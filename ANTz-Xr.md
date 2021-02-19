@@ -11,6 +11,18 @@ _- Saxon Digital_, 11 Feb. 2021.
     - [**zSpace AR/VR Desktop and Laptop**](zSpace)
 
   - **Broadcast Video IO:**
+    - **Vendor Support:**
+        - [**AJA Video Systems - Kona and Corvid**](Video)
+          - 2 frames of latency when used with **NVIDIA Sync**.
+            - eg. Low-latency = **33.3ms** (@59.94Hz).
+        - [**Blackmagic Design - Intensity and DeckLink**](Video)
+          - 2 frames of latency when used with **NVIDIA Sync**..
+            - eg. Low-latency = **33.3ms** (@59.94Hz).
+        - [**NVIDIA**](https://nvidia.com)
+          - [**GPUDirect + TPU + GPU + Sync**](Video)
+            - [**Tesla and Quadro 4000+**](Video) (series: Keplar, Maxwell, Pascal and Turing RTX).
+            - [**Quadro Sync**](Video) (series) provides GPU **genlock**.
+          - [**Mellanox Infiniscale**](https://www.mellanox.com/products) End-to-End HPC at 40/56/100/200 Gb/s.
     - **Key Features:**
       - **Low-latency** SDI to GPU with (**genlock**) Sync.
         - Supports **display walls at 16K+**.
@@ -25,18 +37,6 @@ _- Saxon Digital_, 11 Feb. 2021.
       - **GPUDirect** DMA transfer between **GPU-GPU and Video IO**.
       - **Display Wall** with **HPC cluster**.
         - **6K, 8K, 12K, 16K and Dual 16K** (max) Unified Video IO.
-    - **Vendor Support:**
-        - [**AJA Video Systems - Kona and Corvid**](Video)
-          - 2 frames of latency when used with **NVIDIA Sync**.
-            - eg. Low-latency = **33.3ms** (@59.94Hz).
-        - [**Blackmagic Design - Intensity and DeckLink**](Video)
-          - 2 frames of latency when used with **NVIDIA Sync**..
-            - eg. Low-latency = **33.3ms** (@59.94Hz).
-        - [**NVIDIA**](https://nvidia.com)
-          - [**GPUDirect + TPU + GPU + Sync**](Video)
-            - [**Tesla and Quadro 4000+**](Video) (series: Keplar, Maxwell, Pascal and Turing RTX).
-            - [**Quadro Sync**](Video) (series) provides GPU **genlock**.
-          - [**Mellanox Infiniscale**](https://www.mellanox.com/products) End-to-End HPC at 40/56/100/200 Gb/s.
 
 Our strategy is to steadily migrate Xreality methods into the open source! Xreality will continue to serve ANTz as a bridge to closed domains and focus on tech that shows potential of becoming open source compatible.
 
