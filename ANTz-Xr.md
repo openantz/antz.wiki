@@ -23,8 +23,8 @@ _- Saxon Digital_, 11 Feb. 2021.
       - Formats: J2K, ProRes, DnX, MPEG2/4, H.264/7...
       - Standards: SMPTE, DCI (option for DCP encryption).
       - **GPUDirect** DMA transfer between **GPU-GPU and Video IO**.
-      - **Display Wall** with multi-GPU systems and/or parrallel cluster.
-        - **16K Unified Video IO** (all video streams available to each node).
+      - **Display Wall** with **NUMA cluster**.
+        - **6K, 8K, 12K, 16K and Dual 16K** Unified Video IO.
     - **Vendor Support:**
         - [**AJA Video Systems - Kona and Corvid**](Video)
           - 2 frames of latency when used with **NVIDIA Sync** (ingest to playout).
@@ -36,13 +36,13 @@ _- Saxon Digital_, 11 Feb. 2021.
           - [**GPUDirect + TPU + GPU + Sync**](Video)
             - [**Tesla and Quadro 4000+**](Video) (series: Keplar, Maxwell, Pascal and Turing RTX).
             - [**Quadro Sync**](Video) (series) provides GPU **genlock**.
-          - [**Mellanox Ethernet and InfiniBand**](https://www.mellanox.com/products) End-to-End HPC at 40/56/100/200 Gb/s.
+          - [**Mellanox Infiniscale**](https://www.mellanox.com/products) End-to-End HPC at 40/56/100/200 Gb/s.
 
 Our strategy is to steadily migrate Xreality methods into the open source! Xreality will continue to serve ANTz as a bridge to closed domains and focus on tech that shows potential of becoming open source compatible.
 
 For **support and customization** (eg. new devices), you can find us at: [OpenANTz.com](https://openantz.com/contact.html)
 
-ANTz+Xr™ Copyright 2021, Shane Saxon. Licensed under [CC BY-ND 4.0.](https://creativecommons.org/licenses/by-nd/4.0/)
+ANTz+Xr™ is licensed under [CC BY-ND 4.0.](https://creativecommons.org/licenses/by-nd/4.0/)
 
 ----
 ### OpenXR API Concept:
