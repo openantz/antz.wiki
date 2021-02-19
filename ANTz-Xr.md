@@ -20,7 +20,7 @@ _- Saxon Digital_, 11 Feb. 2021.
       - **8K/UHD2, 4K/UHD or 2K/HD** with **12G/6G/3G/1.5G-SDI**.
         - **HFR 12-bit, 10-bit or 8-bit** (4:4:4 or 4:2:2) with **Deep Color** and **HDR**.
         - See [Wiki - Video Specs](Video#Specs) for details.
-      - Formats: J2K, ProRes, DnX, MPEG2/4, H.264/7...
+      - Formats: AVC, DNx, ProRes, J2K...
       - Standards: SMPTE, DCI (option for DCP encryption).
       - **GPUDirect** DMA transfer between **GPU-GPU and Video IO**.
       - **Display Wall** with **HPC cluster**.
