@@ -31,7 +31,7 @@ We ONLY recommend using **PROGRESSIVE** video formats (480P, 720P, 1080P).
 
 ---
 
-### FX System HW
+### VFX System HW
 
 Minimum video latency with a GPU is ONLY obtained using **NVIDIA GPUdirect** or **AMD DirectGMA** with compatible video IO hardware.
 
@@ -74,7 +74,7 @@ You can connect the reference input to either house sync or an NTSC output from 
 
 - **CAUTION - Generic (non-pro) SDI <-> HDMI -> CVBS converters** - Tend to produce troublesome video signals.  We have tried several generic converters, most have failed one way or another, some worked for a while before burning out, others seemed to work but caused timing problems (non-compliant video signals). For example, we were able to use a generic HDMI to CVBS (composite NTSC/PAL) into the Quadro Sync, which provided a functional (59.94Hz) sync signal from the HDMI camera. However, the converters HDMI output was detected by the AJA Kona 3G as 720p60 and NOT 59.94! Though the Kona could capture the signal at both 60Hz 59.94, the BMD UltraStudio Mini Recorder auto-detected it at 720p59.94 and would not accept 720p60, while the BMD Intensity Shuttle (USB) could NOT see the signal at all!
 
-- Use **professional** cross converters (scaling, frame rate, signal format) from reputable video manufactures such as: [AJA](https://aja.com/), [BlackMagic Designs (BMD)](https://www.blackmagicdesign.com/), [DECIMATOR](http://decimator.com/), [Gefen](https://gefen.com) and [BlueFish444 - Synapse](https://www.bluefish444.com/)
+- Use **professional** cross converters (scaling, frame rate, signal format) from reputable video manufactures such as: [AJA](https://aja.com/), [BlackMagic Designs (BMD)](https://www.blackmagicdesign.com/), [DECIMATOR](http://decimator.com/), [Gefen](https://gefen.com) and [BlueFish444 - Synapse](https://bluefish444.com/products/converters.html)
   - See: [B&H - Signal Processing & Distribution](https://www.bhphotovideo.com/c/browse/Studio-Facility-Equipment/ci/13535/N/4028759669)
 
 - **Gefen GTV-HDMI-2-COMPSVIDSN** - HDMI to composite scaler could be useful for extracting sync from a camera.
