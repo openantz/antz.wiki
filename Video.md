@@ -8,7 +8,7 @@
 #### COLOR SPACE - SMPTE & DCI
 - **YUV - 10bit, 12bit (4:4:4 or 4:2:2)**
 - **RGB - 8bit, 10bit, 12bit**
-- **XYZ - 12bit, 14bit, 15bit**
+- **XYZ - 12bit, (custom 14bit, 15bit, 16bit)**
 
 #### QUALIFIED VIDEO FORMATS:
 - **HD - 1280 x 720p @ 59.94**
