@@ -5,52 +5,52 @@
 
 #### Contact us for PROFESSIONAL VIDEO support at: pro@gaiaviz.com
 
+#### COLOR SPACE - SMPTE & DCI
+- **YUV - 10bit, 12bit (4:4:4 or 4:2:2)**
+- **RGB - 8bit, 10bit, 12bit**
+- **XYZ - 12bit, 14bit, 15bit**
+
 #### QUALIFIED VIDEO FORMATS:
-- **720p59.94**
-- **1080p59.94**
+- **HD - 1280 x 720p @ 59.94**
+- **HD - 1920 x 1080p @ 59.94**
+- **UHD - 3840 x 2160p @ 59.94**
+- **UHD2 - 7680 x 4320p @ 59.94**
 
-We ONLY recommend using **PROGRESSIVE** video formats (480P, 720P, 1080P...)
+#### QUALIFIED FILM FORMATS:
+- **2K - 2048 x 1080p @ 23.98, 24, 47.95, 48**
+- **4K - 4096 x 2160p @ 23.98, 24, 47.95, 48**
+- **8K - 8192 x 4320p @ 23.98, 24, 47.95, 48**
 
-We **do NOT support interlaced textures** and you will get artifacts if VIDEO INPUT is interlaced!
+#### NON-STANDARD DUAL-16K
+- **32768 x 8640 @ 59.94 (control rooms)**
+- **16384 x 16348 @ 59.94 (dome projection)**
 
-In general, other formats (525i, 576i, 1080i) and frequencies (23.98, 24PsF, 25, 29.97, 60.0Hz) tend to work, but with artifacts intrinsic to interlacing, scaling or conversion (up/down/cross, frame rate, 3:2 pulldown, etc..). Interlaced signals will **double the latency** due to the (GPU & Video IO) frame buffers moving both fields (odd & even) as a complete frame. Typically at 25/29.97Hz (PAL/NTSC) instead of the single field processing at 50/59.94Hz).
+We ONLY recommend using **PROGRESSIVE** video formats (480P, 720P, 1080P).
+- We **do NOT support interlaced textures** and you will get artifacts!
+- In general, other formats (525i, 576i, 1080i) and frequencies (25, 29.97Hz) tend to work, but with artifacts intrinsic to interlacing, scaling or conversion (up/down/cross, frame rate, 3:2 pulldown, etc). Interlaced signals also **double the latency** due to the (GPU & Video IO) frame buffers moving both fields (odd & even) as a complete frame.
 
 ---
 
 ### FX System HW
 
-Minimum video latency with a GPU is ONLY obtained using nVidia **GPUdirect** or ATI DirectGMA* with compatible video IO hardware.
+Minimum video latency with a GPU is ONLY obtained using **NVIDIA GPUdirect** or **AMD DirectGMA** with compatible video IO hardware.
 
-*Currently we do NOT support ATI DirectGMA, (though API differences are minimal).
+*Currently we do NOT support AMD DirectGMA, (contact us if needed, API differences are minimal).
 
-We support GPUdirect video capture using either [AJA](https://www.aja.com/family/kona) (IoXT, Kona & Corevid series) or [Blackmagic Design](https://www.blackmagicdesign.com/) (DeckLink, Intensity Shuttle, UltraStudio Mini Recorder...) hardware.  Note that both AJA and BMD can theoretically be used in the same system (and some do), but this is NOT recommended by the manufactures.
-
-We test using two different (cost effective) systems.
-
-Low-cost system:
-- AJA Kona LHi for video Input (with GPUdirect)
-- nVidia Quadro SDI Output Option II (12bit HD-SDI)
-- nVidia Quadro 4000 (up to K6000).
-- i7 3930K 6-core CPU w/ 16GB.
-
-Mid-cost System:
-- AJA Kona 3G (GPUdirect)
-- nVidia Quadro SYNC
-- nVidia Quadro K6000 12GB (GPUdirect)
-- i7 5930K 6-core CPU w/ 16GB DDR4-2400
+We support GPUdirect video capture using either [AJA](https://www.aja.com/family/kona) (IoXT, Kona & Corevid series) or [Blackmagic Design](https://www.blackmagicdesign.com/) (DeckLink, Intensity Shuttle, UltraStudio Mini Recorder...) hardware.  Note that both AJA and BMD can theoretically be used in the same system (and some do), but this is NOT recommended by the vendors, (potential driver conflicts).
 
 In theory, the latest HW is directly compatible, and we would be happy to test any system you provide!
 
 AJA video IO is implemented using the their 'ntv2sdk' which supports IoXT, Kona 5, 4, 3G, LHi, LHe Plus, IP and Corvid series.
 
-Blackmagic Design Decklink capture has been tested using the Intensity Shuttle USB and Thunderbolt versions, as well as the UltraStudio Mini Recorder.
+Blackmagic Design Decklink capture has been tested using the Intensity Shuttle USB and Thunderbolt versions, as well as the UltraStudio Mini Recorder and various DeckLink cards.
 
 nVidia Quadro (4000 series and above) is required to use GPUdirect and/or house sync. Reference SYNC (genlock) tested using nVidia SDI Output Option II. In theory, the nVidia SYNC or SYNC II could be used in place of the SDI Output card. 
 - Quadro SDI Output Option II - Quadro: 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000
 - Quadro SYNC - Quadro: 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000, M4000, M5000, M6000
 - Quadro SYNC II - Quadro: P4000, P5000, P6000, GP100, GV100, RTX 4000, RTX 5000, RTX 6000, RTX 8000
 
-You can connect the reference input to either house sync or a pass through input from the video capture hardware.
+You can connect the reference input to either house sync or an NTSC output from the video capture hardware.
 
 ---
 ### TIPS n TRICKS - 59.94Hz vs 60.0Hz 
@@ -74,7 +74,8 @@ You can connect the reference input to either house sync or a pass through input
 
 - **CAUTION - Generic (non-pro) SDI <-> HDMI -> CVBS converters** - Tend to produce troublesome video signals.  We have tried several generic converters, most have failed one way or another, some worked for a while before burning out, others seemed to work but caused timing problems (non-compliant video signals). For example, we were able to use a generic HDMI to CVBS (composite NTSC/PAL) into the Quadro Sync, which provided a functional (59.94Hz) sync signal from the HDMI camera. However, the converters HDMI output was detected by the AJA Kona 3G as 720p60 and NOT 59.94! Though the Kona could capture the signal at both 60Hz 59.94, the BMD UltraStudio Mini Recorder auto-detected it at 720p59.94 and would not accept 720p60, while the BMD Intensity Shuttle (USB) could NOT see the signal at all!
 
-- Use **professional** cross converters (scaling, frame rate, signal format) from reputable video manufactures such as: [AJA](https://aja.com/), [BlackMagic Designs (BMD)](https://www.blackmagicdesign.com/), [DECIMATOR](http://decimator.com/), [Gefen](https://gefen.com), etc. You may want to see: [B&H - Signal Processing & Distribution](https://www.bhphotovideo.com/c/browse/Studio-Facility-Equipment/ci/13535/N/4028759669)
+- Use **professional** cross converters (scaling, frame rate, signal format) from reputable video manufactures such as: [AJA](https://aja.com/), [BlackMagic Designs (BMD)](https://www.blackmagicdesign.com/), [DECIMATOR](http://decimator.com/), [Gefen](https://gefen.com) and [BlueFish444 - Synapse](https://www.bluefish444.com/)
+  - See: [B&H - Signal Processing & Distribution](https://www.bhphotovideo.com/c/browse/Studio-Facility-Equipment/ci/13535/N/4028759669)
 
 - **Gefen GTV-HDMI-2-COMPSVIDSN** - HDMI to composite scaler could be useful for extracting sync from a camera.
 
