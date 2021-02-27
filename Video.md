@@ -45,7 +45,7 @@ AJA support includes: IoXT, Kona 5, 4, 3G, LHi, LHe Plus, IP and Corvid series.
 
 Blackmagic Design support for: Intensity Shuttle USB and Thunderbolt, UltraStudio Mini Recorder and various DeckLink cards.
 
-nVidia Quadro (4000 series and above) is required to use GPUdirect and/or house sync. Reference SYNC (genlock) tested using nVidia SDI Output Option II. In theory, the nVidia SYNC or SYNC II could be used in place of the SDI Output card. 
+nVidia Quadro (4000 series and above) is required to use GPUdirect and/or house sync. Tested using nVidia SDI Output Option II, SYNC or SYNC II. 
 - Quadro SDI Output Option II - Quadro: 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000
 - Quadro SYNC - Quadro: 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000, M4000, M5000, M6000
 - Quadro SYNC II - Quadro: P4000, P5000, P6000, GP100, GV100, RTX 4000, RTX 5000, RTX 6000, RTX 8000
