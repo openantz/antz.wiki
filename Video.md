@@ -41,9 +41,9 @@ We support GPUdirect video capture using either [AJA](https://www.aja.com/family
 
 In theory, the latest HW is directly compatible, and we would be happy to test any system you provide!
 
-AJA video IO is implemented using the their 'ntv2sdk' which supports IoXT, Kona 5, 4, 3G, LHi, LHe Plus, IP and Corvid series.
+AJA support includes: IoXT, Kona 5, 4, 3G, LHi, LHe Plus, IP and Corvid series.
 
-Blackmagic Design Decklink capture has been tested using the Intensity Shuttle USB and Thunderbolt versions, as well as the UltraStudio Mini Recorder and various DeckLink cards.
+Blackmagic Design support for: Intensity Shuttle USB and Thunderbolt, UltraStudio Mini Recorder and various DeckLink cards.
 
 nVidia Quadro (4000 series and above) is required to use GPUdirect and/or house sync. Reference SYNC (genlock) tested using nVidia SDI Output Option II. In theory, the nVidia SYNC or SYNC II could be used in place of the SDI Output card. 
 - Quadro SDI Output Option II - Quadro: 4000, 5000, 6000, K4000, K4200, K5000, K5200, K6000
