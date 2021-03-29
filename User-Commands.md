@@ -290,10 +290,10 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **Alt+~** - Inverses selection set.
 
 ### Subsample
-- **\** (backslash) - Subsamples nodes to draw faster
-  - **Shift+\** - Reverses subsampling
-  - Reduces number of root nodes by half with each **\**. 
-- **Alt+\** and **Shift+Alt+\** specifies the branch level to apply sub-sampling. 
+- **\\** (backslash) - Subsamples nodes to draw faster
+  - **Shift+\\** - Reverses subsampling
+  - Reduces number of root nodes by half with each **\\**. 
+- **Alt+\\** and **Shift+Alt+\\** specifies the branch level to apply sub-sampling. (currently dormant functionality on main branch)
 
 ### Move, Rotate or Scale Objects
 - #### Move (WASD + QE)
