@@ -48,6 +48,15 @@ The GUI is organized into 3 regions, the 3D scene, toolbar and console. There ar
 Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**' key will toggle fullscreen ON/OFF. However, you might **accidentally** find yourelf in one of the 3 different console modes ([Command Console](User-Commands#gui-command-console), [DB Menu](User-Commands#db-menu) or [Text Tag](User-Commands#text-tags--console)), in which case '**Esc**' will exit the console and return you back to 'Game Mode'.
 
 ----
+
+## **Tool Bar**
+### Headings and Coordinates
+  - The top box shows overall scene heading x degrees and cardinal direction.
+  - The second box down can shift between **Tilt** and **Roll**. Just click the box to change.
+  - The next three boxes show x, y, and z axes. Depending on which tool is selected, this can show coordinates, rotation, or scaling size. If in the Move or Combo tool, users can shift between **World** and **Local** coordinates by clicking on the top box, Heading.
+      - Local coordinates show the location of the selected object on its parent's topology, and for the root node, its location on the parent grid. 
+      - World coordinates show the location of the selected object in relation to the primary grid. No matter what branch level the object is on, the world coordinates show where that object is in the overall scene.
+
 ## [Load & Save](File-Types)
 ### Load datasets and assets:
   - All assets in the `/usr/global/*.*` (sub)folders are loaded at startup.
