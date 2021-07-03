@@ -227,7 +227,6 @@ while simultaneously changing the color.
 - **ESC** - **Fullscreen** Toggle and also exits console modes (return to **Game Mode**).
 - **M** - **Menu** display mode (**1, 3 or 40** text lines, toolbar **size** and **hide** GUI).
 - **B** - Background **Black/White**.
-- **T** - **Tool** type selection, **Shift+T** for previous tool.
 - **X** - **Lock axes** so that the **current tool** only effects: **X, Y, XY, XYZ**...
   - Hint: **Click** on the toolbar menu axes **[Coord (X/Y/Z): 0.0 ]** to toggle an axis **ON/OFF**.
 
