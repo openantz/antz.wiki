@@ -305,6 +305,10 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **Alt+\\** and **Shift+Alt+\\** specifies the branch level to apply sub-sampling. (currently dormant functionality on main branch)
 
 ### Move, Rotate or Scale Objects
+- **R** - Rate mode can be either **keydown** or **increment**.
+  - **rate mode: keydown** - (default) will apply the rate while holding down the key.
+  - **rate mode: increment** - will increment the rate with each press (including key repeat).
+    - Hint: you can reset the rate to zero by switching to **keydown** mode and tapping the same key.
 - #### Move (WASD + QE)
   - **D** - increase X position (translate)
   - **A** - decrease X
@@ -322,7 +326,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **Z** - Scale objects up (**Shift+Z** for down).
   - **Alt+Z** - Spreads (grid) sub-nodes (translates not scales).
   - Applies ONLY to active axes (**X** key).
-- **R** - Ratio sets inner radius of a torus, **Shift+R** to reduce.
+- **T** - Increases inner radius of a torus, **Shift+T** to decrease.
 
 ### Translate Position Limits
 - Set Points restrict the translate_x/y/z range of an object.
