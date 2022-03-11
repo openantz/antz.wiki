@@ -164,7 +164,7 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
   - See **Keyboard Game Mode** commands below for hiding per branch level, etc.
 - **[Text Tag]**
   - **L-Click** to select a glyph, and then use keyboard to modify or enter a new tag.
-    - Repeating **L-Click** on the same glyph will change it's draw style (color, size).
+    - Repeating **L-Click** on the same glyph will change it's draw style (color, outline).
   - **R-Click** will hide the tag (but the text will be retained).
   - **Esc** will exit **text edit mode** and return the keyboard to tag **Game Mode**.
     - **Enter** will re-activate **text edit mode**.
@@ -350,8 +350,8 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 ### Texture, Color & Transparency
 - **Texture Settings** 
   - **V** - Video or image Texture map (Shift+V for previous)
-  - **Alt+T** - Wireframe Thickness (**Shift+Alt+T** reverses).
-  - *Not supported on VMware (10.1)
+  - *(Remove or move key for **Alt+T** - Wireframe Thickness or **Shift+Alt+T** reverses).
+    - *Not supported on VMware (10.1)
   - **texture_id** attribute parameter in node file
   - Note on file type
     - Desired image should be saved in 'Images' folder
@@ -402,7 +402,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
   - Clicking another node or pressing enter will set the tag.
   - **Esc** will exit the 'text edit mode' and switch the keyboard to **Tag Game Mode**.
     - In **Tag Game Mode** the following keys apply:
-      - **T** - Toggles the nodes Text Tag display mode for selected node.
+      - **T** - Toggles the tag display mode (off, white text with colored outline, colored text with no outline).
       - **Alt+T** - To hide all text tags.
       - **F** changes the font type (Shift+F for previous).
       - **I** toggles italics ON/OFF.
