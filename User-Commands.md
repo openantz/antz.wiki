@@ -31,7 +31,7 @@
   - [Animation](User-Commands#animation---channels--tracks)
 - [**GUI Consoles**](User-Commands#gui-consoles)
   - [**Command Console**](User-Commands#gui-command-console) **- Select glyphs by branch, color, topo...**
-  - [**Text Tags Console**](User-Commands#text-tags-console) **- Glyph tags, web URL records and local files**
+  - [**Text Tag Console**](User-Commands#text-tags-console) **- Glyph tags, web URL records and local files**
   - [**DB Cconsole**](User-Commands#db-console) **- Load, Save, Select and Update a DB**
 - [**(OS) Command Line Flags**](User-Commands#os-command-line-console) **- Startup command line arguments**
 - [**OSC (Open Sound Control)**](User-Commands#osc-open-sound-control) **- Remote control of ANTz Scene Graph and commands.**
@@ -166,9 +166,9 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
   - **L-Click** to select a glyph, and then use keyboard to modify or enter a new tag.
     - Repeating **L-Click** on the same glyph will change it's draw style (color, size).
   - **R-Click** will hide the tag (but the text will be retained).
-  - You can exit **Tag Console** and return keyboard to **Game Mode** by pressing '**Esc**'.
-    - In **Game Mode** (with **Text Tag** tool) you can hide all tags with **Alt+I** (left single quote).
-    - **Enter** - will return you back to the **Tag Console**. 
+  - **Esc** will exit **text edit mode** and return the keyboard to tag **Game Mode**.
+    - **Enter** will re-activate **text edit mode**.
+    - See [**Text Tag Console**](User-Commands#text-tags-console) section for details on tag formatting (including URL's).
 - **Hidden Tools - accessible via scrollwheel**
   - **[Alpha]** - Changes glyph opacity (transparency).
   - **[Channel]** - Animation channel (subscribes selected nodes to tracks).
@@ -325,7 +325,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **Z** - Scale objects up (**Shift+Z** for down).
   - **Alt+Z** - Spreads (grid) sub-nodes (translates not scales).
   - Applies ONLY to active axes (**X** key).
-- **T** - Increases inner radius of a torus, **Shift+T** to decrease.
+- **I** - Increases inner radius of a torus, **Shift+I** to decrease.
 
 ### Translate Position Limits
 - Set Points restrict the translate_x/y/z range of an object.
@@ -396,15 +396,20 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - Type '**?**' and press **Enter** for command usage '**help**'.
 - **Esc** key - leave Command Console and return keyboard to **Game Mode**.
 
-### [Text Tags Console](Text-Tags)
-- Select 'Text Tags' tool from the menubar to enter the Tag Console.
+### [Text Tag Console](Text-Tags)
+- Select 'Text Tag' tool from the menubar to enter the Tag Console.
   - Can (mouse) pick nodes to edit their tag.
-  - Clicking another node, pressing enter will or exiting the console will set the tag.
-  - **Esc** will exit the console, but the Text Tag tool mode is still active.
-    - In **Game Mode** (default keyboard mode with Text Tag tool active):
-      - **I** - Toggles the nodes Text Tag display mode for selected node.
-      - **Alt+I** - To hide all text tags
-  - **Enter** or pick a node to re-enter the Text Tag Console.
+  - Clicking another node or pressing enter will set the tag.
+  - **Esc** will exit the 'text edit mode' and switch the keyboard to **Tag Game Mode**.
+    - In **Tag Game Mode** the following keys apply:
+      - **T** - Toggles the nodes Text Tag display mode for selected node.
+      - **Alt+T** - To hide all text tags.
+      - **F** changes the font type (Shift+F for previous).
+      - **I** toggles italics ON/OFF.
+      - **U** toggles underline ON/OFF.
+      - **S** toggles strikethrough ON/OFF.
+      - **Z** scales the tag size up, Shift+Z scales down.
+  - **Enter** or pick a node to re-enter the Text Edit Mode (*perhaps change this a bit).
 
 ### [DB Console](MySQL)
 - **/** (forward slash or '**?**' key) - Will open the (MySQL) DB Console (from **Game Mode**).
