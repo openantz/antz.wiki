@@ -402,12 +402,14 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
   - Clicking another node or pressing enter will set the tag.
   - **Esc** will exit the 'text edit mode' and switch the keyboard to **Tag Game Mode**.
     - In **Tag Game Mode** the following keys apply:
-      - **T** - Toggles the tag display mode (off, white text with colored outline, colored text with no outline).
+      - **T** - Toggles the tag display mode:
+         - Off (tag box style = 0).
+         - White text with colored outline (tag box style = 1).
+         - Colored text with no outline (tag box style = 2).
       - **Alt+T** - To hide all text tags.
       - **F** changes the font type (Shift+F for previous).
-      - **I** toggles italics ON/OFF.
-      - **U** toggles underline ON/OFF.
-      - **S** toggles strikethrough ON/OFF.
+      - **B** toggles bold ON/OFF.
+      - **I** toggles italic ON/OFF.
       - **Z** scales the tag size up, Shift+Z scales down.
   - **Enter** or pick a node to re-enter the Text Edit Mode (*perhaps change this a bit).
 
