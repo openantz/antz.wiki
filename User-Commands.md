@@ -162,12 +162,11 @@ It is possible to **L/R-Click** to select using several of the tools (Combo, Mov
   - **R-Click** to Hide all sub-branches of selected node.
   - **L-Click** to un-Hide sub-branches.
   - See **Keyboard Game Mode** commands below for hiding per branch level, etc.
-- **[Text Tag]**
+- **[Tag]**
   - **L-Click** to select a glyph, and then use keyboard to modify or enter a new tag.
     - Repeating **L-Click** on the same glyph will change it's draw style (color, outline).
   - **R-Click** will hide the tag (but the text will be retained).
-  - **Esc** will exit **text edit mode** and return the keyboard to tag **Game Mode**.
-    - **Enter** will re-activate **text edit mode**.
+  - **Enter** will alternate between **Tag Edit** mode and **Tag Style** mode (tag game mode).
     - See [**Text Tag Console**](User-Commands#text-tags-console) section for details on tag formatting (including URL's).
 - **Hidden Tools - accessible via scrollwheel**
   - **[Alpha]** - Changes glyph opacity (transparency).
@@ -397,21 +396,26 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **Esc** key - leave Command Console and return keyboard to **Game Mode**.
 
 ### [Text Tag Console](Text-Tags)
-- Select 'Text Tag' tool from the menubar to enter the Tag Console.
-  - Can (mouse) pick nodes to edit their tag.
-  - Clicking another node or pressing enter will set the tag.
-  - **Esc** will exit the 'text edit mode' and switch the keyboard to **Tag Game Mode**.
-    - In **Tag Game Mode** the following keys apply:
-      - **T** - Toggles the tag display mode:
-         - Off (tag box style = 0).
-         - White text with colored outline (tag box style = 1).
-         - Colored text with no outline (tag box style = 2).
-      - **Alt+T** - To hide all text tags.
-      - **F** changes the font type (Shift+F for previous).
-      - **B** toggles bold ON/OFF.
-      - **I** toggles italic ON/OFF.
-      - **Z** scales the tag size up, Shift+Z scales down.
-  - **Enter** or pick a node to re-enter the Text Edit Mode (*perhaps change this a bit).
+- **T** - Toggles the **Tag Tool** ON/OFF.
+  - **Enter** toggles between **Tag Edit** and **Tag Style**:
+    - **Tag Edit** modifies the text.
+      - Press **Enter** or **Esc** to return to **Tag Style** mode.
+    - **Tag Style** keys:
+      - Can select tags as usual with keyboard keys and/or mouse.
+      - **H** toggles hide/unhide.
+        - **Alt+H** hide all text tags.
+      - **F** changes the font type (**Shift+F** for previous).
+      - **Z** scales the tag size up (**Shift+Z** scales down).
+      - **B** changes the tag box style (outline or node color text).
+- Camera mode (**C** key) controls scene wide tag view behavior:
+  - **Z** scales display size of all tags.
+  - **Alt+Z** changes all (visible) tags view mode, as follows:
+    - **Hide All** mode '0' (does not change individual tag hide states).
+    - **Fixed Size** mode '1' (akin to original behavior).
+    - **Glyph Scale** mode '2' scale is directly proportional to the node view size.
+    - **Distance Scale** mode '3' scales, but closer is proportionally smaller.
+  - Camera tag view settings are unique to each camera.
+  - Camera settings don't effect the tag settings.
 
 ### [DB Console](MySQL)
 - **/** (forward slash or '**?**' key) - Will open the (MySQL) DB Console (from **Game Mode**).
