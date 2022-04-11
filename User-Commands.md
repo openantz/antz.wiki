@@ -31,7 +31,7 @@
   - [Animation](User-Commands#animation---channels--tracks)
 - [**GUI Consoles**](User-Commands#gui-consoles)
   - [**Command Console**](User-Commands#gui-command-console) **- Select glyphs by branch, color, topo...**
-  - [**Text Tag Console**](User-Commands#text-tags-console) **- Glyph tags, web URL records and local files**
+  - [**Text Tag Console**](User-Commands#text-tag-console) **- Glyph tags, web URL records and local files**
   - [**DB Cconsole**](User-Commands#db-console) **- Load, Save, Select and Update a DB**
 - [**(OS) Command Line Flags**](User-Commands#os-command-line-console) **- Startup command line arguments**
 - [**OSC (Open Sound Control)**](User-Commands#osc-open-sound-control) **- Remote control of ANTz Scene Graph and commands.**
