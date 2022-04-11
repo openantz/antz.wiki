@@ -415,7 +415,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
     - **Glyph Scale** mode '2' scale is directly proportional to the node view size.
     - **Distance Scale** mode '3' scales, but closer is proportionally smaller.
   - Camera tag view settings are unique to each camera.
-  - Camera settings don't effect the tag settings.
+  - Camera settings do NOT affect the tag settings.
 
 ### [DB Console](MySQL)
 - **/** (forward slash or '**?**' key) - Will open the (MySQL) DB Console (from **Game Mode**).
