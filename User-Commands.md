@@ -322,9 +322,10 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
   - **Alt+E** - CW (Z axis)
   - **Alt+Q** - CCW
 - **Z** - Scale objects up (**Shift+Z** for down).
-  - **Alt+Z** - Spreads (grid) sub-nodes (translates not scales).
+
+  - **Alt+Z** - Spreads (translates) sub-grid child nodes (must be in **Grid** mode).
   - Applies ONLY to active axes (**X** key).
-- **I** - Increases inner radius of a torus, **Shift+I** to decrease.
+- **I** - Increases inner radius of **torus** geo, **rod** topo or **link** node, (**Shift+I** decreases).
 
 ### Translate Position Limits
 - Set Points restrict the translate_x/y/z range of an object.
