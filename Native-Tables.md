@@ -86,8 +86,8 @@ Example rows for globals table:
 | **selected** | int | Selection set status, 1 if part of active set, 0 if not. |
 | **parent_id** | int | This nodes parent np_node_id, 0 for root nodes. |
 | **branch_level** | int | All grids start at level = 0 and attached root nodes have level = 1 and child nodes increase 1 level with each branch. |
-| **child_id** | int | same as nodeID. |
-| **child_index** | int | currently selected child node also used for link node end B. |
+| **child_id** | int | same as this nodes np_node_id, except for links where it is the B-end parents np_node_id. |
+| **np_tag_id** | int | currently selected child node also used for link node end B. |
 | **np_palette_id** | int | Color palette **foreign key** to (**np_palette** table](Native-Table#np_palette). |
 | **ch_input_id** | int | Channel input (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
 | **ch_output_id** | int | Channel output (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
