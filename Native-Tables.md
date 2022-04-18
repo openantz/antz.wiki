@@ -17,7 +17,7 @@ _*We plan to add **JSON** support._
 ----
 ## Overview
 
-Our **Native [Scene Graph](Scene-Graph)** can be stored and loaded as a set of tables located in the '**usr**' sub-folders (relative to the app). The primary table is the '**np_node**' table, which defines node attributes and tree hierarchy. Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_texture, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**ch_input_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
+Our **Native [Scene Graph](Scene-Graph)** can be stored and loaded as a set of tables located in the '**usr**' sub-folders (relative to the app). The primary table is the '**np_node**' table, which defines node attributes and tree hierarchy. Auxiliary (file) content such as **texture maps** and **3D models** are referenced by the **np_node** table using ID's (**texture_id, geometry_id**).  Metadata tables (**np_texture, np_models**) store the pathname and format info. There is also a **np_globals** table that stores the user environment and network connections (ie: **MySQL, OSC**).  Animation channel is set per node (**np_ch_in_id**) and is mapped to a combo of tracks (**np_track**) using a channel map table (**np_ch**).
 
 A good way to get familiar with the table structure is to create a simple scene with one or two nodes, save it (press 'K' key) and then try changing a few attributes by editing the file '**antznodeYYMMDDHHMMSS.csv**' (timestamp appended) using a spreadsheet program.  Then load your modified node table ('L' key) to see your changes.
 
@@ -26,7 +26,7 @@ A good way to get familiar with the table structure is to create a simple scene 
 
 The **np_node** table (ie: antznode0001.csv) is a snapshot of the entire scene geometry.  It contains all information needed to represent the spatial characteristics of the scene at the specific moment the file is generated.  However, some global parameters are not stored in the file, such as window position, Alpha Mode (transparency type), and grid spacing....
 
-The **np_node** table also stores velocity rates that result in animation. However, the data that changes over time (per cycle) is stored in the **np_track** tables and mapped by the **np_ch** table, wich tracks assigned using **np_ch_input** and **np_ch_output** fields.
+The **np_node** table also stores velocity rates that result in animation. However, the data that changes over time (per cycle) is stored in the **np_track** tables and mapped by the **np_ch** table, wich tracks assigned using **np_ch_in_id** and **np_ch_output** fields.
 
 It is possible to merge scenes from multiple tables.  This can be done by the user at runtime or at launch by passing in multiple file names.
 
@@ -89,9 +89,9 @@ Example rows for globals table:
 | **child_id** | int | same as this nodes np_node_id, except for links where it is the B-end parents np_node_id. |
 | **np_tag_id** | int | currently selected child node also used for link node end B. |
 | **np_palette_id** | int | Color palette **foreign key** to (**np_palette** table](Native-Table#np_palette). |
-| **ch_input_id** | int | Channel input (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
-| **ch_output_id** | int | Channel output (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
-| **ch_last_updated** | int | Last track row read by channel input. |
+| **np_ch_in_id** | int | Channel input (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
+| **np_ch_out_id** | int | Channel output (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
+| **ch_sync_time** | int | Last track row read by channel input. |
 | **average** | int | Type of averaging to apply to track data. |
 | **samples** | int | Sample size used for averaging. |
 | **aux_a_x** | float | Node auxillary (custom) data, used for grid spacing. |
@@ -129,12 +129,12 @@ Example rows for globals table:
 | **translate_vec_x** | float | Reserved. |
 | **translate_vec_y** | float | Reserved. |
 | **translate_vec_z** | float | Reserved. |
-| **shader** | int | Reserved. |
-| **geometry** | int | Geometry type. |
+| **material_id** | int | Reserved. |
+| **np_geometry_id** | int | Geometry type. |
 | **line_width** | float | Wireframe thickness. |
 | **point_size** | float | Point size. |
 | **ratio** | float | Ration of torus (inner/outer radius) and rod (thickness). |
-| **color_index** | int | Color index **foreign key** to (**np_palette** table](Native-Table#np_palette). |
+| **np_color_id** | int | Color index **foreign key** to (**np_palette** table](Native-Table#np_palette). |
 | **color_r** | ubyte | Red (RGBA) color componet. |
 | **color_g** | ubyte| Green (RGBA) color componet. |
 | **color_b** | ubyte | Blue (RGBA) color componet. |
@@ -144,7 +144,7 @@ Example rows for globals table:
 | **hide** | int | Hides the node. |
 | **freeze** | int | Freezes node animation and locks editing. |
 | **topo** | int | Topology applied to nodes children. |
-| **facet** | int | Topology sub-space (ie: facet of a cube). |
+| **subspace** | int | Topology sub-space (eg: facet of a cube). |
 | **auto_zoom_x** | float | Reserved. |
 | **auto_zoom_y** | float | Reserved. |
 | **auto_zoom_z** | float | Reserved. |
