@@ -100,7 +100,7 @@ Example rows for globals table:
 | **aux_b_x** | float | Node auxillary (custom) data. |
 | **aux_b_y** | float | Node auxillary (custom) data. |
 | **aux_b_z** | float | Node auxillary (custom) data. |
-| **color_shift** | float | Shifts the nodes color hue. |
+| **color_shift** | float | Deprecated (Shifts the nodes color hue.) |
 | **rotate_vec_x** | float | Reserved. |
 | **rotate_vec_y** | float | Reserved. |
 | **rotate_vec_z** | float | Reserved. |
