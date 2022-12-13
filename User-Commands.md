@@ -365,8 +365,10 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
   - **-** (minus) - previous index color.
     - **Alt+'-'** - previous color palette.
 - **Transparency Settings**
-  - **9** - Less opaque (more translucent).
-  - **0** - More opaque (less translucent).
+  - **9** - Less opaque (more transparent).
+    - **Alt+9** to decrease opacity of the grid texture.
+  - **0** - More opaque.
+    - **Alt+0** to increase opacity of grud texture.
 - **Global Color Settings**
   - **B** - Background color, toggle between black and white
   - **8** - Transparency mode (subtractive, additive, dark, none)
