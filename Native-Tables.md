@@ -82,7 +82,7 @@ Example rows for globals table:
 | ----- | ---- | :---------- |
 | **np_node_id** | int | The **primary key** (row id) for this table. Used by 'parent_id' and 'child_id' for graph relationships. |
 | **type** | int | Node type - camera, grid, pin, etc... (see key table). |
-| **data** | int | Auxillary node specific data, defined by the node type. |
+| **np_data_id** | int | Auxillary node specific data, defined by the node type. |
 | **selected** | int | Selection set status, 1 if part of active set, 0 if not. |
 | **parent_id** | int | This nodes parent np_node_id, 0 for root nodes. |
 | **branch_level** | int | All grids start at level = 0 and attached root nodes have level = 1 and child nodes increase 1 level with each branch. |
@@ -92,15 +92,15 @@ Example rows for globals table:
 | **np_ch_in_id** | int | Channel input (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
 | **np_ch_out_id** | int | Channel output (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
 | **ch_sync_time** | int | Last track row read by channel input. |
-| **average** | int | Type of averaging to apply to track data. |
-| **samples** | int | Sample size used for averaging. |
+| **np_palette_id_alt** | int | Alternate **np_palette_id**, (eg. grid texture map color). |
+| **np_color_id_alt** | int | Alternate **np_color_id**, (eg. grid texture map color). |
 | **aux_a_x** | float | Node auxillary (custom) data, used for grid spacing. |
 | **aux_a_y** | float | Node auxillary (custom) data, used for grid spacing. |
 | **aux_a_z** | float | Node auxillary (custom) data, used for grid spacing. |
 | **aux_b_x** | float | Node auxillary (custom) data. |
 | **aux_b_y** | float | Node auxillary (custom) data. |
 | **aux_b_z** | float | Node auxillary (custom) data. |
-| **color_shift** | float | Deprecated (Shifts the nodes color hue.) |
+| **color_alpha_alt** | ubyte | Alternate color alpha value, (eg. grid transparency), range 0 - 255. |
 | **rotate_vec_x** | float | Reserved. |
 | **rotate_vec_y** | float | Reserved. |
 | **rotate_vec_z** | float | Reserved. |
@@ -129,7 +129,7 @@ Example rows for globals table:
 | **translate_vec_x** | float | Reserved. |
 | **translate_vec_y** | float | Reserved. |
 | **translate_vec_z** | float | Reserved. |
-| **material_id** | int | Reserved. |
+| **np_material_id** | int | Reserved. |
 | **np_geometry_id** | int | Geometry type. |
 | **line_width** | float | Wireframe thickness. |
 | **point_size** | float | Point size. |
@@ -143,7 +143,7 @@ Example rows for globals table:
 | **np_texture_id** | int | Texture map **foreign key** to (**np_texture** table](Native-Table#np_texture). |
 | **hide** | int | Hides the node. |
 | **freeze** | int | Freezes node animation and locks editing. |
-| **topo** | int | Topology applied to nodes children. |
+| **np_topo_id** | int | Topology applied to nodes children. |
 | **subspace** | int | Topology sub-space (eg: facet of a cube). |
 | **auto_zoom_x** | float | Reserved. |
 | **auto_zoom_y** | float | Reserved. |
@@ -169,7 +169,7 @@ Example rows for globals table:
 | **segments_x** | int | Geometries (grid or wireframe) segment count. |
 | **segments_y** | int | ... |
 | **segments_z** | int | Vertical segments and grid layers. |
-| **tag_mode** | int | Text tag color and size display mode: 1, 2, 3, etc... and 0 is off. |
+| **tag_mode** | int | Text tag attributes (size, font, outline...) encoded in binary and converted to decimal. |
 | **np_format_id** | int | External record format conversion **foreign key** to (**np_format** map](Native-Table#np_format). |
 | **np_table_id** | int | External table map **foreign key** to (**np_table** map](Native-Table#np_table). |
 | **record_id** | int64 | External record (row) identifier used with (**np_table** map](Native-Table#np_table). |
