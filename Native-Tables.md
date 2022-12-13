@@ -187,7 +187,7 @@ Related Issues:
 | **np_tag_id** | int | The **primary key** (row id) for this table. |
 | **record_id** | int | An **alternate key** refering to the external record. |
 | **table_id** | int | An **alternate key** refering to the external records table (set). |
-| **title** | cahr | Tag title, can be [plain text or an HTML hyperlink](Text-Tags). |
+| **title** | char | Tag title, can be [plain text or an HTML hyperlink](Text-Tags). |
 | **description** | char | *Reserved for future use (record abstract). |
 
 For usage and (title) formatting see [Text Tags](Text-Tags).
