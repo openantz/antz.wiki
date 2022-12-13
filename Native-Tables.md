@@ -85,12 +85,12 @@ Example rows for globals table:
 | **np_data_id** | int | Auxillary node specific data, defined by the node type. |
 | **selected** | int | Selection set status, 1 if part of active set, 0 if not. |
 | **parent_id** | int | This nodes parent np_node_id, 0 for root nodes. |
-| **branch_level** | int | All grids start at level = 0 and attached root nodes have level = 1 and child nodes increase 1 level with each branch. |
-| **child_id** | int | same as this nodes np_node_id, except for links where it is the B-end parents np_node_id. |
-| **np_tag_id** | int | currently selected child node also used for link node end B. |
-| **np_palette_id** | int | Color palette **foreign key** to (**np_palette** table](Native-Table#np_palette). |
-| **np_ch_in_id** | int | Channel input (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
-| **np_ch_out_id** | int | Channel output (tracks) **foreign key** to (**np_ch** table](Native-Table#np_ch). |
+| **branch_level** | int | All grids are level = 0 with attached root nodes starting at level = 1. |
+| **child_id** | int | For links, defines the B-end (**np_node_id**) otherwise is the selected child node. |
+| **np_tag_id** | int | Currently selected child node also used for link node end B. |
+| **np_palette_id** | int | Color palette **foreign key** to [**np_palette** table](Native-Tables#np_palette). |
+| **np_ch_in_id** | int | Channel input (tracks) **foreign key** to [**np_ch** table](Native-Tables#np_ch). |
+| **np_ch_out_id** | int | Channel output (tracks) **foreign key** to [**np_ch** table](Native-Tables#np_ch). |
 | **ch_sync_time** | int | Last track row read by channel input. |
 | **np_palette_id_alt** | int | Alternate **np_palette_id**, (eg. grid texture map color). |
 | **np_color_id_alt** | int | Alternate **np_color_id**, (eg. grid texture map color). |
@@ -134,13 +134,13 @@ Example rows for globals table:
 | **line_width** | float | Wireframe thickness. |
 | **point_size** | float | Point size. |
 | **ratio** | float | Ration of torus (inner/outer radius) and rod (thickness). |
-| **np_color_id** | int | Color index **foreign key** to (**np_palette** table](Native-Table#np_palette). |
+| **np_color_id** | int | Color index **foreign key** to [**np_palette** table](Native-Tables#np_palette). |
 | **color_r** | ubyte | Red (RGBA) color componet. |
 | **color_g** | ubyte| Green (RGBA) color componet. |
 | **color_b** | ubyte | Blue (RGBA) color componet. |
 | **color_a** | ubyte | Alpha transparency (RGBA) component. |
 | **color_fade** | int | Reserved. |
-| **np_texture_id** | int | Texture map **foreign key** to (**np_texture** table](Native-Table#np_texture). |
+| **np_texture_id** | int | Texture map **foreign key** to [**np_texture** table](Native-Tables#np_texture). |
 | **hide** | int | Hides the node. |
 | **freeze** | int | Freezes node animation and locks editing. |
 | **np_topo_id** | int | Topology applied to nodes children. |
@@ -170,13 +170,14 @@ Example rows for globals table:
 | **segments_y** | int | ... |
 | **segments_z** | int | Vertical segments and grid layers. |
 | **tag_mode** | int | Text tag attributes (size, font, outline...) encoded in binary and converted to decimal. |
-| **np_format_id** | int | External record format conversion **foreign key** to (**np_format** map](Native-Table#np_format). |
-| **np_table_id** | int | External table map **foreign key** to (**np_table** map](Native-Table#np_table). |
-| **record_id** | int64 | External record (row) identifier used with (**np_table** map](Native-Table#np_table). |
+| **np_format_id** | int | External record format conversion **foreign key** to [**np_format** map](Native-Tables#np_format). |
+| **np_table_id** | int | External table map **foreign key** to [**np_table** map](Native-Tables#np_table). |
+| **record_id** | int64 | External record (row) identifier used with [**np_table** map](Native-Tables#np_table). |
 | **size** | int | Size in bytes of the node C-struct, does not include auxillary data (currently 420). |
 
 Related Issues:
 - [#197 - Add 'tag_id' to node table, so that unique tags can share a record](../issues/197)
+- [#347 - Grid texture alpha color control](../issues/347)
 
 ----
 ### np_tag
