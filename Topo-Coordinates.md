@@ -39,9 +39,9 @@ The following table describes the coordinate system for a KML based Sphere in co
     <td><div align="center"><span class="style1">translate_z</span></div></td>
     <td><div align="center"><span class="style1">altitude</span></div></td>
     <td><div align="center"><span class="style1">0</span></div></td>
-    <td><div align="center"><span class="style1">none</span></div></td>
-    <td><div align="center"><span class="style1">none</span></div></td>
-    <td><div align="center"><span class="style1">none</span></div></td>
+    <td><div align="center"><span class="style1">inf</span></div></td>
+    <td><div align="center"><span class="style1">inf</span></div></td>
+    <td><div align="center"><span class="style1">inf</span></div></td>
   </tr>
   <tr>
     <td><div align="center"><span class="style1">4</span></div></td>
