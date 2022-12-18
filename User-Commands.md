@@ -13,7 +13,7 @@
 
 ----
 ## Topics
-- [**Overview**](User-Commands#overview-gui-layout--keyboard) **- GUI Layout & Keyboard**
+- [**Overview**](User-Commands#overview---gui-layout--keyboard) **- GUI Layout & Keyboard**
 - [**Load & Save**](User-Commands#load--save) **- Scene Datascape, 3D Models & Textures**
 - [**Mouse**](User-Commands#mouse-trackball-trackpad--touchscreen) **- Trackball, Trackpad & Touchscreen**
   - [Mouse Tools](ser-Commands#mouse-tools)
@@ -109,6 +109,9 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 - **6** - GitViz issues from a github repo (specified in npglobals.csv).
 - **7** -  Color palettes with a node for each index color.
 - **Alt+7** - Test Scene (generates 250K+ varied nodes).
+
+### Quit Program
+- **Alt+F4** - Quit without saving.
 
 ----
 ## [Mouse, Trackball, Trackpad & Touchscreen](Mouse)
@@ -222,7 +225,6 @@ keyboard and key combo...)  So for example, you can do a rotation and zoom
 while simultaneously changing the color.
 
 ### Global Settings
-- **Shift** - **Reverses** some functions, **speeds** up rotation and translation.
 - **ESC** - **Fullscreen** Toggle and also exits console modes (return to **Game Mode**).
 - **M** - **Menu** display mode (**1, 3 or 40** text lines, toolbar **size** and **hide** GUI).
 - **B** - Background **Black/White**.
