@@ -92,15 +92,15 @@ Example rows for globals table:
 | **np_ch_in_id** | int | Channel input (tracks) **foreign key** to [**np_ch** table](Native-Tables#np_ch). |
 | **np_ch_out_id** | int | Channel output (tracks) **foreign key** to [**np_ch** table](Native-Tables#np_ch). |
 | **ch_sync_time** | int | Last track row read by channel input. |
-| **np_palette_id_alt** | int | Alternate **np_palette_id**, (eg. grid texture map color). |
-| **np_color_id_alt** | int | Alternate **np_color_id**, (eg. grid texture map color). |
+| **np_palette_id_alt** | int | Alternate **np_palette_id**, (eg. grid lines color). |
+| **np_color_id_alt** | int | Alternate **np_color_id**, (eg. grid lines color). |
 | **aux_a_x** | float | Node auxillary (custom) data, used for grid spacing. |
 | **aux_a_y** | float | Node auxillary (custom) data, used for grid spacing. |
 | **aux_a_z** | float | Node auxillary (custom) data, used for grid spacing. |
 | **aux_b_x** | float | Node auxillary (custom) data. |
 | **aux_b_y** | float | Node auxillary (custom) data. |
 | **aux_b_z** | float | Node auxillary (custom) data. |
-| **color_alpha_alt** | ubyte | Alternate color alpha value, (eg. grid transparency), range 0 - 255. |
+| **color_alpha_alt** | ubyte | Alternate color alpha value, (eg. grid lines). |
 | **rotate_vec_x** | float | Reserved. |
 | **rotate_vec_y** | float | Reserved. |
 | **rotate_vec_z** | float | Reserved. |
