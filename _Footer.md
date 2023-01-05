@@ -1,4 +1,4 @@
-<p>&#169; <a href="https://saxondigital.com/contact.html">Shane Saxon</a> 2022. All rights reserved.</p>
+<p>&#169; <a href="https://saxondigital.com/contact.html">Shane Saxon</a> 2023. All rights reserved.</p>
 
 <p>Saxon Digital™, Neuralphysics™, Neural Physics Engine™, NPE™, PODmind™, 7viz™, FileViz™, GaiaViz™, CoderViz™, Csync™, lazyC™, Xr™, Xreality™, ANTz+Fx™, ANTz+™, OpenANTz™, ANTz+Xr™ and the ANTz+Xr™ logo, the Saxon Digital slogans, and the Saxon Digital product names are trademarks of <a href="https://saxondigital.com/contact.html">Saxon Digital</a> in the U.S. and/or other countries. All other product names, trademarks, and/or company names are used solely for identification and belong to their respective owners.</p>
 
