@@ -17,6 +17,9 @@ You can enter tags using the '**Text Tag**' tool and save then with the scene to
 - Filepath tags need to start with **`<a href="...`** and can be absolute or relative:
   - `<a href="C:/data/antz/usr/images/map00001.jpg">map00001.jpg</a>`
   - `<a href="usr/images/map00001.jpg">map00001.jpg</a>`
+- Command line arguments require the app to have additional quotes:
+  - `<a href=""antz.exe" -f usr/antz0001/antz0001.bat">Open Preset 1</a>`
+
 #### All other tags (that are **NOT** formatted as a filepath nor URL):
 - Will open in the browser with the default '**np_browser**' path defined in the '**globals**' table with the '**record_id**' appended, (allows for full record retrieval using a database driven website), ie:
   - `http://openantz.com/docs/id.html?id=42`
