@@ -16,11 +16,11 @@
 - [**Overview**](User-Commands#overview---gui-layout--keyboard) **- GUI Layout & Keyboard**
 - [**Load & Save**](User-Commands#load--save) **- Scene Datascape, 3D Models & Textures**
 - [**Mouse**](User-Commands#mouse-trackball-trackpad--touchscreen) **- Trackball, Trackpad & Touchscreen**
-  - [Mouse Tools](ser-Commands#mouse-tools)
+  - [Mouse Tools](User-Commands#mouse-tools)
 - [**SpaceMouse**](User-Commands#spacemouse) **- 6DOF device to navigate and modify**
 - [**zSpace Stylus**](User-Commands#zspace-stylus) **- 6DOF device to pick, nav and modify**
 - [**Keyboard - Game Mode**](User-Commands#keyboard---game-mode)
-  - [Create, Delete, Copy, Prune & Graft Glyphs](create-delete-copy-prune--graft-glyphs)
+  - [Create, Delete, Copy, Prune & Graft Glyphs](User-Commands#create-delete-copy-prune--graft-glyphs)
   - [Traverse Forest & Trees](User-Commands#traverse-forest--trees)
   - [Select, Hide & Freeze](User-Commands#select-hide--freeze)
   - [Move, Rotate or Scale Objects](User-Commands#move-rotate-or-scale-objects)
@@ -237,13 +237,14 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **G** - Grid mode, repeat to iterate through grids.
 - **Tab** - Glyph mode, repeat to select next sibling.
 
-*Note that **Shift+(mode key)** will select previous sibling (of same node type).
+*Note that **Shift+(mode key)** will select previous (of same node type).
 
 **The 3D Mouse (ie: SpaceMouse) and zSpace Stylus have operation modes that are completely independent of the (2D) mouse mode.
 
 ### Camera Mode
 - **C** - Switches to 'Camera Mode' and iterates through all cameras.
-  - By default, the scene starts out with multiple cameras. 
+  - By default, the scene starts out with 4 cameras.
+  - **Alt+C** - reset camera position.
 - **N** creates a new camera object while in Camera mode. 
 - **Del** removes a camera object while in this mode.
 
