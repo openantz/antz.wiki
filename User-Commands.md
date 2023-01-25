@@ -303,7 +303,7 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 - **\\** (backslash) - Subsamples nodes to draw faster
   - **Shift+\\** - Reverses subsampling
   - Reduces number of root nodes by half with each **\\**. 
-- **Alt+\\** and **Shift+Alt+\\** specifies the branch level to apply sub-sampling. (currently dormant functionality on main branch)
+- **Alt+\\** and **Shift+Alt+\\** specifies the **branch_level** to apply sub-sampling, (default is **branch_level** = 1).
 
 ### Move, Rotate or Scale Objects
 - **R** - Rate mode can be either **keydown** or **increment**.
