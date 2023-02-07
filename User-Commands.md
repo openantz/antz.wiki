@@ -382,8 +382,10 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 ### Animation - Channels & Tracks
 - **P** - Plays track animation (specified in ANTzChXXXX.csv & ANTzChMapXXXX.csv)
   - Press **P** again to pause/play.
-- **,** (comma) - Channel Up for selected nodes.
-- **.** (period) - Channel Down for selected nodes.
+  - **'>'** (comma) - Increase playback speed.
+  - **'<'** (period) - Decrease playback speed (negative values play in reverse).
+- **Alt + '>'** (comma) - Channel Up for selected nodes.
+- **Alt + '<'** (period) - Channel Down for selected nodes.
 
 ### Browser URL & record_id Retrieval
 - **U** - Opens Tag title URL in the system browser, supports HTML href="...".
