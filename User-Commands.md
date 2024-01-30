@@ -1,6 +1,6 @@
 ## What does ANTz do?
 
-- **ANTz** [**Hyperglyphs**](Hyperglyphs) transform any type of information into a [**cognitive-friendly datascape**](NPE#neurocosmology).
+- **3D** [**Hyperglyphs**](Hyperglyphs) transform any type of information into a [**cognitive-friendly datascape**](NPE#neurocosmology).
 - The [**Neural Physics Engine™**](NPE) provides a [**bio-friendly interface**](NPE#biocybernetics) to the [**Analytical Engine**](https://en.wikipedia.org/wiki/Analytical_Engine).
 - Realtime [**IO channel mapping**](IO-Channels) wires the **virtual synapses** and **flows data** between worlds.
 - **GUI** [**Command Console**](GUI-Console#command-console) helps to select and **edit attributes**: color, level, topo, leafs, etc...
@@ -34,7 +34,7 @@
   - [**Text Tag Console**](User-Commands#text-tag-console) **- Glyph tags, web URL records and local files**
   - [**DB Cconsole**](User-Commands#db-console) **- Load, Save, Select and Update a DB**
 - [**(OS) Command Line Flags**](User-Commands#os-command-line-console) **- Startup command line arguments**
-- [**OSC (Open Sound Control)**](User-Commands#osc-open-sound-control) **- Remote control of ANTz Scene Graph and commands.**
+- [**OSC (Open Sound Control)**](User-Commands#osc-open-sound-control) **- Remote control of Scene Graph (nodes) and commands.**
 
 ----
 ## Overview - GUI Layout & Keyboard
@@ -59,11 +59,10 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
 
 ## [Load & Save](File-Types)
 ### Load datasets and assets:
-  - All assets in the `/usr/global/*.*` (sub)folders are loaded at startup.
-  - **1, 2 or 3** - key loads a preset dataset scene from:
-    - dataset `/usr/antz[preset#]/` folder.
-    - OR legacy support for presets takes precedence, eg. **`usr/csv/antz[preset#]node.csv'**
-      - If you load and save a legacy preset, the original is deleted and the new folder preset is created.
+  - All assets in the `/User/_Global_/csv/*.*` (sub)folders are loaded at startup.
+  - **1, 2 or 3** - key loads the corresponding dataset specified in:
+    - `/User/_Global_/csv/np_preset.csv`
+    - OR legacy support for presets takes precedence, eg. `usr/csv/antz[preset#]node.csv'
   - **L** - key file dialog allows loading a dataset or an individual asset:
     - **Alt+L** - will load onto the assets (entire dataset scene, 3D models, texture) onto the currently selected glyph(s).
     - A complete dataset (node, tags, etc.) is loaded by selecting the `antz[dataset].bat` file in the dataset folder.
@@ -101,7 +100,9 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
     - **Shift+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
     - Default (startup) file path is `.usr/global/antz[timestamp].jpg`
 
-*Note that media assets (3D models, images, etc.) are not re-saved, but are referenced by the scene table sets (np_models, etc.)
+Notes: 
+- Media assets (3D models, images, etc.) are not re-saved, but are referenced by the scene table sets (np_models, etc).
+- If you load and save a legacy preset, the original is deleted and the new folder preset is created.
 
 ### Built-In Visualizations
 - **4** - Reserved for future CoderViz (formally Select ALL, now '~' tilda).
