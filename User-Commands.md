@@ -90,7 +90,6 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
     - **R-click** to save selected nodes with all sub-branches.
   - **F4** - Save Screenshot to the currently active (last used) dataset base folder.
     - **Shift+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
-    - Default (startup) file path is `.usr/global/antz[timestamp].jpg`
 
 ### Built-In Visualizations
 - **4** - Reserved for custom viz (eg. Edge-AI demo).
@@ -192,8 +191,7 @@ Hint: can also **L/R-click** on GUI indicator to change modes with (2D) mouse or
 ----
 ## [zSpace Stylus](zSpace)
 **zSpace system** AR/VR computers are **XR devices** that include a **6DOF stylus** (aka: **zStylus**).
-- [**ANTz+Xr™**](ANTz+Xr) provides the support for the **zSpace System.**
-- The "**[zStylus: (tool) ]** GUI indicator is visible **ONLY** when a [zSpace System](zSpace) is used.
+- The **[zStylus: (tool) ]** GUI indicator is visible **ONLY** when a [zSpace System](zSpace) is used.
 - **zStylus** tool operates independently of other input devices (keyboard, mouse...).
   - Most tools are similar to standard mouse tools described above.
     - **Center Button** - is equivalent to mouse **L-Click**.
@@ -341,16 +339,11 @@ The GUI indicator [mouse: (mode) ] determines what type of nodes are operated on
 
 ### Texture, Color & Transparency
 - **Texture Settings** 
-  - **V** - Video or image Texture map (Shift+V for previous)
-  - *(Remove or move key for **Alt+T** - Wireframe Thickness or **Shift+Alt+T** reverses).
-    - *Not supported on VMware (10.1)
-  - **texture_id** attribute parameter in node file
-  - Note on file type
-    - Desired image should be saved in 'Images' folder
-    - Labeled **map0000n**; use n in texture_id column to indicate which file to use
-    - File type should be **png**
-    - If jpg file type is included, antz will override and use that by default
-    - Pixel size should be at least 1000x1000
+  - **V** - Video or image Texture map (**Shift+V** for previous).
+  - **Alt+V** - increase wireframe thickness (**Shift+Alt+V** to decrease).
+    - *Wireframe thickness does not work in VMware.
+  - Images are loaded from 'User/_Global_/images' folder.
+    - **texture_id** corresponds to the (alpha-numeric) order of loading.
 - **Object Color Settings**
   - **=** (equal) - next (palette) index color.
     - **Alt+'='** - next color palette.
