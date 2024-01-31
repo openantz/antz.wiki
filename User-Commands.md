@@ -73,9 +73,9 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
   - See [Command Line Arguments] section to specify specific startup files.
 
 ### Save Methods
-  - **Shift+[#]** (1, 2 or 3) - will save the current scene and set it as the preset (#).
+  - **Shift+[#]** (1, 2 or 3) - save current dataset scene and set it as a preset (#).
     - Legacy presets are moved and transformed to the current dataset schema.
-  - **K** - for **Save As File Dialog** (with default timestamped name and location).
+  - **K** - for **Save As File Dialog** (prompts with default dataset name).
     - eg. `/User/Prototypes/2024-01-31/proto-20240131T090341/'
       - Can change the folder location and dataset name as preferred.
     - Screenshot of current camera view is put in the base folder (with [dataset].bat).
