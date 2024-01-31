@@ -1,4 +1,4 @@
-## What does ANTz do?
+## Key Features
 
 - **3D** [**Hyperglyphs**](Hyperglyphs) transform any type of information into a [**cognitive-friendly datascape**](NPE#neurocosmology).
 - The [**Neural Physics Engine™**](NPE) provides a [**bio-friendly interface**](NPE#biocybernetics) to the [**Analytical Engine**](https://en.wikipedia.org/wiki/Analytical_Engine).
@@ -58,39 +58,31 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
       - World coordinates show the location of the selected object in relation to the primary grid. No matter what branch level the object is on, the world coordinates show where that object is in the overall scene.
 
 ## [Load & Save](File-Types)
-### Load datasets and assets:
-  - All assets in the `/User/_Global_/csv/*.*` (sub)folders are loaded at startup.
-  - **1, 2 or 3** - key loads the corresponding dataset specified in:
+### Load Dataset or Asset
+  - **1, 2 or 3** - key loads a preset dataset specified in:
     - `/User/_Global_/csv/np_preset.csv`
-    - OR legacy support for presets takes precedence, eg. `usr/csv/antz[preset#]node.csv'
-  - **L** - key file dialog allows loading a dataset or an individual asset:
-    - **Alt+L** - will load onto the assets (entire dataset scene, 3D models, texture) onto the currently selected glyph(s).
-    - A complete dataset (node, tags, etc.) is loaded by selecting the `antz[dataset].bat` file in the dataset folder.
-    - Any (supported) asset can be loaded by selecting the specific file:
-      - Native CSV tables, eg. a time-stamped node table: `..usr\antz210131114213\antz210131114213node.csv`
-      - 3D Models will also load their specified texture, if needed:
-        - First checks if the texture is already loaded (by filename).
-          - Note the (default) startup auto-load folder is `..\usr\global\models\`
-        - Next searches the same folder as the 3D models file.
-        - Last searches in (a possible) sibling `../images` folder, (parallel folder to the models file.)
-      - Texture **images** can be a variety of formats (JPG, PNG, TIFF with alpha, etc...).
-        - Note startup auto-load folder is `/usr/global/images/`
-  - Load assets at launch using [**(OS) Command Line Flags**](User-Commands#os-command-line-flags):
-        - `C:\>data\antz -d usr\antz0003\ *.*`
+  - **L** - key for **Open File Dialog** to load a specific dataset or asset:
+    - **Alt+L** - load dataset (as children) onto the currently active glyph.
+    - To load entire dataset, choose the `[dataset]_npe.bat` file.
+    - Single assets can be loaded by selecting the specific file:
+      - Native CSV tables, eg. `[dataset]_np_node.csv`
+      - 3D Models will also attempt to load their specified texture.
+      - Texture formats (PNG, TIFF...) support transparency.
+  - Assets (images, 3D models, ...) are loaded at startup from:
+    - `/User/_Global_/[subfolders]`
+  - See [Command Line Arguments] section to specify specific startup files.
 
-### Save (part or all of) a scene:
-  - **Shift+(1, 2 or 3)** - will overwrite (replace) the preset with the current scene.
-  - **K** - Save (Keep) creates a time-stamped dataset within a new folder:
-    - eg. `/usr/[dataset]/` folder, with dataset name format: `antz[YrMoDaHrMnSe]`
-      - An antz[timestamp].bat file is also put in the base folder.
-      - A screenshot of the current camera view is placed in the base folder.
-      - Subfolders are created for other assets:
-        - eg. `/usr/[dataset]/csv/antz[dataset]node.csv`
-      - Shared assets (across datasets) default location is `.usr\global\...`
-        - But assets can be placed elsewhere and shared.
-          - Relative/absolute paths are specified in the (*future feature) asset tables.
-    - Hint: You can quickload a dataset by renaming the base folder to a preset (1, 2 or 3).
-      - `/usr/antz210125114231/` --> `/usr/antz0001/`
+### Save Methods
+  - **Shift+[#]** (1, 2 or 3) - will save the current scene and set it as the preset (#).
+    - Legacy presets are moved and transformed to the current dataset schema.
+  - **K** - for **Save As File Dialog** (with default timestamped name and location).
+    - eg. `/User/Prototypes/2024-01-31/proto-20240131T090341/'
+      - Can change the folder location and dataset name as preferred.
+    - Screenshot of current camera view is put in the base folder (with [dataset].bat).
+    - Subfolders are created for each asset type:
+      - eg. `/User/proto/2024-01-31/[dataset]/csv/[dataset]_node.csv`
+      - *Note, shared assets in `/User/_Global_/[subfolders]` are not copied.
+  - **Ctrl+K** - saves a copy with ver number (or as proto if no active dataset).
   - **Alt+K** or **Alt+Shift+(1, 2 or 3)** - Save only the currently selected glyphs.
     - Note that branches will be saved as root objects with their local coordinates.
   - **[Save Selected]** - Toolbar button will save selected items to a node table.
@@ -100,12 +92,8 @@ Important: At startup the keyboard is set to '**Game Mode**', where the '**Esc**
     - **Shift+F4** - Screenshot saved with alpha transparency using RGBA TIFF.
     - Default (startup) file path is `.usr/global/antz[timestamp].jpg`
 
-Notes: 
-- Media assets (3D models, images, etc.) are not re-saved, but are referenced by the scene table sets (np_models, etc).
-- If you load and save a legacy preset, the original is deleted and the new folder preset is created.
-
 ### Built-In Visualizations
-- **4** - Reserved for future CoderViz (formally Select ALL, now '~' tilda).
+- **4** - Reserved for custom viz (eg. Edge-AI demo).
 - **5** - FileViz directory tree, choose root folder (**Alt+5** uses 'usr/fileviz').
 - **6** - GitViz issues from a github repo (specified in npglobals.csv).
 - **7** -  Color palettes with a node for each index color.
